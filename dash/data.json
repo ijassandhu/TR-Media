@@ -164,14 +164,18 @@
       {
         "t": "2026-12-11 00:00",
         "f": 49
+      },
+      {
+        "t": "2026-12-11 01:00",
+        "f": 49
       }
     ],
     "today": 0,
     "yesterday": 5,
     "needed": 248,
     "rate": 7.2,
-    "projected": 193,
-    "hoursOfData": 53.4
+    "projected": 192,
+    "hoursOfData": 53.7
   },
   "best": {
     "top": [
@@ -221,7 +225,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1796932535427,
+    "updatedTs": 1796933445776,
     "followers": 49,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -240,7 +244,7 @@
       }
     ],
     "daysLeft": 20,
-    "updated": "2026-12-11 01:25",
+    "updated": "2026-12-11 01:40",
     "stats": [
       {
         "k": "posted",
