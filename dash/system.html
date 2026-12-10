@@ -233,6 +233,9 @@ tr:last-child td{border:0}
   <tr><td><b>Follows per post</b></td><td>Directly moves the 5K goal</td><td><span class="chip warn">Daily total only</span></td></tr>
   <tr><td><b>Views, saves</b></td><td>Hook and rewatch value</td><td><span class="chip warn">Sunday screenshots</span></td></tr>
   <tr><td><b>Likes, comments</b></td><td>Weak but live</td><td><span class="chip ok">Live</span></td></tr>
+  <tr><td><b>Growth report</b></td><td>Every 6 h per account: performance by tag vs the account median, with post counts; under 5 posts a group gets no conclusion. Your verdicts, audience numbers and AI scores stay separate, and their disagreements are listed</td><td><span class="chip ok">Live (dashboard "System &amp; growth")</span></td></tr>
+  <tr><td><b>Experiments</b></td><td>One variable each (trial reels, length, trending sound), registered per account; no winner until both sides have enough posts, and mixed-up factors (e.g. all trial reels at 19:30) are named</td><td><span class="chip warn">Collecting</span></td></tr>
+  <tr><td><b>Rights</b></td><td>Every post records source, rights holder and licence (film clips: none), with copyright, platform, reach and money risk judged separately. Same scene twice on one account is blocked; on another account it is flagged</td><td><span class="chip warn">Flagged, posting continues (your choice)</span></td></tr>
   <tr><td><b>Your verdict</b></td><td>👍 / 〰 / 👎 under each reel (👎 holds it) + a 1-10 card a day after posting. Each account gets its own taste note that the daily and reaction jobs read. Kept apart from audience numbers and AI scores</td><td><span class="chip you">Rate posts</span></td></tr>
  </table>
 </div>
@@ -268,7 +271,7 @@ tr:last-child td{border:0}
 <div class="card"><table>
  <tr><th>What</th><th>Blocks</th><th>Fix</th></tr>
  <tr><td>Instagram token without insights (per account)</td><td>Views, reach, sends, saves in the dashboard</td><td>Deferred by you; Sunday screenshots instead</td></tr>
- <tr><td>Gemini free quota (500 requests a day per model, resets ~13:30 IST)</td><td>Subtitle checks for new scenes + "watching" reviews</td><td>When it runs out, new scenes wait until the reset</td></tr>
+ <tr><td>Gemini free quota (counted per model in quota.json; the reset time is taken from Google's own refusal, never guessed)</td><td>Subtitle checks for new scenes + "watching" reviews</td><td>A refused model is skipped until Google says retry; background work may use only half of what a day has shown, split between accounts</td></tr>
  <tr><td>PC must stay on</td><td>All automatic posting</td><td>Plugged in, it wakes itself for jobs</td></tr>
 </table><p class="note" id="asksn"></p></div>
 
