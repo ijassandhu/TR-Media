@@ -183,7 +183,7 @@
     "needed": 248,
     "rate": 6.8,
     "projected": 185,
-    "hoursOfData": 56.5
+    "hoursOfData": 56.6
   },
   "best": {
     "top": [
@@ -233,7 +233,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1796943693081,
+    "updatedTs": 1796943949630,
     "followers": 49,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -252,7 +252,7 @@
       }
     ],
     "daysLeft": 20,
-    "updated": "2026-12-11 04:31",
+    "updated": "2026-12-11 04:35",
     "stats": [
       {
         "k": "posted",
@@ -260,7 +260,7 @@
       },
       {
         "k": "scheduled",
-        "v": 4
+        "v": 7
       },
       {
         "k": "deleted",
@@ -268,7 +268,7 @@
       },
       {
         "k": "next post",
-        "v": "2026-12-12 19:30",
+        "v": "2026-12-11 22:30",
         "time": true
       },
       {
@@ -1641,22 +1641,24 @@
     {
       "id": "20261209-182411",
       "kind": "reel",
-      "status": "draft",
+      "status": "approved",
       "n": 0,
-      "not_before": "",
+      "not_before": "2026-12-12 13:00",
       "posted": "",
       "permalink": "",
       "caption": "dahi shakkar kha li, ab syllabus apne aap ho jayega 😌\nus dost ko bhejo jiska ek bhi chapter nahi hua\n\n#bollywoodmemes #munnabhaimbbs #exammemes #collegememes #thodarelatable",
       "title": "Munna Bhai MBBS",
-      "media": {},
+      "media": {
+        "video": "media/20261209-182411.mp4"
+      },
       "thumb": "thumbs/20261209-182411.jpg",
       "perf": {},
       "perf_note": "",
       "review": null,
       "trial": false,
-      "bank": "2026-12-18 22:30",
+      "bank": "",
       "film": true,
-      "hold_reason": "banked",
+      "hold_reason": "",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -1899,22 +1901,24 @@
     {
       "id": "20261209-200029",
       "kind": "reel",
-      "status": "draft",
+      "status": "approved",
       "n": 0,
-      "not_before": "",
+      "not_before": "2026-12-11 22:30",
       "posted": "",
       "permalink": "",
       "caption": "agar tum normal ho toh main sridevi hoon 😭\nus dost ko tag karo jo khud ko normal samajhta hai\n\n#kalhonaaho #shahrukhkhan #bollywoodmemes #dostimemes #thodarelatable",
       "title": "Kal Ho Naa Ho",
-      "media": {},
+      "media": {
+        "video": "media/20261209-200029.mp4"
+      },
       "thumb": "thumbs/20261209-200029.jpg",
       "perf": {},
       "perf_note": "",
       "review": null,
       "trial": true,
-      "bank": "2026-12-18 19:30",
+      "bank": "",
       "film": true,
-      "hold_reason": "banked",
+      "hold_reason": "",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -2081,22 +2085,24 @@
     {
       "id": "20261209-215134",
       "kind": "reel",
-      "status": "draft",
+      "status": "approved",
       "n": 0,
-      "not_before": "",
+      "not_before": "2026-12-13 22:30",
       "posted": "",
       "permalink": "",
       "caption": "galat time pe call karne wala dost 📵\nus dost ko tag karo jo hamesha galat time pe call karta hai\n\n#bareillykibarfi #rajkummarrao #dostimemes #bollywoodmemes #thodarelatable",
       "title": "Bareilly Ki Barfi",
-      "media": {},
+      "media": {
+        "video": "media/20261209-215134.mp4"
+      },
       "thumb": "thumbs/20261209-215134.jpg",
       "perf": {},
       "perf_note": "",
       "review": null,
       "trial": false,
-      "bank": "2026-12-26 13:00",
+      "bank": "",
       "film": true,
-      "hold_reason": "banked",
+      "hold_reason": "",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -2213,8 +2219,8 @@
     },
     {
       "id": "rights-<id>",
-      "title": "Rights OK for 4 film post(s)?",
-      "body": "These clips are third-party film scenes with no written permission (official uploads are not a licence). Your rule: each one publishes only after you OK it. Reply approve to OK every post listed (recorded per post), or hold to keep them all back. Posts: 20261209-150323: har season ka same script 😈 (NO_PERMISSION, 2026-12-12 22:30) | 20261209-161300: ipl mein csk vs mi, aaj sab sirf chak de india 🇮🇳 (NO_PERMISSION, 2026-12-13 12:30) | 20261209-190634: cart mein 14 cheezein, dimaag mein sirf control ud (NO_PERMISSION, 2026-12-12 19:30) | 20261209-190635: reception desk aur reception party, dono alag hote (NO_PERMISSION, 2026-12-13 19:30)",
+      "title": "Rights OK for 7 film post(s)?",
+      "body": "These clips are third-party film scenes with no written permission (official uploads are not a licence). Your rule: each one publishes only after you OK it. Reply approve to OK every post listed (recorded per post), or hold to keep them all back. Posts: 20261209-150323: har season ka same script 😈 (NO_PERMISSION, 2026-12-12 22:30) | 20261209-161300: ipl mein csk vs mi, aaj sab sirf chak de india 🇮🇳 (NO_PERMISSION, 2026-12-13 12:30) | 20261209-182411: dahi shakkar kha li, ab syllabus apne aap ho jayeg (NO_PERMISSION, 2026-12-12 13:00) | 20261209-190634: cart mein 14 cheezein, dimaag mein sirf control ud (NO_PERMISSION, 2026-12-12 19:30) | 20261209-190635: reception desk aur reception party, dono alag hote (NO_PERMISSION, 2026-12-13 19:30) | 20261209-200029: agar tum normal ho toh main sridevi hoon 😭 (NO_PERMISSION, 2026-12-11 22:30) | 20261209-215134: galat time pe call karne wala dost 📵 (UNCLEAR_RIGHTS, 2026-12-13 22:30)",
       "button": "Answer",
       "input": "approve or hold",
       "done": false
@@ -2230,13 +2236,13 @@
     },
     {
       "k": "Publishing",
-      "v": "4 scheduled · 8 posted",
+      "v": "7 scheduled · 8 posted",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Review scores stored",
-      "v": "2 of 11",
+      "v": "2 of 14",
       "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
@@ -2244,7 +2250,7 @@
       "k": "Rights",
       "v": "34 no permission · 17 original content · 12 unclear rights",
       "level": "amber",
-      "note": "9 upcoming with unknown source (unclear rights). 4 scheduled post(s) wait for your rights tap (card in Needs you). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
+      "note": "9 upcoming with unknown source (unclear rights). 7 scheduled post(s) wait for your rights tap (card in Needs you). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
     {
       "k": "Data checks",
@@ -2302,7 +2308,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-11 04:30",
+      "v": "last ok 2026-12-11 04:31",
       "level": "ok",
       "note": ""
     },
@@ -3305,8 +3311,11 @@
       "waiting_ack": [
         "20261209-150323",
         "20261209-161300",
+        "20261209-182411",
         "20261209-190634",
-        "20261209-190635"
+        "20261209-190635",
+        "20261209-200029",
+        "20261209-215134"
       ],
       "acked": 0,
       "policy": "ack",
