@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10 19:25",
-  "updatedTs": 1796910934766,
+  "updated": "2026-12-10 19:41",
+  "updatedTs": 1796911868244,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -8,10 +8,10 @@
       "genre": "Hinglish relatable memes from classic Bollywood film dialogue",
       "mode": "film",
       "url": "./",
-      "followers": 46,
+      "followers": 47,
       "goal": 5000,
       "goalBy": "2026-12-31",
-      "today": 2,
+      "today": 3,
       "stats": [
         {
           "k": "posted",
@@ -19,7 +19,7 @@
         },
         {
           "k": "scheduled",
-          "v": 4
+          "v": 5
         },
         {
           "k": "deleted",
@@ -41,8 +41,8 @@
       "needs": 5,
       "login": true,
       "last": {
-        "t": "2026-12-10 17:50",
-        "m": "Re-cut 4 long queued reels to 10.8-13.1 s on complete lines (Tamasha, Rockstar, 12th Fail, Piku); all pass the first-second gate"
+        "t": "2026-12-10 19:41",
+        "m": "Bank: re-checked and scheduled 20261209-190635 for 2026-12-13 19:30"
       }
     }
   ]
