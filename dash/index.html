@@ -213,6 +213,8 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var
 }
 .intel{display:grid;grid-template-columns:1fr 1fr;gap:18px}.intel h3{font-size:14px;margin:0 0 8px}.intel .nt{font-size:12px;color:#6b7080;margin-top:2px}.intel ul{margin:6px 0 0;padding-left:18px;font-size:13px;line-height:1.45}
 @media(max-width:760px){.intel{grid-template-columns:1fr}}
+.ips{margin-top:16px;border-top:1px solid var(--line)}.ip{border-bottom:1px solid var(--line)}.ip>summary{list-style:none;cursor:pointer;padding:11px 2px;display:flex;justify-content:space-between;gap:10px;font-weight:700;font-size:14px}
+.ip>summary::-webkit-details-marker{display:none}.ip>summary .nt{font-weight:400}.ipb{padding:0 2px 14px;font-size:13px;line-height:1.5}.ipb table{width:100%;border-collapse:collapse}.ipb td{padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top}.ipb .k{color:#6b7080;white-space:nowrap}.ipb .na{color:#9aa0ad}
 </style>
 </head>
 <body class="intro">
@@ -278,6 +280,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var
       <div><h3>System health</h3><table class="tbl"><tbody id="sysq"><tr><td class="empty">Loading…</td></tr></tbody></table></div>
       <div><h3>What the numbers say</h3><div id="growthq"></div></div>
     </div>
+    <div class="ips" id="ips"></div>
   </section>
 
   <section class="card sec" id="next24">
@@ -478,7 +481,50 @@ function renderIntel(){
   $("growthq").innerHTML=(st.length?`<ul>${st.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:`<p class="nt">No report yet.</p>`)+
     (dis.length?`<h3 style="margin-top:12px">You vs audience vs AI</h3><ul>${dis.map(d=>`<li>${esc(d.title)}: ${esc(d.why)}</li>`).join("")}</ul>`:"");
 }
-function render(){renderAccs();renderHealth();renderIntel();renderNext();renderTracker();renderRecent();renderAsks();renderGoal();renderWeek();renderFeed();renderQueue()}
+function renderPanels(){
+  // audit v5 F: one fold-out panel per area. Missing numbers show as "—" with the reason, never as 0.
+  const g=data.intel||{};const na=(x,why)=>x===null||x===undefined?`<span class="na">— ${esc(why||"not available")}</span>`:esc(String(x));
+  const panel=(t,sub,body)=>`<details class="ip"><summary><span>${esc(t)}</span><span class="nt">${esc(sub||"")}</span></summary><div class="ipb">${body}</div></details>`;
+  const P=[];
+  const f=g.followers||{};
+  P.push(panel("Followers",f.current!=null?`${f.current} of ${f.goal||"?"} · ${f.progress_pct??"?"}%`:"no data",
+    f.current==null?`<p class="nt">${esc(f.note||"no follower data yet")}</p>`:
+    `<table>${[["Net last 24 h",na(f.net_1d,"under 1 day of history")],["Net last 7 days",na(f.net_7d,`only ${f.history_days} days of history`)],
+    ["Net last 30 days",na(f.net_30d,`only ${f.history_days} days of history`)],["Average per day",na(f.avg_per_day,"under 1 day of history")],
+    ["Needed per day to reach the goal",na(f.needed_per_day)],["On pace",f.on_pace==null?na(null,"too little history"):(f.on_pace?"yes":"no")],
+    ["Days left",na(f.days_left)]].map(r=>`<tr><td class="k">${r[0]}</td><td>${r[1]}</td></tr>`).join("")}</table><p class="nt">${esc(f.attribution||"")}</p>`));
+  const gr=g.groups||{};const dims=Object.keys(gr);
+  const fz=g.fatigue||{};const warn=(fz.repetition||[]).concat((fz.performance||[]));
+  P.push(panel("Content",`${g.comparable??0} comparable posts · at ${g.compare_age_h??24} h`,
+    (dims.length?`<table>${dims.map(d=>`<tr><td class="k">${esc(d)}</td><td>${Object.entries(gr[d]).map(([k,v])=>`${esc(k)} <b>${v.median_ratio}x</b> <span class="na">n=${v.n} ${esc(v.label)}</span>`).join(" · ")}</td></tr>`).join("")}</table>
+    <p class="nt">ratio = the post's ${esc(g.metric||"")} at ${g.compare_age_h??24} h ÷ the account median. "too few" (under 5 posts) = no conclusion.</p>`:`<p class="nt">No measured posts yet.</p>`)+
+    `<h3 style="margin-top:10px">Repetition / fatigue</h3>`+(warn.length?`<ul>${warn.map(w=>`<li><b>${esc(w.kind.replace("_"," ").toLowerCase())}</b>: ${esc(w.msg)}</li>`).join("")}</ul>`:`<p class="nt">No warnings (${fz.measured??0} measured posts).</p>`)));
+  const ex=g.experiments||[];
+  P.push(panel("Experiments",`${ex.filter(e=>e.lifecycle&&e.lifecycle!=="EVALUATED").length} active · ${ex.filter(e=>e.lifecycle==="EVALUATED").length} done`,
+    ex.length?`<table>${ex.map(e=>`<tr><td><b>${esc(e.id)}</b> <span class="tag">${esc(e.lifecycle||e.status||"")}</span>${e.outcome?` <span class="tag ${e.outcome==="WINNER"?"g":e.outcome==="INVALIDATED"?"y":""}">${esc(e.outcome)}</span>`:""}
+      <div class="nt">${esc(e.hypothesis||"")}</div><div>${esc(e.verdict||e.progress||e.outcome_why||"")}</div>
+      ${(e.confounders||[]).length?`<div class="nt">confounders: ${esc(e.confounders.join("; "))}</div>`:""}</td></tr>`).join("")}</table>`:`<p class="nt">No experiments registered.</p>`));
+  const rc=g.recs||[];
+  P.push(panel("Strategy",`${rc.filter(r=>["PROPOSED","APPROVED","IMPLEMENTED","EVALUATING"].includes(r.status)).length} open`,
+    rc.length?`<table>${rc.map(r=>`<tr><td><b>${esc(r.id)}</b> <span class="tag ${r.status==="SUCCESSFUL"?"g":r.status==="UNSUCCESSFUL"?"r":r.status==="PROPOSED"?"y":""}">${esc(r.status)}</span> <span class="na">${esc(r.confidence||"")} confidence${r.size?" · "+esc(r.size):""}</span>
+      <div>${esc(r.action||"")}</div>${r.observation?`<div class="nt">${esc(r.observation)}</div>`:""}${r.expected?`<div class="nt">expected: ${esc(r.expected)}</div>`:""}
+      ${r.progress?`<div class="nt">${esc(r.progress)}</div>`:""}${r.lesson?`<div class="nt">${esc(r.lesson)}</div>`:""}</td></tr>`).join("")}</table>`:
+    `<p class="nt">No recommendation yet. One needs 5+ comparable posts in each group it compares; small shifts apply by themselves, bigger ones arrive as a card for you.</p>`));
+  const c=g.calibration;
+  P.push(panel("AI review",c?`${c.human_scored} of your scores · ${c.reviewed} AI-reviewed`:"no data",
+    c?`<table>${Object.entries(c.reviewers||{}).map(([k,v])=>`<tr><td class="k">${esc(k)}</td><td>${v.n} scored${v.spread?` (median ${v.spread.median})`:""} ·
+      ${v.mean_gap!=null?`<b>${v.mean_gap>0?"+":""}${v.mean_gap}</b> vs you, agree ${Math.round(v.agreement*100)}%`:na(null,v.human_note)} ·
+      ${v.audience_rank_corr!=null?`audience rank corr ${v.audience_rank_corr}`:na(null,v.audience_note)}</td></tr>`).join("")}</table>
+      <p class="nt">Judge verdicts: ${c.judge_verdicts?.SHIP??0} ship · ${c.judge_verdicts?.REVISE??0} revise. ${esc(String(c.shipped_underperform))}. ${esc(c.rejected_note||"")}</p>
+      ${c.other_types?`<p class="nt">Older figure, other content types (cinematic/humour): judge ${c.other_types.mean_gap>0?"+":""}${c.other_types.mean_gap} vs you over ${c.other_types.n} renders. Not this account.</p>`:""}`:`<p class="nt">No calibration yet.</p>`));
+  const ri=g.rights;
+  P.push(panel("Rights",ri?Object.entries(ri.by_permission||{}).map(([k,v])=>`${v} ${k.toLowerCase().replace(/_/g," ")}`).join(" · "):"no data",
+    ri?`<p>${Object.entries(ri.by_permission||{}).map(([k,v])=>`<span class="tag">${esc(k)}</span> ${v}`).join(" &nbsp; ")}</p>
+      <p class="nt">Recorded and flagged (your choice): posting continues. An official studio upload is not a licence. Unknown source = unclear, never approval.</p>
+      ${(ri.missing_provenance||[]).length?`<p>Upcoming with unknown source: ${ri.missing_provenance.length}</p>`:""}${(ri.expired||[]).length?`<p><b>Expired licences: ${ri.expired.length}</b></p>`:""}`:`<p class="nt">No rights data.</p>`));
+  $("ips").innerHTML=P.join("");
+}
+function render(){renderAccs();renderHealth();renderIntel();renderPanels();renderNext();renderTracker();renderRecent();renderAsks();renderGoal();renderWeek();renderFeed();renderQueue()}
 
 function setTab(f){filter=f;for(const x of $("tabs").children)x.setAttribute("aria-pressed",x.dataset.f===f);renderQueue()}
 $("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b)setTab(b.dataset.f)});

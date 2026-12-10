@@ -182,8 +182,8 @@
     "yesterday": 5,
     "needed": 248,
     "rate": 6.9,
-    "projected": 187,
-    "hoursOfData": 55.8
+    "projected": 186,
+    "hoursOfData": 55.9
   },
   "best": {
     "top": [
@@ -233,7 +233,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1796941235748,
+    "updatedTs": 1796941303134,
     "followers": 49,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -252,7 +252,7 @@
       }
     ],
     "daysLeft": 20,
-    "updated": "2026-12-11 03:50",
+    "updated": "2026-12-11 03:51",
     "stats": [
       {
         "k": "posted",
@@ -2282,7 +2282,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-11 03:46",
+      "v": "last ok 2026-12-11 03:50",
       "level": "ok",
       "note": ""
     },
@@ -2360,7 +2360,7 @@
     }
   ],
   "intel": {
-    "at": "2026-12-11 03:45",
+    "at": "2026-12-11 03:51",
     "metric": "likes",
     "baseline": 1.0,
     "posted": 8,
@@ -2370,6 +2370,370 @@
       "Comparing on likes only: views/reach/shares are not available yet, so reach-based conclusions are not possible."
     ],
     "disagreements": [],
+    "groups": {
+      "category": {
+        "money": {
+          "n": 2,
+          "median_ratio": 2.5,
+          "label": "too few"
+        },
+        "relationships": {
+          "n": 1,
+          "median_ratio": 1.0,
+          "label": "too few"
+        },
+        "office": {
+          "n": 1,
+          "median_ratio": 0.0,
+          "label": "too few"
+        },
+        "tech": {
+          "n": 1,
+          "median_ratio": 0.0,
+          "label": "too few"
+        }
+      },
+      "hook_type": {
+        "relatable_situation": {
+          "n": 2,
+          "median_ratio": 0.5,
+          "label": "too few"
+        },
+        "dialogue": {
+          "n": 2,
+          "median_ratio": 2.5,
+          "label": "too few"
+        },
+        "news_twist": {
+          "n": 1,
+          "median_ratio": 0.0,
+          "label": "too few"
+        }
+      },
+      "humour_type": {
+        "dialogue_reuse": {
+          "n": 2,
+          "median_ratio": 2.5,
+          "label": "too few"
+        },
+        "exaggeration": {
+          "n": 1,
+          "median_ratio": 1.0,
+          "label": "too few"
+        },
+        "irony": {
+          "n": 1,
+          "median_ratio": 0.0,
+          "label": "too few"
+        },
+        "self_deprecating": {
+          "n": 1,
+          "median_ratio": 0.0,
+          "label": "too few"
+        }
+      },
+      "format_kind": {
+        "film": {
+          "n": 3,
+          "median_ratio": 1.0,
+          "label": "too few"
+        },
+        "anim_reel": {
+          "n": 1,
+          "median_ratio": 0.0,
+          "label": "too few"
+        },
+        "anim_listcard": {
+          "n": 1,
+          "median_ratio": 0.0,
+          "label": "too few"
+        }
+      },
+      "slot": {
+        "19h": {
+          "n": 1,
+          "median_ratio": 1.0,
+          "label": "too few"
+        },
+        "20h": {
+          "n": 1,
+          "median_ratio": 4.0,
+          "label": "too few"
+        },
+        "23h": {
+          "n": 1,
+          "median_ratio": 1.0,
+          "label": "too few"
+        },
+        "16h": {
+          "n": 1,
+          "median_ratio": 0.0,
+          "label": "too few"
+        },
+        "17h": {
+          "n": 1,
+          "median_ratio": 0.0,
+          "label": "too few"
+        }
+      },
+      "length": {
+        ">12s": {
+          "n": 3,
+          "median_ratio": 0.0,
+          "label": "too few"
+        },
+        "?": {
+          "n": 1,
+          "median_ratio": 1.0,
+          "label": "too few"
+        },
+        "8-12s": {
+          "n": 1,
+          "median_ratio": 4.0,
+          "label": "too few"
+        }
+      },
+      "timing": {
+        "evergreen": {
+          "n": 3,
+          "median_ratio": 1.0,
+          "label": "too few"
+        },
+        "event": {
+          "n": 2,
+          "median_ratio": 0.0,
+          "label": "too few"
+        }
+      },
+      "trial": {
+        "regular": {
+          "n": 5,
+          "median_ratio": 1.0,
+          "label": "early"
+        }
+      },
+      "emotion": {
+        "?": {
+          "n": 5,
+          "median_ratio": 1.0,
+          "label": "early"
+        }
+      },
+      "segment": {
+        "?": {
+          "n": 5,
+          "median_ratio": 1.0,
+          "label": "early"
+        }
+      },
+      "audio": {
+        "original film audio": {
+          "n": 3,
+          "median_ratio": 1.0,
+          "label": "too few"
+        },
+        "?": {
+          "n": 2,
+          "median_ratio": 0.0,
+          "label": "too few"
+        }
+      },
+      "source": {
+        "unclear_rights": {
+          "n": 3,
+          "median_ratio": 1.0,
+          "label": "too few"
+        },
+        "original_content": {
+          "n": 2,
+          "median_ratio": 0.0,
+          "label": "too few"
+        }
+      },
+      "weekday": {
+        "Tue": {
+          "n": 3,
+          "median_ratio": 1.0,
+          "label": "too few"
+        },
+        "Wed": {
+          "n": 2,
+          "median_ratio": 0.0,
+          "label": "too few"
+        }
+      }
+    },
+    "experiments": [
+      {
+        "id": "photo_vs_trial_v1",
+        "status": "stopped",
+        "verdict": null,
+        "arms_n": {
+          "control": 0,
+          "variant": 0
+        },
+        "hypothesis": "The same joke reaches more people as a Trial Reel than as a photo post",
+        "variable": "format_kind",
+        "primary": "reach",
+        "min_n": 10,
+        "lifecycle": "EVALUATED",
+        "outcome": "INVALIDATED",
+        "outcome_why": "stopped: film_only: no photo posts any more; 3 pairs, never measured",
+        "confounders": [],
+        "progress": null,
+        "medians": {
+          "control": null,
+          "variant": null
+        }
+      },
+      {
+        "id": "trial_reels_v1",
+        "status": "running",
+        "verdict": null,
+        "arms_n": {
+          "control": 0,
+          "variant": 0
+        },
+        "hypothesis": "Trial Reels (shown to non-followers first) get more views than regular reels",
+        "variable": "trial",
+        "primary": "views",
+        "min_n": 5,
+        "lifecycle": "APPROVED",
+        "outcome": null,
+        "outcome_why": null,
+        "confounders": [],
+        "progress": "needs 5 per arm with views (control 0, variant 0)",
+        "medians": {
+          "control": null,
+          "variant": null
+        }
+      },
+      {
+        "id": "length_v1",
+        "status": "running",
+        "verdict": null,
+        "arms_n": {
+          "control": 0,
+          "variant": 2
+        },
+        "hypothesis": "Reels longer than 12 s get fewer views than 7-12 s reels",
+        "variable": "length",
+        "primary": "views",
+        "min_n": 5,
+        "lifecycle": "RUNNING",
+        "outcome": null,
+        "outcome_why": null,
+        "confounders": [],
+        "progress": "needs 5 per arm with views (control 0, variant 2)",
+        "medians": {
+          "control": null,
+          "variant": 115.5
+        }
+      },
+      {
+        "id": "manual_sound_v1",
+        "status": "running",
+        "verdict": null,
+        "arms_n": {
+          "control": 0,
+          "variant": 0
+        },
+        "hypothesis": "An in-app trending sound under the dialogue lifts reach",
+        "variable": "sound",
+        "primary": "views",
+        "min_n": 5,
+        "lifecycle": "RUNNING",
+        "outcome": null,
+        "outcome_why": null,
+        "confounders": [],
+        "progress": "needs 5 per arm with views (control 0, variant 0)",
+        "medians": {
+          "control": null,
+          "variant": null
+        }
+      }
+    ],
+    "recs": [],
+    "fatigue": {
+      "account": "thoda.relatable",
+      "repetition": [],
+      "performance": [],
+      "measured": 5
+    },
+    "calibration": {
+      "reviewed": 9,
+      "human_scored": 0,
+      "reviewers": {
+        "judge": {
+          "n": 9,
+          "n_with_human": 0,
+          "n_with_audience": 2,
+          "spread": {
+            "min": 5.0,
+            "median": 5.8,
+            "max": 7.5
+          },
+          "human_note": "needs 5 posts with both a judge score and your score (has 0)",
+          "audience_note": "needs 5 measured posts with a judge score (has 2)"
+        },
+        "hook": {
+          "n": 0,
+          "n_with_human": 0,
+          "n_with_audience": 0,
+          "human_note": "needs 5 posts with both a hook score and your score (has 0)",
+          "audience_note": "needs 5 measured posts with a hook score (has 0)"
+        },
+        "share": {
+          "n": 0,
+          "n_with_human": 0,
+          "n_with_audience": 0,
+          "human_note": "needs 5 posts with both a share score and your score (has 0)",
+          "audience_note": "needs 5 measured posts with a share score (has 0)"
+        }
+      },
+      "judge_verdicts": {
+        "SHIP": 4,
+        "REVISE": 1,
+        "n": 9
+      },
+      "shipped_underperform": "needs 5 measured SHIP posts (has 1)",
+      "rejected_note": "Posts you rejected are never published, so whether they would have done well cannot be measured.",
+      "other_types": {
+        "n": 3,
+        "mean_gap": 4.0,
+        "items": [
+          "forest-solo-reel-v4",
+          "forest-solo-reel-v8",
+          "deadpan-sea-v5"
+        ],
+        "note": "other content types (cinematic, humour), not this account"
+      },
+      "min_n": 5
+    },
+    "rights": {
+      "by_risk": {
+        "high": 46,
+        "low": 17
+      },
+      "by_permission": {
+        "UNCLEAR_RIGHTS": 12,
+        "ORIGINAL_CONTENT": 17,
+        "NO_PERMISSION": 34
+      },
+      "missing_provenance": [
+        "20261208-190024",
+        "20261208-190038",
+        "20261208-203003",
+        "20261208-203917",
+        "20261208-204202",
+        "20261208-214748",
+        "20261209-180455",
+        "20261209-203724",
+        "20261209-215134"
+      ],
+      "expired": [],
+      "unlicensed_pending": 41
+    },
     "followers": {
       "current": 49,
       "at": "2026-12-11 03:40",
