@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11 04:40",
-  "updatedTs": 1796944248816,
+  "updated": "2026-12-11 04:49",
+  "updatedTs": 1796944776281,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -19,7 +19,7 @@
         },
         {
           "k": "scheduled",
-          "v": 7
+          "v": 8
         },
         {
           "k": "deleted",
@@ -37,12 +37,12 @@
       ],
       "paused": false,
       "red": 0,
-      "amber": 1,
+      "amber": 2,
       "needs": 6,
       "login": true,
       "last": {
-        "t": "2026-12-10 22:00",
-        "m": "Trend idea: sa vs ban (cricket, 20,000+ searches) | RSA vs BAN, 3rd ODI, Bangladesh tour of South Africa, 2026 - Commentary | no bank reel fits yet"
+        "t": "2026-12-11 04:49",
+        "m": "New format test queued: 2-film mashup (Karan Arjun x DDLJ, late delivery joke) for 14 Dec 19:30. Salary mashup dropped by the judge (overused payoff)."
       }
     }
   ]
