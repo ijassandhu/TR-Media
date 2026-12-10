@@ -507,7 +507,7 @@ function renderPanels(){
       ${(e.confounders||[]).length?`<div class="nt">confounders: ${esc(e.confounders.join("; "))}</div>`:""}</td></tr>`).join("")}</table>`:`<p class="nt">No experiments registered.</p>`));
   const rc=g.recs||[];
   P.push(panel("Strategy",`${rc.filter(r=>["PROPOSED","APPROVED","IMPLEMENTED","EVALUATING"].includes(r.status)).length} open`,
-    rc.length?`<table>${rc.map(r=>`<tr><td><b>${esc(r.id)}</b> <span class="tag ${r.status==="SUCCESSFUL"?"g":r.status==="UNSUCCESSFUL"?"r":r.status==="PROPOSED"?"y":""}">${esc(r.status)}</span> <span class="na">${esc(r.confidence||"")} confidence${r.size?" · "+esc(r.size):""}</span>
+    rc.length?`<table>${rc.map(r=>`<tr><td><b>${esc(r.id)}</b> ${(()=>{const v=r.status==="COMPLETED"?((r.outcome||{}).verdict||"COMPLETED"):r.status;return `<span class="tag ${v==="SUCCESSFUL"?"g":v==="UNSUCCESSFUL"?"r":(v==="PROPOSED"||v==="INVALIDATED")?"y":""}">${esc(r.status==="COMPLETED"?"completed: "+v.toLowerCase():r.status)}</span>`})()} <span class="na">${esc(r.confidence||"")} confidence${r.size?" · "+esc(r.size):""}</span>
       <div>${esc(r.action||"")}</div>${r.observation?`<div class="nt">${esc(r.observation)}</div>`:""}${r.expected?`<div class="nt">expected: ${esc(r.expected)}</div>`:""}
       ${r.progress?`<div class="nt">${esc(r.progress)}</div>`:""}${r.lesson?`<div class="nt">${esc(r.lesson)}</div>`:""}</td></tr>`).join("")}</table>`:
     `<p class="nt">No recommendation yet. One needs 5+ comparable posts in each group it compares; small shifts apply by themselves, bigger ones arrive as a card for you.</p>`));
