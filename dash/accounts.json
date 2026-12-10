@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11 04:49",
-  "updatedTs": 1796944776281,
+  "updated": "2026-12-11 04:55",
+  "updatedTs": 1796945134860,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -37,7 +37,7 @@
       ],
       "paused": false,
       "red": 0,
-      "amber": 2,
+      "amber": 1,
       "needs": 6,
       "login": true,
       "last": {
