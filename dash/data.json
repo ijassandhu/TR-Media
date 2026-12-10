@@ -144,14 +144,18 @@
       {
         "t": "2026-12-10 19:00",
         "f": 47
+      },
+      {
+        "t": "2026-12-10 20:00",
+        "f": 47
       }
     ],
     "today": 3,
     "yesterday": 11,
     "needed": 236,
-    "rate": 7.0,
-    "projected": 193,
-    "hoursOfData": 48.2
+    "rate": 6.9,
+    "projected": 192,
+    "hoursOfData": 48.7
   },
   "best": {
     "top": [
@@ -195,7 +199,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1796913634707,
+    "updatedTs": 1796915450807,
     "followers": 47,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -214,7 +218,7 @@
       }
     ],
     "daysLeft": 21,
-    "updated": "2026-12-10 20:10",
+    "updated": "2026-12-10 20:40",
     "stats": [
       {
         "k": "posted",
@@ -1098,8 +1102,11 @@
       "title": "Sholay",
       "media": {},
       "thumb": "thumbs/20261209-150322.jpg",
-      "perf": {},
-      "perf_note": "",
+      "perf": {
+        "likes": 0,
+        "comments": 0
+      },
+      "perf_note": "no insights permission",
       "review": null,
       "trial": false,
       "bank": "",
