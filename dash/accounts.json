@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10 23:40",
-  "updatedTs": 1796926250871,
+  "updated": "2026-12-11 00:10",
+  "updatedTs": 1796928034764,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -11,7 +11,7 @@
       "followers": 49,
       "goal": 5000,
       "goalBy": "2026-12-31",
-      "today": 5,
+      "today": 0,
       "stats": [
         {
           "k": "posted",
@@ -32,7 +32,7 @@
         },
         {
           "k": "needed / day",
-          "v": 236
+          "v": 248
         }
       ],
       "paused": false,

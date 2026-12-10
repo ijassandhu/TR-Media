@@ -162,12 +162,12 @@
         "f": 49
       }
     ],
-    "today": 5,
-    "yesterday": 11,
-    "needed": 236,
+    "today": 0,
+    "yesterday": 5,
+    "needed": 248,
     "rate": 7.4,
-    "projected": 205,
-    "hoursOfData": 51.7
+    "projected": 196,
+    "hoursOfData": 52.2
   },
   "best": {
     "top": [
@@ -217,7 +217,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1796926250662,
+    "updatedTs": 1796928034754,
     "followers": 49,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -235,8 +235,8 @@
         "by": "31 Dec"
       }
     ],
-    "daysLeft": 21,
-    "updated": "2026-12-10 23:40",
+    "daysLeft": 20,
+    "updated": "2026-12-11 00:10",
     "stats": [
       {
         "k": "posted",
@@ -257,7 +257,7 @@
       },
       {
         "k": "needed / day",
-        "v": 236
+        "v": 248
       }
     ],
     "activity": [
