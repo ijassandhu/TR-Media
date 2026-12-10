@@ -183,7 +183,7 @@
     "needed": 248,
     "rate": 6.8,
     "projected": 185,
-    "hoursOfData": 56.4
+    "hoursOfData": 56.5
   },
   "best": {
     "top": [
@@ -233,7 +233,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1796943334971,
+    "updatedTs": 1796943623438,
     "followers": 49,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -252,7 +252,7 @@
       }
     ],
     "daysLeft": 20,
-    "updated": "2026-12-11 04:25",
+    "updated": "2026-12-11 04:30",
     "stats": [
       {
         "k": "posted",
@@ -2302,7 +2302,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-11 04:10",
+      "v": "last ok 2026-12-11 04:25",
       "level": "ok",
       "note": ""
     },
@@ -2380,7 +2380,7 @@
     }
   ],
   "intel": {
-    "at": "2026-12-11 04:22",
+    "at": "2026-12-11 04:29",
     "metric": "likes",
     "baseline": 1.0,
     "posted": 8,
@@ -2746,6 +2746,60 @@
           "within_family": true,
           "label": "too few"
         }
+      },
+      "joke_structure": {
+        "?": {
+          "n": 5,
+          "median_ratio": 1.0,
+          "mean_ratio": 1.2,
+          "iqr": 1.0,
+          "cv": 1.22,
+          "noisy": true,
+          "within_family": true,
+          "label": "early"
+        }
+      },
+      "caption_structure": {
+        "statement+question": {
+          "n": 2,
+          "median_ratio": 2.0,
+          "mean_ratio": 2.0,
+          "iqr": 2.0,
+          "cv": 1.0,
+          "noisy": false,
+          "within_family": true,
+          "label": "too few"
+        },
+        "question+none": {
+          "n": 1,
+          "median_ratio": 1.0,
+          "mean_ratio": 1.0,
+          "iqr": 0.0,
+          "cv": 0.0,
+          "noisy": false,
+          "within_family": true,
+          "label": "too few"
+        },
+        "statement+none": {
+          "n": 1,
+          "median_ratio": 1.0,
+          "mean_ratio": 1.0,
+          "iqr": 0.0,
+          "cv": 0.0,
+          "noisy": false,
+          "within_family": true,
+          "label": "too few"
+        },
+        "statement+send": {
+          "n": 1,
+          "median_ratio": 0.0,
+          "mean_ratio": 0.0,
+          "iqr": 0.0,
+          "cv": null,
+          "noisy": false,
+          "within_family": true,
+          "label": "too few"
+        }
       }
     },
     "experiments": [
@@ -2845,6 +2899,150 @@
       "performance": [],
       "measured": 5
     },
+    "objective": "goal follows; per post shares > reach > saved; measuring likes as a stand-in (the others are not available yet)",
+    "baselines": {
+      "film|regular": {
+        "n": 3,
+        "median": 1.0,
+        "mean": 2.0,
+        "q1": 1.0,
+        "q3": 2.5,
+        "iqr": 1.5,
+        "cv": 0.71,
+        "own": true
+      },
+      "anim_reel|regular": {
+        "n": 1,
+        "median": 0.0,
+        "mean": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "iqr": 0.0,
+        "cv": null,
+        "own": false
+      },
+      "anim_listcard|regular": {
+        "n": 1,
+        "median": 0.0,
+        "mean": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "iqr": 0.0,
+        "cv": null,
+        "own": false
+      },
+      "account|regular": {
+        "n": 5,
+        "median": 1.0,
+        "mean": 1.2,
+        "q1": 0.0,
+        "q3": 1.0,
+        "iqr": 1.0,
+        "cv": 1.22,
+        "own": true
+      }
+    },
+    "declining": [],
+    "metric_sources": {
+      "followers_count": {
+        "status": "LIVE",
+        "source": "graph_fields",
+        "checked": "2026-12-11 03:40",
+        "last_ok": "2026-12-11 03:40",
+        "needs": "instagram_basic"
+      },
+      "views": {
+        "status": "BLOCKED_BY_PERMISSION",
+        "source": "graph_insights",
+        "checked": "2026-12-11 03:40",
+        "last_ok": null,
+        "needs": "instagram_manage_insights"
+      },
+      "reach": {
+        "status": "BLOCKED_BY_PERMISSION",
+        "source": "graph_insights",
+        "checked": "2026-12-11 03:40",
+        "last_ok": null,
+        "needs": "instagram_manage_insights"
+      },
+      "shares": {
+        "status": "BLOCKED_BY_PERMISSION",
+        "source": "graph_insights",
+        "checked": "2026-12-11 03:40",
+        "last_ok": null,
+        "needs": "instagram_manage_insights"
+      },
+      "saved": {
+        "status": "BLOCKED_BY_PERMISSION",
+        "source": "graph_insights",
+        "checked": "2026-12-11 03:40",
+        "last_ok": null,
+        "needs": "instagram_manage_insights"
+      },
+      "total_interactions": {
+        "status": "BLOCKED_BY_PERMISSION",
+        "source": "graph_insights",
+        "checked": "2026-12-11 03:40",
+        "last_ok": null,
+        "needs": "instagram_manage_insights"
+      },
+      "follows": {
+        "status": "BLOCKED_BY_PERMISSION",
+        "source": "graph_insights",
+        "checked": "2026-12-11 03:40",
+        "last_ok": null,
+        "needs": "instagram_manage_insights"
+      },
+      "profile_visits": {
+        "status": "BLOCKED_BY_PERMISSION",
+        "source": "graph_insights",
+        "checked": "2026-12-11 03:40",
+        "last_ok": null,
+        "needs": "instagram_manage_insights"
+      },
+      "likes": {
+        "status": "LIVE",
+        "source": "graph_fields",
+        "checked": "2026-12-11 03:40",
+        "last_ok": "2026-12-11 03:40",
+        "needs": "instagram_manage_insights"
+      },
+      "comments": {
+        "status": "LIVE",
+        "source": "graph_fields",
+        "checked": "2026-12-11 03:40",
+        "last_ok": "2026-12-11 03:40",
+        "needs": "instagram_manage_insights"
+      },
+      "ig_reels_avg_watch_time": {
+        "status": "BLOCKED_BY_PERMISSION",
+        "source": "graph_insights",
+        "checked": "2026-12-11 03:40",
+        "last_ok": null,
+        "needs": "instagram_manage_insights"
+      },
+      "ig_reels_video_view_total_time": {
+        "status": "BLOCKED_BY_PERMISSION",
+        "source": "graph_insights",
+        "checked": "2026-12-11 03:40",
+        "last_ok": null,
+        "needs": "instagram_manage_insights"
+      },
+      "reels_skip_rate": {
+        "status": "BLOCKED_BY_PERMISSION",
+        "source": "graph_insights",
+        "checked": "2026-12-11 03:40",
+        "last_ok": null,
+        "needs": "instagram_manage_insights"
+      },
+      "reach_by_follow_type": {
+        "status": "BLOCKED_BY_PERMISSION",
+        "source": "graph_insights",
+        "checked": "2026-12-11 03:40",
+        "last_ok": null,
+        "needs": "instagram_manage_insights"
+      }
+    },
     "calibration": {
       "reviewed": 9,
       "human_scored": 0,
@@ -2893,7 +3091,194 @@
         ],
         "note": "other content types (cinematic, humour), not this account"
       },
-      "min_n": 5
+      "min_n": 5,
+      "your_decisions": {
+        "n": 0,
+        "approve": 0,
+        "hold": 0,
+        "skip": 0,
+        "note": "rates from 5 decisions (has 0)"
+      },
+      "judge_rates": {
+        "ship": 0.44,
+        "revise": 0.11
+      },
+      "ai_vs_you": {
+        "n": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "agree": 0,
+        "fp_ids": [],
+        "fn_ids": [],
+        "note": "needs 5 posts with both a judge verdict and your decision (has 0)"
+      }
+    },
+    "next10": {
+      "at": "2026-12-11 04:29",
+      "objective": "goal follows; per post shares > reach > saved; measuring likes as a stand-in (the others are not available yet)",
+      "objective_configured": true,
+      "metric": "likes",
+      "measured": 5,
+      "mix": {
+        "scheduled": 4,
+        "trend": 1,
+        "exploit": 0,
+        "explore": 4,
+        "experiment": 1
+      },
+      "note": "Mostly exploring: too few measured posts for evidence-led choices.",
+      "slots": [
+        {
+          "n": 1,
+          "slot": "2026-12-11 22:30",
+          "kind": "trend",
+          "category": "cricket",
+          "topic": "bangladesh national cricket team vs south africa national cr",
+          "title": null,
+          "hook_type": "expectation_vs_reality",
+          "joke_structure": "situation_to_line",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: HOT trend: bangladesh national cricket team vs south africa national cr; novelty: 1 of the last/next 12 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": "20261208-190024",
+          "experiment": null
+        },
+        {
+          "n": 2,
+          "slot": "2026-12-12 13:00",
+          "kind": "experiment",
+          "category": "college",
+          "topic": null,
+          "title": null,
+          "hook_type": "question",
+          "joke_structure": "expectation_vs_reality",
+          "reason": "experiment trial_reels_v1: make this post with trial = true (Trial Reels (shown to non-followers first) get more views than regular reels); performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 12 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": "20261209-182411",
+          "experiment": "trial_reels_v1"
+        },
+        {
+          "n": 3,
+          "slot": "2026-12-12 19:30",
+          "kind": "scheduled",
+          "category": "money",
+          "topic": null,
+          "title": "cart mein 14 cheezein, dimaag mein sirf control uday 🛒",
+          "hook_type": null,
+          "joke_structure": null,
+          "reason": "already approved for this slot",
+          "confidence": "-",
+          "warn": "waits for your rights tap",
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 4,
+          "slot": "2026-12-12 22:30",
+          "kind": "scheduled",
+          "category": "tv",
+          "topic": null,
+          "title": "har season ka same script 😈",
+          "hook_type": null,
+          "joke_structure": null,
+          "reason": "already approved for this slot",
+          "confidence": "-",
+          "warn": "waits for your rights tap",
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 5,
+          "slot": "2026-12-13 12:30",
+          "kind": "scheduled",
+          "category": "cricket",
+          "topic": null,
+          "title": "ipl mein csk vs mi, aaj sab sirf chak de india 🇮🇳",
+          "hook_type": null,
+          "joke_structure": null,
+          "reason": "already approved for this slot",
+          "confidence": "-",
+          "warn": "waits for your rights tap",
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 6,
+          "slot": "2026-12-13 19:30",
+          "kind": "scheduled",
+          "category": "family",
+          "topic": null,
+          "title": "reception desk aur reception party, dono alag hote hain 😭",
+          "hook_type": null,
+          "joke_structure": null,
+          "reason": "already approved for this slot",
+          "confidence": "-",
+          "warn": "waits for your rights tap",
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 7,
+          "slot": "2026-12-13 22:30",
+          "kind": "explore",
+          "category": "everyday",
+          "topic": null,
+          "title": null,
+          "hook_type": "pov",
+          "joke_structure": "role_swap",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 12 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": "20261208-203917",
+          "experiment": null
+        },
+        {
+          "n": 8,
+          "slot": "2026-12-14 13:00",
+          "kind": "explore",
+          "category": "friends",
+          "topic": null,
+          "title": null,
+          "hook_type": "comparison",
+          "joke_structure": "callback",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 12 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": "20261208-203003",
+          "experiment": null
+        },
+        {
+          "n": 9,
+          "slot": "2026-12-14 19:30",
+          "kind": "explore",
+          "category": "motivation",
+          "topic": null,
+          "title": null,
+          "hook_type": "news_twist",
+          "joke_structure": "exaggeration",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 12 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": "20261209-191310",
+          "experiment": null
+        },
+        {
+          "n": 10,
+          "slot": "2026-12-14 22:30",
+          "kind": "explore",
+          "category": "weather",
+          "topic": null,
+          "title": null,
+          "hook_type": "dialogue",
+          "joke_structure": "literal_reading",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 12 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": "20261208-190038",
+          "experiment": null
+        }
+      ]
     },
     "rights": {
       "by_risk": {

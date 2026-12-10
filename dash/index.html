@@ -493,12 +493,25 @@ function renderPanels(){
     ["Net last 30 days",na(f.net_30d,`only ${f.history_days} days of history`)],["Average per day",na(f.avg_per_day,"under 1 day of history")],
     ["Needed per day to reach the goal",na(f.needed_per_day)],["On pace",f.on_pace==null?na(null,"too little history"):(f.on_pace?"yes":"no")],
     ["Days left",na(f.days_left)]].map(r=>`<tr><td class="k">${r[0]}</td><td>${r[1]}</td></tr>`).join("")}</table><p class="nt">${esc(f.attribution||"")}</p>`));
+  const nx=g.next10;   // audit v6 H2: the planner's next posts (directions only; scheduled ones as they are)
+  const kt={scheduled:"",trend:"y",exploit:"g",explore:"",experiment:"y"};
+  P.push(panel("Next 10 posts",nx?Object.entries(nx.mix||{}).filter(([,v])=>v).map(([k,v])=>`${v} ${k}`).join(" · "):"no plan yet",
+    nx?`<p class="nt">${esc(nx.objective||"")}. ${esc(nx.note||"")} Planned ${esc(nx.at||"")}; ${nx.measured??0} measured posts behind it.</p>
+    <table>${(nx.slots||[]).map(e=>`<tr><td class="k">${esc((e.slot||"").slice(5))}</td><td><span class="tag ${kt[e.kind]||""}">${esc(e.kind)}</span>
+      <b>${esc(e.category||"?")}</b>${e.topic?` · ${esc(e.topic)}`:""}${e.title?` · ${esc(e.title)}`:""}${e.warn?` <span class="tag r">${esc(e.warn)}</span>`:""}
+      ${e.kind!=="scheduled"?`<div class="nt">hook ${esc(e.hook_type||"?")} · structure ${esc(e.joke_structure||"?")} · ${esc(e.confidence||"")} confidence${e.ready_draft?` · ready draft ${esc(e.ready_draft)}`:""}</div>
+      <div class="nt">${esc(e.reason||"")}</div>`:""}</td></tr>`).join("")}</table>
+    <p class="nt">Directions for the makers, not finished posts. Low confidence = exploring: there is not enough measured evidence yet.</p>`:
+    `<p class="nt">The planner runs with the hourly sync.</p>`));
   const gr={};for(const [d,v] of Object.entries(g.groups||{})){const e=Object.entries(v).filter(([k])=>k!=="?");if(e.length)gr[d]=Object.fromEntries(e)}
   const dims=Object.keys(gr);   // "?" = posts not tagged on that field yet: not a group
   const fz=g.fatigue||{};const warn=(fz.repetition||[]).concat((fz.performance||[]));
   P.push(panel("Content",`${g.comparable??0} comparable posts · at ${g.compare_age_h??24} h`,
     (dims.length?`<table>${dims.map(d=>`<tr><td class="k">${esc(d)}</td><td>${Object.entries(gr[d]).map(([k,v])=>`${esc(k)} <b>${v.median_ratio}x</b> <span class="na">n=${v.n} ${esc(v.label)}</span>`).join(" · ")}</td></tr>`).join("")}</table>
-    <p class="nt">ratio = the post's ${esc(g.metric||"")} at ${g.compare_age_h??24} h ÷ the account median. "too few" (under 5 posts) = no conclusion.</p>`:`<p class="nt">No measured posts yet.</p>`)+
+    <p class="nt">ratio = the post's ${esc(g.metric||"")} at ${g.compare_age_h??24} h ÷ a baseline: format and trial vs the regular account median (Trial Reels never set it); other tags within the post's own format family where it has 3+ posts. "too few" (under 5 posts) = no conclusion; "noisy" = numbers vary a lot.</p>`:`<p class="nt">No measured posts yet.</p>`)+
+    (g.objective?`<p class="nt"><b>Objective:</b> ${esc(g.objective)}</p>`:"")+
+    (Object.keys(g.baselines||{}).length?`<h3 style="margin-top:10px">Baselines</h3><table>${Object.entries(g.baselines).map(([k,v])=>`<tr><td class="k">${esc(k.replace("|"," · "))}</td><td>median <b>${v.median}</b> · mean ${v.mean} · IQR ${v.q1}–${v.q3} <span class="na">n=${v.n}${v.own?"":" · too few to stand alone"}</span></td></tr>`).join("")}</table>`:"")+
+    `<h3 style="margin-top:10px">Declining</h3>`+((g.declining||[]).length?`<ul>${g.declining.map(d=>`<li>${esc(d.dimension)} = <b>${esc(d.value)}</b> ${d.why?esc(d.why):`${d.median_ratio}x (n=${d.n})`}</li>`).join("")}</ul>`:`<p class="nt">Nothing measured as declining (needs 5+ posts in a group).</p>`)+
     `<h3 style="margin-top:10px">Repetition / fatigue</h3>`+(warn.length?`<ul>${warn.map(w=>`<li><b>${esc(w.kind.replace("_"," ").toLowerCase())}</b>: ${esc(w.msg)}</li>`).join("")}</ul>`:`<p class="nt">No warnings (${fz.measured??0} measured posts).</p>`)));
   const ex=g.experiments||[];
   P.push(panel("Experiments",`${ex.filter(e=>e.lifecycle&&e.lifecycle!=="EVALUATED").length} active · ${ex.filter(e=>e.lifecycle==="EVALUATED").length} done`,
@@ -517,12 +530,21 @@ function renderPanels(){
       ${v.mean_gap!=null?`<b>${v.mean_gap>0?"+":""}${v.mean_gap}</b> vs you, agree ${Math.round(v.agreement*100)}%`:na(null,v.human_note)} ·
       ${v.audience_rank_corr!=null?`audience rank corr ${v.audience_rank_corr}`:na(null,v.audience_note)}</td></tr>`).join("")}</table>
       <p class="nt">Judge verdicts: ${c.judge_verdicts?.SHIP??0} ship · ${c.judge_verdicts?.REVISE??0} revise. ${esc(String(c.shipped_underperform))}. ${esc(c.rejected_note||"")}</p>
+      ${c.your_decisions?`<p class="nt">Your decisions: ${c.your_decisions.approve} approve · ${c.your_decisions.hold} hold · ${c.your_decisions.skip} skip${c.your_decisions.rates?"":" ("+esc(c.your_decisions.note||"")+")"}.
+        Judge vs you: ${c.ai_vs_you?`${c.ai_vs_you.false_positive} false positive (judge ship, you said no) · ${c.ai_vs_you.false_negative} false negative (judge revise, you said yes)${c.ai_vs_you.fp_rate!=null?` · agree ${Math.round(c.ai_vs_you.agreement*100)}%`:` (${esc(c.ai_vs_you.note||"")})`}`:"—"}</p>`:""}
       ${c.other_types?`<p class="nt">Older figure, other content types (cinematic/humour): judge ${c.other_types.mean_gap>0?"+":""}${c.other_types.mean_gap} vs you over ${c.other_types.n} renders. Not this account.</p>`:""}`:`<p class="nt">No calibration yet.</p>`));
   const ri=g.rights;
   P.push(panel("Rights",ri?Object.entries(ri.by_permission||{}).map(([k,v])=>`${v} ${k.toLowerCase().replace(/_/g," ")}`).join(" · "):"no data",
     ri?`<p>${Object.entries(ri.by_permission||{}).map(([k,v])=>`<span class="tag">${esc(k)}</span> ${v}`).join(" &nbsp; ")}</p>
-      <p class="nt">Recorded and flagged (your choice): posting continues. An official studio upload is not a licence. Unknown source = unclear, never approval.</p>
+      <p class="nt">${ri.policy==="ack"?"Your rule (11 Dec): a clip without permission publishes only after your recorded OK (approve tap or the rights card). Claude cannot give it.":"Policy: "+esc(ri.policy||"")} An official studio upload is not a licence. Unknown source = unclear, never approval.</p>
+      ${(ri.waiting_ack||[]).length?`<p><b>${ri.waiting_ack.length} scheduled post(s) wait for your rights OK</b> (card in Needs you)</p>`:""}${ri.acked?`<p class="nt">${ri.acked} post(s) carry your recorded OK.</p>`:""}
       ${(ri.missing_provenance||[]).length?`<p>Upcoming with unknown source: ${ri.missing_provenance.length}</p>`:""}${(ri.expired||[]).length?`<p><b>Expired licences: ${ri.expired.length}</b></p>`:""}`:`<p class="nt">No rights data.</p>`));
+  const ms=g.metric_sources||{};   // audit v6 H11: every metric with its source, status and time
+  const stc={LIVE:"g",BLOCKED_BY_PERMISSION:"r",NOT_OFFERED:"",MISSING:"y",TEMPORARILY_UNAVAILABLE:"y"};
+  P.push(panel("Data sources",`${Object.values(ms).filter(v=>v.status==="LIVE").length} live · ${Object.values(ms).filter(v=>v.status!=="LIVE").length} not`,
+    Object.keys(ms).length?`<table>${Object.entries(ms).map(([m,v])=>`<tr><td class="k">${esc(m)}</td><td><span class="tag ${stc[v.status]||""}">${esc(v.status.toLowerCase().replace(/_/g," "))}</span>
+      <span class="na">${esc(v.source||"")} · checked ${esc(v.checked||"never")}${v.last_ok?` · last value ${esc(v.last_ok)}`:""}${v.status==="BLOCKED_BY_PERMISSION"&&v.needs?` · needs ${esc(v.needs)}`:""}</span></td></tr>`).join("")}</table>
+    <p class="nt">Blocked or missing metrics are absent from every comparison, never counted as 0.</p>`:`<p class="nt">No metric checks yet.</p>`));
   $("ips").innerHTML=P.join("");
 }
 function render(){renderAccs();renderHealth();renderIntel();renderPanels();renderNext();renderTracker();renderRecent();renderAsks();renderGoal();renderWeek();renderFeed();renderQueue()}
