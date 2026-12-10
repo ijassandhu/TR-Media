@@ -156,6 +156,18 @@ tr:last-child td{border:0}
   <li><b>Pause:</b> "pause this account" stops one; a failed or removed post auto-pauses only that account.</li>
   <li><b>New account:</b> tell Claude the handle + genre → Claude creates the folder and brief → you run
    <code>ig_post.py setup &lt;handle&gt;</code> in your own terminal → Claude switches it on → a new tab appears.</li>
+</ul>
+<h3 class="jh"><span class="chip ok">new</span> The learning layer (since 10 Dec night)</h3>
+ <ul class="tlist">
+  <li><b>Three signals, kept apart.</b> What you like (👍/〰/👎, 1-10), what the audience does (views, sends, follows) and what the AI judge predicted are stored separately and compared in the <b>growth report</b> (every 6 h, per account), never blended into one score. Where they disagree, it is listed; your explicit "no" is never overridden by numbers.</li>
+  <li><b>No conclusion from too little data.</b> A group needs 5+ comparable posts (counted 24 h+ after posting) before the report says anything about it; under 10 it is marked "early". Today: 4 of 8 posts comparable, so no recommendations yet.</li>
+  <li><b>Honest numbers.</b> Every metric carries a status: live, blocked by permission, not offered, missing. A gap is never a 0. Right now 11 metrics are blocked until the token gets <code>instagram_manage_insights</code>.</li>
+  <li><b>Experiments</b> test one thing at a time (Trial Reels, length, trending sound) and name mixed-up factors; they never add posts.</li>
+  <li><b>Your taste reaches the makers.</b> Each account has a taste note built only from your verdicts on that account; both the daily job and the reaction job read it.</li>
+  <li><b>Safer posting.</b> A half-finished post is checked with Instagram before anything is retried; if unclear, you get a red "check Instagram" card instead of a possible double post.</li>
+  <li><b>Rights recorded.</b> Each post notes its source, rights holder and licence (studio clips: none) and flags copyright, platform, reach and earning risk separately. Posting continues (your choice).</li>
+  <li><b>AI quota</b> follows Google's own refusals, not a guessed reset time; background work cannot use up another account's share.</li>
+  <li>All of it shows on the dashboard in the <b>System &amp; growth</b> card.</li>
  </ul>
 </div>
 <div class="toc">
@@ -319,8 +331,8 @@ main:{t:"The whole machine",ic:"🗺",c:"#1d2230",d:"Trend in, follower out. Ten
  {id:"gates",x:4,y:0,ic:"🚦",t:"Hard gates",s:"rules in code, pass or fail",k:"gate",go:"gates"},
  {id:"appr",x:4,y:1,ic:"✅",t:"Queue + approve",s:"auto with veto, your taps",go:"approve",live:"appr"},
  {id:"post",x:3,y:1,ic:"🚀",t:"Post",s:"checked every 30 min",go:"post",live:"post"},
- {id:"meas",x:2,y:1,ic:"📈",t:"Measure",s:"followers, likes, Insights",go:"measure",live:"meas"},
- {id:"learn",x:1,y:1,ic:"🧠",t:"Learn",s:"what worked feeds tomorrow",go:"learn"},
+ {id:"meas",x:2,y:1,ic:"📈",t:"Measure",s:"every metric + its status",go:"measure",live:"meas"},
+ {id:"learn",x:1,y:1,ic:"🧠",t:"Learn",s:"you · audience · AI, kept separate",go:"learn"},
  {id:"you",x:0,y:1,ic:"🙋",t:"Your part",s:"what no bot may do",k:"you",go:"you"},
  {id:"ag",x:2,y:2,ic:"🤖",t:"Agent map",s:"which AI or script does each job",go:"agents"}],
  e:[["in","idea"],["idea","make"],["make","check"],["check","gates","SHIP"],["gates","appr","pass"],["appr","post"],["post","meas"],["meas","learn"],["learn","idea","next ideas"],["you","learn","ratings"]]},
