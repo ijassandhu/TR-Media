@@ -1,0 +1,2213 @@
+{
+  "growth": {
+    "series": [
+      {
+        "t": "2026-12-08 20:00",
+        "f": 33
+      },
+      {
+        "t": "2026-12-08 21:00",
+        "f": 33
+      },
+      {
+        "t": "2026-12-08 22:00",
+        "f": 33
+      },
+      {
+        "t": "2026-12-08 23:00",
+        "f": 33
+      },
+      {
+        "t": "2026-12-09 00:00",
+        "f": 33
+      },
+      {
+        "t": "2026-12-09 01:00",
+        "f": 33
+      },
+      {
+        "t": "2026-12-09 02:00",
+        "f": 33
+      },
+      {
+        "t": "2026-12-09 03:00",
+        "f": 33
+      },
+      {
+        "t": "2026-12-09 04:00",
+        "f": 33
+      },
+      {
+        "t": "2026-12-09 05:00",
+        "f": 33
+      },
+      {
+        "t": "2026-12-09 06:00",
+        "f": 33
+      },
+      {
+        "t": "2026-12-09 07:00",
+        "f": 33
+      },
+      {
+        "t": "2026-12-09 08:00",
+        "f": 33
+      },
+      {
+        "t": "2026-12-09 09:00",
+        "f": 33
+      },
+      {
+        "t": "2026-12-09 10:00",
+        "f": 33
+      },
+      {
+        "t": "2026-12-09 11:00",
+        "f": 33
+      },
+      {
+        "t": "2026-12-09 14:00",
+        "f": 33
+      },
+      {
+        "t": "2026-12-09 15:00",
+        "f": 33
+      },
+      {
+        "t": "2026-12-09 16:00",
+        "f": 33
+      },
+      {
+        "t": "2026-12-09 17:00",
+        "f": 37
+      },
+      {
+        "t": "2026-12-09 18:00",
+        "f": 39
+      },
+      {
+        "t": "2026-12-09 19:00",
+        "f": 40
+      },
+      {
+        "t": "2026-12-09 20:00",
+        "f": 41
+      },
+      {
+        "t": "2026-12-09 21:00",
+        "f": 42
+      },
+      {
+        "t": "2026-12-09 22:00",
+        "f": 43
+      },
+      {
+        "t": "2026-12-09 23:00",
+        "f": 44
+      },
+      {
+        "t": "2026-12-10 00:00",
+        "f": 44
+      },
+      {
+        "t": "2026-12-10 01:00",
+        "f": 44
+      },
+      {
+        "t": "2026-12-10 02:00",
+        "f": 44
+      },
+      {
+        "t": "2026-12-10 03:00",
+        "f": 44
+      },
+      {
+        "t": "2026-12-10 11:00",
+        "f": 44
+      },
+      {
+        "t": "2026-12-10 15:00",
+        "f": 44
+      },
+      {
+        "t": "2026-12-10 16:00",
+        "f": 46
+      },
+      {
+        "t": "2026-12-10 17:00",
+        "f": 46
+      }
+    ],
+    "today": 2,
+    "yesterday": 11,
+    "needed": 236,
+    "rate": 6.8,
+    "projected": 188,
+    "hoursOfData": 46.1
+  },
+  "best": {
+    "top": [
+      {
+        "id": "20261208-202244",
+        "title": "Spam call (Hera Pheri)",
+        "score": 4.0,
+        "likes": 4,
+        "views": null,
+        "permalink": "https://www.instagram.com/reel/DgsQrt4OFjr/"
+      },
+      {
+        "id": "20261209-165355",
+        "title": "Andaz Apna Apna",
+        "score": 2.0,
+        "likes": 2,
+        "views": null,
+        "permalink": "https://www.instagram.com/reel/Dgwfq65tdza/"
+      },
+      {
+        "id": "20261208-190021",
+        "title": "Salary photo",
+        "score": 1.0,
+        "likes": 1,
+        "views": null,
+        "permalink": "https://www.instagram.com/p/DgsHXmhDhi3/"
+      }
+    ],
+    "avg": {
+      "photos": {
+        "n": 1,
+        "likes": 1.0,
+        "views": null
+      },
+      "reels": {
+        "n": 6,
+        "likes": 1.3,
+        "views": null
+      }
+    }
+  },
+  "health": [],
+  "summary": {
+    "updatedTs": 1796906219148,
+    "followers": 46,
+    "goal": 5000,
+    "goalBy": "2026-12-31",
+    "checkpoints": [
+      {
+        "n": 500,
+        "by": "15 Dec"
+      },
+      {
+        "n": 1500,
+        "by": "22 Dec"
+      },
+      {
+        "n": 5000,
+        "by": "31 Dec"
+      }
+    ],
+    "daysLeft": 21,
+    "updated": "2026-12-10 18:06",
+    "stats": [
+      {
+        "k": "posted",
+        "v": 7
+      },
+      {
+        "k": "scheduled",
+        "v": 4
+      },
+      {
+        "k": "deleted",
+        "v": 1
+      },
+      {
+        "k": "next post",
+        "v": "2026-12-10 19:30",
+        "time": true
+      },
+      {
+        "k": "needed / day",
+        "v": 236
+      }
+    ],
+    "activity": [
+      {
+        "t": "2026-12-10 17:50",
+        "m": "Re-cut 4 long queued reels to 10.8-13.1 s on complete lines (Tamasha, Rockstar, 12th Fail, Piku); all pass the first-second gate"
+      },
+      {
+        "t": "2026-12-10 17:34",
+        "m": "event bank ready for the ODI: Chak De (pre-match), Karan Arjun (collapse/comeback), DDLJ (small mistake), Deewaar (money)"
+      },
+      {
+        "t": "2026-12-10 16:05",
+        "m": "trend watcher on: checks Google Trends + X every 2 h; serious news pings you first, light news can trigger a film reaction"
+      },
+      {
+        "t": "2026-12-10 15:59",
+        "m": "posted Khan Sir get-well reel (news exception, user request)"
+      },
+      {
+        "t": "2026-12-10 12:08",
+        "m": "manual sound test for 11 Dec: Singham ~13:00 + Stree ~19:30, post by hand with a trending sound at 8-10% (kit in MANUAL_POST_2026-12-11.md)"
+      },
+      {
+        "t": "2026-12-10 11:51",
+        "m": "posted Andaz Apna Apna early (11:50) on request"
+      },
+      {
+        "t": "2026-12-10 11:48",
+        "m": "event bank: 6 scenes located with local whisper (free); Gemini free quota resets ~13:30, then 3 subtitle passes each (DDLJ bade-bade deshon, Chak De sattar minute first)"
+      },
+      {
+        "t": "2026-12-10 00:06",
+        "m": "You finished: Turn on 2FA"
+      },
+      {
+        "t": "2026-12-09 22:32",
+        "m": "Event bank: Deewaar 'mere paas maa hai' ready for auction/salary/rishta days"
+      },
+      {
+        "t": "2026-12-09 22:03",
+        "m": "Posting resumed by owner; deleted reel hidden from the dashboard"
+      },
+      {
+        "t": "2026-12-09 21:51",
+        "m": "BKB phone-call reel queued 26 Dec 13:00"
+      },
+      {
+        "t": "2026-12-09 21:30",
+        "m": "Re-audited all 34 queued reels: fixed burnt-in subs (3) and a chopped last word (1)"
+      },
+      {
+        "t": "2026-12-09 21:04",
+        "m": "Piku driver-interview reel queued 22 Dec 19:30; all drawn slots now film reels"
+      },
+      {
+        "t": "2026-12-09 20:45",
+        "m": "Pulled tonight's drawn reel; new hard gates: film reels only + no silent audio"
+      },
+      {
+        "t": "2026-12-09 20:37",
+        "m": "Bareilly Ki Barfi dhanteras flex queued 19 Dec 22:30; 1 slot left (22 Dec 19:30)"
+      },
+      {
+        "t": "2026-12-09 20:29",
+        "m": "Hindi Medium lehenga reel queued 21 Dec 13:00; 2 drawn-reel slots left to refill"
+      },
+      {
+        "t": "2026-12-09 19:43",
+        "m": "Drawn reels set back to drafts (user: film only); 7 new film reels in progress for their slots"
+      },
+      {
+        "t": "2026-12-09 19:40",
+        "m": "Uri josh queued 22 Dec 13:00; all Dec 10-31 days have film reels; genre mix: comedy, office, advice, motivational, mass"
+      },
+      {
+        "t": "2026-12-09 19:33",
+        "m": "Tamasha office reel queued 17 Dec 13:00 (correction: 5 genre reels this batch incl. Tamasha)"
+      },
+      {
+        "t": "2026-12-09 19:24",
+        "m": "5 genre film reels queued: Dangal (14 Dec), Dear Zindagi (19 Dec), Rockstar (21 Dec), Gully Boy (29 Dec); Tamasha in progress"
+      },
+      {
+        "t": "2026-12-09 18:30",
+        "m": "Queued film reels: Stree 11 Dec, Munna Bhai 18 Dec, Bhool Bhulaiyaa 20 Dec, Dil Chahta Hai 26 Dec, Golmaal Again 28 Dec"
+      },
+      {
+        "t": "2026-12-09 18:15",
+        "m": "Film reels queued for 24, 25, 27, 28 Dec (Chennai Express, Dabangg, YJHD, Golmaal Again); DCH, Stree, Munna in review"
+      },
+      {
+        "t": "2026-12-09 17:23",
+        "m": "3 more film reels scheduled: Lagaan (16 Dec), K3G (23 Dec), DDLJ (31 Dec)"
+      },
+      {
+        "t": "2026-12-09 16:59",
+        "m": "How it works page rebuilt: clickable flowcharts down to each sub-step"
+      },
+      {
+        "t": "2026-12-09 16:54",
+        "m": "3 new film reels scheduled: Andaz Apna Apna (10 Dec), 3 Idiots (15 Dec), Jab We Met (30 Dec)"
+      },
+      {
+        "t": "2026-12-09 16:13",
+        "m": "Swapped 6 silent animated reels for film dialogue reels. New: Singham razai (11 Dec), Chak De IND vs SL (13 Dec), Baazigar IPL auction (16 Dec)."
+      },
+      {
+        "t": "2026-12-09 15:04",
+        "m": "Reacting to: A widespread app outage hit App Store / Apple Music / Apple TV today (NDTV + NDTV Profit, Cloudflare-linked; Cloudflare had been trending ~4 h on X India at 11:30), so the whole timeline spent the afternoon restarting routers and blaming their own wifi: an everyday moment none of today's four posts (roommate, broker, fog cab, AI meeting) touches. (posts 17:30)"
+      },
+      {
+        "t": "2026-12-09 15:03",
+        "m": "3 film dialogue meme reels scheduled with original audio: Sholay dhaniya (10 Dec 19:30), Mogambo x Bigg Boss (12 Dec 22:30), Om Shanti Om x Doomsday (17 Dec 19:30)."
+      },
+      {
+        "t": "2026-12-09 12:04",
+        "m": "All 16 queued memes are now full-screen animated reels (regular reels, not trials). Daily + react jobs now make reels by default."
+      },
+      {
+        "t": "2026-12-09 11:37",
+        "m": "Reels upgraded: full-screen animated chats with typing bubbles. Tonight's 22:30 reel is the first."
+      },
+      {
+        "t": "2026-12-09 11:30",
+        "m": "Topic engine v2: more trend sources, verified event calendar, scored topic radar, same-day reaction job (15:00 + 22:00), animated reels."
+      },
+      {
+        "t": "2026-12-09 08:26",
+        "m": "Morning job ran: new post 'AI office mein aa gaya' goes out at 16:00 today."
+      },
+      {
+        "t": "2026-12-09 03:32",
+        "m": "2 more posts scheduled (21-22 Dec): geyser line, split bill."
+      },
+      {
+        "t": "2026-12-09 02:47",
+        "m": "Research in: reels reach most new people for small pages. Added safe fallbacks, search alt text, follower-jump tracking and series badges."
+      },
+      {
+        "t": "2026-12-09 02:43",
+        "m": "Night shift: 5 more original posts scheduled (13-20 Dec). Research on fast growth running."
+      },
+      {
+        "t": "2026-12-09 02:37",
+        "m": "Overnight mode on: max 4 posts/day, auto-pause if anything breaks, drawn formats auto-post."
+      },
+      {
+        "t": "2026-12-09 02:31",
+        "m": "New original formats live (notification, payment, pov, list cards); 4 queued 11-15 Dec. Repeat + fatigue checks, rating cards and the photo vs Trial Reel experiment are on."
+      },
+      {
+        "t": "2026-12-09 02:07",
+        "m": "Event prep: 16 Dec (India vs SL ODI + IPL auction) 'Boss, network 2 baje se issue' chat meme at 13:00 + trial reel at 19:30."
+      },
+      {
+        "t": "2026-12-09 02:05",
+        "m": "Reach boost: photo memes now also go out as Trial Reels (shown to non-followers first). Fog chat reel tonight 22:30, broker reel tomorrow 19:30. The 08:00 job will do one every day."
+      },
+      {
+        "t": "2026-12-09 01:32",
+        "m": "Stock photos skipped for now. Page keeps running on chat memes, film stills within the 30% cap and scenery shots."
+      }
+    ],
+    "paused": false
+  },
+  "queue": [
+    {
+      "id": "20261208-190021",
+      "kind": "post",
+      "status": "posted",
+      "n": 1,
+      "not_before": "",
+      "posted": "2026-12-08 19:01",
+      "permalink": "https://www.instagram.com/p/DgsHXmhDhi3/",
+      "caption": "mahina abhi baaki hai 🥲 sach batao, tumhari salary kitne din tikti hai?\n\n#salarymemes #officememes #herapheri #desimemes #thodarelatable",
+      "title": "Salary photo",
+      "media": {},
+      "thumb": "thumbs/20261208-190021.jpg",
+      "perf": {
+        "likes": 1,
+        "comments": 0
+      },
+      "perf_note": "no insights permission",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": true,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261208-190024",
+      "kind": "post",
+      "status": "draft",
+      "n": 1,
+      "not_before": "2026-12-09 08:00",
+      "posted": "",
+      "permalink": "",
+      "caption": "har group mein ek hota hai 🏏 tag karo apne group ke auction expert ko\n\n#iplauction #cricketmemes #herapheri #desimemes #thodarelatable",
+      "title": "Auction expert photo",
+      "media": {
+        "images": [
+          "media/20261208-190024/01.jpg"
+        ]
+      },
+      "thumb": "thumbs/20261208-190024.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": true,
+      "hold_reason": "film budget (user decision 2026-12-09: max 2 film posts in any 10; last 3 live posts are film). Re-approve after ~8 original posts.",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261208-190038",
+      "kind": "post",
+      "status": "draft",
+      "n": 8,
+      "not_before": "2026-12-10 08:00",
+      "posted": "",
+      "permalink": "",
+      "caption": "sardi sach bolne ka mausam nahi hai 🥶 tum kaunsa jhooth bolte ho? number comment karo\n\n#sardi #wintermemes #herapheri #desimemes #thodarelatable",
+      "title": "Winter lies carousel",
+      "media": {
+        "images": [
+          "media/20261208-190038/01.jpg",
+          "media/20261208-190038/02.jpg",
+          "media/20261208-190038/03.jpg",
+          "media/20261208-190038/04.jpg",
+          "media/20261208-190038/05.jpg",
+          "media/20261208-190038/06.jpg",
+          "media/20261208-190038/07.jpg",
+          "media/20261208-190038/08.jpg"
+        ]
+      },
+      "thumb": "thumbs/20261208-190038.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": true,
+      "hold_reason": "film budget (user decision 2026-12-09: max 2 film posts in any 10; last 3 live posts are film). Re-approve after ~8 original posts.",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261208-202244",
+      "kind": "reel",
+      "status": "posted",
+      "n": 0,
+      "not_before": "",
+      "posted": "2026-12-08 20:23",
+      "permalink": "https://www.instagram.com/reel/DgsQrt4OFjr/",
+      "caption": "credit card wale ab devi prasad ka cibil score dhoondh rahe hain 😭\nspam call pe tumhara go-to bahana kya hai?\n\n#herapheri #baburao #desimemes #hinglishmemes #thodarelatable",
+      "title": "Spam call (Hera Pheri)",
+      "media": {},
+      "thumb": "thumbs/20261208-202244.jpg",
+      "perf": {
+        "likes": 4,
+        "comments": 0
+      },
+      "perf_note": "no insights permission",
+      "review": {
+        "verdict": "SHIP",
+        "score": 7,
+        "note": "round 2 (v5); v6 extended to the end of the scene"
+      },
+      "trial": false,
+      "bank": "",
+      "film": true,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261208-202702",
+      "kind": "reel",
+      "status": "posted",
+      "n": 0,
+      "not_before": "2026-12-08 23:25",
+      "posted": "2026-12-08 23:30",
+      "permalink": "https://www.instagram.com/reel/DgsmH1rBb1W/",
+      "caption": "taang bhi todi, nayi taang bhi lagwayi... \"dil ke acche hain\" 😭 us dost ko bhejo jo abhi bhi apne ex ko defend karta hai\n\n#welcomemovie #udaybhai #toxicex #hinglishmemes #thodarelatable",
+      "title": "Toxic ex (Welcome)",
+      "media": {},
+      "thumb": "thumbs/20261208-202702.jpg",
+      "perf": {
+        "likes": 1,
+        "comments": 0
+      },
+      "perf_note": "no insights permission",
+      "review": {
+        "verdict": "REVISED",
+        "score": 5.8,
+        "note": "hook 5 / share 6.5 -> v3: subtitles per line, bars cropped"
+      },
+      "trial": false,
+      "bank": "",
+      "film": true,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261208-203003",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "2026-12-09 19:30",
+      "posted": "",
+      "permalink": "",
+      "caption": "chhoti si baat pe bhi ye dost seedha akhbaar ki headline tak pahunch jaata hai 😭 tumhare group mein ye kaun hai?\n\n#herapheri #babubhaiya #hinglishmemes #desimemes #thodarelatable",
+      "title": "Worst case (Hera Pheri)",
+      "media": {
+        "video": "media/20261208-203003.mp4"
+      },
+      "thumb": "thumbs/20261208-203003.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": {
+        "verdict": "REVISED",
+        "score": 6,
+        "note": "hook 6 / share 6 -> v2: split subtitles, ends after 'chup ja'"
+      },
+      "trial": false,
+      "bank": "",
+      "film": true,
+      "hold_reason": "film clip reel: user decision 2026-12-09 (stills only, no clip reels)",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261208-203917",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "2026-12-09 22:30",
+      "posted": "",
+      "permalink": "",
+      "caption": "pg dekhne gaye the, singing audition ho gaya 🎤 tumhare pg mein darwaza tha?\n\n#herapheri #bollywoodmemes #hindimemes #relatablememes #thodarelatable",
+      "title": "PG bathroom (Hera Pheri)",
+      "media": {
+        "video": "media/20261208-203917.mp4"
+      },
+      "thumb": "thumbs/20261208-203917.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": {
+        "verdict": "REVISED",
+        "score": 7.5,
+        "note": "hook 8 / share 7 -> v2: yellow punchline"
+      },
+      "trial": false,
+      "bank": "",
+      "film": true,
+      "hold_reason": "film clip reel: user decision 2026-12-09 (stills only, no clip reels)",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261208-204202",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "2026-12-10 19:30",
+      "posted": "",
+      "permalink": "",
+      "caption": "1 tareekh wala main vs 20 tareekh wala main, do alag insaan hain 😭 salary aate hi sabse pehle kisko paise lautate ho?\n\n#herapheri #salarymemes #officememes #hindimemes #thodarelatable",
+      "title": "Salary credit (Hera Pheri)",
+      "media": {
+        "video": "media/20261208-204202.mp4"
+      },
+      "thumb": "thumbs/20261208-204202.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": true,
+      "hold_reason": "film clip reel: user decision 2026-12-09 (stills only, no clip reels)",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261208-214748",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "2026-12-09 13:00",
+      "posted": "",
+      "permalink": "",
+      "caption": "naya roommate = free ka naukar 😭 us roommate ko tag karo jisse sab karwaate ho\n\n#herapheri #roommatememes #hostellife #hinglishmemes #thodarelatable",
+      "title": "Roommate (Hera Pheri)",
+      "media": {
+        "video": "media/20261208-214748.mp4"
+      },
+      "thumb": "thumbs/20261208-214748.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": {
+        "verdict": "REVISED",
+        "score": 6.5,
+        "note": "judge 6.5 -> v2: 3-line punchline, zoom build, one CTA"
+      },
+      "trial": false,
+      "bank": "",
+      "film": true,
+      "hold_reason": "film clip reel: user decision 2026-12-09 (stills only, no clip reels)",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-010104",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "2026-12-10 13:00",
+      "posted": "",
+      "permalink": "",
+      "caption": "plan banane mein hum national champion hain 🌅 us group ko bhejo jiska goa plan abhi tak pending hai\n\n#goaplan #friendsmemes #yearend #relatablememes #thodarelatable",
+      "title": "Goa plan pakka",
+      "media": {
+        "video": "media/20261209-010104.mp4"
+      },
+      "thumb": "thumbs/20261209-010104.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "swapped for a film dialogue reel (user 2026-12-09: 'yes swap them')",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-020446",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "2026-12-09 22:30",
+      "posted": "",
+      "permalink": "",
+      "caption": "is fog mein live location bhi confuse hai 🌫️ delhi wale dost ko bhejo\n\n#delhifog #wintermemes #cabdriver #desimemes #thodarelatable",
+      "title": "Fog cab chat (trial reel)",
+      "media": {
+        "video": "media/20261209-020446.mp4"
+      },
+      "thumb": "thumbs/20261209-020446.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-020454",
+      "kind": "reel",
+      "status": "deleted",
+      "n": 0,
+      "not_before": "2026-12-09 19:30",
+      "posted": "2026-12-09 20:31",
+      "permalink": "https://www.instagram.com/reel/Dgu2XJui0Nl/",
+      "caption": "15k mein yahi milega bhai 🏚️ sach batao, tumhare broker ka sabse bada jhooth kya tha?\n\n#flathunting #rentlife #brokermemes #relatablememes #thodarelatable",
+      "title": "Broker 2 min walk (trial reel)",
+      "media": {},
+      "thumb": "thumbs/20261209-020454.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "2026-12-09",
+      "note": "silent drawn reel, deleted by user from IG",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-020710",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "2026-12-16 19:30",
+      "posted": "",
+      "permalink": "",
+      "caption": "aaj sabka wifi 2 baje hi slow hota hai 📶 us office wale dost ko bhejo jo aaj 'wfh' le raha hai\n\n#indvssl #iplauction #officememes #cricketmemes #thodarelatable",
+      "title": "Boss 2 baje network (trial reel)",
+      "media": {
+        "video": "media/20261209-020710.mp4"
+      },
+      "thumb": "thumbs/20261209-020710.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "swapped for a film dialogue reel (user 2026-12-09: 'yes swap them')",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-022838",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "2026-12-15 13:00",
+      "posted": "",
+      "permalink": "",
+      "caption": "1 tareekh ka full timeline 💀\nyour balance after rent, kitna bachta hai?\n\n#salaryday #middleclass #officememes #desimemes #thodarelatable",
+      "title": "",
+      "media": {
+        "video": "media/20261209-022838.mp4"
+      },
+      "thumb": "thumbs/20261209-022838.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-022840",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "2026-12-12 13:00",
+      "posted": "",
+      "permalink": "",
+      "caption": "₹10 wapas aaye, dosti nahi 😭\nsend this to the friend who still owes you\n\n#dostimemes #udhaar #collegelife #desimemes #thodarelatable",
+      "title": "",
+      "media": {
+        "video": "media/20261209-022840.mp4"
+      },
+      "thumb": "thumbs/20261209-022840.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "swapped for a film dialogue reel (user 2026-12-09: 'yes swap them')",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-022843",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "2026-12-11 13:00",
+      "posted": "",
+      "permalink": "",
+      "caption": "5 min = 45 min, desi conversion 🕐\ntag the friend who's always '5 min away'\n\n#dostimemes #latecomer #relatable #desimemes #thodarelatable",
+      "title": "",
+      "media": {
+        "video": "media/20261209-022843.mp4"
+      },
+      "thumb": "thumbs/20261209-022843.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "swapped for a film dialogue reel (user 2026-12-09: 'yes swap them')",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-022845",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "2026-12-14 13:00",
+      "posted": "",
+      "permalink": "",
+      "caption": "number 5 har ghar mein hai 😭\ntum inme se kaun ho?\n\n#shaadiseason #weddingmemes #desifamily #desimemes #thodarelatable",
+      "title": "",
+      "media": {
+        "video": "media/20261209-022845.mp4"
+      },
+      "thumb": "thumbs/20261209-022845.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-024242",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "2026-12-13 19:30",
+      "posted": "",
+      "permalink": "",
+      "caption": "har baar last over mein hi 😭\nsach batao, tumhare ghar light kab jaati hai?\n\n#cricketmemes #indvssl #matchday #desimemes #thodarelatable",
+      "title": "",
+      "media": {
+        "video": "media/20261209-024242.mp4"
+      },
+      "thumb": "thumbs/20261209-024242.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "swapped for a film dialogue reel (user 2026-12-09: 'yes swap them')",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-024244",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "2026-12-17 13:00",
+      "posted": "",
+      "permalink": "",
+      "caption": "number 5 hamesha manager hota hai 💀\noffice group mein bhejo, dekhte hain kaun bolta hai\n\n#officememes #corporatelife #whatsappgroup #desimemes #thodarelatable",
+      "title": "",
+      "media": {
+        "video": "media/20261209-024244.mp4"
+      },
+      "thumb": "thumbs/20261209-024244.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "swapped for a film dialogue reel (user 2026-12-09: 'yes swap them')",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-024246",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "2026-12-18 19:30",
+      "posted": "",
+      "permalink": "",
+      "caption": "gift dekh ke santa bhi ro dega 🎅\nsecret santa group mein bhejo, sabka gift aisa hi aata hai\n\n#secretsanta #officeparty #christmasmemes #desimemes #thodarelatable",
+      "title": "",
+      "media": {
+        "video": "media/20261209-024246.mp4"
+      },
+      "thumb": "thumbs/20261209-024246.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-024248",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "2026-12-19 22:30",
+      "posted": "",
+      "permalink": "",
+      "caption": "1 reel = 1 ghanta, scientific fact 📱\ntag the friend who's online at 3 am\n\n#reelsaddiction #latenight #relatable #desimemes #thodarelatable",
+      "title": "",
+      "media": {
+        "video": "media/20261209-024248.mp4"
+      },
+      "thumb": "thumbs/20261209-024248.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-024251",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "2026-12-20 13:00",
+      "posted": "",
+      "permalink": "",
+      "caption": "razai se nikalna = sabse bada task 🥶\nsach batao, tum aaj kitne baje uthe?\n\n#wintermemes #delhiwinter #razai #desimemes #thodarelatable",
+      "title": "",
+      "media": {
+        "video": "media/20261209-024251.mp4"
+      },
+      "thumb": "thumbs/20261209-024251.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-033152",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "2026-12-21 13:00",
+      "posted": "",
+      "permalink": "",
+      "caption": "sabse lucky toh dog hai 🥶\nsach batao, tumhare ghar pehle kaun nahata hai?\n\n#wintermemes #geyser #desifamily #desimemes #thodarelatable",
+      "title": "",
+      "media": {
+        "video": "media/20261209-033152.mp4"
+      },
+      "thumb": "thumbs/20261209-033152.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-033154",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "2026-12-22 19:30",
+      "posted": "",
+      "permalink": "",
+      "caption": "har group mein ek aman hota hai, aur ek 'salary aate hi' 😭\ntrip wale group mein bhejo\n\n#tripmemes #dostimemes #splitbill #desimemes #thodarelatable",
+      "title": "",
+      "media": {
+        "video": "media/20261209-033154.mp4"
+      },
+      "thumb": "thumbs/20261209-033154.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-080448",
+      "kind": "reel",
+      "status": "posted",
+      "n": 0,
+      "not_before": "2026-12-09 16:00",
+      "posted": "2026-12-09 16:00",
+      "permalink": "https://www.instagram.com/reel/DguXaskhlCf/",
+      "caption": "kaam AI le gaya, meeting humare paas hi reh gayi 🤖\noffice wale group mein bhejo, sabka same haal hai\n\n#officememes #aimemes #corporatelife #desimemes #thodarelatable",
+      "title": "",
+      "media": {},
+      "thumb": "thumbs/20261209-080448.jpg",
+      "perf": {
+        "likes": 0,
+        "comments": 0
+      },
+      "perf_note": "no insights permission",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-150322",
+      "kind": "reel",
+      "status": "approved",
+      "n": 0,
+      "not_before": "2026-12-10 19:30",
+      "posted": "",
+      "permalink": "",
+      "caption": "free dhaniya nahi aaya toh ghar mein sholay chalegi 🌿\nsend this to the sibling who always forgets dhaniya\n\n#sholay #bollywoodmemes #hindimemes #desimemes #thodarelatable",
+      "title": "Sholay",
+      "media": {
+        "video": "media/20261209-150322.mp4"
+      },
+      "thumb": "thumbs/20261209-150322.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": true,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-150323",
+      "kind": "reel",
+      "status": "approved",
+      "n": 0,
+      "not_before": "2026-12-12 22:30",
+      "posted": "",
+      "permalink": "",
+      "caption": "har season ka same script 😈\napne bb wale dost ko bhej do, usko pata hai\n\n#biggboss20 #mogambo #bollywoodmemes #hindimemes #thodarelatable",
+      "title": "Mr India",
+      "media": {
+        "video": "media/20261209-150323.mp4"
+      },
+      "thumb": "thumbs/20261209-150323.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": true,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-150324",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "avengers doomsday aa rahi hai, picture abhi baaki hai 🍿\ntag that marvel friend who cried in endgame\n\n#avengersdoomsday #marvelindia #bollywoodmemes #desimemes #thodarelatable",
+      "title": "Om Shanti Om",
+      "media": {},
+      "thumb": "thumbs/20261209-150324.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": true,
+      "bank": "2026-12-17 19:30",
+      "film": true,
+      "hold_reason": "banked: scheduled automatically 3 days ahead after a re-check",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-150453",
+      "kind": "reel",
+      "status": "posted",
+      "n": 0,
+      "not_before": "2026-12-09 17:30",
+      "posted": "2026-12-09 17:30",
+      "permalink": "https://www.instagram.com/reel/DguhtMUhs5I/",
+      "caption": "har baar galti hamare router ki nahi hoti 😭\nsach batao, tumne kitni der apna wifi blame kiya?\n\n#serverdown #wifiproblems #techmemes #relatable #thodarelatable",
+      "title": "",
+      "media": {},
+      "thumb": "thumbs/20261209-150453.jpg",
+      "perf": {
+        "likes": 0,
+        "comments": 0
+      },
+      "perf_note": "no insights permission",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-161259",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "2026-12-11 13:00",
+      "posted": "",
+      "permalink": "",
+      "caption": "sardi ki subah razai kheenchi toh andar ka singham jaag gaya 🥶\nus dost ko bhejo jo 7 baje uthne pe bhi yahi look deta hai\n\n#singham #bollywoodmemes #wintermemes #hindimemes #thodarelatable",
+      "title": "Singham",
+      "media": {
+        "video": "media/20261209-161259.mp4"
+      },
+      "thumb": "thumbs/20261209-161259.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": true,
+      "hold_reason": "MANUAL TEST: user posts in the IG app with a trending sound at low volume (2026-12-11); compare with automated posts",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-161300",
+      "kind": "reel",
+      "status": "approved",
+      "n": 0,
+      "not_before": "2026-12-13 12:30",
+      "posted": "",
+      "permalink": "",
+      "caption": "ipl mein csk vs mi, aaj sab sirf chak de india 🇮🇳\nus dost ko bhejo jo ipl mein tumhari team ko roast karta hai\n\n#cricketmemes #indvssl #chakdeindia #hindimemes #thodarelatable",
+      "title": "Chak De India",
+      "media": {
+        "video": "media/20261209-161300.mp4"
+      },
+      "thumb": "thumbs/20261209-161300.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": true,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-161301",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "ipl auction ke baad har fan ka baazigar mode 😌\ngroup mein yeh line sabse pehle kaun bolega?\n\n#iplauction #baazigar #cricketmemes #desimemes #thodarelatable",
+      "title": "Baazigar",
+      "media": {},
+      "thumb": "thumbs/20261209-161301.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "2026-12-16 22:30",
+      "film": true,
+      "hold_reason": "banked: scheduled automatically 3 days ahead after a re-check",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-165355",
+      "kind": "reel",
+      "status": "posted",
+      "n": 0,
+      "not_before": "2026-12-10 13:00",
+      "posted": "2026-12-10 11:51",
+      "permalink": "https://www.instagram.com/reel/Dgwfq65tdza/",
+      "caption": "plate bhai ne todi, naam mera aaya 🍽️\nghar mein bhalla kaun hai, bhai ya behen?\n\n#andazapnaapna #siblingmemes #bollywoodmemes #hindimemes #thodarelatable",
+      "title": "Andaz Apna Apna",
+      "media": {},
+      "thumb": "thumbs/20261209-165355.jpg",
+      "perf": {
+        "likes": 2,
+        "comments": 0
+      },
+      "perf_note": "no insights permission",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": true,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-165356",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "seedha likho toh ignore, lamba likho toh lecture 📧\noffice wale dost ko bhejo jo yeh roz jhelta hai\n\n#3idiots #officememes #corporatememes #bollywoodmemes #thodarelatable",
+      "title": "3 Idiots",
+      "media": {},
+      "thumb": "thumbs/20261209-165356.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": true,
+      "bank": "2026-12-15 19:30",
+      "film": true,
+      "hold_reason": "banked: scheduled automatically 3 days ahead after a re-check",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-165357",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "na date, na plan, phir bhi main apni favourite hoon ✨\nus dost ko bhejo jo khud ki favourite hai\n\n#jabwemet #newyearmemes #singlememes #bollywoodmemes #thodarelatable",
+      "title": "Jab We Met",
+      "media": {},
+      "thumb": "thumbs/20261209-165357.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "2026-12-30 19:30",
+      "film": true,
+      "hold_reason": "banked: scheduled automatically 3 days ahead after a re-check",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-172306",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "har shaadi mein ek chachaji ko chill pill chahiye 💊\ntumhare khandaan mein ye kaun hai?\n\n#shaadiseason #k3g #bollywoodmemes #hindimemes #thodarelatable",
+      "title": "Kabhi Khushi Kabhie Gham",
+      "media": {},
+      "thumb": "thumbs/20261209-172306.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "2026-12-23 19:30",
+      "film": true,
+      "hold_reason": "banked: scheduled automatically 3 days ahead after a re-check",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-172307",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "dls method aaj tak kisi ko samajh nahi aaya 🏏\nus dost ko bhejo jo har baar dls samjhane lagta hai\n\n#cricketmemes #lagaan #bollywoodmemes #hindimemes #thodarelatable",
+      "title": "Lagaan",
+      "media": {},
+      "thumb": "thumbs/20261209-172307.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": true,
+      "bank": "2026-12-16 19:30",
+      "film": true,
+      "hold_reason": "banked: scheduled automatically 3 days ahead after a re-check",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-172308",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "31 dec ki raat, bas ek hi umeed: palat 🥹\nus dost ko bhejo jo abhi bhi wait kar raha hai\n\n#newyearmemes #ddlj #bollywoodmemes #relatablememes #thodarelatable",
+      "title": "DDLJ",
+      "media": {},
+      "thumb": "thumbs/20261209-172308.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "2026-12-31 22:30",
+      "film": true,
+      "hold_reason": "banked: scheduled automatically 3 days ahead after a re-check",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-175736",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "christmas pe mummy ka plum cake, dabangg style 🎄\nus sibling ko bhejo jo har saal kishmish nikaal ke khaata hai\n\n#christmasmemes #dabangg #bollywoodmemes #hindimemes #thodarelatable",
+      "title": "Dabangg",
+      "media": {},
+      "thumb": "thumbs/20261209-175736.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "2026-12-25 19:30",
+      "film": true,
+      "hold_reason": "banked: scheduled automatically 3 days ahead after a re-check",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-180454",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "boss ke saamne confidence ka yahi haal hota hai 😭\nking ke liye leave mili ya abhi bhi \"personal reason\" likh rahe ho?\n\n#chennaiexpress #srk #officememes #desimemes #thodarelatable",
+      "title": "Chennai Express",
+      "media": {},
+      "thumb": "thumbs/20261209-180454.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "2026-12-24 13:00",
+      "film": true,
+      "hold_reason": "banked: scheduled automatically 3 days ahead after a re-check",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-180455",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "plan toh pakka hai, bas rishtedaar ko sunana baaki hai 💀\ntum kya jawab dete ho?\n\n#yehjawaanihaideewani #rishtedaar #indianfamily #desimemes #thodarelatable",
+      "title": "Yeh Jawaani Hai Deewani",
+      "media": {},
+      "thumb": "thumbs/20261209-180455.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "2026-12-27 13:00",
+      "film": true,
+      "hold_reason": "banked: scheduled automatically 3 days ahead after a re-check",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-180456",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "papa ka loan bhi desh seva hai 😭\ntumhare ghar mein bhi yahi logic chalta hai?\n\n#housefull3 #akshaykumar #indianparents #desimemes #thodarelatable",
+      "title": "Housefull 3",
+      "media": {
+        "video": "media/20261209-180456.mp4"
+      },
+      "thumb": "thumbs/20261209-180456.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": true,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-181503",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "papa ka call aaya aur isne percentage nikaal diya 💀\ntumhare group mein yeh dost kaun hai?\n\n#golmaalagain #bollywoodmemes #newyearmemes #hindimemes #thodarelatable",
+      "title": "Golmaal Again",
+      "media": {},
+      "thumb": "thumbs/20261209-181503.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "2026-12-28 19:30",
+      "film": true,
+      "hold_reason": "banked: scheduled automatically 3 days ahead after a re-check",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-182208",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "dil chahta hai wala goa pact, aur hamara goa abhi bhi group chat mein hai 🥲\ntumhare group ka goa plan kis saal se pending hai?\n\n#dilchahtahai #goaplan #collegefriends #desimemes #thodarelatable",
+      "title": "Dil Chahta Hai",
+      "media": {},
+      "thumb": "thumbs/20261209-182208.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "2026-12-26 19:30",
+      "film": true,
+      "hold_reason": "banked: scheduled automatically 3 days ahead after a re-check",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-182209",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "2026-12-11 19:30",
+      "posted": "",
+      "permalink": "",
+      "caption": "6 baje ke baad boss ki awaaz bhi stree jaisi lagti hai, palat ke mat dekhna 🏃\nye us dost ko bhejo jo 5:59 pe laptop band kar deta hai\n\n#stree #officememes #corporatememes #desimemes #thodarelatable",
+      "title": "Stree",
+      "media": {
+        "video": "media/20261209-182209.mp4"
+      },
+      "thumb": "thumbs/20261209-182209.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": true,
+      "hold_reason": "MANUAL TEST: user posts in the IG app with a trending sound at low volume (2026-12-11); compare with automated posts",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-182411",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "dahi shakkar kha li, ab syllabus apne aap ho jayega 😌\nus dost ko bhejo jiska ek bhi chapter nahi hua\n\n#bollywoodmemes #munnabhaimbbs #exammemes #collegememes #thodarelatable",
+      "title": "Munna Bhai MBBS",
+      "media": {},
+      "thumb": "thumbs/20261209-182411.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "2026-12-18 22:30",
+      "film": true,
+      "hold_reason": "banked: scheduled automatically 3 days ahead after a re-check",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-183030",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "dost ke ghar shaadi mein gaye aur pata chala poora khaandaan hi bhool bhulaiyaa hai 😭\ntumhare yahan ka sabse bada mariz kaun hai?\n\n#bhoolbhulaiyaa #akshaykumar #shaadiseason #desimemes #thodarelatable",
+      "title": "Bhool Bhulaiyaa",
+      "media": {},
+      "thumb": "thumbs/20261209-183030.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "2026-12-20 19:30",
+      "film": true,
+      "hold_reason": "banked: scheduled automatically 3 days ahead after a re-check",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-190634",
+      "kind": "reel",
+      "status": "approved",
+      "n": 0,
+      "not_before": "2026-12-12 19:30",
+      "posted": "",
+      "permalink": "",
+      "caption": "cart mein 14 cheezein, dimaag mein sirf control uday 🛒\nsale dekh ke tum bhi yahi bolte ho na?\n\n#welcomemovie #nanapatekar #bollywoodmemes #hinglishmemes #thodarelatable",
+      "title": "Welcome",
+      "media": {
+        "video": "media/20261209-190634.mp4"
+      },
+      "thumb": "thumbs/20261209-190634.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": true,
+      "bank": "",
+      "film": true,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-190635",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "reception desk aur reception party, dono alag hote hain 😭\nshaadi group mein us rishtedaar ko bhejo jo hamesha galat jagah pahunchta hai\n\n#fukrey #choocha #weddingseason #bollywoodmemes #thodarelatable",
+      "title": "Fukrey Returns",
+      "media": {},
+      "thumb": "thumbs/20261209-190635.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": true,
+      "bank": "2026-12-13 19:30",
+      "film": true,
+      "hold_reason": "banked: scheduled automatically 3 days ahead after a re-check",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-191310",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "sapna nahi badlega, sachai badlegi 🔥\n2027 mein kaunsa sapna pura karna hai?\n\n#gullyboy #ranveersingh #newyearresolution #2027goals #thodarelatable",
+      "title": "Gully Boy",
+      "media": {},
+      "thumb": "thumbs/20261209-191310.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "2026-12-29 19:30",
+      "film": true,
+      "hold_reason": "banked: scheduled automatically 3 days ahead after a re-check",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-191708",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "dangal ladne se pehle, dar se ladna padta hai 🔥\nus ladki ko bhejo jo 2027 mein kuch naya shuru kar rahi hai\n\n#dangal #aamirkhan #bollywooddialogues #newyearresolution #thodarelatable",
+      "title": "Dangal",
+      "media": {},
+      "thumb": "thumbs/20261209-191708.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": true,
+      "bank": "2026-12-14 19:30",
+      "film": true,
+      "hold_reason": "banked: scheduled automatically 3 days ahead after a re-check",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-192134",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "dear zindagi ki sabse sahi baat: steering apne haath mein 🚗\nus dost ko bhejo jo sabki sunta hai, apni nahi\n\n#dearzindagi #shahrukhkhan #lifeadvice #bollywooddialogues #thodarelatable",
+      "title": "Dear Zindagi",
+      "media": {},
+      "thumb": "thumbs/20261209-192134.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "2026-12-19 19:30",
+      "film": true,
+      "hold_reason": "banked: scheduled automatically 3 days ahead after a re-check",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-192439",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "dil toota hai par bhookh nahi 😭\nus dost ko tag karo jo tumhare breakup pe bhi roast karta hai\n\n#rockstar #ranbirkapoor #breakupmemes #bollywoodmemes #thodarelatable",
+      "title": "Rockstar",
+      "media": {},
+      "thumb": "thumbs/20261209-192439.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "2026-12-21 19:30",
+      "film": true,
+      "hold_reason": "banked: scheduled automatically 3 days ahead after a re-check",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-193308",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "appraisal mein promise: 15 saal mein boss jaisa ban jaoge 😭\nus colleague ko bhejo jo abhi bhi vp banne ke sapne dekh raha hai\n\n#tamasha #ranbirkapoor #officememes #appraisal #thodarelatable",
+      "title": "Tamasha",
+      "media": {},
+      "thumb": "thumbs/20261209-193308.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "2026-12-17 13:00",
+      "film": true,
+      "hold_reason": "banked: scheduled automatically 3 days ahead after a re-check",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-194051",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "saal khatam hone se pehle ek last push 🔥\nus dost ko bhejo jiske goals abhi bhi pending hain\n\n#uri #vickykaushal #howsthejosh #motivation #thodarelatable",
+      "title": "Uri",
+      "media": {},
+      "thumb": "thumbs/20261209-194051.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "2026-12-22 13:00",
+      "film": true,
+      "hold_reason": "banked: scheduled automatically 3 days ahead after a re-check",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-200029",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "agar tum normal ho toh main sridevi hoon 😭\nus dost ko tag karo jo khud ko normal samajhta hai\n\n#kalhonaaho #shahrukhkhan #bollywoodmemes #dostimemes #thodarelatable",
+      "title": "Kal Ho Naa Ho",
+      "media": {},
+      "thumb": "thumbs/20261209-200029.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": true,
+      "bank": "2026-12-18 19:30",
+      "film": true,
+      "hold_reason": "banked: scheduled automatically 3 days ahead after a re-check",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-201008",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "jhaadu bhi lagaya, par haar nahi maani 🙏\nus dost ko bhejo jo abhi bhi exam ki tayyari mein laga hai\n\n#12thfail #vikrantmassey #upscmotivation #upsc #thodarelatable",
+      "title": "12th Fail",
+      "media": {},
+      "thumb": "thumbs/20261209-201008.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "2026-12-20 13:00",
+      "film": true,
+      "hold_reason": "banked: scheduled automatically 3 days ahead after a re-check",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-201435",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "akele road cross, akele eiffel tower, akele sab kuch 😭\nus dost ko bhejo jo har baar last minute plan cancel karta hai\n\n#queen #kanganaranaut #newyearplans #bollywoodmemes #thodarelatable",
+      "title": "Queen",
+      "media": {},
+      "thumb": "thumbs/20261209-201435.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "2026-12-14 13:00",
+      "film": true,
+      "hold_reason": "banked: scheduled automatically 3 days ahead after a re-check",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-201722",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "dost gaye, bill reh gaya 😭\nus dost ko tag karo jo bill ke time washroom chala jaata hai\n\n#jollyllb3 #akshaykumar #arshadwarsi #bollywoodmemes #thodarelatable",
+      "title": "Jolly LLB 3",
+      "media": {},
+      "thumb": "thumbs/20261209-201722.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "2026-12-15 13:00",
+      "film": true,
+      "hold_reason": "banked: scheduled automatically 3 days ahead after a re-check",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-202230",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "dukaan wale bhaiya ki marketing > mba 🛍️\nshaadi ki shopping wale group mein bhejo\n\n#hindimedium #irrfankhan #shaadiseason #bollywoodmemes #thodarelatable",
+      "title": "Hindi Medium",
+      "media": {},
+      "thumb": "thumbs/20261209-202230.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "2026-12-21 13:00",
+      "film": true,
+      "hold_reason": "banked: scheduled automatically 3 days ahead after a re-check",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-203724",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "rishta pakka karne ka confidence 💸\nus dost ko bhejo jo agle hafte uske papa se milne ja raha hai\n\n#bareillykibarfi #rajkummarrao #pankajtripathi #bollywoodmemes #thodarelatable",
+      "title": "Bareilly Ki Barfi",
+      "media": {},
+      "thumb": "thumbs/20261209-203724.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "2026-12-19 22:30",
+      "film": true,
+      "hold_reason": "banked: scheduled automatically 3 days ahead after a re-check",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-210352",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "har ghar mein ek aisa hr hota hai 🧓\nus dost ko bhejo jiske papa cab wale se bhi kundli milaate hain\n\n#piku #irrfankhan #amitabhbachchan #bollywoodmemes #thodarelatable",
+      "title": "Piku",
+      "media": {},
+      "thumb": "thumbs/20261209-210352.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "2026-12-23 13:00",
+      "film": true,
+      "hold_reason": "banked: scheduled automatically 3 days ahead after a re-check",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-215134",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "galat time pe call karne wala dost 📵\nus dost ko tag karo jo hamesha galat time pe call karta hai\n\n#bareillykibarfi #rajkummarrao #dostimemes #bollywoodmemes #thodarelatable",
+      "title": "Bareilly Ki Barfi",
+      "media": {},
+      "thumb": "thumbs/20261209-215134.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "2026-12-26 13:00",
+      "film": true,
+      "hold_reason": "banked: scheduled automatically 3 days ahead after a re-check",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261210-155852",
+      "kind": "reel",
+      "status": "posted",
+      "n": 0,
+      "not_before": "",
+      "posted": "2026-12-10 15:59",
+      "permalink": "https://www.instagram.com/reel/Dgw8GYnT6Tv/",
+      "caption": "khan sir ka aaj subah arrah ke paas accident ho gaya, team ke mutabik ab khatre se bahar hain 🙏\ncomments mein unke liye ek dua likh do\n\n#khansir #khansirpatna #getwellsoon #bihar #thodarelatable",
+      "title": "Khan Sir get well",
+      "media": {},
+      "thumb": "thumbs/20261210-155852.jpg",
+      "perf": {
+        "likes": 1,
+        "comments": 0
+      },
+      "perf_note": "no insights permission",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    }
+  ],
+  "asks": [
+    {
+      "id": "token",
+      "title": "New Instagram token (insights)",
+      "body": "The current token can't read views, reach or shares. On the PC run: python -I pages/_tools/ig_post.py setup thoda.relatable and pick a token that includes instagram_manage_insights. Never write a token in the GitHub issue: issues are public.",
+      "button": "Done",
+      "input": null,
+      "done": true
+    },
+    {
+      "id": "twofa",
+      "title": "Turn on 2FA",
+      "body": "Instagram > Settings > Accounts Centre > Password and security > Two-factor. This protects the account from being locked while it posts automatically.",
+      "button": "Done",
+      "input": null,
+      "done": true
+    },
+    {
+      "id": "bio",
+      "title": "Update the bio",
+      "body": "Suggested: 'desi life, thoda relatable 🥲 | daily memes | send to that one friend'. Tell me below if you want a different one.",
+      "button": "Done",
+      "input": "different bio (optional)",
+      "done": false
+    },
+    {
+      "id": "comments",
+      "title": "15 min of comments today",
+      "body": "Leave 10-15 real, funny comments on big desi meme pages' newest reels (list in growth/GROWTH_KIT.md). By hand only; no automation.",
+      "button": "Did it",
+      "input": "how many did you do? (optional)",
+      "done": false
+    },
+    {
+      "id": "newfilms",
+      "title": "New films for reels (YouTube is blocking me)",
+      "body": "YouTube now asks my downloader to prove it isn't a bot, so I can't fetch new film clips (Hungama, Golmaal, Phir Hera Pheri, Dhol). All footage on the PC is Hera Pheri, already 5 reels. Pick one: A) let me use your Chrome/Edge YouTube login for downloads only (official studio uploads), or B) you drop 2-3 film clip files into the _inbox folder on the PC. Reply A or B.",
+      "button": "Reply",
+      "input": "A or B",
+      "done": true
+    },
+    {
+      "id": "supabase",
+      "title": "Set up the database + private phone app (10 min)",
+      "body": "Phase 1 is built and waiting for this. Follow pages/cloud/SETUP.md steps 1-4 on your PC (Supabase Free, Mumbai; type the keys only in your own terminal, never in chat). Then tap Done: I load all posts, numbers and history into the database and start the 7-day trial run.",
+      "button": "Done",
+      "input": "",
+      "done": true
+    },
+    {
+      "id": "pexels",
+      "title": "Free photo key: Pixabay (2 min) = more photo memes",
+      "body": "Pexels kept redirecting, so use Pixabay: log in at pixabay.com, open pixabay.com/api/docs/ and copy the key shown in the 'key' row. Then run  python -I pages/_tools/pixabay.py setup  in your own terminal (never paste it in chat). Tap Done after.",
+      "button": "Done",
+      "input": "",
+      "done": true
+    },
+    {
+      "id": "rate-20261208-190021",
+      "title": "Rate it 1-10: Salary photo",
+      "body": "Posted 2026-12-08 19:01. https://www.instagram.com/p/DgsHXmhDhi3/ Your honest score teaches the page what you like (the judge agents are often wrong about humour). One number, plus one word why if you want.",
+      "button": "Send score",
+      "input": "score 1-10 + why",
+      "done": false
+    },
+    {
+      "id": "rate-20261208-202244",
+      "title": "Rate it 1-10: Spam call (Hera Pheri)",
+      "body": "Posted 2026-12-08 20:23. https://www.instagram.com/reel/DgsQrt4OFjr/ Your honest score teaches the page what you like (the judge agents are often wrong about humour). One number, plus one word why if you want.",
+      "button": "Send score",
+      "input": "score 1-10 + why",
+      "done": false
+    },
+    {
+      "id": "rate-20261208-202702",
+      "title": "Rate it 1-10: Toxic ex (Welcome)",
+      "body": "Posted 2026-12-08 23:30. https://www.instagram.com/reel/DgsmH1rBb1W/ Your honest score teaches the page what you like (the judge agents are often wrong about humour). One number, plus one word why if you want.",
+      "button": "Send score",
+      "input": "score 1-10 + why",
+      "done": false
+    }
+  ],
+  "decisions": {},
+  "handle": "thoda.relatable",
+  "label": "Thoda Relatable",
+  "genre": "Hinglish relatable memes from classic Bollywood film dialogue",
+  "mode": "film",
+  "isDefault": true,
+  "hub": "accounts.html",
+  "nAccounts": 1,
+  "events": [
+    {
+      "date": "2026-12-10",
+      "time": "19:30",
+      "title": "Chess World Ch. game 13 (Gukesh trails 5-7)"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "19:30",
+      "title": "Chess World Ch. game 14"
+    },
+    {
+      "date": "2026-12-13",
+      "time": "14:00",
+      "title": "IND vs SL ODI 1 (Visakhapatnam)"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "11:00",
+      "title": "IPL 2027 auction, Goa (time to confirm)"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "14:00",
+      "title": "IND vs SL ODI 2 (Bengaluru) + IND-W vs SA-W ODI 1"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "",
+      "title": "Avengers: Doomsday in cinemas + big OTT drops"
+    },
+    {
+      "date": "2026-12-19",
+      "time": "14:00",
+      "title": "IND vs SL ODI 3 (Ahmedabad); CAT result window opens"
+    },
+    {
+      "date": "2026-12-20",
+      "time": "",
+      "title": "Bigg Boss 20 finale (reported, may be extended)"
+    },
+    {
+      "date": "2026-12-22",
+      "time": "19:00",
+      "title": "IND vs SL T20I 1 (Rajkot)"
+    },
+    {
+      "date": "2026-12-24",
+      "time": "19:00",
+      "title": "IND vs SL T20I 2 (Cuttack) + King (SRK) release"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "",
+      "title": "Christmas"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "19:00",
+      "title": "IND vs SL T20I 3 (Pune)"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "",
+      "title": "New Year's Eve + belated ITR deadline"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "",
+      "title": "New Year + salary day"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "14:00",
+      "title": "IND vs ZIM ODI 1 (Kolkata)"
+    },
+    {
+      "date": "2027-01-06",
+      "time": "14:00",
+      "title": "IND vs ZIM ODI 2 (Hyderabad)"
+    }
+  ]
+}

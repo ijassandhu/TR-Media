@@ -1,0 +1,49 @@
+{
+  "updated": "2026-12-10 18:06",
+  "updatedTs": 1796906219155,
+  "accounts": [
+    {
+      "handle": "thoda.relatable",
+      "label": "Thoda Relatable",
+      "genre": "Hinglish relatable memes from classic Bollywood film dialogue",
+      "mode": "film",
+      "url": "./",
+      "followers": 46,
+      "goal": 5000,
+      "goalBy": "2026-12-31",
+      "today": 2,
+      "stats": [
+        {
+          "k": "posted",
+          "v": 7
+        },
+        {
+          "k": "scheduled",
+          "v": 4
+        },
+        {
+          "k": "deleted",
+          "v": 1
+        },
+        {
+          "k": "next post",
+          "v": "2026-12-10 19:30",
+          "time": true
+        },
+        {
+          "k": "needed / day",
+          "v": 236
+        }
+      ],
+      "paused": false,
+      "red": 0,
+      "amber": 0,
+      "needs": 5,
+      "login": true,
+      "last": {
+        "t": "2026-12-10 17:50",
+        "m": "Re-cut 4 long queued reels to 10.8-13.1 s on complete lines (Tamasha, Rockstar, 12th Fail, Piku); all pass the first-second gate"
+      }
+    }
+  ]
+}

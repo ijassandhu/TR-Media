@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#9aa1b9">
+<title>all accounts</title>
+<style>
+/* Accounts hub (2026-12-10, user: "create separate area in the dashboard to track another accounts. do not mix
+   everything up"). One card per account; each opens that account's own dashboard. Same theme as index.html. */
+:root{--bg:#9aa1b9;--panel:#eceef2;--card:#f8f9fb;--ink:#1d2230;--mute:#8b90a0;--line:#e1e4ea;--chip:#e3e6eb;--org:#f05a28;--green:#1f9d63;--red:#e0435c;--sh:0 10px 30px rgba(40,46,70,.08);--r:20px}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--bg)}
+body{margin:0;color:var(--ink);font:14px/1.45 -apple-system,"SF Pro Text","Segoe UI Variable Text","Segoe UI",system-ui,Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+.panel{max-width:1100px;margin:22px auto;background:var(--panel);border-radius:28px;box-shadow:0 30px 80px rgba(30,35,60,.25);padding:0 28px 30px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
+.logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:13px;letter-spacing:.08em}
+.logo i{width:28px;height:28px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font:800 11px sans-serif;font-style:normal}
+.pill{background:var(--card);border-radius:22px;height:38px;display:flex;align-items:center;padding:0 16px;font-size:12.5px;color:var(--mute);box-shadow:inset 0 0 0 1px var(--line)}
+h1{font-size:28px;font-weight:500;margin:6px 0 4px}.sub{color:var(--mute);margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.acc{display:block;text-decoration:none;color:inherit;background:var(--card);border-radius:var(--r);box-shadow:var(--sh);padding:20px;position:relative}
+.acc:hover{outline:2px solid var(--ink)}
+.hd{display:flex;align-items:center;gap:12px}.av{width:42px;height:42px;border-radius:50%;background:var(--org);color:#fff;display:grid;place-items:center;font-weight:800;font-size:14px;flex:0 0 auto}
+.hd b{display:block;font-size:16px}.hd small{color:var(--mute);font-size:12.5px}
+.fol{display:flex;align-items:baseline;gap:10px;margin:16px 0 6px}.fol big{font-size:34px;font-weight:600;line-height:1}.fol span{color:var(--green);font-weight:600}
+.bar{height:8px;border-radius:8px;background:var(--chip);overflow:hidden}.bar i{display:block;height:100%;background:var(--ink);border-radius:8px}
+.goal{color:var(--mute);font-size:12.5px;margin-top:6px}
+.st{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:14px}.st div{background:var(--panel);border-radius:12px;padding:8px 10px}.st small{color:var(--mute);display:block;font-size:11.5px}.st b{font-size:14px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.tg{font-size:12px;font-weight:600;border-radius:999px;padding:4px 10px;background:var(--chip)}
+.tg.red{background:#fde3e7;color:var(--red)}.tg.amb{background:#fff0e0;color:#b25b00}.tg.ok{background:#dff3ea;color:var(--green)}
+.last{color:var(--mute);font-size:12.5px;margin-top:12px;border-top:1px solid var(--line);padding-top:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.open{position:absolute;right:18px;top:20px;font-weight:700;font-size:13px}
+.empty{color:var(--mute)}
+@media (max-width:600px){.panel{margin:0;border-radius:0;padding:0 14px 24px}.fol big{font-size:30px}}
+</style>
+</head>
+<body>
+<div class="panel">
+  <header class="top"><div class="logo"><i aria-hidden="true">ALL</i>ALL ACCOUNTS</div><div class="pill" id="upd">loading…</div></header>
+  <h1>Your accounts</h1>
+  <p class="sub">Each account has its own dashboard, feed, queue and pause switch. Tap one to open it.</p>
+  <div class="grid" id="grid"><p class="empty">Loading…</p></div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const okUrl=u=>/^(\.\/|a\/[\w-]+\/)$/.test(u||"")?u:"./";
+const fmt=t=>{if(!t||t==="-")return "–";const d=new Date(String(t).replace(" ","T"));return isNaN(d)?String(t):d.toLocaleString("en-IN",{weekday:"short",hour:"numeric",minute:"2-digit"})};
+let last="";
+function card(a){
+  const st=Object.fromEntries((a.stats||[]).map(x=>[x.k,x.v]));const f=+a.followers||0,g=+a.goal||1;
+  const by=a.goalBy?new Date(a.goalBy+"T00:00").toLocaleDateString("en-IN",{day:"numeric",month:"short"}):"";
+  const ini=(a.label||a.handle).split(/\s+/).map(w=>w[0]).join("").slice(0,2).toUpperCase();
+  const tags=[];
+  if(!a.login)tags.push('<span class="tg amb">no login yet</span>');
+  if(a.paused)tags.push('<span class="tg red">paused</span>');
+  if(a.red)tags.push(`<span class="tg red">${a.red} problem${a.red>1?"s":""}</span>`);
+  if(a.amber)tags.push(`<span class="tg amb">${a.amber} warning${a.amber>1?"s":""}</span>`);
+  if(a.needs)tags.push(`<span class="tg">${a.needs} need${a.needs>1?"":"s"} you</span>`);
+  if(!tags.length)tags.push('<span class="tg ok">all good</span>');
+  return `<a class="acc" href="${okUrl(a.url)}"><span class="open">Open ›</span>
+    <div class="hd"><span class="av">${esc(ini)}</span><span><b>${esc(a.label||a.handle)}</b><small>@${esc(a.handle)} · ${esc(a.genre||"")}</small></span></div>
+    <div class="fol"><big>${f.toLocaleString()}</big>${a.today?`<span>${a.today>0?"+":""}${esc(a.today)} today</span>`:""}</div>
+    <div class="bar"><i style="width:${Math.min(100,Math.max(1,f/g*100)).toFixed(1)}%"></i></div>
+    <div class="goal">Goal ${g.toLocaleString()}${by?" by "+esc(by):""} · ${(f/g*100).toFixed(1)}%</div>
+    <div class="st"><div><small>scheduled</small><b>${esc(st.scheduled??0)}</b></div><div><small>posted</small><b>${esc(st.posted??0)}</b></div>
+      <div><small>next post</small><b>${esc(fmt(st["next post"]))}</b></div><div><small>needed / day</small><b>${esc(st["needed / day"]??"–")}</b></div></div>
+    <div class="tags">${tags.join("")}</div>
+    ${a.last&&a.last.m?`<div class="last" title="${esc(a.last.m)}">Last: ${esc(a.last.m)}</div>`:""}</a>`}
+async function load(){
+  try{const r=await fetch("accounts.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;const txt=await r.text();if(txt===last)return;last=txt;
+    const d=JSON.parse(txt);$("upd").textContent="synced "+fmt(d.updated);
+    $("grid").innerHTML=(d.accounts||[]).length?d.accounts.map(card).join(""):'<p class="empty">No accounts yet.</p>'}
+  catch(e){$("upd").textContent="offline"}}
+load();setInterval(load,60000);
+</script>
+</body>
+</html>
