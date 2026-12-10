@@ -229,11 +229,11 @@ tr:last-child td{border:0}
  <h3 class="jh"><span class="chip you">D</span> Real numbers: the final judge</h3>
  <table class="crit">
   <tr><th>Signal</th><th>Why it matters</th><th>Status</th></tr>
-  <tr><td><b>Sends per view</b></td><td>Strongest signal for reaching non-followers</td><td><span class="chip warn">Sunday screenshots</span></td></tr>
+  <tr><td><b>Sends per view</b></td><td>Strongest signal for reaching non-followers</td><td><span class="chip warn">Screenshots until the token gets the insights permission</span></td></tr>
   <tr><td><b>Follows per post</b></td><td>Directly moves the 5K goal</td><td><span class="chip warn">Daily total only</span></td></tr>
   <tr><td><b>Views, saves</b></td><td>Hook and rewatch value</td><td><span class="chip warn">Sunday screenshots</span></td></tr>
   <tr><td><b>Likes, comments</b></td><td>Weak but live</td><td><span class="chip ok">Live</span></td></tr>
-  <tr><td><b>Your verdict</b></td><td>👍 / 〰 / 👎 under each reel (👎 holds it) + a 1-10 card a day after posting. Your taste outranks the AI score</td><td><span class="chip you">Rate posts</span></td></tr>
+  <tr><td><b>Your verdict</b></td><td>👍 / 〰 / 👎 under each reel (👎 holds it) + a 1-10 card a day after posting. Each account gets its own taste note that the daily and reaction jobs read. Kept apart from audience numbers and AI scores</td><td><span class="chip you">Rate posts</span></td></tr>
  </table>
 </div>
 
@@ -244,7 +244,7 @@ tr:last-child td{border:0}
   <li><b>08:00</b> daily job, per account: fetch news + events; drawn-mode accounts also get drawn drafts (film accounts skip that)</li>
   <li><b>Every 15 min</b> dashboard sync: your taps, data, notifications</li>
   <li><b>Every 30 min</b> post check, every active account: posts anything approved and due</li>
-  <li><b>Every hour</b> numbers (likes, followers)</li>
+  <li><b>Every hour</b> numbers (likes, followers; every metric marked ok / no permission / not offered, never a fake 0)</li>
   <li><b>13:00 · 19:30 · 22:30</b> posting slots (3 h apart, max 4 a day)</li>
   <li><b>15:00 · 22:00 · 22:50</b> reaction check (22:50 catches match results): a big shared moment gets a reel within the hour. Film accounts: a ready event-bank reel + a fresh top line, rendered in ~10 s</li>
   <li><b>23:45</b> daily numbers snapshot · <b>02:30</b> backup</li>
@@ -485,7 +485,7 @@ approve:{p:"main",t:"Queue + approve",ic:"✅",c:"#1fbf75",d:"Auto with veto: po
  {id:"sync",x:4,y:1,ic:"🔄",t:"Sync",s:"every 15 min + right before each post",f:"pages/_tools/dash_sync.py"}],
  e:[["q","orig"],["orig","slot","yes"],["orig","draft","no"],["slot","next"],["next","ready"],["draft","tap"],["tap","iss"],["iss","sync"],["sync","next","hold / skip / approve",{v:1}]]},
 
-post:{p:"main",t:"Post",ic:"🚀",c:"#1d2230",d:"A scheduled task checks every 30 minutes. It is built so a post can never go out twice and a late \"hold\" still stops it.",
+post:{p:"main",t:"Post",ic:"🚀",c:"#1d2230",d:"A scheduled task checks every 30 minutes. It is built so a post can never go out twice and a late \"hold\" still stops it. If a run dies mid-post, the next run asks Instagram about that upload first: live = recorded, never published = retried, unclear = a red \"check Instagram\" card for you (never re-posted by itself).",
  n:[
  {id:"t",x:0,y:0,ic:"⏰",t:"Every 30 min",s:"08:00-24:00; the PC wakes itself",k:"io",f:"Task Scheduler TR-post-due"},
  {id:"taps",x:1,y:0,ic:"🔄",t:"Apply taps, check half-done posts",s:"compared with the account's latest posts"},
