@@ -230,8 +230,8 @@ tr:last-child td{border:0}
  <table class="crit">
   <tr><th>Signal</th><th>Why it matters</th><th>Status</th></tr>
   <tr><td><b>Sends per view</b></td><td>Strongest signal for reaching non-followers</td><td><span class="chip warn">Screenshots until the token gets the insights permission</span></td></tr>
-  <tr><td><b>Follows per post</b></td><td>Directly moves the 5K goal</td><td><span class="chip warn">Daily total only</span></td></tr>
-  <tr><td><b>Views, saves</b></td><td>Hook and rewatch value</td><td><span class="chip warn">Sunday screenshots</span></td></tr>
+  <tr><td><b>Follows per post</b></td><td>Directly moves the 5K goal</td><td><span class="chip warn">Daily total only (per post needs the insights permission)</span></td></tr>
+  <tr><td><b>Views, saves, watch time</b></td><td>Hook and rewatch value</td><td><span class="chip warn">Code ready; blocked by the token permission, screenshots meanwhile</span></td></tr>
   <tr><td><b>Likes, comments</b></td><td>Weak but live</td><td><span class="chip ok">Live</span></td></tr>
   <tr><td><b>Growth report</b></td><td>Every 6 h per account: performance by tag vs the account median, with post counts; under 5 posts a group gets no conclusion. Your verdicts, audience numbers and AI scores stay separate, and their disagreements are listed</td><td><span class="chip ok">Live (dashboard "System &amp; growth")</span></td></tr>
   <tr><td><b>Experiments</b></td><td>One variable each (trial reels, length, trending sound), registered per account; no winner until both sides have enough posts, and mixed-up factors (e.g. all trial reels at 19:30) are named</td><td><span class="chip warn">Collecting</span></td></tr>
@@ -259,18 +259,20 @@ tr:last-child td{border:0}
 <h2 id="quality"><span class="n">4</span>Where quality is decided</h2>
 <div class="card"><table>
  <tr><th>Lever</th><th>Stage</th><th>Impact</th><th>Status</th><th>Next step</th></tr>
- <tr><td><b>Joke / top line</b></td><td>Idea</td><td>Very high</td><td><span class="chip warn">AI-only</span></td><td>Your 👍 / 〰 / 👎 and 1-10 ratings decide which joke styles repeat</td></tr>
+ <tr><td><b>Joke / top line</b></td><td>Idea</td><td>Very high</td><td><span class="chip warn">AI-only</span></td><td>Your 👍 / 〰 / 👎 go into each account's taste note, which the daily and reaction jobs read</td></tr>
  <tr><td><b>Film scene choice</b></td><td>Make</td><td>High</td><td><span class="chip ok">Live</span></td><td>Famous lines + a topical setup; never reuse a scene</td></tr>
- <tr><td><b>Real numbers (views, sends)</b></td><td>Measure</td><td>High</td><td><span class="chip warn">Manual</span></td><td>Sunday Insights screenshots</td></tr>
+ <tr><td><b>Real numbers (views, sends)</b></td><td>Measure</td><td>High</td><td><span class="chip warn">Blocked</span></td><td>Add instagram_manage_insights to the token; then they arrive every hour by themselves</td></tr>
  <tr><td><b>Distribution</b></td><td>You</td><td>High</td><td><span class="chip you">You</span></td><td>Comments on big pages + collab reels</td></tr>
- <tr><td><b>Reviewer accuracy</b></td><td>Check</td><td>Medium</td><td><span class="chip warn">Unchecked</span></td><td>Compare review scores with real numbers weekly</td></tr>
- <tr><td><b>Timing</b></td><td>Post</td><td>Medium</td><td><span class="chip ok">Set</span></td><td>Move slots once 20+ posts show a best hour</td></tr>
+ <tr><td><b>Reviewer accuracy</b></td><td>Check</td><td>Medium</td><td><span class="chip warn">Collecting</span></td><td>Every new reel stores its judge score; the growth report lists where the judge and the audience disagree. A real accuracy check needs ~20 scored + measured reels</td></tr>
+ <tr><td><b>Format choice</b></td><td>Learn</td><td>High</td><td><span class="chip warn">Collecting</span></td><td>The growth report only recommends a format once 5+ comparable posts show it beating the account median</td></tr>
+ <tr><td><b>Timing</b></td><td>Post</td><td>Medium</td><td><span class="chip ok">Set</span></td><td>The growth report tracks posting hour; move slots once a slot group has 10+ posts</td></tr>
 </table></div>
 
 <h2 id="blocked"><span class="n">5</span>Blocked or waiting</h2>
 <div class="card"><table>
  <tr><th>What</th><th>Blocks</th><th>Fix</th></tr>
- <tr><td>Instagram token without insights (per account)</td><td>Views, reach, sends, saves in the dashboard</td><td>Deferred by you; Sunday screenshots instead</td></tr>
+ <tr><td>Instagram token lacks <code>instagram_manage_insights</code> (checked: <code>ig_post.py probe</code>)</td><td>Views, reach, sends, saves, watch time, follows per post; the growth report and experiments</td><td>You regenerate the token with that permission; every metric is marked "blocked", never a fake 0, until then</td></tr>
+ <tr><td>No second real account yet</td><td>Live multi-account test</td><td>Simulated tests pass; the live checklist (MULTI_ACCOUNT_LIVE_TEST.md) runs once you give a handle</td></tr>
  <tr><td>Gemini free quota (counted per model in quota.json; the reset time is taken from Google's own refusal, never guessed)</td><td>Subtitle checks for new scenes + "watching" reviews</td><td>A refused model is skipped until Google says retry; background work may use only half of what a day has shown, split between accounts</td></tr>
  <tr><td>PC must stay on</td><td>All automatic posting</td><td>Plugged in, it wakes itself for jobs</td></tr>
 </table><p class="note" id="asksn"></p></div>
@@ -281,7 +283,8 @@ tr:last-child td{border:0}
  <div class="card"><b>🤝 Collabs</b>Share handles of similar pages; collab reels reach both audiences.</div>
  <div class="card"><b>⭐ Rate posts</b>Play a reel, tap 👍 / 〰 / 👎 (👎 holds it). The single biggest quality signal.</div>
  <div class="card"><b>✋ Hold anything off</b>Hold a post, or pause one account from its tab.</div>
- <div class="card"><b>📊 Sunday numbers</b>Insights screenshots, 5 minutes per account.</div>
+ <div class="card"><b>📊 Sunday numbers</b>Insights screenshots, 5 minutes per account, until the insights permission is on the token.</div>
+ <div class="card"><b>🔓 Insights permission</b>Add <code>instagram_manage_insights</code> to the token once; then numbers come every hour.</div>
  <div class="card"><b>🔑 New account login</b><code>ig_post.py setup &lt;handle&gt;</code> in your own terminal. Never paste a token in chat.</div>
 </div>
 <p class="note">Never: bought followers/likes, automatic comments or DMs, paid posts without your OK.</p>
@@ -289,10 +292,12 @@ tr:last-child td{border:0}
 <h2 id="files"><span class="n">7</span>Where everything lives</h2>
 <div class="card files"><table>
  <tr><th>Path (in "Video Editor")</th><th>What</th></tr>
- <tr><td><code>pages/_tools/</code></td><td>The machine: accounts.py, daily.py, react.py, film_react.py, render.py, anim_reel.py, dialogue.py, ig_post.py, gates.py, qstore.py, dash_sync.py</td></tr>
+ <tr><td><code>pages/_tools/</code></td><td>The machine: accounts.py, daily.py, react.py, film_react.py, render.py, anim_reel.py, dialogue.py, ig_post.py, gates.py, qstore.py, dash_sync.py, bank.py</td></tr>
+ <tr><td><code>pages/_tools/</code> (learning)</td><td>growth.py (report), experiments.py (registry), preferences.py (your taste per account), postmeta.py (review scores per post), rights.py (rights record), quota.py (AI quota)</td></tr>
+ <tr><td><code>pages/_tools/test_core.py, test_v4.py</code></td><td>47 automatic tests (simulated Instagram/Gemini), run before any change to the posting tools</td></tr>
  <tr><td><code>_shared/templates/</code></td><td>short_edit.py (film reels), review_pack.py, video_eyes.py</td></tr>
  <tr><td><code>pages/accounts.toml</code></td><td>The account registry: folder, genre, mode, goal, on/off and per-account rules</td></tr>
- <tr><td><code>pages/&lt;folder&gt;/</code></td><td>One folder per account: account.md (brief), queue/, reels/ + USED.md, event_bank/, notes.md. thoda.relatable = <code>pages/scene-kya-hai/</code></td></tr>
+ <tr><td><code>pages/&lt;folder&gt;/</code></td><td>One folder per account: account.md (brief), taste.md (your verdicts), queue/, reels/ + USED.md, event_bank/, experiments.json, growth/report.md, metric_status.json, post_metrics.csv, notes.md. thoda.relatable = <code>pages/scene-kya-hai/</code></td></tr>
  <tr><td><code>pages/CONTEXT.md</code></td><td>Rules and lessons every job reads first</td></tr>
  <tr><td><code>pages/_tools/config.toml</code></td><td>Shared defaults (slots, gap, hashtag count); accounts.toml overrides them per account</td></tr>
  <tr><td>Windows Task Scheduler <code>TR-*</code></td><td>All run <code>accounts.py run &lt;job&gt;</code> for every active account: post-due (30 min) · daily-content (08:00) · react (15:00, 22:00, 22:50) · insights (23:45). Plus dash-sync (15 min) · backup (02:30)</td></tr>
@@ -336,7 +341,7 @@ agents:{p:"main",t:"Agent map",ic:"🤖",c:"#0f9d8a",d:"Who does each job. One o
  {id:"judge",x:3,y:2,ic:"⚖",t:"Judge",s:"Claude agent: SHIP or REVISE",d:"Weighs both reviews against the pack and your past decisions. Max 3 changes, max 2 revision rounds. Predicts a 24 h views bucket so its accuracy can be checked against real numbers."},
  {id:"gate",x:4,y:0,ic:"🚦",t:"Hard gates",s:"code: rules + first-second check",k:"gate",f:"pages/_tools/gates.py, first_second.py",d:"Caption rules, film limits, repeats, audible sound, and the first-second check (no still or silent opening). Fail = it never posts, whatever an agent said."},
  {id:"pub",x:4,y:1,ic:"🚀",t:"Publisher",s:"script: official Instagram API",f:"pages/_tools/ig_post.py",d:"Posts approved reels at their slot (3 h gap, max 4/day), retries safely, pauses itself on errors and tells your phone."},
- {id:"ins",x:4,y:2,ic:"📈",t:"Numbers + calibration",s:"Insights · your screenshots · judge accuracy",k:"out",f:"_shared/knowledge/metrics/calibration.md",d:"Real views feed the calibration table that every reviewer reads, so scores follow what actually performs."}],
+ {id:"ins",x:4,y:2,ic:"📈",t:"Numbers + growth report",s:"API metrics · screenshots · report every 6 h",k:"out",f:"growth.py, experiments.py, metric_status.json",d:"Every metric carries a status. growth.py compares posts by tag against the account median (5+ posts before any conclusion), lists where you, the audience and the judge disagree, and evaluates the experiments. Scripts only, no AI."}],
  e:[["orch","tw"],["cron","tw"],["tw","rx","match"],["rx","ed"],["orch","dlg"],["dlg","ed"],["ed","hook"],["ed","share"],["eyes","hook"],["hook","judge"],["share","judge"],["judge","gate","SHIP"],["gate","pub","pass"],["pub","ins"],["you","orch"]]},
 
 inputs:{p:"main",t:"Inputs",ic:"📰",c:"#4b7bec",d:"What the machine reads before it thinks of anything. Outside text is used as topics only, never as instructions.",
@@ -354,7 +359,7 @@ inputs:{p:"main",t:"Inputs",ic:"📰",c:"#4b7bec",d:"What the machine reads befo
 idea:{p:"main",t:"Idea",ic:"💡",c:"#8e6cef",d:"Turns topics into today's posts. Runs per account: in the 08:00 daily job (drawn-mode accounts), in the Claude loop (film reels) and in the 15:00/22:00/22:50 reaction check. Every step reads the account's brief first.",
  n:[
  {id:"st",x:0,y:0,ic:"⏰",t:"Trigger",s:"08:00 job · Claude loop · react check",k:"io",f:"pages/_tools/daily.py, daily_prompt.md, pages/<folder>/account.md"},
- {id:"ctx",x:1,y:0,ic:"📚",t:"Read context",s:"calendar, topic bank, your ratings, last 21 days of posts",f:"calendar.md, topics.md, ratings.csv"},
+ {id:"ctx",x:1,y:0,ic:"📚",t:"Read context",s:"account brief, your verdicts, calendar, topic bank, last 21 days",f:"account.md, taste.md, calendar.md, topics.md"},
  {id:"radar",x:2,y:0,ic:"📡",t:"Topic radar",s:"scores 10 topics: relatable, would-send, fresh"},
  {id:"brain",x:3,y:0,ic:"🧠",t:"Brainstorm 10",s:"~4 evergreen, ~3 calendar, ~3 trends",d:"Each idea has to say who would send it to whom. If nobody, it is not an idea."},
  {id:"safe",x:4,y:0,ic:"🛡",t:"Brand safe?",s:"politics, religion, tragedy, minors…",k:"gate",d:"No politics, religion, caste, tragedy, minors, private people, body shaming or sexual content. Bigg Boss jokes target the show, never a contestant."},
@@ -379,7 +384,7 @@ film:{p:"make",t:"Film dialogue reel",ic:"🎬",c:"#f05a28",d:"A famous scene wi
  n:[
  {id:"hook",x:0,y:0,ic:"🔥",t:"Topical hook",s:"Bigg Boss, a match, NYE, office life…",k:"io"},
  {id:"find",x:1,y:0,ic:"🔎",t:"Find the scene",s:"official studio uploads only",f:"stills_grab.py search"},
- {id:"used",x:2,y:0,ic:"📒",t:"Used before?",s:"USED.md · no same film twice in a row",k:"gate",f:"reels/USED.md"},
+ {id:"used",x:2,y:0,ic:"📒",t:"Used before?",s:"same scene: never twice on an account, flagged across accounts",k:"gate",f:"reels/USED.md, gates.check_scene",d:"USED.md lines carry the studio channel, video id and seconds. rights.py turns them into a scene key and a rights record (source, holder, licence = none for studio clips)."},
  {id:"dl",x:3,y:0,ic:"⬇",t:"Download",s:"up to 1080p, video + audio",f:"yt-dlp"},
  {id:"tr",x:4,y:0,ic:"👂",t:"Transcribe",s:"a model listens, writes exact Hinglish lines",go:"transcribe"},
  {id:"clear",x:4,y:1,ic:"❓",t:"Every line clear?",k:"gate"},
@@ -398,9 +403,9 @@ transcribe:{p:"film",t:"Transcribe",ic:"👂",c:"#f05a28",d:"A video model liste
  {id:"clip",x:0,y:0,ic:"🎞",t:"Scene clip",k:"io"},
  {id:"px",x:1,y:0,ic:"📉",t:"480p proxy",s:"small file, sound kept"},
  {id:"gem",x:2,y:0,ic:"🤖",t:"Model listens",s:"lines, times, speaker, confidence",f:"pages/_tools/dialogue.py"},
- {id:"quota",x:3,y:0,ic:"🎟",t:"Quota left?",s:"free tier: 20 a day per model",k:"gate"},
+ {id:"quota",x:3,y:0,ic:"🎟",t:"Model refused?",s:"Google's own answer decides; every call is counted",k:"gate",f:"pages/_tools/quota.py",d:"A refused model is skipped until Google's retry time (or one try an hour later if Google gives none). Background work may use only half of what a day has shown, split between accounts."},
  {id:"fb",x:2,y:1,ic:"↪",t:"Next model",s:"3.8 → 3.7 → 3.6 → 3.5 → 3.5-lite"},
- {id:"wait",x:2,y:2,ic:"🌙",t:"All used up",s:"the scene waits for tomorrow",k:"stop"},
+ {id:"wait",x:2,y:2,ic:"🌙",t:"All refused",s:"the scene waits for Google's retry time",k:"stop"},
  {id:"lines",x:4,y:0,ic:"📄",t:"Lines + times",f:"work/dialogue.json"},
  {id:"ver",x:4,y:1,ic:"🎯",t:"Verify",s:"re-listen on a short window + audio energy",d:"Times are sometimes off or written as minutes (101 = 1:01), so each line used is re-checked on a short window."},
  {id:"ok",x:4,y:2,ic:"❓",t:"Times match the audio?",k:"gate"},
@@ -451,7 +456,7 @@ check:{p:"main",t:"Check",ic:"🔍",c:"#f7a531",d:"Every reel is reviewed by two
  {id:"eyes",x:2,y:0,ic:"👁",t:"Video eyes",s:"a model watches it with sound",f:"_shared/templates/video_eyes.py",d:"The only reviewer input that sees motion and hears timing. When the free quota is used up, the round runs on stills."},
  {id:"hook",x:3,y:0,ic:"🎣",t:"Hook reviewer",s:"will they keep watching?"},
  {id:"share",x:3,y:1,ic:"📤",t:"Share reviewer",s:"will they send it? writes caption + cover"},
- {id:"judge",x:4,y:0,ic:"⚖",t:"Judge",s:"re-checks every claim, max 3 changes"},
+ {id:"judge",x:4,y:0,ic:"⚖",t:"Judge",s:"re-checks every claim, max 3 changes; score saved on the post",f:"postmeta.py review"},
  {id:"fix",x:5,y:0,ic:"🔧",t:"Apply changes, re-render",s:"max 2 rounds"},
  {id:"ship",x:4,y:1,ic:"❓",t:"SHIP?",k:"gate"},
  {id:"score",x:4,y:2,ic:"❓",t:"Score ≥ 6?",k:"gate"},
@@ -463,11 +468,11 @@ gates:{p:"main",t:"Hard gates",ic:"🚦",c:"#f7a531",d:"Rules written in code. T
  n:[
  {id:"in",x:0,y:0,ic:"📥",t:"Every post",s:"before queueing + before publishing",k:"io",f:"pages/_tools/gates.py"},
  {id:"cap",x:1,y:0,ic:"✍",t:"Caption",s:"lowercase line + emoji · one question · no @ · no em dash"},
- {id:"tags",x:2,y:0,ic:"#",t:"Hashtags",s:"exactly 5, last one #thodarelatable"},
+ {id:"tags",x:2,y:0,ic:"#",t:"Hashtags",s:"exactly 5, last one = the account's own tag"},
  {id:"words",x:3,y:0,ic:"🚫",t:"Banned words",s:"brand-safety list"},
  {id:"spec",x:4,y:0,ic:"📐",t:"File specs",s:"9:16, length, size, codecs"},
  {id:"film",x:4,y:1,ic:"🎬",t:"Film budget",s:"≤ 7 film posts in any 10",f:"config.toml film_window / film_max_per_window"},
- {id:"meta",x:3,y:1,ic:"🏷",t:"Metadata",s:"category, humour type, film name"},
+ {id:"meta",x:3,y:1,ic:"🏷",t:"Metadata + scene",s:"category, humour type, film; same scene again = blocked",f:"gates.check_meta, check_scene"},
  {id:"any",x:2,y:1,ic:"❓",t:"Anything failed?",k:"gate"},
  {id:"blk",x:2,y:2,ic:"⛔",t:"BLOCKED",s:"red banner, never posted",k:"stop"},
  {id:"soft",x:1,y:1,ic:"❓",t:"Flagged or paid?",k:"gate"},
@@ -491,48 +496,51 @@ approve:{p:"main",t:"Queue + approve",ic:"✅",c:"#1fbf75",d:"Auto with veto: po
 post:{p:"main",t:"Post",ic:"🚀",c:"#1d2230",d:"A scheduled task checks every 30 minutes. It is built so a post can never go out twice and a late \"hold\" still stops it. If a run dies mid-post, the next run asks Instagram about that upload first: live = recorded, never published = retried, unclear = a red \"check Instagram\" card for you (never re-posted by itself).",
  n:[
  {id:"t",x:0,y:0,ic:"⏰",t:"Every 30 min",s:"08:00-24:00; the PC wakes itself",k:"io",f:"Task Scheduler TR-post-due"},
- {id:"taps",x:1,y:0,ic:"🔄",t:"Apply taps, check half-done posts",s:"compared with the account's latest posts"},
+ {id:"taps",x:1,y:0,ic:"🔄",t:"Apply taps, check half-done posts",s:"asks Instagram about the upload, then the latest posts",d:"Live = recorded. Never published = retried. Instagram says published but the post is missing = red \"check Instagram\" card, never re-posted by itself."},
  {id:"clear",x:2,y:0,ic:"❓",t:"Clear to post?",s:"not paused · 3 h gap · something due",k:"gate"},
  {id:"wait",x:2,y:1,ic:"💤",t:"Wait for next run",k:"stop"},
  {id:"g",x:3,y:0,ic:"🚦",t:"Gates again",k:"gate",go:"gates"},
  {id:"lock",x:4,y:0,ic:"🔒",t:"Claim it",s:"status \"publishing\" under a file lock"},
  {id:"up",x:4,y:1,ic:"☁",t:"Upload + container",s:"Instagram processes it; hold re-checked",f:"pages/_tools/ig_post.py"},
- {id:"pub",x:4,y:2,ic:"📣",t:"Publish",s:"blip → retry 5/15/45 min · error → red banner"},
+ {id:"pub",x:4,y:2,ic:"📣",t:"Publish",s:"blip → retry 5/15/45 min · rate limit → 60 min+ · error → red banner"},
  {id:"save",x:3,y:2,ic:"💾",t:"Save id + link",s:"written at once"},
  {id:"push",x:2,y:2,ic:"🔔",t:"Push to your phone",k:"out"}],
  e:[["t","taps"],["taps","clear"],["clear","wait","no"],["clear","g","yes"],["g","lock","pass"],["lock","up"],["up","pub"],["pub","save"],["save","push"]]},
 
-measure:{p:"main",t:"Measure",ic:"📈",c:"#f0506e",d:"Numbers come in automatically every hour. The richer numbers (views, sends, saves) come from your Sunday screenshots.",
+measure:{p:"main",t:"Measure",ic:"📈",c:"#f0506e",d:"Every hour each account's numbers are read through the official API. Each metric is saved with a status (live, blocked by permission, not offered, missing), so a gap is never shown as 0. While the insights permission is missing, views/sends/saves come from your Sunday screenshots.",
  n:[
- {id:"h",x:0,y:0,ic:"⏰",t:"Every hour",s:"+ 23:45 daily snapshot",k:"io",f:"ig_post.py insights"},
- {id:"nums",x:1,y:0,ic:"🔢",t:"Followers + likes/comments",s:"per post"},
- {id:"csv",x:2,y:0,ic:"🗒",t:"History",s:"followers.csv, per-post metrics"},
+ {id:"h",x:0,y:0,ic:"⏰",t:"Every hour",s:"+ 23:45 daily snapshot, every account",k:"io",f:"ig_post.py insights"},
+ {id:"nums",x:1,y:0,ic:"🔢",t:"Every metric + its status",s:"live · blocked · not offered · missing",f:"post_metrics.csv"},
+ {id:"reg",x:2,y:0,ic:"🗂",t:"Metric registry",s:"what works, what permission it needs, last success",f:"metric_status.json"},
  {id:"data",x:3,y:0,ic:"📦",t:"data.json",s:"what this site shows"},
- {id:"dash",x:4,y:0,ic:"📊",t:"Dashboard",s:"curve, projection, best post",k:"out"},
- {id:"sun",x:0,y:1,ic:"📸",t:"Sunday screenshots",s:"views, reach, sends, saves, follows",k:"you"},
+ {id:"dash",x:4,y:0,ic:"📊",t:"Dashboard",s:"curve, projection, System & growth card",k:"out"},
+ {id:"sun",x:0,y:1,ic:"📸",t:"Sunday screenshots",s:"until the permission is on the token",k:"you"},
  {id:"log",x:1,y:1,ic:"🧾",t:"Metrics log",s:"turned into rows",f:"metrics_log.py → posts.csv"},
- {id:"health",x:3,y:1,ic:"🩺",t:"Health check",s:"failed or overdue → red banner + push"}],
- e:[["h","nums"],["nums","csv"],["csv","data"],["data","dash"],["sun","log"],["log","csv","",{v:1}],["data","health"]]},
+ {id:"rep",x:2,y:1,ic:"📊",t:"Growth report",s:"every 6 h per account",go:"learn"},
+ {id:"health",x:3,y:1,ic:"🩺",t:"Health check",s:"failed, overdue, blocked numbers → banner + push"}],
+ e:[["h","nums"],["nums","reg"],["reg","data"],["data","dash"],["sun","log"],["log","rep"],["nums","rep","",{v:1}],["rep","data"],["data","health"]]},
 
-learn:{p:"main",t:"Learn",ic:"🧠",c:"#5d6b75",d:"Everything measured or rated turns into rules that tomorrow's ideas and reviewers read first.",
+learn:{p:"main",t:"Learn",ic:"🧠",c:"#5d6b75",d:"Three signals stay separate: what you like, what the audience does, and what the AI predicted. The growth report compares them, never merges them, and only draws a conclusion when enough posts back it.",
  n:[
- {id:"num",x:0,y:0,ic:"📈",t:"Real numbers",k:"io",go:"measure"},
- {id:"rate",x:0,y:1,ic:"⭐",t:"Your ratings + verdicts",k:"you"},
- {id:"rev",x:0,y:2,ic:"⚖",t:"Review scores",k:"io"},
- {id:"cmp",x:1,y:1,ic:"🔬",t:"Compare",s:"winners = top 25% · flops = bottom 25%"},
- {id:"more",x:2,y:0,ic:"➕",t:"More of what wins",s:"2 more in that format/topic"},
- {id:"ctx",x:2,y:1,ic:"📘",t:"Lessons",s:"written into CONTEXT.md",f:"pages/CONTEXT.md"},
- {id:"less",x:2,y:2,ic:"➖",t:"Flops get one more try",s:"then dropped"},
- {id:"out",x:3,y:1,ic:"🧭",t:"Next ideas + reviewers",s:"read lessons + taste profile",k:"out",go:"idea"}],
- e:[["num","cmp"],["rate","cmp"],["rev","cmp"],["cmp","more"],["cmp","ctx"],["cmp","less"],["more","out"],["ctx","out"],["less","out"]]},
+ {id:"num",x:0,y:0,ic:"📈",t:"Audience numbers",s:"API + screenshots",k:"io",go:"measure"},
+ {id:"rate",x:0,y:1,ic:"⭐",t:"Your verdicts",s:"👍 / 〰 / 👎, 1-10 cards",k:"you"},
+ {id:"rev",x:0,y:2,ic:"⚖",t:"AI judge scores",s:"saved on each post",k:"io",f:"postmeta.py"},
+ {id:"rep",x:1,y:0,ic:"📊",t:"Growth report",s:"by tag vs account median · <5 posts = no conclusion",f:"growth.py → growth/report.md"},
+ {id:"dis",x:1,y:2,ic:"⚡",t:"Disagreements",s:"you vs audience vs AI",d:"Listed, never auto-resolved: a post you rated bad stays blocked even if the audience liked it."},
+ {id:"exp",x:2,y:0,ic:"🧪",t:"Experiments",s:"one variable, both sides 5+ posts, mixed-up factors named",f:"experiments.py, experiments.json"},
+ {id:"taste",x:2,y:1,ic:"📝",t:"Taste note per account",s:"only your verdicts on that account",f:"preferences.py → taste.md"},
+ {id:"ctx",x:2,y:2,ic:"📘",t:"Lessons",s:"written into CONTEXT.md",f:"pages/CONTEXT.md"},
+ {id:"out",x:3,y:1,ic:"🧭",t:"Next ideas + reviewers",s:"daily + reaction jobs read taste.md; reviewers read lessons",k:"out",go:"idea"}],
+ e:[["num","rep"],["rev","rep"],["rate","taste"],["rate","dis"],["rev","dis"],["num","dis","",{v:1}],["rep","exp"],["rep","out"],["exp","out"],["taste","out"],["dis","ctx"],["ctx","out"]]},
 
 you:{p:"main",t:"Your part",ic:"🙋",c:"#4b7bec",d:"The work no bot is allowed to do, and the part that grows the page fastest.",
  n:[
  {id:"c",x:0,y:0,ic:"💬",t:"Comment 10 min/day",s:"on big meme pages, in their first hour",k:"you"},
  {id:"col",x:1,y:0,ic:"🤝",t:"Collab handles",s:"similar pages for shared reels",k:"you"},
- {id:"r",x:2,y:0,ic:"⭐",t:"Rate posts 1-10",s:"one word why",k:"you"},
+ {id:"r",x:2,y:0,ic:"⭐",t:"Rate posts",s:"👍 / 〰 / 👎 · 1-10 card",k:"you"},
  {id:"h",x:3,y:0,ic:"✋",t:"Hold anything off",s:"\"Next 24 h\" list",k:"you"},
- {id:"s",x:4,y:0,ic:"📸",t:"Sunday numbers",s:"Insights screenshots",k:"you"},
+ {id:"s",x:4,y:0,ic:"📸",t:"Sunday numbers",s:"until the insights permission is on",k:"you"},
+ {id:"k",x:4,y:1,ic:"🔓",t:"Insights permission",s:"add it to the token once",k:"you"},
  {id:"g",x:2,y:1,ic:"🚀",t:"Reach + better ideas",k:"out"},
  {id:"never",x:2,y:2,ic:"⛔",t:"Never",s:"bought followers, auto comments/DMs, paid posts without your OK",k:"stop"}],
  e:[["c","g","",{v:1}],["col","g","",{v:1}],["r","g"],["h","g","",{v:1}],["s","g","",{v:1}]]}
