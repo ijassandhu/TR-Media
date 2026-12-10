@@ -493,7 +493,8 @@ function renderPanels(){
     ["Net last 30 days",na(f.net_30d,`only ${f.history_days} days of history`)],["Average per day",na(f.avg_per_day,"under 1 day of history")],
     ["Needed per day to reach the goal",na(f.needed_per_day)],["On pace",f.on_pace==null?na(null,"too little history"):(f.on_pace?"yes":"no")],
     ["Days left",na(f.days_left)]].map(r=>`<tr><td class="k">${r[0]}</td><td>${r[1]}</td></tr>`).join("")}</table><p class="nt">${esc(f.attribution||"")}</p>`));
-  const gr=g.groups||{};const dims=Object.keys(gr);
+  const gr={};for(const [d,v] of Object.entries(g.groups||{})){const e=Object.entries(v).filter(([k])=>k!=="?");if(e.length)gr[d]=Object.fromEntries(e)}
+  const dims=Object.keys(gr);   // "?" = posts not tagged on that field yet: not a group
   const fz=g.fatigue||{};const warn=(fz.repetition||[]).concat((fz.performance||[]));
   P.push(panel("Content",`${g.comparable??0} comparable posts · at ${g.compare_age_h??24} h`,
     (dims.length?`<table>${dims.map(d=>`<tr><td class="k">${esc(d)}</td><td>${Object.entries(gr[d]).map(([k,v])=>`${esc(k)} <b>${v.median_ratio}x</b> <span class="na">n=${v.n} ${esc(v.label)}</span>`).join(" · ")}</td></tr>`).join("")}</table>
