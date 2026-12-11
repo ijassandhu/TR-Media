@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12 00:56",
-  "updatedTs": 1797017160694,
+  "updated": "2026-12-12 01:10",
+  "updatedTs": 1797018034934,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -36,13 +36,13 @@
         }
       ],
       "paused": false,
-      "red": 0,
+      "red": 1,
       "amber": 3,
       "needs": 6,
       "login": true,
       "last": {
-        "t": "2026-12-11 19:29",
-        "m": "Harmanpreet + Gukesh are now reels with music (tomorrow 09:30, 13:00); all 4 news posts are reels"
+        "t": "2026-12-12 01:09",
+        "m": "Trend idea: chris hemsworth (general, 100+ searches) | Chris Hemsworth Interview | no bank reel fits yet"
       }
     }
   ]
