@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How it works · thoda relatable + every account</title>
+<style>
+/* "How it works": interactive process explorer (flowcharts you can open level by level) + reference sections.
+   Flows live in the FLOWS object in the script below: edit them there when a process changes. */
+:root{--ink:#1d2230;--mute:#8a96a0;--line:#e6e9ef;--red:#f0506e;--orange:#f7a531;--blue:#4b7bec;--green:#1fbf75;--purple:#8e6cef;--card:#f8f9fb;--bg:#eceef2;--shadow:0 10px 30px rgba(40,46,70,.08)}
+*{box-sizing:border-box}
+html{background:#9aa1b9}
+body{margin:22px auto;background:var(--bg);max-width:1320px;border-radius:28px;box-shadow:0 30px 80px rgba(30,35,60,.25);color:var(--ink);font:14.5px/1.5 -apple-system,"SF Pro Text","Segoe UI Variable Text","Segoe UI",system-ui,Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+@media(max-width:760px){body{margin:0;border-radius:0}.bar{border-radius:0!important}}
+a{color:var(--blue)}
+.bar{border-radius:28px 28px 0 0;background:var(--bg);border-bottom:1px solid #e1e4ea;height:58px;display:flex;align-items:center;gap:14px;padding:0 max(3vw,14px);position:sticky;top:0;z-index:20;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.bar a{color:var(--ink);text-decoration:none;font-weight:700}.bar .sp{flex:1}.bar b{letter-spacing:.06em;display:flex;align-items:center;gap:8px}
+.bar b i{width:26px;height:26px;border-radius:50%;background:#f05a28;color:#fff;display:grid;place-items:center;font:800 10px sans-serif;font-style:normal}
+.live{font-size:12px;color:#1f9d63;font-weight:600}
+main{max-width:1220px;margin:0 auto;padding:18px max(3vw,12px) 60px}
+h1{font-weight:400;letter-spacing:-.02em;font-size:30px;margin:4px 0}
+.lead{color:#5d6b75;margin:0 0 14px;max-width:780px}
+h2{font-size:17px;margin:30px 0 10px;display:flex;align-items:center;gap:10px}
+h2 .n{background:var(--ink);color:#fff;border-radius:8px;width:28px;height:28px;display:grid;place-items:center;font-size:13px}
+.card{background:var(--card);border-radius:20px;box-shadow:var(--shadow);padding:16px}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px}
+.toc a{background:var(--card);border-radius:20px;padding:6px 12px;font-size:13px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow);font-weight:600}
+.chip{display:inline-block;border-radius:20px;padding:2px 9px;font-size:11.5px;font-weight:700;white-space:nowrap}
+.ok{background:#dcf6ea;color:#11885a}.warn{background:#fff1dc;color:#b86e00}.bad{background:#fde3e8;color:#c22b4b}.you{background:#e6edff;color:#3557c5}.off{background:#eef1f3;color:#6b7780}
+.note{font-size:12.5px;color:var(--mute);margin-top:8px}
+
+/* ---------- process explorer ---------- */
+.ex{display:grid;grid-template-columns:230px minmax(0,1fr);gap:0;padding:0;overflow:hidden}
+.side{background:#f1f3f6;border-right:1px solid var(--line);padding:14px 10px;font-size:13px}
+.side h4{margin:2px 8px 8px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.tree,.tree ul{list-style:none;margin:0;padding:0}.tree ul{padding-left:14px;border-left:1px dashed #cdd3dd;margin-left:12px}
+.tree button{all:unset;cursor:pointer;display:flex;align-items:center;gap:6px;padding:4px 8px;border-radius:8px;width:calc(100% - 16px);font-weight:600;color:#45505a}
+.tree button:hover{background:#e4e8ee}.tree button.cur{background:var(--ink);color:#fff}
+.tree .dot{width:8px;height:8px;border-radius:50%;background:var(--c);flex:none}
+.stagewrap{min-width:0;display:flex;flex-direction:column}
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:12px 16px;border-bottom:1px solid var(--line);font-size:13px}
+.crumbs button{all:unset;cursor:pointer;padding:3px 10px;border-radius:14px;background:#eef1f5;font-weight:600}
+.crumbs button:hover{background:#dfe4ec}.crumbs .here{background:var(--ink);color:#fff;cursor:default}
+.crumbs .sep{color:var(--mute)}
+.crumbs .back{margin-left:auto;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.fhead{padding:14px 18px 0;display:flex;gap:14px;align-items:flex-start}
+.fhead .big{font-size:26px;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 16%,#fff);flex:none}
+.fhead h3{margin:0;font-size:19px}.fhead p{margin:2px 0 0;color:#5d6b75;font-size:13.5px;max-width:760px}
+.scroll{overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch}
+.canvas{position:relative;display:grid;column-gap:48px;row-gap:46px;padding:48px 44px 50px;align-items:center;min-height:200px}
+.canvas svg{position:absolute;left:0;top:0;pointer-events:none;overflow:visible;z-index:1}
+.canvas svg.labs{z-index:3}
+.node{all:unset;box-sizing:border-box;position:relative;z-index:2;cursor:pointer;display:flex;gap:9px;align-items:flex-start;min-height:76px;padding:11px 12px 11px 11px;border-radius:14px;background:#fff;box-shadow:0 4px 14px rgba(40,46,70,.09);border-top:4px solid var(--c);transition:transform .2s,box-shadow .2s;font-size:13px;line-height:1.35}
+.node:hover,.node:focus-visible{transform:translateY(-3px);box-shadow:0 10px 24px rgba(40,46,70,.16)}
+.node:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.node .ic{font-size:20px;line-height:1;flex:none;margin-top:1px}
+.node b{display:block;font-size:13.5px;margin-bottom:1px}
+.node small{display:block;color:#6b7780;font-size:11.8px}
+.node.sel{box-shadow:0 0 0 3px var(--c),0 10px 24px rgba(40,46,70,.16)}
+/* types */
+.node.k-gate{background:transparent;box-shadow:none;border:0;padding:12px 20px;min-height:80px;align-items:center;filter:drop-shadow(0 4px 8px rgba(40,46,70,.10))}
+.node.k-gate::before{content:"";position:absolute;inset:0;background:var(--orange);clip-path:polygon(12px 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,12px 100%,0 50%);z-index:-1}
+.node.k-gate::after{content:"";position:absolute;inset:2px;background:#fff8ec;clip-path:polygon(11px 0,calc(100% - 11px) 0,100% 50%,calc(100% - 11px) 100%,11px 100%,0 50%);z-index:-1}
+.node.k-gate.sel{filter:drop-shadow(0 0 3px var(--orange))}
+.node.k-io{border-radius:40px;border:2px dashed #b8c2d4;border-top:2px dashed #b8c2d4;background:#fbfcfe;padding-left:16px}
+.node.k-out{border-radius:40px;background:#eafaf2;border-top:0;border:2px solid #8fe0b8;padding-left:16px}
+.node.k-stop{border-radius:40px;background:#f1f3f6;border-top:0;border:2px solid #d5dae3;padding-left:16px;color:#5d6b75}
+.node.k-you{background:#eef3ff;border-top-color:var(--blue)}
+.node.go{box-shadow:5px 5px 0 -1px #fff,5px 5px 0 0 #cfd5e0,10px 10px 0 -2px #fff,10px 10px 0 -1px #dde2ea,0 4px 14px rgba(40,46,70,.09)}
+.node.go:hover{box-shadow:5px 5px 0 -1px #fff,5px 5px 0 0 #b9c1cf,10px 10px 0 -2px #fff,10px 10px 0 -1px #cfd5e0,0 12px 26px rgba(40,46,70,.18)}
+.node.k-gate.go,.node.k-io.go,.node.k-out.go{box-shadow:none}
+.node .open{position:absolute;top:-11px;right:10px;background:var(--purple);color:#fff;font-size:10.5px;font-weight:800;letter-spacing:.03em;border-radius:10px;padding:1px 8px;box-shadow:0 2px 6px rgba(142,108,239,.4)}
+.node .lv{margin-top:5px}
+.edge{fill:none;stroke:#c2c9d6;stroke-width:1.8}
+.flowdash{fill:none;stroke:var(--fc);stroke-width:2;stroke-dasharray:3 11;stroke-linecap:round;opacity:.6}
+.elab{font:700 11px system-ui,sans-serif;paint-order:stroke;stroke:#f8f9fb;stroke-width:5px;stroke-linejoin:round}
+.elab.y{fill:#11885a}.elab.n{fill:#c22b4b}.elab.m{fill:#6b7780}
+.legend2{display:flex;flex-wrap:wrap;gap:8px 16px;padding:10px 18px;border-top:1px solid var(--line);font-size:12px;color:#5d6b75;align-items:center}
+.legend2 span{display:flex;align-items:center;gap:6px}
+.lg{display:inline-block;width:26px;height:14px;border-radius:4px;background:#fff;border-top:3px solid var(--blue);box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.lg.g{background:#fff8ec;border:1.5px solid var(--orange);clip-path:polygon(5px 0,calc(100% - 5px) 0,100% 50%,calc(100% - 5px) 100%,5px 100%,0 50%)}
+.lg.i{border:1.5px dashed #b8c2d4;border-radius:8px;box-shadow:none}.lg.o{background:#eafaf2;border:1.5px solid #8fe0b8;border-radius:8px;box-shadow:none}
+.lg.s{background:#f1f3f6;border:1.5px solid #d5dae3;border-radius:8px;box-shadow:none}.lg.u{background:#eef3ff}
+.lg.st{box-shadow:3px 3px 0 -1px #fff,3px 3px 0 0 #cfd5e0}
+.detail{margin:0 18px 16px;border-radius:16px;background:#fff;box-shadow:0 2px 10px rgba(40,46,70,.06);padding:14px 16px;border-left:5px solid var(--c);min-height:64px}
+.detail h4{margin:0 0 4px;font-size:15px;display:flex;align-items:center;gap:8px}
+.detail p{margin:4px 0;font-size:13.5px;color:#3d4852}
+.detail code,.files code,.steps code,td code{background:#f1f4f7;border-radius:5px;padding:1px 5px;font-size:12.5px}
+.detail .gochips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.detail .gochips button{all:unset;cursor:pointer;background:#f3effe;color:#5b3fc4;border-radius:14px;padding:3px 10px;font-size:12.5px;font-weight:700}
+.detail .gochips button:hover{background:#e6ddfd}
+.mselect{display:none}
+@media (prefers-reduced-motion:no-preference){
+ .flowdash{animation:march 1.1s linear infinite}
+ @keyframes march{to{stroke-dashoffset:-28}}
+ .canvas.enter .node{animation:pop .45s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i)*35ms)}
+ .canvas.enter svg{animation:fade .6s .15s both}
+ @keyframes pop{from{opacity:0;transform:translateY(12px) scale(.96)}to{opacity:1;transform:none}}
+ @keyframes fade{from{opacity:0}to{opacity:1}}
+ .node .open{animation:bob 2.4s ease-in-out infinite}
+ @keyframes bob{50%{transform:translateY(-2px)}}
+}
+@media(max-width:860px){
+ .ex{grid-template-columns:minmax(0,1fr)}.side{display:none}
+ .mselect{display:block;margin:10px 16px 0;width:calc(100% - 32px);padding:8px 10px;border-radius:10px;border:1px solid #cfd5e0;font:inherit;background:#fff}
+ .canvas{padding:40px 22px 44px;column-gap:34px;row-gap:40px}
+ .crumbs .back{margin-left:0}
+}
+
+/* ---------- reference sections ---------- */
+.steps{list-style:none;margin:0 0 10px;padding:0;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding:5px 0 5px 34px;font-size:14px;border-bottom:1px dashed var(--line)}
+.steps li:last-child{border:0}
+.steps li::before{content:counter(s);position:absolute;left:0;top:6px;width:22px;height:22px;border-radius:50%;background:#e3e6eb;font-weight:800;font-size:12px;display:grid;place-items:center}
+.steps li.gate::before{content:"◆";background:#fff1dc;color:var(--orange)}
+.jh{margin:0 0 10px;font-size:15px;display:flex;align-items:center;gap:8px}
+.gates{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.gates>div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px;font-size:13px}
+.gates ul{margin:6px 0 0;padding-left:16px}.gates li{margin:3px 0}
+table{width:100%;border-collapse:collapse}
+th{font-size:11.5px;color:var(--mute);text-align:left;font-weight:700;text-transform:uppercase;letter-spacing:.05em;padding:6px 8px;border-bottom:1px solid var(--line)}
+td{padding:9px 8px;border-bottom:1px solid var(--line);font-size:13.5px;vertical-align:top}
+tr:last-child td{border:0}
+.crit td:first-child{font-weight:600;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.scale{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.sc{border-radius:10px;padding:8px 12px;font-size:13px}.sc b{display:block;font-size:18px}
+.sc.hi{background:#dcf6ea;color:#11885a}.sc.mid{background:#fff1dc;color:#b86e00}.sc.lo{background:#fde3e8;color:#c22b4b}
+.gl{margin:0;padding-left:18px;font-size:14px}.gl li{margin:4px 0}
+.lane{display:flex;gap:10px;flex-wrap:wrap}.lane .card{flex:1 1 200px}.lane .card b{display:block;margin-bottom:2px}
+.tl{position:relative;height:150px;margin:8px 4px 0}
+.tl .axis{position:absolute;left:0;right:0;top:110px;height:2px;background:var(--line)}
+.tl .h{position:absolute;top:116px;font-size:11px;color:var(--mute);transform:translateX(-50%)}
+.tl .band{position:absolute;height:14px;border-radius:7px;opacity:.85}
+.tl .ev{position:absolute;transform:translateX(-50%);text-align:center;font-size:11px;line-height:1.2;width:90px}
+.tl .ev i{display:block;width:12px;height:12px;border-radius:50%;margin:0 auto 3px;border:2px solid #fff;box-shadow:0 0 0 2px var(--c);background:var(--c)}
+.tl .now{position:absolute;top:0;bottom:30px;width:2px;background:var(--red)}
+.tl .now span{position:absolute;top:-2px;left:4px;font-size:11px;color:var(--red);font-weight:700}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:12px;color:#5d6b75;margin-top:6px}.legend i{display:inline-block;width:18px;height:8px;border-radius:4px;margin-right:5px;vertical-align:middle}
+.tlist{display:none}.tlist li{font-size:13.5px;padding:4px 0}
+@media (max-width:1100px){.gates{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:960px){.grid2{grid-template-columns:1fr}.tl{display:none}.tlist{display:block}td,th{padding:8px 5px}}
+@media (max-width:600px){.gates{grid-template-columns:1fr}.crit td:first-child{white-space:normal}.scale{grid-template-columns:1fr}}
+</style></head><body>
+<div class="bar"><a href="./">← DASHBOARD</a><span class="sp"></span><b><i>TR</i>HOW IT WORKS</b><span class="live" id="live"></span></div>
+<main>
+<h1>How the machine works</h1>
+<p class="lead">The real process, from a trend to a follower. Start with the whole machine, then click any <b>stacked card</b> (marked <span class="chip" style="background:var(--purple);color:#fff">open ⤵</span>) to see the flowchart inside it. Some of those open again. Click any other box to see what it does, which tool runs it and where it can break.</p>
+<div class="card" style="margin:6px 0 18px">
+ <h3 class="jh" style="margin-top:0"><span class="chip ok">new</span> One system, many accounts (since 10 Dec)</h3>
+ <ul class="tlist">
+  <li><b>Same flow, different genre.</b> Every account runs the steps below. What changes per account is its <b>brief</b>
+   (<code>pages/&lt;folder&gt;/account.md</code>: voice, audience, formats, hashtags, never-list), its <b>mode</b>
+   (film = film-dialogue reels + event bank, drawn = drawn memes) and its own rules (signature hashtag, film-only, goal).</li>
+  <li><b>Registry:</b> <code>pages/accounts.toml</code> lists the accounts. Only accounts switched on (with an Instagram login) run.</li>
+  <li><b>Jobs loop over the accounts:</b> posting, numbers, the daily job and reaction checks run once per active account.
+   One account failing never stops the others.</li>
+  <li><b>Dashboard:</b> one tab per account (followers, queue, Needs you, pause). Every button you tap carries the account.</li>
+  <li><b>Pause:</b> "pause this account" stops one; a failed or removed post auto-pauses only that account.</li>
+  <li><b>New account:</b> tell Claude the handle + genre → Claude creates the folder and brief → you run
+   <code>ig_post.py setup &lt;handle&gt;</code> in your own terminal → Claude switches it on → a new tab appears.</li>
+</ul>
+<h3 class="jh"><span class="chip ok">new</span> The learning layer (since 10 Dec night)</h3>
+ <ul class="tlist">
+  <li><b>Three signals, kept apart.</b> What you like (👍/〰/👎, 1-10), what the audience does (views, sends, follows) and what the AI judge predicted are stored separately and compared in the <b>growth report</b> (every 6 h, per account), never blended into one score. Where they disagree, it is listed; your explicit "no" is never overridden by numbers.</li>
+  <li><b>No conclusion from too little data.</b> Posts are compared <b>at the same age</b> (their numbers 24 h after posting, not whenever they were last read). A group needs 5+ comparable posts before the report says anything about it; under 10 it is marked "early".</li>
+  <li><b>Honest numbers.</b> Every metric carries a status: live, blocked by permission, not offered, missing. A gap is never a 0. Right now 11 metrics are blocked until the token gets <code>instagram_manage_insights</code>.</li>
+  <li><b>Experiments</b> test one thing at a time (Trial Reels, length, trending sound) and name mixed-up factors; they never add posts.</li>
+  <li><b>Your taste reaches the makers.</b> Each account has a taste note built only from your verdicts on that account; both the daily job and the reaction job read it.</li>
+  <li><b>Safer posting.</b> A half-finished post is checked with Instagram before anything is retried; if unclear, you get a red "check Instagram" card instead of a possible double post.</li>
+  <li><b>Rights recorded.</b> Each post notes its source, rights holder and licence (studio clips: none) and flags copyright, platform, reach and earning risk separately. Since 11 Dec a clip without permission waits for your OK (see below).</li>
+  <li><b>AI quota</b> follows Google's own refusals, not a guessed reset time; background work cannot use up another account's share.</li>
+  <li>All of it shows on the dashboard in the <b>System &amp; growth</b> card.</li>
+ </ul>
+</div>
+<div class="card">
+<h3 class="jh"><span class="chip ok">new</span> Reliability and decisions (since 11 Dec)</h3>
+ <ul class="tlist">
+  <li><b>Recommendations with a memory.</b> When a group of posts clearly beats the rest (enough posts on both sides), the system writes a recommendation with its evidence and confidence. Small mix shifts apply by themselves; bigger changes arrive as a card for you to approve or reject. Each one is checked again after 5 more posts and marked worked / did not / unclear, and that history decides whether a similar idea may come back.</li>
+  <li><b>Repetition warnings.</b> Too many posts on one topic, film, hook or near-identical caption are flagged. "The audience is tired of X" is only said when X falls while everything else holds steady; if everything fell, it is called a general dip.</li>
+  <li><b>Followers, honestly.</b> Daily, weekly and monthly growth, pace and what is needed per day. Growth is never split across single posts until Instagram gives per-post follows.</li>
+  <li><b>AI review checked against you.</b> Judge, hook and share scores are each compared with your scores and with the audience, once there are 5+ of each. Until then it says how many it has.</li>
+  <li><b>Rights states.</b> Every post is original, licensed, permission on file, no permission, unclear or expired. An unknown source is never treated as fine.</li>
+  <li><b>Jobs watched.</b> Each job (posting, numbers, daily, reactions, sync, backup) records its last success; a failed or overdue job shows red. A second copy of the same job for the same account cannot run at the same time.</li>
+  <li><b>Backups proven.</b> Every zip is checked against a fingerprint list, and every Sunday it is fully restored into a scratch folder and loaded. Still one copy on this PC until you name a second folder.</li>
+  <li><b>Late posts move.</b> If the PC was off at a slot, a post more than 3 h late moves to the next free slot instead of firing at a random hour.</li>
+  <li><b>Public page trimmed.</b> Error texts, hold reasons and IDs are removed from the public copy, and any update containing a token or a private word is refused.</li>
+ </ul>
+</div>
+<div class="card">
+<h3 class="jh"><span class="chip ok">new</span> Growth planning and your rights OK (since 11 Dec, later)</h3>
+ <ul class="tlist">
+  <li><b>Your OK per film post.</b> A clip with no permission (every studio clip), an unclear source or an expired licence publishes only after you approve it: the approve tap on the post, or "approve" on the rights card that lists the waiting posts. Each OK is recorded with the time. Claude cannot give it, and an OK stops counting if the post's rights state changes.</li>
+  <li><b>A goal per account.</b> @thoda.relatable aims for follows. Per post it leans on shares, then reach, then saves; until Instagram lets the system read those, it uses likes and says so.</li>
+  <li><b>Next 10 posts.</b> Every hour the planner lays out the next 10 slots: what is already scheduled, a live trend if there is one today, proven topics once the numbers show them, new topics to explore, and one slot for a running experiment. Each slot gives a topic, hook and joke structure, with the reason and how sure it is. These are directions for the makers, not finished jokes. Right now it mostly explores, because only a few posts have numbers.</li>
+  <li><b>Fair comparisons.</b> A film reel is judged against film reels and a Trial Reel against Trial Reels; Trial Reels never move the normal baseline. Each group shows its spread, not only its middle, and a group whose numbers jump around counts as less certain.</li>
+  <li><b>Same joke, new words.</b> At review time Claude tags each post's idea (how the joke works + what it is about). Two posts with the same idea are flagged even if the wording differs; emotion and joke structure have their own caps.</li>
+  <li><b>Priority, not prediction.</b> Each topic gets a score from five visible parts: fit, measured results, live trend, freshness and ready drafts. No evidence counts as neutral, never as good or bad.</li>
+  <li><b>AI review vs your choices.</b> Your approve, hold and skip taps are counted, along with how often the judge said ship when you said no, or revise when you said yes.</li>
+  <li><b>Data checks.</b> Queue items, metric rows and recommendations are checked before they are written; a bad metric row is refused instead of saved as 0.</li>
+ </ul>
+</div>
+<div class="toc">
+ <a href="#explorer">🗺 Process explorer</a><a href="#judge">⚖ How a post is judged</a><a href="#day">🕒 A day</a><a href="#quality">🎯 Quality levers</a><a href="#blocked">⛔ Blocked / waiting</a><a href="#you">🙋 Your part</a><a href="#files">📁 Files</a>
+</div>
+
+<h2 id="explorer"><span class="n">1</span>Process explorer</h2>
+<div class="card ex">
+ <nav class="side"><h4>All processes</h4><ul class="tree" id="tree"></ul></nav>
+ <div class="stagewrap">
+  <select class="mselect" id="msel" aria-label="Jump to a process"></select>
+  <div class="crumbs" id="crumbs"></div>
+  <div class="fhead" id="fhead"></div>
+  <div class="scroll" id="scroll"><div class="canvas" id="canvas"></div></div>
+  <div class="detail" id="detail"></div>
+  <div class="legend2">
+   <span><i class="lg"></i>step</span><span><i class="lg g"></i>decision / rule check</span><span><i class="lg i"></i>input / trigger</span><span><i class="lg o"></i>result</span><span><i class="lg s"></i>stops here</span><span><i class="lg u"></i>you</span><span><i class="lg st"></i>stacked = opens a flow inside</span>
+  </div>
+ </div>
+</div>
+
+<h2 id="judge"><span class="n">2</span>How a post is judged</h2>
+<p class="lead" style="margin-top:-4px">Four checks in order. <b>A · Hard gates</b> are pass/fail. <b>B · Scorecard</b> is what the AI reviewers score. <b>C · Judge rules</b> turn scores into SHIP or REVISE. <b>D · Real numbers</b> decide what we make more of.</p>
+<div class="card" style="margin-bottom:14px">
+ <h3 class="jh"><span class="chip bad">A</span> Hard gates: pass/fail, checked in code before queueing and again right before posting</h3>
+ <div class="gates">
+  <div><b>🛡 Brand safety</b><ul><li>No politics, religion, caste</li><li>No tragedy, death, crime victims</li><li>No minors, no private people</li><li>No body shaming, sexual content or slurs</li><li>Bigg Boss jokes target the show, never a contestant</li></ul></div>
+  <div><b>🎬 Film reels</b><ul><li>Official studio uploads only, original film audio</li><li>Cut on complete lines, <b>never mid-sentence</b></li><li>Subtitles must match the audio; unclear audio = scene parked</li><li>Letterbox and burnt-in subtitles cropped out</li><li>A scene is never used twice (USED.md); films rotate</li></ul></div>
+  <div><b>🖼 Drawn memes (drawn-mode accounts)</b><ul><li>Our own drawn screens, no real app names or logos</li><li>Sharp, nothing overflowing, no face covered</li><li>No AI images of real people</li><li>Joke not too close to the last 60 posts</li></ul></div>
+  <div><b>✍ Caption (your rule)</b><ul><li>Lowercase line + 1 emoji</li><li>ONE question or tag/send line</li><li>Blank line, then exactly 5 hashtags ending in the account's signature tag (<code>#thodarelatable</code>)</li><li>No @mentions, no em dashes</li></ul></div>
+  <div><b>🚦 Posting</b><ul><li>Auto with veto: you can hold anything in "Next 24 h"</li><li>Per-account rules: thoda.relatable posts film reels only (anything else is blocked); other accounts follow their own</li><li>At least 3 h since the last post, max 4 a day</li><li>No paid or brand post without your OK</li></ul></div>
+ </div>
+</div>
+<div class="card" style="margin-bottom:14px">
+ <h3 class="jh"><span class="chip warn">B</span> Scorecard: what the reviewers score (each 1-10)</h3>
+ <div class="grid2">
+  <div><b>🎣 Hook reviewer: "will they keep watching?"</b>
+  <table class="crit">
+   <tr><th>Criterion</th><th>A 10 looks like</th></tr>
+   <tr><td>Hook (0-1.5 s)</td><td>The first frame stops the thumb: a face, the joke line</td></tr>
+   <tr><td>First 3 s</td><td>Something changes by ~2 s (a line lands, a cut)</td></tr>
+   <tr><td>Pacing</td><td>No dead air; no shot overstays</td></tr>
+   <tr><td>Line timing</td><td>Subtitles land exactly on the spoken words</td></tr>
+   <tr><td>Payoff</td><td>Builds to the punchline and ends on it</td></tr>
+   <tr><td>Phone clarity</td><td>Faces and text readable, clear of Instagram's buttons</td></tr>
+  </table></div>
+  <div><b>📤 Share reviewer: "will they send it?"</b>
+  <table class="crit">
+   <tr><th>Criterion</th><th>A 10 looks like</th></tr>
+   <tr><td>Send</td><td>You instantly think of one person to send it to</td></tr>
+   <tr><td>Save</td><td>A reusable reaction, a line people quote</td></tr>
+   <tr><td>Comment</td><td>A natural reason to reply or tag</td></tr>
+   <tr><td>Account fit</td><td>Matches the account's brief (thoda: Hinglish, relatable, desi everyday life)</td></tr>
+   <tr><td>Platform fit</td><td>9:16, short, strong cover frame</td></tr>
+   <tr><td>Readability</td><td>The text reads in one glance</td></tr>
+  </table></div>
+ </div>
+</div>
+<div class="card" style="margin-bottom:14px">
+ <h3 class="jh"><span class="chip ok">C</span> Judge rules: SHIP or REVISE</h3>
+ <ol class="steps">
+  <li>The judge re-checks every reviewer claim against the frames and drops what it can't see</li>
+  <li class="gate">A hard-gate fail or one of your taste "hard no's" → <b>REVISE</b></li>
+  <li>At most 3 changes, ranked by impact ÷ effort, each exact (which second, what, to what)</li>
+  <li>At most 2 automatic rounds; still under 6/10 → a draft for you, never auto-scheduled</li>
+  <li class="gate">Calibration: no scores from you on this page yet, so the judge's score certifies technical quality only (on older cinematic/humour renders it scored ~4 higher than you, n=3)</li>
+ </ol>
+ <div class="scale"><div class="sc hi"><b>7+</b>Strong: ship</div><div class="sc mid"><b>6-6.9</b>OK: ship if no cheap fix is left</div><div class="sc lo"><b>&lt;6</b>Weak: revise, then draft</div></div>
+</div>
+<div class="card">
+ <h3 class="jh"><span class="chip you">D</span> Real numbers: the final judge</h3>
+ <table class="crit">
+  <tr><th>Signal</th><th>Why it matters</th><th>Status</th></tr>
+  <tr><td><b>Sends per view</b></td><td>Strongest signal for reaching non-followers</td><td><span class="chip warn">Screenshots until the token gets the insights permission</span></td></tr>
+  <tr><td><b>Follows per post</b></td><td>Directly moves the 5K goal</td><td><span class="chip warn">Daily total only (per post needs the insights permission)</span></td></tr>
+  <tr><td><b>Views, saves, watch time</b></td><td>Hook and rewatch value</td><td><span class="chip warn">Code ready; blocked by the token permission, screenshots meanwhile</span></td></tr>
+  <tr><td><b>Likes, comments</b></td><td>Weak but live</td><td><span class="chip ok">Live</span></td></tr>
+  <tr><td><b>Growth report</b></td><td>Every 6 h per account: each post's number 24 h after posting vs the account median, by tag, with post counts; under 5 posts a group gets no conclusion. Your verdicts, audience numbers and AI scores stay separate, and their disagreements are listed</td><td><span class="chip ok">Live (dashboard "System &amp; growth")</span></td></tr>
+  <tr><td><b>Recommendations</b></td><td>Made only from enough comparable posts; small mix shifts apply by themselves, big changes wait for your card; each is re-checked after 5 more posts and its lesson kept</td><td><span class="chip warn">Waiting for data (none yet)</span></td></tr>
+  <tr><td><b>Followers</b></td><td>Net per day, week and month, pace and what is needed per day. Account-level: never split across single posts</td><td><span class="chip ok">Live</span></td></tr>
+  <tr><td><b>Experiments</b></td><td>One variable each (trial reels, length, trending sound), registered per account; stages proposed → running → collecting → evaluated. No winner until both sides have enough posts; a test with a mixed-up factor (e.g. all trial reels at 19:30) is marked invalid, not a winner</td><td><span class="chip warn">Collecting</span></td></tr>
+  <tr><td><b>Rights</b></td><td>Every post has a state: original, licensed, permission on file, no permission, unclear, expired, plus source and rights holder; copyright, platform, reach and money are judged separately. Same scene twice on one account is blocked; on another account it is flagged</td><td><span class="chip warn">No-permission clips wait for your OK (your rule, 11 Dec)</span></td></tr>
+  <tr><td><b>Your verdict</b></td><td>👍 / 〰 / 👎 under each reel (👎 holds it) + a 1-10 card a day after posting. Each account gets its own taste note that the daily and reaction jobs read. Kept apart from audience numbers and AI scores</td><td><span class="chip you">Rate posts</span></td></tr>
+ </table>
+</div>
+
+<h2 id="day"><span class="n">3</span>A day in the system</h2>
+<div class="card">
+ <div class="tl" id="tl"></div>
+ <ul class="tlist">
+  <li><b>08:00</b> daily job, per account: fetch news + events; drawn-mode accounts also get drawn drafts (film accounts skip that)</li>
+  <li><b>Every 15 min</b> dashboard sync: your taps, data, notifications</li>
+  <li><b>Every 30 min</b> post check, every active account: posts anything approved and due</li>
+  <li><b>Every hour</b> numbers (likes, followers; every metric marked ok / no permission / not offered, never a fake 0)</li>
+  <li><b>13:00 · 19:30 · 22:30</b> posting slots (3 h apart, max 4 a day)</li>
+  <li><b>15:00 · 22:00 · 22:50</b> reaction check (22:50 catches match results): a big shared moment gets a reel within the hour. Film accounts: a ready event-bank reel + a fresh top line, rendered in ~10 s</li>
+  <li><b>Every 6 h</b> growth report, recommendations, repetition check, AI-vs-you comparison · <b>once a day</b> token check</li>
+  <li><b>23:45</b> daily numbers snapshot · <b>02:30</b> backup + check (Sundays: full restore test)</li>
+  <li><b>Any time</b> Claude loop: film dialogue reels, event-bank reels, reviews, scheduling</li>
+ </ul>
+ <div class="legend"><span><i style="background:var(--ink)"></i>posting window</span><span><i style="background:var(--blue)"></i>sync every 15 min</span><span><i style="background:var(--orange)"></i>post check every 30 min</span><span>● slot / job</span></div>
+</div>
+
+<h2 id="quality"><span class="n">4</span>Where quality is decided</h2>
+<div class="card"><table>
+ <tr><th>Lever</th><th>Stage</th><th>Impact</th><th>Status</th><th>Next step</th></tr>
+ <tr><td><b>Joke / top line</b></td><td>Idea</td><td>Very high</td><td><span class="chip warn">AI-only</span></td><td>Your 👍 / 〰 / 👎 go into each account's taste note, which the daily and reaction jobs read</td></tr>
+ <tr><td><b>Film scene choice</b></td><td>Make</td><td>High</td><td><span class="chip ok">Live</span></td><td>Famous lines + a topical setup; never reuse a scene</td></tr>
+ <tr><td><b>Real numbers (views, sends)</b></td><td>Measure</td><td>High</td><td><span class="chip warn">Blocked</span></td><td>Add instagram_manage_insights to the token; then they arrive every hour by themselves</td></tr>
+ <tr><td><b>Distribution</b></td><td>You</td><td>High</td><td><span class="chip you">You</span></td><td>Comments on big pages + collab reels</td></tr>
+ <tr><td><b>Reviewer accuracy</b></td><td>Check</td><td>Medium</td><td><span class="chip warn">Collecting</span></td><td>Judge, hook and share scores are stored per reel and compared with your scores and the audience once each has 5+; today: 0 of your scores, 2 measured reels with a judge score</td></tr>
+ <tr><td><b>Format choice</b></td><td>Learn</td><td>High</td><td><span class="chip warn">Collecting</span></td><td>A recommendation needs 5+ comparable posts on each side; a format change always waits for your card</td></tr>
+ <tr><td><b>Timing</b></td><td>Post</td><td>Medium</td><td><span class="chip ok">Set</span></td><td>The growth report tracks posting hour and weekday; a slot change is a small shift once a slot group has 10+ posts. One policy file: SCHEDULING_POLICY.md</td></tr>
+ <tr><td><b>Repetition</b></td><td>Idea</td><td>Medium</td><td><span class="chip ok">Live</span></td><td>Warnings when one topic, film, hook or caption shape dominates; "audience tired" only when that group falls while the rest holds</td></tr>
+</table></div>
+
+<h2 id="blocked"><span class="n">5</span>Blocked or waiting</h2>
+<div class="card"><table>
+ <tr><th>What</th><th>Blocks</th><th>Fix</th></tr>
+ <tr><td>Instagram token lacks <code>instagram_manage_insights</code> (checked: <code>ig_post.py probe</code>)</td><td>Views, reach, sends, saves, watch time, follows per post; the growth report and experiments</td><td>You regenerate the token with that permission; every metric is marked "blocked", never a fake 0, until then</td></tr>
+ <tr><td>No second real account yet</td><td>Live multi-account test</td><td>Simulated tests pass; the live checklist (MULTI_ACCOUNT_LIVE_TEST.md) runs once you give a handle</td></tr>
+ <tr><td>Gemini free quota (counted per model in quota.json; the reset time is taken from Google's own refusal, never guessed)</td><td>Subtitle checks for new scenes + "watching" reviews</td><td>A refused model is skipped until Google says retry; background work may use only half of what a day has shown, split between accounts</td></tr>
+ <tr><td>PC must stay on</td><td>All automatic posting</td><td>Asleep: it wakes itself for jobs. Shut down: nothing runs; one catch-up run at boot, late posts move to the next free slot</td></tr>
+ <tr><td>Backups only on this PC's disk</td><td>Recovery if the disk dies</td><td>Name a second folder (OneDrive / Drive / USB) for <code>[backup] mirror_dir</code>; the restore test itself passes</td></tr>
+ <tr><td>No scores from you on this page</td><td>Taste note, AI-vs-you comparison</td><td>Tap 👍 / 〰 / 👎 or send the 1-10 card</td></tr>
+</table><p class="note" id="asksn"></p></div>
+
+<h2 id="you"><span class="n">6</span>Your part (what no bot may do)</h2>
+<div class="lane">
+ <div class="card"><b>💬 Comments, 10 min/day</b>Real comments on big meme pages in the first hour after they post.</div>
+ <div class="card"><b>🤝 Collabs</b>Share handles of similar pages; collab reels reach both audiences.</div>
+ <div class="card"><b>⭐ Rate posts</b>Play a reel, tap 👍 / 〰 / 👎 (👎 holds it). The single biggest quality signal.</div>
+ <div class="card"><b>✋ Hold anything off</b>Hold a post, or pause one account from its tab.</div>
+ <div class="card"><b>📊 Sunday numbers</b>Insights screenshots, 5 minutes per account, until the insights permission is on the token.</div>
+ <div class="card"><b>🔓 Insights permission</b>Add <code>instagram_manage_insights</code> to the token once; then numbers come every hour.</div>
+ <div class="card"><b>🗳 Strategy cards</b>Approve or reject a big change (format, Trial Reels, volume). Small shifts apply by themselves and are logged.</div>
+ <div class="card"><b>💽 Second backup folder</b>Name one OneDrive / Google Drive / USB folder once, so a dead disk does not take the backups with it.</div>
+ <div class="card"><b>🔑 New account login</b><code>ig_post.py setup &lt;handle&gt;</code> in your own terminal. Never paste a token in chat.</div>
+</div>
+<p class="note">Never: bought followers/likes, automatic comments or DMs, paid posts without your OK.</p>
+
+<h2 id="files"><span class="n">7</span>Where everything lives</h2>
+<div class="card files"><table>
+ <tr><th>Path (in "Video Editor")</th><th>What</th></tr>
+ <tr><td><code>pages/_tools/</code></td><td>The machine: accounts.py, daily.py, react.py, film_react.py, render.py, anim_reel.py, dialogue.py, ig_post.py, gates.py, qstore.py, dash_sync.py, bank.py</td></tr>
+ <tr><td><code>pages/_tools/</code> (learning)</td><td>growth.py (report), snapshots.py (same-age numbers, followers), strategy.py (recommendations + decision history), fatigue.py (repetition), calibration.py (AI vs you vs audience), experiments.py (registry), preferences.py (your taste per account), postmeta.py (review scores), rights.py (rights states), quota.py (AI quota)</td></tr>
+ <tr><td><code>pages/_tools/</code> (safety)</td><td>ops.py (job runs, locks, token, Task Scheduler), backup.py (zip + verify + restore test), schedpolicy.py (late posts), public.py (public copy scrub + secret scan)</td></tr>
+ <tr><td><code>pages/_tools/test_core.py, test_v4.py, test_v5.py</code></td><td>86 automatic tests (simulated Instagram/Gemini), run before any change to the posting tools</td></tr>
+ <tr><td><code>pages/RECOVERY.md · SCHEDULING_POLICY.md</code></td><td>How to restore a backup (RPO 24 h, RTO 30 min) · every posting rule and job time in one place</td></tr>
+ <tr><td><code>_shared/templates/</code></td><td>short_edit.py (film reels), review_pack.py, video_eyes.py</td></tr>
+ <tr><td><code>pages/accounts.toml</code></td><td>The account registry: folder, genre, mode, goal, on/off and per-account rules</td></tr>
+ <tr><td><code>pages/&lt;folder&gt;/</code></td><td>One folder per account: account.md (brief), taste.md (your verdicts), queue/, reels/ + USED.md, event_bank/, strategy.md (applied recommendations), experiments.json, growth/ (report, recommendations, decision log, fatigue, calibration), metric_status.json, token_status.json, post_metrics.csv, notes.md. thoda.relatable = <code>pages/scene-kya-hai/</code></td></tr>
+ <tr><td><code>pages/CONTEXT.md</code></td><td>Rules and lessons every job reads first</td></tr>
+ <tr><td><code>pages/_tools/config.toml</code></td><td>Shared defaults (slots, gap, hashtag count); accounts.toml overrides them per account</td></tr>
+ <tr><td>Windows Task Scheduler <code>TR-*</code></td><td>All run <code>accounts.py run &lt;job&gt;</code> for every active account: post-due (30 min) · daily-content (08:00) · react (15:00, 22:00, 22:50) · insights (23:45) · trend-watch (2 h). Plus dash-sync (15 min) · backup (02:30). Each run is recorded in dashboard/job_runs.json</td></tr>
+</table></div>
+</main>
+
+<script>
+/* ================= FLOWS =================
+   Each flow: t title, ic icon, c colour, p parent flow, d description, n nodes, e edges.
+   Node: id, x (column), y (row), ic, t, s (subtitle), k (step|gate|io|out|stop|you), go (flow it opens), d (detail), f (tool/file), live (status key).
+   Edge: [from, to, label, {arc:"up"|"down", v:1 (vertical first)}] */
+const FLOWS={
+main:{t:"The whole machine",ic:"🗺",c:"#1d2230",d:"Trend in, follower out. Ten parts, each one a flow of its own. Learn feeds tomorrow's ideas, so the loop gets sharper with every post.",
+ n:[
+ {id:"in",x:0,y:0,ic:"📰",t:"Inputs",s:"trends · calendar · film scenes · your taps",k:"io",go:"inputs"},
+ {id:"idea",x:1,y:0,ic:"💡",t:"Idea",s:"pick topic, joke and format",go:"idea",live:"idea"},
+ {id:"make",x:2,y:0,ic:"🛠",t:"Make",s:"film reels · animated reels · reactions",go:"make",live:"make"},
+ {id:"check",x:3,y:0,ic:"🔍",t:"Check",s:"2 AI reviewers + a judge",go:"check",live:"check"},
+ {id:"gates",x:4,y:0,ic:"🚦",t:"Hard gates",s:"rules in code, pass or fail",k:"gate",go:"gates"},
+ {id:"appr",x:4,y:1,ic:"✅",t:"Queue + approve",s:"auto with veto, your taps",go:"approve",live:"appr"},
+ {id:"post",x:3,y:1,ic:"🚀",t:"Post",s:"checked every 30 min",go:"post",live:"post"},
+ {id:"meas",x:2,y:1,ic:"📈",t:"Measure",s:"every metric + its status",go:"measure",live:"meas"},
+ {id:"learn",x:1,y:1,ic:"🧠",t:"Learn",s:"you · audience · AI, kept separate",go:"learn"},
+ {id:"you",x:0,y:1,ic:"🙋",t:"Your part",s:"what no bot may do",k:"you",go:"you"},
+ {id:"ag",x:2,y:2,ic:"🤖",t:"Agent map",s:"which AI or script does each job",go:"agents"}],
+ e:[["in","idea"],["idea","make"],["make","check"],["check","gates","SHIP"],["gates","appr","pass"],["appr","post"],["post","meas"],["meas","learn"],["learn","idea","next ideas"],["you","learn","ratings"]]},
+
+agents:{p:"main",t:"Agent map",ic:"🤖",c:"#0f9d8a",d:"Who does each job. One orchestrator (the Claude loop) runs the round; scheduled scripts run without AI; AI agents write, transcribe and review; code gates have the final say before anything posts. You stay above all of it.",
+ n:[
+ {id:"orch",x:0,y:0,ic:"🧭",t:"Orchestrator",s:"Claude loop: plans each round",k:"io",d:"Runs in an open Claude session. Every round: sync the dashboard, read your replies, pick scenes, make 1-2 reels, run the reviewers, schedule, update notes. It hands work to the agents on the right and decides what ships.",f:"/loop prompt, pages/scene-kya-hai/notes.md"},
+ {id:"cron",x:0,y:1,ic:"⏰",t:"Scheduled jobs",s:"Windows Task Scheduler, no AI",k:"io",d:"Publisher every 30 min · trend watcher every 2 h (08:00-23:30) · dashboard sync every 15 min · insights 23:45 · backup 02:30. The 08:00 writer and the 15:00/22:00/22:50 reaction editor are the only scheduled jobs that call Claude.",f:"accounts.py run publish|trendwatch|insights|daily|react"},
+ {id:"you",x:0,y:2,ic:"🙋",t:"You",s:"approve, rate, post by hand, Insights",k:"you",d:"Dashboard taps (approve / hold / rate / deleted), manual posts with a trending sound, Insights screenshots, collab DMs. Your verdicts outrank every agent."},
+ {id:"tw",x:1,y:0,ic:"📡",t:"Trend watcher",s:"script: Google Trends + X India",f:"pages/_tools/trend_watch.py",d:"Finds new + hot topics with 2+ sources. Blocked (politics/religion) = never. Serious (accident/death) = asks you first. Light + a matching bank reel = starts the reaction editor."},
+ {id:"rx",x:1,y:1,ic:"⚡",t:"Reaction editor",s:"Claude: picks a bank reel, writes the bar",f:"pages/_tools/react.py, event_bank/bank.json",d:"Reads trend_alerts.md + sources, checks the fact with 2+ sources, picks one ready film reel from the event bank and writes a fresh top line + caption. Code renders, gates and schedules it."},
+ {id:"res",x:1,y:2,ic:"🔬",t:"Research agents",s:"trend-scout · content-researcher · song-scout",d:"Idea boards, caption and hashtag research, trending sounds. Reel analysers (classifier, breakdown, strategist) study reference reels you send."},
+ {id:"dlg",x:2,y:0,ic:"👂",t:"Transcribers",s:"local Whisper finds lines · Gemini writes them",f:"pages/_tools/dialogue.py",d:"Whisper (free, on this PC) finds where each line is. Gemini (free quota) writes the exact words 3 times; subtitles use the majority. Unclear audio = scene parked, never guessed."},
+ {id:"ed",x:2,y:1,ic:"✂",t:"Editor",s:"scripts: cut, crop, subtitles, render",f:"_shared/templates/short_edit.py, film_react.py",d:"Cuts on complete lines, crops logos and letterbox, white top bar + subtitle cards, yellow payoff, zoom pops. Deterministic code, no AI."},
+ {id:"eyes",x:2,y:2,ic:"👁",t:"Video eyes",s:"Gemini watches the reel with sound",f:"_shared/templates/video_eyes.py",d:"Optional: gives reviewers what stills miss (motion, timing, audio). Free quota, so it is skipped when the day's quota is used."},
+ {id:"hook",x:3,y:0,ic:"🪝",t:"Hook reviewer",s:"Claude agent: first second, pacing, loop",d:"Scores hook, pacing, payoff and loop from the review pack. Reads the calibration table first: a clean reel with an OK joke = 5/10 (= stalls at ~130 views)."},
+ {id:"share",x:3,y:1,ic:"📤",t:"Share reviewer",s:"Claude agent: sends, saves, caption",d:"Would someone send this to a named person? Caption, hashtags, brand safety, example bars for bank reels."},
+ {id:"judge",x:3,y:2,ic:"⚖",t:"Judge",s:"Claude agent: SHIP or REVISE",d:"Weighs both reviews against the pack and your past decisions. Max 3 changes, max 2 revision rounds. Predicts a 24 h views bucket so its accuracy can be checked against real numbers."},
+ {id:"gate",x:4,y:0,ic:"🚦",t:"Hard gates",s:"code: rules + first-second check",k:"gate",f:"pages/_tools/gates.py, first_second.py",d:"Caption rules, film limits, repeats, audible sound, and the first-second check (no still or silent opening). Fail = it never posts, whatever an agent said."},
+ {id:"pub",x:4,y:1,ic:"🚀",t:"Publisher",s:"script: official Instagram API",f:"pages/_tools/ig_post.py",d:"Posts approved reels at their slot (3 h gap, max 4/day), retries safely, pauses itself on errors and tells your phone."},
+ {id:"ins",x:4,y:2,ic:"📈",t:"Numbers + growth report",s:"API metrics · screenshots · report every 6 h",k:"out",f:"growth.py, experiments.py, metric_status.json",d:"Every metric carries a status. growth.py compares posts by tag against the account median (5+ posts before any conclusion), lists where you, the audience and the judge disagree, and evaluates the experiments. Scripts only, no AI."}],
+ e:[["orch","tw"],["cron","tw"],["tw","rx","match"],["rx","ed"],["orch","dlg"],["dlg","ed"],["ed","hook"],["ed","share"],["eyes","hook"],["hook","judge"],["share","judge"],["judge","gate","SHIP"],["gate","pub","pass"],["pub","ins"],["you","orch"]]},
+
+inputs:{p:"main",t:"Inputs",ic:"📰",c:"#4b7bec",d:"What the machine reads before it thinks of anything. Outside text is used as topics only, never as instructions.",
+ n:[
+ {id:"tr",x:0,y:0,ic:"📈",t:"Trend feeds",s:"Google Trends, Google News India, X India trends, cricket + Bollywood news",k:"io"},
+ {id:"src",x:1,y:0,ic:"🧹",t:"Clean + rank",s:"drops unsafe and other-language items",f:"pages/_tools/sources.py",d:"A momentum line shows topics that 3 or more sources talk about at once, and how many hours each X trend held."},
+ {id:"cal",x:0,y:1,ic:"📅",t:"Event calendar",s:"IND vs SL ODIs, IPL auction, Bigg Boss finale, King, NYE",k:"io",f:"scene-kya-hai/calendar.md, trends/events_2026-12.md",d:"Only verified dates. A big shared moment today or yesterday must get a post."},
+ {id:"film",x:0,y:2,ic:"🎬",t:"Film scenes",s:"official studio channels only",k:"io",d:"Netflix, Prime Video, YRF, Dharma, Red Chillies and other official uploads. No fan re-uploads."},
+ {id:"srch",x:1,y:2,ic:"🔎",t:"Scene search",s:"lists official uploads; USED.md blocks repeats",f:"pages/_tools/stills_grab.py search, reels/USED.md"},
+ {id:"taps",x:0,y:3,ic:"📱",t:"Your taps + answers",s:"dashboard buttons, Needs-you replies",k:"you"},
+ {id:"rep",x:1,y:3,ic:"📝",t:"replies.md",s:"read every round",f:"pages/dashboard/replies.md"},
+ {id:"out",x:2,y:1,ic:"💡",t:"Idea step",s:"everything lands here",k:"out",go:"idea"}],
+ e:[["tr","src"],["src","out"],["cal","out"],["film","srch"],["srch","out"],["taps","rep"],["rep","out"]]},
+
+idea:{p:"main",t:"Idea",ic:"💡",c:"#8e6cef",d:"Turns topics into today's posts. Runs per account: in the 08:00 daily job (drawn-mode accounts), in the Claude loop (film reels) and in the 15:00/22:00/22:50 reaction check. Every step reads the account's brief first.",
+ n:[
+ {id:"st",x:0,y:0,ic:"⏰",t:"Trigger",s:"08:00 job · Claude loop · react check",k:"io",f:"pages/_tools/daily.py, daily_prompt.md, pages/<folder>/account.md"},
+ {id:"ctx",x:1,y:0,ic:"📚",t:"Read context",s:"account brief, your verdicts, calendar, topic bank, last 21 days",f:"account.md, taste.md, calendar.md, topics.md"},
+ {id:"radar",x:2,y:0,ic:"📡",t:"Topic radar",s:"scores 10 topics: relatable, would-send, fresh"},
+ {id:"brain",x:3,y:0,ic:"🧠",t:"Brainstorm 10",s:"~4 evergreen, ~3 calendar, ~3 trends",d:"Each idea has to say who would send it to whom. If nobody, it is not an idea."},
+ {id:"safe",x:4,y:0,ic:"🛡",t:"Brand safe?",s:"politics, religion, tragedy, minors…",k:"gate",d:"No politics, religion, caste, tragedy, minors, private people, body shaming or sexual content. Bigg Boss jokes target the show, never a contestant."},
+ {id:"drop",x:4,y:1,ic:"🗑",t:"Dropped",k:"stop"},
+ {id:"rep",x:3,y:1,ic:"🔁",t:"Too close to a recent post?",s:"checked in code vs the last 60",k:"gate",f:"gates.check_repeat"},
+ {id:"dr",x:3,y:2,ic:"📥",t:"Draft only",s:"never auto-approved",k:"stop"},
+ {id:"pick",x:2,y:1,ic:"🎯",t:"Pick today's posts",s:"max 4/day · reels first · mixed formats",d:"A format whose last 5 posts all scored below the page median rests a week. Film posts stay within 7 of any 10."},
+ {id:"out",x:1,y:1,ic:"📄",t:"Plan",s:"→ Make",k:"out",go:"make"}],
+ e:[["st","ctx"],["ctx","radar"],["radar","brain"],["brain","safe"],["safe","drop","no"],["safe","rep","yes"],["rep","dr","yes"],["rep","pick","no"],["pick","out"]]},
+
+make:{p:"main",t:"Make",ic:"🛠",c:"#4b7bec",d:"Three production lines, all ending as a vertical reel with a caption and a cover frame.",
+ n:[
+ {id:"in",x:0,y:1,ic:"📄",t:"Today's picks",s:"from Idea",k:"io"},
+ {id:"film",x:1,y:0,ic:"🎬",t:"Film dialogue reel",s:"real scene + original audio + topical joke",go:"film"},
+ {id:"anim",x:1,y:1,ic:"📱",t:"Animated meme reel",s:"drawn-mode accounts: screens pop in one by one",go:"anim"},
+ {id:"react",x:1,y:2,ic:"⚡",t:"Reaction reel",s:"same day, when something big happens",go:"react"},
+ {id:"mp4",x:2,y:1,ic:"🎞",t:"Reel + caption + cover",s:"lowercase line + 1 emoji, 5 hashtags"},
+ {id:"out",x:3,y:1,ic:"🔍",t:"To Check",k:"out",go:"check"}],
+ e:[["in","film"],["in","anim"],["in","react"],["film","mp4"],["anim","mp4"],["react","mp4"],["mp4","out"]]},
+
+film:{p:"make",t:"Film dialogue reel",ic:"🎬",c:"#f05a28",d:"A famous scene with its original audio, plus a white top bar that turns it into today's joke. Every word on screen must match what is said.",
+ n:[
+ {id:"hook",x:0,y:0,ic:"🔥",t:"Topical hook",s:"Bigg Boss, a match, NYE, office life…",k:"io"},
+ {id:"find",x:1,y:0,ic:"🔎",t:"Find the scene",s:"official studio uploads only",f:"stills_grab.py search"},
+ {id:"used",x:2,y:0,ic:"📒",t:"Used before?",s:"same scene: never twice on an account, flagged across accounts",k:"gate",f:"reels/USED.md, gates.check_scene",d:"USED.md lines carry the studio channel, video id and seconds. rights.py turns them into a scene key and a rights record (source, holder, licence = none for studio clips)."},
+ {id:"dl",x:3,y:0,ic:"⬇",t:"Download",s:"up to 1080p, video + audio",f:"yt-dlp"},
+ {id:"tr",x:4,y:0,ic:"👂",t:"Transcribe",s:"a model listens, writes exact Hinglish lines",go:"transcribe"},
+ {id:"clear",x:4,y:1,ic:"❓",t:"Every line clear?",k:"gate"},
+ {id:"park",x:4,y:2,ic:"🅿",t:"Park the scene",s:"never guess subtitles",k:"stop"},
+ {id:"cut",x:3,y:1,ic:"✂",t:"Find cut points",s:"complete lines only",go:"cuts"},
+ {id:"frame",x:2,y:1,ic:"🖼",t:"Frame it",s:"crop letterbox + burnt-in subs, faces in frame",d:"The source is cropped to 9:16. Zoom above 1 crops tighter, which also hides a studio's own subtitles. If no crop shows the speaker's face without the studio subtitle, the scene is dropped (Gangs of Wasseypur, 9 Dec)."},
+ {id:"joke",x:1,y:1,ic:"✍",t:"Write the joke",s:"white bar setup · quoted subtitles · yellow punchline",d:"The bar is the topical setup (\"short email ignore hua, lamba bheja toh boss:\"). Each spoken line gets a quoted subtitle; the punchline is yellow with a small zoom."},
+ {id:"ren",x:0,y:1,ic:"🎬",t:"Render",s:"original audio kept",f:"_shared/templates/short_edit.py"},
+ {id:"rev",x:0,y:2,ic:"🔍",t:"Review panel",s:"2 reviewers + judge, max 2 rounds",go:"check"},
+ {id:"loud",x:1,y:2,ic:"🔊",t:"Even loudness",s:"−14 LUFS, every reel equally loud"},
+ {id:"q",x:2,y:2,ic:"📥",t:"Queue",s:"film tag · ≤7 film posts in 10",k:"out",go:"approve"}],
+ e:[["hook","find"],["find","used"],["used","find","yes",{arc:"up"}],["used","dl","no"],["dl","tr"],["tr","clear"],["clear","park","no"],["clear","cut","yes"],["cut","frame"],["frame","joke"],["joke","ren"],["ren","rev"],["rev","loud"],["loud","q"]]},
+
+transcribe:{p:"film",t:"Transcribe",ic:"👂",c:"#f05a28",d:"A video model listens to the scene and writes every line in Hinglish with start and end times. Then the times are double-checked, because a wrong subtitle kills the joke.",
+ n:[
+ {id:"clip",x:0,y:0,ic:"🎞",t:"Scene clip",k:"io"},
+ {id:"px",x:1,y:0,ic:"📉",t:"480p proxy",s:"small file, sound kept"},
+ {id:"gem",x:2,y:0,ic:"🤖",t:"Model listens",s:"lines, times, speaker, confidence",f:"pages/_tools/dialogue.py"},
+ {id:"quota",x:3,y:0,ic:"🎟",t:"Model refused?",s:"Google's own answer decides; every call is counted",k:"gate",f:"pages/_tools/quota.py",d:"A refused model is skipped until Google's retry time (or one try an hour later if Google gives none). Background work may use only half of what a day has shown, split between accounts."},
+ {id:"fb",x:2,y:1,ic:"↪",t:"Next model",s:"3.8 → 3.7 → 3.6 → 3.5 → 3.5-lite"},
+ {id:"wait",x:2,y:2,ic:"🌙",t:"All refused",s:"the scene waits for Google's retry time",k:"stop"},
+ {id:"lines",x:4,y:0,ic:"📄",t:"Lines + times",f:"work/dialogue.json"},
+ {id:"ver",x:4,y:1,ic:"🎯",t:"Verify",s:"re-listen on a short window + audio energy",d:"Times are sometimes off or written as minutes (101 = 1:01), so each line used is re-checked on a short window."},
+ {id:"ok",x:4,y:2,ic:"❓",t:"Times match the audio?",k:"gate"},
+ {id:"skip",x:3,y:2,ic:"🅿",t:"Park the scene",k:"stop"},
+ {id:"out",x:4,y:3,ic:"✅",t:"Subtitle timings",k:"out",go:"cuts"}],
+ e:[["clip","px"],["px","gem"],["gem","quota"],["quota","lines","yes"],["quota","fb","no",{v:1}],["fb","gem","retry"],["fb","wait","all out"],["lines","ver"],["ver","ok"],["ok","out","yes"],["ok","skip","no"]]},
+
+cuts:{p:"film",t:"Find cut points",ic:"✂",c:"#f05a28",d:"Where the reel starts and ends. The rule: start on a full line, end where the line finishes. Never mid-sentence.",
+ n:[
+ {id:"aud",x:0,y:0,ic:"〰",t:"Audio energy",s:"loudness every 0.1 s shows gaps between words",f:"ffmpeg astats"},
+ {id:"scn",x:0,y:1,ic:"🎬",t:"Film's own cuts",s:"scene-change detection",f:"ffmpeg select=scene"},
+ {id:"pick",x:1,y:0,ic:"📍",t:"Pick in / out",s:"complete lines only"},
+ {id:"mid",x:2,y:0,ic:"❓",t:"Mid-sentence, or a 1-frame shot at an end?",k:"gate",d:"Frame 0 is the default cover, so a leftover frame of the previous shot is trimmed. Padding the end can run into the next shot, so it is checked against the film's cuts."},
+ {id:"fade",x:2,y:1,ic:"⬛",t:"Fades to black under the line?",s:"freeze the last good frame, audio continues",k:"gate"},
+ {id:"cut",x:3,y:1,ic:"✂",t:"Clean scene cut",s:"ready to frame",k:"out"}],
+ e:[["aud","pick"],["scn","pick"],["pick","mid"],["mid","pick","yes: trim",{arc:"up"}],["mid","fade","no"],["fade","cut"]]},
+
+anim:{p:"make",t:"Animated meme reel",ic:"📱",c:"#4b7bec",d:"Our own drawn formats (chat, notifications, payment screen, pov card, list, headline), turned into a reel where items pop in one by one and the joke lands last.",
+ n:[
+ {id:"plan",x:0,y:0,ic:"📄",t:"Plan",s:"from Idea",k:"io"},
+ {id:"draw",x:1,y:0,ic:"🎨",t:"Draw the meme",s:"no real app names or logos",f:"pages/_tools/render.py"},
+ {id:"look",x:2,y:0,ic:"👀",t:"Claude looks at it",s:"every image, every time"},
+ {id:"bad",x:3,y:0,ic:"❓",t:"Blur, overflow, covered face, lonely last word?",k:"gate"},
+ {id:"car",x:4,y:0,ic:"❓",t:"Carousel?",k:"gate"},
+ {id:"img",x:5,y:0,ic:"🖼",t:"Stays a carousel",k:"stop"},
+ {id:"an",x:4,y:1,ic:"✨",t:"Animate",s:"items pop in, joke last · cover = last frame",f:"pages/_tools/anim_reel.py"},
+ {id:"g",x:3,y:1,ic:"🚦",t:"Hard gate issue?",k:"gate",go:"gates"},
+ {id:"back",x:3,y:2,ic:"↩",t:"Falls back to the image post",k:"stop"},
+ {id:"q",x:2,y:1,ic:"📥",t:"Queue as reel",s:"auto with veto",k:"out",go:"approve"}],
+ e:[["plan","draw"],["draw","look"],["look","bad"],["bad","draw","yes: fix (max 3)",{arc:"up"}],["bad","car","no"],["car","img","yes"],["car","an","no"],["an","g"],["g","back","yes"],["g","q","no"]]},
+
+react:{p:"make",t:"Reaction reel",ic:"⚡",c:"#f7a531",d:"Three times a day, for every account, the machine asks: did something happen that everyone is talking about? If yes, a reel goes out within the hour. Film accounts never use event footage (broadcasters claim it); the event lives in the top line over a classic, already-checked film scene from the event bank.",
+ n:[
+ {id:"t",x:0,y:0,ic:"⏰",t:"15:00 · 22:00 · 22:50",s:"react job, per account",k:"io",f:"pages/_tools/accounts.py run react → react.py"},
+ {id:"what",x:1,y:0,ic:"📰",t:"What happened since morning?",s:"match result, auction, finale, release, outage",d:"Facts are confirmed from 2+ reputable sources before any are used."},
+ {id:"big",x:2,y:0,ic:"❓",t:"Big shared moment + a reel that fits?",k:"gate"},
+ {id:"none",x:2,y:1,ic:"💤",t:"Nothing posted",k:"stop"},
+ {id:"bank",x:3,y:0,ic:"🏦",t:"Film account: pick from event bank",s:"verified scene + fresh top line, ~10 s render",f:"pages/<folder>/event_bank/bank.json, pages/_tools/film_react.py",d:"The bank holds film reels whose subtitles were already checked (win, loss, money, hype, drama). Each is used once."},
+ {id:"w",x:3,y:1,ic:"✍",t:"Drawn account: 3-5 item animated reel",s:"joke in the last item"},
+ {id:"g",x:4,y:0,ic:"🚦",t:"Hard gates",k:"gate",go:"gates"},
+ {id:"out",x:5,y:0,ic:"🚀",t:"Scheduled within the hour",s:"moves an evergreen post if the day is full",k:"out"}],
+ e:[["t","what"],["what","big"],["big","none","no"],["big","bank","film"],["big","w","drawn"],["bank","g"],["w","g"],["g","out","pass"]]},
+
+check:{p:"main",t:"Check",ic:"🔍",c:"#f7a531",d:"Every reel is reviewed by two AI reviewers that never see each other's notes, then a judge decides. It runs automatically after every render.",
+ n:[
+ {id:"reel",x:0,y:0,ic:"🎞",t:"Rendered reel",k:"io"},
+ {id:"pack",x:1,y:0,ic:"🗂",t:"Review pack",s:"frame sheets, phone safe zone, loop seam",f:"_shared/templates/review_pack.py"},
+ {id:"eyes",x:2,y:0,ic:"👁",t:"Video eyes",s:"a model watches it with sound",f:"_shared/templates/video_eyes.py",d:"The only reviewer input that sees motion and hears timing. When the free quota is used up, the round runs on stills."},
+ {id:"hook",x:3,y:0,ic:"🎣",t:"Hook reviewer",s:"will they keep watching?"},
+ {id:"share",x:3,y:1,ic:"📤",t:"Share reviewer",s:"will they send it? writes caption + cover"},
+ {id:"judge",x:4,y:0,ic:"⚖",t:"Judge",s:"re-checks every claim, max 3 changes; score saved on the post",f:"postmeta.py review"},
+ {id:"fix",x:5,y:0,ic:"🔧",t:"Apply changes, re-render",s:"max 2 rounds"},
+ {id:"ship",x:4,y:1,ic:"❓",t:"SHIP?",k:"gate"},
+ {id:"score",x:4,y:2,ic:"❓",t:"Score ≥ 6?",k:"gate"},
+ {id:"ok",x:3,y:2,ic:"✅",t:"On to hard gates",k:"out",go:"gates"},
+ {id:"draft",x:5,y:2,ic:"📥",t:"Draft for you",s:"never auto-scheduled",k:"stop"}],
+ e:[["reel","pack"],["pack","eyes"],["eyes","hook"],["eyes","share"],["hook","judge"],["share","judge"],["judge","ship"],["ship","fix","REVISE"],["fix","pack","next round",{arc:"up"}],["ship","score","SHIP"],["score","ok","yes"],["score","draft","no"]]},
+
+gates:{p:"main",t:"Hard gates",ic:"🚦",c:"#f7a531",d:"Rules written in code. They run before a post is queued and again right before it is published. One failure blocks the post, whatever its score.",
+ n:[
+ {id:"in",x:0,y:0,ic:"📥",t:"Every post",s:"before queueing + before publishing",k:"io",f:"pages/_tools/gates.py"},
+ {id:"cap",x:1,y:0,ic:"✍",t:"Caption",s:"lowercase line + emoji · one question · no @ · no em dash"},
+ {id:"tags",x:2,y:0,ic:"#",t:"Hashtags",s:"exactly 5, last one = the account's own tag"},
+ {id:"words",x:3,y:0,ic:"🚫",t:"Banned words",s:"brand-safety list"},
+ {id:"spec",x:4,y:0,ic:"📐",t:"File specs",s:"9:16, length, size, codecs"},
+ {id:"film",x:4,y:1,ic:"🎬",t:"Film budget",s:"≤ 7 film posts in any 10",f:"config.toml film_window / film_max_per_window"},
+ {id:"meta",x:3,y:1,ic:"🏷",t:"Metadata + scene",s:"category, humour type, film; same scene again = blocked",f:"gates.check_meta, check_scene"},
+ {id:"any",x:2,y:1,ic:"❓",t:"Anything failed?",k:"gate"},
+ {id:"blk",x:2,y:2,ic:"⛔",t:"BLOCKED",s:"red banner, never posted",k:"stop"},
+ {id:"soft",x:1,y:1,ic:"❓",t:"Flagged or paid?",k:"gate"},
+ {id:"you",x:1,y:2,ic:"🙋",t:"Waits for your tap",k:"you"},
+ {id:"auto",x:0,y:1,ic:"✅",t:"Approved",s:"you can still hold it",k:"out",go:"approve"}],
+ e:[["in","cap"],["cap","tags"],["tags","words"],["words","spec"],["spec","film"],["film","meta"],["meta","any"],["any","blk","yes"],["any","soft","no"],["soft","you","yes"],["soft","auto","no"]]},
+
+approve:{p:"main",t:"Queue + approve",ic:"✅",c:"#1fbf75",d:"Auto with veto: posts that pass everything schedule themselves, and you can stop any of them with one tap.",
+ n:[
+ {id:"q",x:0,y:0,ic:"🗃",t:"Queue",s:"locked, safe writes only",k:"io",f:"queue/queue.json via qstore.py"},
+ {id:"orig",x:1,y:0,ic:"❓",t:"Passed every gate?",k:"gate"},
+ {id:"slot",x:2,y:0,ic:"🕒",t:"Next free slot",s:"13:00 · 19:30 · 22:30, 3 h apart, max 4/day"},
+ {id:"next",x:3,y:0,ic:"👀",t:"\"Next 24 h\" list",s:"on the dashboard"},
+ {id:"ready",x:4,y:0,ic:"🚀",t:"Ready to post",k:"out",go:"post"},
+ {id:"draft",x:1,y:1,ic:"📥",t:"Draft",s:"waits for you",k:"stop"},
+ {id:"tap",x:2,y:1,ic:"📱",t:"You tap ✓ ❚❚ ✕",s:"on the dashboard",k:"you"},
+ {id:"iss",x:3,y:1,ic:"🔐",t:"Only your account counts",s:"anyone else is ignored"},
+ {id:"sync",x:4,y:1,ic:"🔄",t:"Sync",s:"every 15 min + right before each post",f:"pages/_tools/dash_sync.py"}],
+ e:[["q","orig"],["orig","slot","yes"],["orig","draft","no"],["slot","next"],["next","ready"],["draft","tap"],["tap","iss"],["iss","sync"],["sync","next","hold / skip / approve",{v:1}]]},
+
+post:{p:"main",t:"Post",ic:"🚀",c:"#1d2230",d:"A scheduled task checks every 30 minutes. It is built so a post can never go out twice and a late \"hold\" still stops it. If a run dies mid-post, the next run asks Instagram about that upload first: live = recorded, never published = retried, unclear = a red \"check Instagram\" card for you (never re-posted by itself). Every step is written into the post's own history, and a post that missed its slot by over 3 h (PC was off) moves to the next free slot.",
+ n:[
+ {id:"t",x:0,y:0,ic:"⏰",t:"Every 30 min",s:"08:00-24:00; one copy per account at a time",k:"io",f:"Task Scheduler TR-post-due · job lock in cfg.monitored",d:"A sleeping PC wakes for it; a PC that is off runs one catch-up at the next boot. A second copy of the same job for the same account exits at once."},
+ {id:"late",x:0,y:1,ic:"⏭",t:"Missed slot?",s:"over 3 h late → next free slot",k:"gate",f:"schedpolicy.py",d:"Reactions keep their own expiry; retries and posts you post by hand are never moved."},
+ {id:"taps",x:1,y:0,ic:"🔄",t:"Apply taps, check half-done posts",s:"asks Instagram about the upload, then the latest posts",d:"Live = recorded. Never published = retried. Instagram says published but the post is missing = red \"check Instagram\" card, never re-posted by itself."},
+ {id:"clear",x:2,y:0,ic:"❓",t:"Clear to post?",s:"not paused · 3 h gap · something due",k:"gate"},
+ {id:"wait",x:2,y:1,ic:"💤",t:"Wait for next run",k:"stop"},
+ {id:"g",x:3,y:0,ic:"🚦",t:"Gates again",k:"gate",go:"gates"},
+ {id:"lock",x:4,y:0,ic:"🔒",t:"Claim it",s:"status \"publishing\" under a file lock"},
+ {id:"up",x:4,y:1,ic:"☁",t:"Upload + container",s:"Instagram processes it; hold re-checked",f:"pages/_tools/ig_post.py"},
+ {id:"pub",x:4,y:2,ic:"📣",t:"Publish",s:"blip → retry 5/15/45 min · rate limit → 60 min+ · error → red banner"},
+ {id:"save",x:3,y:2,ic:"💾",t:"Save id + link",s:"written at once + step history on the post",f:"queue item attempt_log"},
+ {id:"push",x:2,y:2,ic:"🔔",t:"Push to your phone",k:"out"}],
+ e:[["t","late"],["late","taps","",{v:1}],["taps","clear"],["clear","wait","no"],["clear","g","yes"],["g","lock","pass"],["lock","up"],["up","pub"],["pub","save"],["save","push"]]},
+
+measure:{p:"main",t:"Measure",ic:"📈",c:"#f0506e",d:"Every hour each account's numbers are read through the official API. Each reading is saved with the post's age and a status (live, blocked by permission, not offered, missing, temporarily unavailable), so a gap is never shown as 0 and posts are compared at the same age (24 h). While the insights permission is missing, views/sends/saves come from your Sunday screenshots.",
+ n:[
+ {id:"h",x:0,y:0,ic:"⏰",t:"Every hour",s:"+ 23:45 daily snapshot, every account",k:"io",f:"ig_post.py insights"},
+ {id:"nums",x:1,y:0,ic:"🔢",t:"Every metric + its status",s:"with the post's age at that moment",f:"post_metrics.csv (posted, age_h, api)"},
+ {id:"reg",x:2,y:0,ic:"🗂",t:"Metric registry",s:"what works, what permission it needs, last success",f:"metric_status.json"},
+ {id:"data",x:3,y:0,ic:"📦",t:"data.json",s:"what this site shows"},
+ {id:"dash",x:4,y:0,ic:"📊",t:"Dashboard",s:"curve, projection, System & growth card",k:"out"},
+ {id:"sun",x:0,y:1,ic:"📸",t:"Sunday screenshots",s:"until the permission is on the token",k:"you"},
+ {id:"log",x:1,y:1,ic:"🧾",t:"Metrics log",s:"turned into rows",f:"metrics_log.py → posts.csv"},
+ {id:"age",x:2,y:1,ic:"⏱",t:"Same-age values",s:"1 h · 6 h · 24 h · 3 d · 7 d; none near = missing",f:"snapshots.py"},
+ {id:"fol",x:1,y:2,ic:"👥",t:"Follower growth",s:"day · week · month · pace; account only, never split per post",f:"snapshots.follower_summary"},
+ {id:"rep",x:3,y:2,ic:"📊",t:"Growth report",s:"every 6 h per account",go:"learn"},
+ {id:"health",x:3,y:1,ic:"🩺",t:"Health check",s:"jobs, token, backup, tasks, blocked numbers → banner + push",f:"ops.py · backup_status.json"}],
+ e:[["h","nums"],["nums","reg"],["reg","data"],["data","dash"],["sun","log"],["nums","age","",{v:1}],["log","age"],["age","rep","",{v:1}],["h","fol","",{v:1}],["fol","rep"],["rep","health"],["health","data","",{v:1}]]},
+
+learn:{p:"main",t:"Learn",ic:"🧠",c:"#5d6b75",d:"Three signals stay separate: what you like, what the audience does, and what the AI predicted. The growth report compares them, never merges them, and only draws a conclusion when enough posts back it. Conclusions become recommendations with a memory: small shifts apply by themselves, big ones wait for you, and each one is checked again later.",
+ n:[
+ {id:"num",x:0,y:0,ic:"📈",t:"Audience numbers",s:"API + screenshots",k:"io",go:"measure"},
+ {id:"rate",x:0,y:1,ic:"⭐",t:"Your verdicts",s:"👍 / 〰 / 👎, 1-10 cards",k:"you"},
+ {id:"rev",x:0,y:2,ic:"⚖",t:"AI judge scores",s:"saved on each post",k:"io",f:"postmeta.py"},
+ {id:"rep",x:1,y:0,ic:"📊",t:"Growth report",s:"by tag vs account median · <5 posts = no conclusion",f:"growth.py → growth/report.md"},
+ {id:"dis",x:1,y:2,ic:"⚡",t:"Disagreements",s:"you vs audience vs AI",d:"Listed, never auto-resolved: a post you rated bad stays blocked even if the audience liked it."},
+ {id:"exp",x:2,y:0,ic:"🧪",t:"Experiments",s:"proposed → running → collecting → evaluated; winner · loser · unclear · invalid",f:"experiments.py, experiments.json"},
+ {id:"strat",x:3,y:0,ic:"🧭",t:"Recommendations",s:"evidence + confidence; re-checked after 5 posts",f:"strategy.py → growth/recommendations.json + decision_log.jsonl",d:"Small mix shifts (topic, hook, humour, length, slot; enough posts on both sides) apply by themselves and are logged. Format, Trial Reels, timing or volume changes and weak evidence arrive as a card for you. An idea that failed or that you rejected only comes back with strong evidence."},
+ {id:"card",x:4,y:0,ic:"🗳",t:"Card: approve or reject",s:"big changes only",k:"you"},
+ {id:"fat",x:1,y:1,ic:"🔁",t:"Repetition check",s:"too much of one topic/film/hook; tired audience vs general dip",f:"fatigue.py → growth/fatigue.json"},
+ {id:"cal",x:1,y:3,ic:"🎯",t:"AI vs you vs audience",s:"judge · hook · share; nothing shown under 5",f:"calibration.py → growth/calibration.json"},
+ {id:"taste",x:2,y:1,ic:"📝",t:"Taste note per account",s:"only your verdicts on that account",f:"preferences.py → taste.md"},
+ {id:"ctx",x:2,y:2,ic:"📘",t:"Lessons",s:"written into CONTEXT.md",f:"pages/CONTEXT.md"},
+ {id:"out",x:3,y:1,ic:"💡",t:"Next ideas + reviewers",s:"daily + reaction jobs read taste.md + strategy.md",k:"out",go:"idea"}],
+ e:[["num","rep"],["rev","rep"],["rate","taste"],["rate","dis"],["rev","dis"],["num","dis","",{v:1}],["rep","exp"],["exp","strat"],["rep","fat","",{v:1}],["strat","card","big"],["strat","out","small"],["card","out","yes",{v:1}],["fat","out"],["taste","out"],["dis","ctx"],["dis","cal","",{v:1}],["ctx","out"]]},
+
+you:{p:"main",t:"Your part",ic:"🙋",c:"#4b7bec",d:"The work no bot is allowed to do, and the part that grows the page fastest.",
+ n:[
+ {id:"c",x:0,y:0,ic:"💬",t:"Comment 10 min/day",s:"on big meme pages, in their first hour",k:"you"},
+ {id:"col",x:1,y:0,ic:"🤝",t:"Collab handles",s:"similar pages for shared reels",k:"you"},
+ {id:"r",x:2,y:0,ic:"⭐",t:"Rate posts",s:"👍 / 〰 / 👎 · 1-10 card",k:"you"},
+ {id:"h",x:3,y:0,ic:"✋",t:"Hold anything off",s:"\"Next 24 h\" list",k:"you"},
+ {id:"s",x:4,y:0,ic:"📸",t:"Sunday numbers",s:"until the insights permission is on",k:"you"},
+ {id:"k",x:4,y:1,ic:"🔓",t:"Insights permission",s:"add it to the token once",k:"you"},
+ {id:"a",x:0,y:1,ic:"🗳",t:"Answer strategy cards",s:"approve / reject big changes",k:"you"},
+ {id:"b",x:0,y:2,ic:"💽",t:"Second backup folder",s:"OneDrive / Drive / USB, once",k:"you"},
+ {id:"g",x:2,y:1,ic:"🚀",t:"Reach + better ideas",k:"out"},
+ {id:"never",x:2,y:2,ic:"⛔",t:"Never",s:"bought followers, auto comments/DMs, paid posts without your OK",k:"stop"}],
+ e:[["c","g","",{v:1}],["col","g","",{v:1}],["a","g"],["r","g"],["h","g","",{v:1}],["s","g","",{v:1}]]}
+};
+
+/* ================= ENGINE ================= */
+const $=id=>document.getElementById(id);
+const canvas=$("canvas"),scroll=$("scroll");
+let cur="main",sel=null,LIVE={};
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]));
+const chain=id=>{const a=[];while(id){a.unshift(id);id=FLOWS[id].p}return a};
+const kids=id=>Object.keys(FLOWS).filter(k=>FLOWS[k].p===id);
+
+function tree(){
+ const li=id=>`<li><button data-f="${id}" style="--c:${FLOWS[id].c}" class="${id===cur?"cur":""}"><i class="dot"></i>${FLOWS[id].ic} ${esc(FLOWS[id].t)}</button>${kids(id).length?`<ul>${kids(id).map(li).join("")}</ul>`:""}</li>`;
+ $("tree").innerHTML=li("main");
+ const opts=[];(function w(id,d){opts.push(`<option value="${id}" ${id===cur?"selected":""}>${" ".repeat(d)}${FLOWS[id].ic} ${esc(FLOWS[id].t)}</option>`);kids(id).forEach(k=>w(k,d+1))})("main",0);
+ $("msel").innerHTML=opts.join("");
+}
+$("tree").addEventListener("click",e=>{const b=e.target.closest("button");if(b)go(b.dataset.f)});
+$("msel").addEventListener("change",e=>go(e.target.value));
+
+function go(id,push=true){
+ if(!FLOWS[id])id="main";
+ cur=id;sel=null;
+ if(push)history.pushState({f:id},"","#p="+id);
+ render();
+}
+window.addEventListener("popstate",()=>{const m=location.hash.match(/p=([\w]+)/);cur=m&&FLOWS[m[1]]?m[1]:"main";sel=null;render()});
+
+function render(){
+ const F=FLOWS[cur];
+ document.documentElement.style.setProperty("--fc",F.c);
+ tree();
+ const ch=chain(cur);
+ $("crumbs").innerHTML=ch.map((id,i)=>i===ch.length-1?`<button class="here">${FLOWS[id].ic} ${esc(FLOWS[id].t)}</button>`:`<button data-f="${id}">${FLOWS[id].ic} ${esc(FLOWS[id].t)}</button><span class="sep">›</span>`).join("")+(F.p?`<button class="back" data-f="${F.p}">↑ Up one level</button>`:"");
+ $("crumbs").querySelectorAll("[data-f]").forEach(b=>b.onclick=()=>go(b.dataset.f));
+ $("fhead").style.setProperty("--c",F.c);
+ $("fhead").innerHTML=`<div class="big">${F.ic}</div><div><h3>${esc(F.t)}</h3><p>${esc(F.d)}</p></div>`;
+ const T=scroll.clientWidth<700;            // phone: flow runs top-to-bottom
+ const pos=n=>T?{c:n.y,r:n.x}:{c:n.x,r:n.y};
+ const cols=Math.max(...F.n.map(n=>pos(n).c))+1;
+ canvas.style.gridTemplateColumns=`repeat(${cols},minmax(${T?118:128}px,1fr))`;
+ canvas.style.minWidth=T?"":(cols*150)+"px";
+ canvas.innerHTML=F.n.map((n,i)=>{
+  const p=pos(n),k=n.k||"step",lv=n.live&&LIVE[n.live]?`<div class="lv">${LIVE[n.live]}</div>`:"";
+  return `<button class="node k-${k}${n.go?" go":""}" data-id="${n.id}" style="grid-column:${p.c+1};grid-row:${p.r+1};--c:${F.c};--i:${i}" aria-label="${esc(n.t)}${n.go?" (opens a flow)":""}">${n.go?`<span class="open">open ⤵</span>`:""}<span class="ic">${n.ic||""}</span><span><b>${esc(n.t)}</b>${n.s?`<small>${esc(n.s)}</small>`:""}${lv}</span></button>`}).join("")+`<svg id="svg"></svg><svg id="labs" class="labs"></svg>`;
+ canvas.querySelectorAll(".node").forEach(b=>b.onclick=()=>{const n=F.n.find(x=>x.id===b.dataset.id);if(n.go&&FLOWS[n.go]&&n.go!==cur)go(n.go);else{sel=n.id;detail();canvas.querySelectorAll(".node").forEach(x=>x.classList.toggle("sel",x===b))}});
+ canvas.classList.remove("enter");void canvas.offsetWidth;canvas.classList.add("enter");
+ detail();
+ requestAnimationFrame(()=>edges(T));
+}
+
+function detail(){
+ const F=FLOWS[cur],D=$("detail");D.style.setProperty("--c",F.c);
+ const n=sel&&F.n.find(x=>x.id===sel);
+ if(n){
+  D.innerHTML=`<h4>${n.ic||""} ${esc(n.t)}</h4>${n.s?`<p>${esc(n.s)}</p>`:""}${n.d?`<p>${esc(n.d)}</p>`:""}${n.f?`<p><b>Runs on:</b> <code>${esc(n.f)}</code></p>`:""}${!n.s&&!n.d&&!n.f?`<p style="color:#8a96a0">${n.k==="gate"?"A decision: the labels on the arrows show where each answer goes.":"An end point of this flow."}</p>`:""}`;
+ }else{
+  const g=F.n.filter(x=>x.go&&FLOWS[x.go]&&x.go!==cur);
+  D.innerHTML=`<h4>👆 Click any box</h4><p>Stacked boxes open the flow inside them. Other boxes show their detail here. ${F.n.length} steps in this flow.</p>${g.length?`<div class="gochips">${g.map(x=>`<button data-f="${x.go}">${x.ic} Open: ${esc(FLOWS[x.go].t)} ⤵</button>`).join("")}</div>`:""}`;
+  D.querySelectorAll("[data-f]").forEach(b=>b.onclick=()=>go(b.dataset.f));
+ }
+}
+
+function edges(T){
+ const F=FLOWS[cur],svg=$("svg"),LS=$("labs");if(!svg)return;let labs="";
+ const cr=canvas.getBoundingClientRect();
+ [svg,LS].forEach(x=>{x.setAttribute("width",canvas.scrollWidth);x.setAttribute("height",canvas.scrollHeight)});
+ const R={};canvas.querySelectorAll(".node").forEach(el=>{const r=el.getBoundingClientRect();R[el.dataset.id]={l:r.left-cr.left,t:r.top-cr.top,r:r.right-cr.left,b:r.bottom-cr.top,cx:(r.left+r.right)/2-cr.left,cy:(r.top+r.bottom)/2-cr.top}});
+ let out=`<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa3b5"/></marker></defs>`;
+ const rnd=(pts)=>{ // orthogonal polyline with rounded corners
+  let d=`M${pts[0][0]},${pts[0][1]}`;
+  for(let i=1;i<pts.length-1;i++){const[p0,p1,p2]=[pts[i-1],pts[i],pts[i+1]];
+   const r=Math.min(10,Math.hypot(p1[0]-p0[0],p1[1]-p0[1])/2,Math.hypot(p2[0]-p1[0],p2[1]-p1[1])/2);
+   const a=[p1[0]-Math.sign(p1[0]-p0[0])*r,p1[1]-Math.sign(p1[1]-p0[1])*r],b=[p1[0]+Math.sign(p2[0]-p1[0])*r,p1[1]+Math.sign(p2[1]-p1[1])*r];
+   d+=` L${a[0]},${a[1]} Q${p1[0]},${p1[1]} ${b[0]},${b[1]}`}
+  const l=pts[pts.length-1];return d+` L${l[0]},${l[1]}`};
+ F.e.forEach(([f,t,lab,o])=>{
+  o=o||{};const a=R[f],b=R[t];if(!a||!b)return;
+  let d,lx,ly,end=0;
+  if(o.arc){
+   const side=T?(o.arc==="up"?"left":"right"):o.arc;
+   if(side==="up"||side==="down"){const s=side==="up"?-1:1,ay=s<0?a.t:a.b,by=s<0?b.t:b.b,yy=(s<0?Math.min(ay,by):Math.max(ay,by))+s*34;
+    d=`M${a.cx},${ay} C${a.cx},${yy} ${b.cx},${yy} ${b.cx},${by}`;lx=(a.cx+b.cx)/2;ly=yy+s*-6+(s<0?-2:10)}
+   else{const s=side==="left"?-1:1,ax=s<0?a.l:a.r,bx=s<0?b.l:b.r,xx=Math.max(8,(s<0?Math.min(ax,bx):Math.max(ax,bx))+s*34);
+    d=`M${ax},${a.cy} C${xx},${a.cy} ${xx},${b.cy} ${bx},${b.cy}`;lx=xx+(s<0?4:-4);ly=(a.cy+b.cy)/2;end=s>0?1:0}
+  }else{
+   const dx=b.cx-a.cx,dy=b.cy-a.cy,vfirst=T?!o.v:!!o.v;
+   if(Math.abs(dy)<6){const sx=dx>0?a.r:a.l,tx=dx>0?b.l:b.r;d=rnd([[sx,a.cy],[tx,a.cy]]);lx=(sx+tx)/2;ly=a.cy-7}
+   else if(Math.abs(dx)<6){const sy=dy>0?a.b:a.t,ty=dy>0?b.t:b.b;d=rnd([[a.cx,sy],[a.cx,ty]]);lx=a.cx-8;ly=(sy+ty)/2+4;end=1}
+   else if(!vfirst){const sx=dx>0?a.r:a.l,tx=dx>0?b.l:b.r,mx=(sx+tx)/2;d=rnd([[sx,a.cy],[mx,a.cy],[mx,b.cy],[tx,b.cy]]);lx=mx+6;ly=(a.cy+b.cy)/2}
+   else{const sy=dy>0?a.b:a.t,ty=dy>0?b.t:b.b,my=(sy+ty)/2;d=rnd([[a.cx,sy],[a.cx,my],[b.cx,my],[b.cx,ty]]);lx=(a.cx+b.cx)/2;ly=my-6}
+  }
+  out+=`<path class="edge" d="${d}" marker-end="url(#ah)"/><path class="flowdash" d="${d}"/>`;
+  if(lab){const cls=/^(no|REVISE|all out)/.test(lab)?"n":/^(yes|pass|SHIP)/.test(lab)?"y":"m";
+   const anchor=end?"end":Math.abs(lx-(a.cx+b.cx)/2)<2&&!o.arc?"middle":"start";
+   labs+=`<text class="elab ${cls}" x="${lx}" y="${ly}" text-anchor="${anchor}">${esc(lab)}</text>`}
+ });
+ svg.innerHTML=out;LS.innerHTML=labs;
+}
+let rt;window.addEventListener("resize",()=>{clearTimeout(rt);rt=setTimeout(render,120)});
+(function(){const m=location.hash.match(/p=([\w]+)/);if(m&&FLOWS[m[1]])cur=m[1];history.replaceState({f:cur},"",location.hash||"");render();if(m)setTimeout(()=>$("explorer").scrollIntoView(),50)})();
+if(document.fonts)document.fonts.ready.then(()=>edges(scroll.clientWidth<700));
+
+/* ================= timeline ================= */
+(function(){
+ const tl=$("tl"),P=h=>(h/24*100)+"%";
+ let s='<div class="axis"></div>';
+ for(let h=0;h<=24;h+=3)s+=`<span class="h" style="left:${P(h)}">${String(h).padStart(2,"0")}:00</span>`;
+ s+=`<div class="band" style="left:${P(8)};width:${16/24*100}%;top:92px;background:var(--ink)"></div>`;
+ s+=`<div class="band" style="left:${P(8)};width:${16/24*100}%;top:62px;height:8px;background:repeating-linear-gradient(90deg,var(--orange) 0 4px,transparent 4px ${100/32}%)"></div>`;
+ s+=`<div class="band" style="left:0;width:100%;top:76px;height:8px;background:repeating-linear-gradient(90deg,var(--blue) 0 3px,transparent 3px ${100/96}%)"></div>`;
+ [[8,"Daily job: reels first","var(--purple)",0],[13,"Slot 1","var(--ink)",22],[15,"React check (+22:00, 22:50)","var(--orange)",0],[19.5,"Slot 2","var(--ink)",22],[22.5,"Slot 3","var(--ink)",0],[2.5,"Backup","var(--mute)",22]].forEach(([h,t,c,y])=>s+=`<div class="ev" style="left:${P(h)};top:${y}px;--c:${c}"><i></i>${t}</div>`);
+ const d=new Date(),now=d.getHours()+d.getMinutes()/60;
+ s+=`<div class="now" style="left:${P(now)}"><span>now</span></div>`;
+ tl.innerHTML=s;
+})();
+
+/* ================= live status ================= */
+fetch("data.json?"+Date.now()).then(r=>r.json()).then(d=>{
+ const S=d.summary||{},H=d.health||{},q=d.queue||[];
+ const age=S.updatedTs?(Date.now()/1000-S.updatedTs)/60:999;
+ $("live").textContent=age<40?"● PC online":"● PC offline "+Math.round(age/60)+"h";
+ const cnt=st=>q.filter(x=>x.status===st).length,chip=(c,t)=>`<span class="chip ${c}">${t}</span>`;
+ const fails=(Array.isArray(H)?H.length:0)||cnt("failed");
+ LIVE={idea:chip("ok","daily 08:00"),make:chip(cnt("draft")?"warn":"ok",cnt("draft")+" drafts"),check:chip("ok",q.filter(x=>x.review).length+" reviewed"),
+  appr:chip("ok",cnt("approved")+" scheduled"),post:chip(fails?"bad":"ok",fails?fails+" problem":cnt("posted")+" posted"),meas:chip("warn",(S.followers??"?")+" followers")};
+ const asks=(d.asks||[]).filter(a=>!a.done&&a.status!=="done").length;
+ if(asks)$("asksn").innerHTML=`<b>${asks}</b> open "Needs you" card(s) on the <a href="./#needs">dashboard</a>.`;
+ render();
+}).catch(()=>{$("live").textContent=""});
+</script>
+</body></html>

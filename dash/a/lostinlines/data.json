@@ -1,0 +1,412 @@
+{
+  "growth": {
+    "series": [],
+    "today": 0,
+    "yesterday": null,
+    "needed": 46,
+    "rate": null,
+    "projected": null,
+    "hoursOfData": 0
+  },
+  "best": {
+    "top": [],
+    "avg": {}
+  },
+  "health": [],
+  "summary": {
+    "updatedTs": 1797022563593,
+    "followers": 0,
+    "goal": 5000,
+    "goalBy": "2027-03-31",
+    "checkpoints": [
+      {
+        "n": 5000,
+        "by": "2027-03-31"
+      }
+    ],
+    "daysLeft": 109,
+    "updated": "2026-12-12 02:26",
+    "stats": [
+      {
+        "k": "posted",
+        "v": 0
+      },
+      {
+        "k": "scheduled",
+        "v": 0
+      },
+      {
+        "k": "deleted",
+        "v": 0
+      },
+      {
+        "k": "next post",
+        "v": "-",
+        "time": true
+      },
+      {
+        "k": "needed / day",
+        "v": 46
+      }
+    ],
+    "activity": [],
+    "paused": false
+  },
+  "queue": [],
+  "asks": [
+    {
+      "id": "objective-bloop-burp",
+      "title": "Growth goal for @bloop.burp?",
+      "body": "This account has no growth objective yet, so the planner measures on likes and leans on nothing. Reply with the order to lean on per post, e.g. 'shares reach saves' (follows stay the main goal), plus categories to prefer or avoid if any.",
+      "button": "Answer",
+      "input": "e.g. shares reach saves",
+      "done": false
+    }
+  ],
+  "decisions": {},
+  "system": [
+    {
+      "k": "Publishing",
+      "v": "0 scheduled · 0 posted",
+      "level": "ok",
+      "note": ""
+    },
+    {
+      "k": "Review scores stored",
+      "v": "0 of 0",
+      "level": "ok",
+      "note": "needed to check the judge against real numbers"
+    },
+    {
+      "k": "Rights",
+      "v": "0 upcoming unlicensed film clips",
+      "level": "info",
+      "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
+    },
+    {
+      "k": "Data checks",
+      "v": "all valid",
+      "level": "ok",
+      "note": "0 queue items, 0 metric rows checked"
+    },
+    {
+      "k": "AI quota (Gemini)",
+      "v": "6 calls today",
+      "level": "ok",
+      "note": ""
+    },
+    {
+      "k": "Job backup",
+      "v": "last ok 2026-12-11 03:37",
+      "level": "ok",
+      "note": ""
+    },
+    {
+      "k": "Job sync",
+      "v": "last ok 2026-12-12 02:12",
+      "level": "ok",
+      "note": ""
+    },
+    {
+      "k": "Backup",
+      "v": "last 2026-12-11 03:37 · restore test 2026-12-11 03:37",
+      "level": "amber",
+      "note": "only one copy, on this PC's disk (set [backup] mirror_dir)"
+    },
+    {
+      "k": "Strategy",
+      "v": "0 open · 0 judged",
+      "level": "info",
+      "note": "no recommendation yet: needs 5+ comparable posts per group"
+    },
+    {
+      "k": "Repetition / fatigue",
+      "v": "none",
+      "level": "ok",
+      "note": ""
+    },
+    {
+      "k": "AI review calibration",
+      "level": "info",
+      "v": "0 of your scores · 0 judge scores",
+      "note": "needs 5 posts with both a judge score and your score (has 0)"
+    }
+  ],
+  "intel": {
+    "at": "2026-12-12 02:25",
+    "metric": "likes",
+    "baseline": null,
+    "posted": 0,
+    "comparable": 0,
+    "strategy": [
+      "Not enough comparable posts for strategy claims (0 of 10 needed). Keep the format mix steady and make sure every post gets numbers (insights permission or logs).",
+      "Comparing on likes only: views/reach/shares are not available yet, so reach-based conclusions are not possible."
+    ],
+    "disagreements": [],
+    "groups": {},
+    "experiments": [],
+    "recs": [],
+    "fatigue": {
+      "account": "bloop.burp",
+      "repetition": [],
+      "performance": [],
+      "measured": 0
+    },
+    "objective": "goal follows; per post not set; measuring likes as a stand-in (the others are not available yet)",
+    "baselines": {},
+    "declining": [],
+    "metric_sources": {},
+    "calibration": {
+      "reviewed": 0,
+      "human_scored": 0,
+      "reviewers": {
+        "judge": {
+          "n": 0,
+          "n_with_human": 0,
+          "n_with_audience": 0,
+          "human_note": "needs 5 posts with both a judge score and your score (has 0)",
+          "audience_note": "needs 5 measured posts with a judge score (has 0)"
+        },
+        "hook": {
+          "n": 0,
+          "n_with_human": 0,
+          "n_with_audience": 0,
+          "human_note": "needs 5 posts with both a hook score and your score (has 0)",
+          "audience_note": "needs 5 measured posts with a hook score (has 0)"
+        },
+        "share": {
+          "n": 0,
+          "n_with_human": 0,
+          "n_with_audience": 0,
+          "human_note": "needs 5 posts with both a share score and your score (has 0)",
+          "audience_note": "needs 5 measured posts with a share score (has 0)"
+        }
+      },
+      "judge_verdicts": {
+        "SHIP": 0,
+        "REVISE": 0,
+        "n": 0
+      },
+      "shipped_underperform": "needs 5 measured SHIP posts (has 0)",
+      "rejected_note": "Posts you rejected are never published, so whether they would have done well cannot be measured.",
+      "other_types": {
+        "n": 3,
+        "mean_gap": 4.0,
+        "items": [
+          "forest-solo-reel-v4",
+          "forest-solo-reel-v8",
+          "deadpan-sea-v5"
+        ],
+        "note": "other content types (cinematic, humour), not this account"
+      },
+      "min_n": 5,
+      "your_decisions": {
+        "n": 0,
+        "approve": 0,
+        "hold": 0,
+        "skip": 0,
+        "note": "rates from 5 decisions (has 0)"
+      },
+      "judge_rates": "needs 5 judged posts (has 0)",
+      "ai_vs_you": {
+        "n": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "agree": 0,
+        "fp_ids": [],
+        "fn_ids": [],
+        "note": "needs 5 posts with both a judge verdict and your decision (has 0)"
+      }
+    },
+    "next10": {
+      "at": "2026-12-12 02:25",
+      "objective": "goal follows; per post not set; measuring likes as a stand-in (the others are not available yet)",
+      "objective_configured": false,
+      "metric": "likes",
+      "measured": 0,
+      "mix": {
+        "scheduled": 0,
+        "trend": 0,
+        "exploit": 0,
+        "explore": 10,
+        "experiment": 0
+      },
+      "note": "Mostly exploring: too few measured posts for evidence-led choices.",
+      "slots": [
+        {
+          "n": 1,
+          "slot": "2026-12-12 13:00",
+          "kind": "explore",
+          "category": "bollywood",
+          "topic": null,
+          "title": null,
+          "hook_type": "relatable_situation",
+          "joke_structure": "situation_to_line",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 0 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 2,
+          "slot": "2026-12-12 19:30",
+          "kind": "explore",
+          "category": "college",
+          "topic": null,
+          "title": null,
+          "hook_type": "expectation_vs_reality",
+          "joke_structure": "expectation_vs_reality",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 0 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 3,
+          "slot": "2026-12-12 22:30",
+          "kind": "explore",
+          "category": "cricket",
+          "topic": null,
+          "title": null,
+          "hook_type": "question",
+          "joke_structure": "role_swap",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 0 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 4,
+          "slot": "2026-12-13 13:00",
+          "kind": "explore",
+          "category": "everyday",
+          "topic": null,
+          "title": null,
+          "hook_type": "pov",
+          "joke_structure": "callback",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 0 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 5,
+          "slot": "2026-12-13 19:30",
+          "kind": "explore",
+          "category": "family",
+          "topic": null,
+          "title": null,
+          "hook_type": "callout",
+          "joke_structure": "exaggeration",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 0 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 6,
+          "slot": "2026-12-13 22:30",
+          "kind": "explore",
+          "category": "festival",
+          "topic": null,
+          "title": null,
+          "hook_type": "news_twist",
+          "joke_structure": "literal_reading",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 0 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 7,
+          "slot": "2026-12-14 13:00",
+          "kind": "explore",
+          "category": "food",
+          "topic": null,
+          "title": null,
+          "hook_type": "comparison",
+          "joke_structure": "confession",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 0 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 8,
+          "slot": "2026-12-14 19:30",
+          "kind": "explore",
+          "category": "friends",
+          "topic": null,
+          "title": null,
+          "hook_type": "dialogue",
+          "joke_structure": "comparison",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 0 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 9,
+          "slot": "2026-12-14 22:30",
+          "kind": "explore",
+          "category": "money",
+          "topic": null,
+          "title": null,
+          "hook_type": "relatable_situation",
+          "joke_structure": "reaction",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 0 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 10,
+          "slot": "2026-12-15 13:00",
+          "kind": "explore",
+          "category": "motivation",
+          "topic": null,
+          "title": null,
+          "hook_type": "expectation_vs_reality",
+          "joke_structure": "motivation_line",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 0 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        }
+      ]
+    },
+    "rights": {
+      "by_risk": {},
+      "by_permission": {},
+      "missing_provenance": [],
+      "expired": [],
+      "waiting_ack": [],
+      "acked": 0,
+      "policy": "ack",
+      "unlicensed_pending": 0
+    },
+    "followers": {
+      "current": null,
+      "note": "no follower data yet"
+    },
+    "compare_age_h": 24.0
+  },
+  "handle": "bloop.burp",
+  "label": "lostinlines",
+  "genre": "Punjabi lyric reels: rising releases in the own Ember lyric-view template",
+  "mode": "lyrics",
+  "isDefault": false,
+  "hub": "../../accounts.html",
+  "nAccounts": 2,
+  "events": []
+}
