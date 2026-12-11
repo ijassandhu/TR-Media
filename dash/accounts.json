@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12 03:10",
-  "updatedTs": 1797025234854,
+  "updated": "2026-12-12 03:21",
+  "updatedTs": 1797025883709,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -37,12 +37,12 @@
       ],
       "paused": false,
       "red": 0,
-      "amber": 0,
+      "amber": 1,
       "needs": 2,
       "login": true,
       "last": {
-        "t": "2026-12-12 03:05",
-        "m": "News drafts Lakshya + Eetha archived: no funny real reaction found (real reactions only)"
+        "t": "2026-12-12 03:21",
+        "m": "News reel ready for your OK: openai ka gpt-6.3 astra aa gaya (expires 11:21)"
       }
     },
     {

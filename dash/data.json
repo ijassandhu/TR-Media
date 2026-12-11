@@ -271,7 +271,7 @@
     "needed": 261,
     "rate": 4.8,
     "projected": 141,
-    "hoursOfData": 79.2
+    "hoursOfData": 79.4
   },
   "best": {
     "top": [
@@ -313,9 +313,15 @@
       }
     }
   },
-  "health": [],
+  "health": [
+    {
+      "level": "amber",
+      "id": "newsdraft-20261212-032113",
+      "msg": "News reel waiting for your OK: openai ka gpt-6.3 astra aa gaya. Open Posts > Drafts and tap approve before 11:21. It uses the official clip (clip: OpenAI): your approve tap is also your rights OK."
+    }
+  ],
   "summary": {
-    "updatedTs": 1797025234808,
+    "updatedTs": 1797025882878,
     "followers": 49,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -334,7 +340,7 @@
       }
     ],
     "daysLeft": 19,
-    "updated": "2026-12-12 03:10",
+    "updated": "2026-12-12 03:21",
     "stats": [
       {
         "k": "posted",
@@ -359,6 +365,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-12 03:21",
+        "m": "News reel ready for your OK: openai ka gpt-6.3 astra aa gaya (expires 11:21)"
+      },
       {
         "t": "2026-12-12 03:05",
         "m": "News drafts Lakshya + Eetha archived: no funny real reaction found (real reactions only)"
@@ -514,10 +524,6 @@
       {
         "t": "2026-12-09 20:37",
         "m": "Bareilly Ki Barfi dhanteras flex queued 19 Dec 22:30; 1 slot left (22 Dec 19:30)"
-      },
-      {
-        "t": "2026-12-09 20:29",
-        "m": "Hindi Medium lehenga reel queued 21 Dec 13:00; 2 drawn-reel slots left to refill"
       }
     ],
     "paused": false
@@ -918,6 +924,32 @@
       "note": "",
       "verdict": "",
       "error": ""
+    },
+    {
+      "id": "20261212-032113",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "openai ne gpt-6.3 astra launch kar diya, paid users ko ab 3x zyada usage milega 🤖\ntumhara limit kitni der mein khatam ho jaata hai?\n\n#chatgpt #openai #gpt63astra #aitools #thodarelatable",
+      "title": "openai ka gpt-6.3 astra aa gaya",
+      "media": {
+        "video": "media/20261212-032113.mp4"
+      },
+      "thumb": "thumbs/20261212-032113.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
     }
   ],
   "asks": [
@@ -1056,7 +1088,7 @@
     },
     {
       "k": "Rights",
-      "v": "4 licensed · 3 unclear rights · 3 original content · 2 no permission",
+      "v": "4 licensed · 3 unclear rights · 3 original content · 3 no permission",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -1064,7 +1096,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "87 queue items, 3044 metric rows checked"
+      "note": "88 queue items, 3044 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -1122,7 +1154,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-12 03:05",
+      "v": "last ok 2026-12-12 03:10",
       "level": "ok",
       "note": ""
     },
@@ -1158,7 +1190,7 @@
     },
     {
       "k": "Task TR-dash-sync",
-      "v": "last result 267009",
+      "v": "last result 0",
       "level": "ok",
       "note": ""
     },
@@ -2106,7 +2138,7 @@
       }
     },
     "next10": {
-      "at": "2026-12-12 02:10",
+      "at": "2026-12-12 03:21",
       "objective": "goal follows; per post shares > reach > saved; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "likes",
@@ -2126,7 +2158,7 @@
           "kind": "scheduled",
           "category": "cricket",
           "topic": null,
-          "title": "37 mein pehli test century, 122* vs south africa 🏏",
+          "title": "At 37, Harmanpreet Kaur hits her first Test century",
           "hook_type": null,
           "joke_structure": null,
           "reason": "already approved for this slot",
@@ -2141,7 +2173,7 @@
           "kind": "scheduled",
           "category": "news",
           "topic": null,
-          "title": "gukesh loses the world chess title, javokhir sindarov is the",
+          "title": "Gukesh loses the world title",
           "hook_type": null,
           "joke_structure": null,
           "reason": "already approved for this slot",
@@ -2154,12 +2186,12 @@
           "n": 3,
           "slot": "2026-12-12 19:30",
           "kind": "trend",
-          "category": "money",
-          "topic": "kfintech ipo allotment status",
+          "category": "bollywood",
+          "topic": "kiss",
           "title": null,
           "hook_type": "expectation_vs_reality",
           "joke_structure": "situation_to_line",
-          "reason": "performance: no evidence yet (2 measured of 5 needed); trend: trend: kfintech ipo allotment status; novelty: 3 of the last/next 12 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: trend: kiss; novelty: 1 of the last/next 12 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -2170,14 +2202,14 @@
           "slot": "2026-12-12 22:30",
           "kind": "trend",
           "category": "news",
-          "topic": "शिवगंगा एक्सप्रेस",
+          "topic": "gpt 6.3 astra",
           "title": null,
           "hook_type": "question",
           "joke_structure": "expectation_vs_reality",
-          "reason": "performance: no evidence yet (1 measured of 5 needed); trend: trend: शिवगंगा एक्सप्रेस; novelty: 2 of the last/next 12 posts",
+          "reason": "performance: no evidence yet (1 measured of 5 needed); trend: trend: gpt 6.3 astra; novelty: 2 of the last/next 12 posts",
           "confidence": "low",
           "warn": null,
-          "ready_draft": "20261212-012143",
+          "ready_draft": "20261212-032113",
           "experiment": null
         },
         {
@@ -2189,11 +2221,11 @@
           "title": null,
           "hook_type": "pov",
           "joke_structure": "role_swap",
-          "reason": "experiment trial_reels_v1: make this post with trial = true (Trial Reels (shown to non-followers first) get more views than regular reels); performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 12 posts",
+          "reason": "experiment length_v1: make this post with length = >12s (Reels longer than 12 s get fewer views than 7-12 s reels); performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 12 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
-          "experiment": "trial_reels_v1"
+          "experiment": "length_v1"
         },
         {
           "n": 6,
@@ -2274,13 +2306,13 @@
     },
     "rights": {
       "by_risk": {
-        "high": 5,
+        "high": 6,
         "low": 7
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 2,
+        "NO_PERMISSION": 3,
         "LICENSED": 4
       },
       "missing_provenance": [],
@@ -2288,7 +2320,7 @@
       "waiting_ack": [],
       "acked": 0,
       "policy": "ack",
-      "unlicensed_pending": 0
+      "unlicensed_pending": 1
     },
     "followers": {
       "current": 49,
