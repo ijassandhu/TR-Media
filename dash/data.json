@@ -218,8 +218,8 @@
     "yesterday": 5,
     "needed": 248,
     "rate": 5.9,
-    "projected": 168,
-    "hoursOfData": 64.7
+    "projected": 167,
+    "hoursOfData": 64.9
   },
   "best": {
     "top": [
@@ -274,7 +274,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1796973044624,
+    "updatedTs": 1796973934390,
     "followers": 49,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -293,7 +293,7 @@
       }
     ],
     "daysLeft": 20,
-    "updated": "2026-12-11 12:40",
+    "updated": "2026-12-11 12:55",
     "stats": [
       {
         "k": "posted",
@@ -2259,7 +2259,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-11 12:26",
+      "v": "last ok 2026-12-11 12:40",
       "level": "ok",
       "note": ""
     },
@@ -3147,16 +3147,16 @@
       }
     },
     "next10": {
-      "at": "2026-12-11 11:40",
+      "at": "2026-12-11 12:55",
       "objective": "goal follows; per post shares > reach > saved; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "likes",
       "measured": 6,
       "mix": {
-        "scheduled": 8,
+        "scheduled": 7,
         "trend": 0,
         "exploit": 0,
-        "explore": 1,
+        "explore": 2,
         "experiment": 1
       },
       "note": "Mostly exploring: too few measured posts for evidence-led choices.",
@@ -3165,9 +3165,9 @@
           "n": 1,
           "slot": "2026-12-11 22:30",
           "kind": "scheduled",
-          "category": "friends",
+          "category": "movies",
           "topic": null,
-          "title": "agar tum normal ho toh main sridevi hoon 😭",
+          "title": "har shaadi mein ek chachaji ko chill pill chahiye 💊",
           "hook_type": null,
           "joke_structure": null,
           "reason": "already approved for this slot",
@@ -3180,9 +3180,9 @@
           "n": 2,
           "slot": "2026-12-12 13:00",
           "kind": "scheduled",
-          "category": "college",
+          "category": "movies",
           "topic": null,
-          "title": "dahi shakkar kha li, ab syllabus apne aap ho jayega 😌",
+          "title": "seedha likho toh ignore, lamba likho toh lecture 📧",
           "hook_type": null,
           "joke_structure": null,
           "reason": "already approved for this slot",
@@ -3284,21 +3284,6 @@
         {
           "n": 9,
           "slot": "2026-12-14 19:30",
-          "kind": "scheduled",
-          "category": "comedy",
-          "topic": null,
-          "title": "order late ho toh main karan arjun wali maa, delivery wala d",
-          "hook_type": null,
-          "joke_structure": null,
-          "reason": "already approved for this slot",
-          "confidence": "-",
-          "warn": null,
-          "ready_draft": null,
-          "experiment": null
-        },
-        {
-          "n": 10,
-          "slot": "2026-12-14 22:30",
           "kind": "explore",
           "category": "motivation",
           "topic": null,
@@ -3309,6 +3294,21 @@
           "confidence": "low",
           "warn": null,
           "ready_draft": "20261209-191310",
+          "experiment": null
+        },
+        {
+          "n": 10,
+          "slot": "2026-12-14 22:30",
+          "kind": "explore",
+          "category": "weather",
+          "topic": null,
+          "title": null,
+          "hook_type": "pov",
+          "joke_structure": "role_swap",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 13 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": "20261208-190038",
           "experiment": null
         }
       ]
