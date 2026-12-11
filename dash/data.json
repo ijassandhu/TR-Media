@@ -235,7 +235,7 @@
     "needed": 248,
     "rate": 5.5,
     "projected": 159,
-    "hoursOfData": 69.9
+    "hoursOfData": 70.0
   },
   "best": {
     "top": [
@@ -295,7 +295,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1796991982539,
+    "updatedTs": 1796992041024,
     "followers": 49,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -314,7 +314,7 @@
       }
     ],
     "daysLeft": 20,
-    "updated": "2026-12-11 17:56",
+    "updated": "2026-12-11 17:57",
     "stats": [
       {
         "k": "posted",
@@ -322,7 +322,7 @@
       },
       {
         "k": "scheduled",
-        "v": 9
+        "v": 2
       },
       {
         "k": "deleted",
@@ -1783,24 +1783,22 @@
     {
       "id": "20261209-192134",
       "kind": "reel",
-      "status": "approved",
+      "status": "draft",
       "n": 0,
-      "not_before": "2026-12-14 13:00",
+      "not_before": "",
       "posted": "",
       "permalink": "",
       "caption": "dear zindagi ki sabse sahi baat: steering apne haath mein 🚗\nus dost ko bhejo jo sabki sunta hai, apni nahi\n\n#dearzindagi #shahrukhkhan #lifeadvice #bollywooddialogues #thodarelatable",
       "title": "Dear Zindagi",
-      "media": {
-        "video": "media/20261209-192134.mp4"
-      },
+      "media": {},
       "thumb": "thumbs/20261209-192134.jpg",
       "perf": {},
       "perf_note": "",
       "review": null,
       "trial": false,
-      "bank": "",
+      "bank": "2026-12-19 19:30",
       "film": true,
-      "hold_reason": "",
+      "hold_reason": "held by user 2026-12-11",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -1809,16 +1807,14 @@
     {
       "id": "20261209-192439",
       "kind": "reel",
-      "status": "approved",
+      "status": "draft",
       "n": 0,
-      "not_before": "2026-12-12 13:00",
+      "not_before": "",
       "posted": "",
       "permalink": "",
       "caption": "dil toota hai par bhookh nahi 😭\nus dost ko tag karo jo tumhare breakup pe bhi roast karta hai\n\n#rockstar #ranbirkapoor #breakupmemes #bollywoodmemes #thodarelatable",
       "title": "Rockstar",
-      "media": {
-        "video": "media/20261209-192439.mp4"
-      },
+      "media": {},
       "thumb": "thumbs/20261209-192439.jpg",
       "perf": {},
       "perf_note": "",
@@ -1831,9 +1827,9 @@
         "at": "2026-12-10 18:08"
       },
       "trial": false,
-      "bank": "",
+      "bank": "2026-12-21 19:30",
       "film": true,
-      "hold_reason": "",
+      "hold_reason": "held by user 2026-12-11",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -1842,16 +1838,14 @@
     {
       "id": "20261209-193308",
       "kind": "reel",
-      "status": "approved",
+      "status": "draft",
       "n": 0,
-      "not_before": "2026-12-12 22:30",
+      "not_before": "",
       "posted": "",
       "permalink": "",
       "caption": "appraisal mein promise: 15 saal mein boss jaisa ban jaoge 😭\nus colleague ko bhejo jo abhi bhi vp banne ke sapne dekh raha hai\n\n#tamasha #ranbirkapoor #officememes #appraisal #thodarelatable",
       "title": "Tamasha",
-      "media": {
-        "video": "media/20261209-193308.mp4"
-      },
+      "media": {},
       "thumb": "thumbs/20261209-193308.jpg",
       "perf": {},
       "perf_note": "",
@@ -1864,9 +1858,9 @@
         "at": "2026-12-10 18:08"
       },
       "trial": false,
-      "bank": "",
+      "bank": "2026-12-17 13:00",
       "film": true,
-      "hold_reason": "",
+      "hold_reason": "held by user 2026-12-11",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -1956,24 +1950,22 @@
     {
       "id": "20261209-201722",
       "kind": "reel",
-      "status": "approved",
+      "status": "draft",
       "n": 0,
-      "not_before": "2026-12-12 19:30",
+      "not_before": "",
       "posted": "",
       "permalink": "",
       "caption": "dost gaye, bill reh gaya 😭\nus dost ko tag karo jo bill ke time washroom chala jaata hai\n\n#jollyllb3 #akshaykumar #arshadwarsi #bollywoodmemes #thodarelatable",
       "title": "Jolly LLB 3",
-      "media": {
-        "video": "media/20261209-201722.mp4"
-      },
+      "media": {},
       "thumb": "thumbs/20261209-201722.jpg",
       "perf": {},
       "perf_note": "",
       "review": null,
       "trial": false,
-      "bank": "",
+      "bank": "2026-12-15 13:00",
       "film": true,
-      "hold_reason": "",
+      "hold_reason": "held by user 2026-12-11",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -1982,24 +1974,22 @@
     {
       "id": "20261209-202230",
       "kind": "reel",
-      "status": "approved",
+      "status": "draft",
       "n": 0,
-      "not_before": "2026-12-13 13:00",
+      "not_before": "",
       "posted": "",
       "permalink": "",
       "caption": "dukaan wale bhaiya ki marketing > mba 🛍️\nshaadi ki shopping wale group mein bhejo\n\n#hindimedium #irrfankhan #shaadiseason #bollywoodmemes #thodarelatable",
       "title": "Hindi Medium",
-      "media": {
-        "video": "media/20261209-202230.mp4"
-      },
+      "media": {},
       "thumb": "thumbs/20261209-202230.jpg",
       "perf": {},
       "perf_note": "",
       "review": null,
       "trial": false,
-      "bank": "",
+      "bank": "2026-12-21 13:00",
       "film": true,
-      "hold_reason": "",
+      "hold_reason": "held by user 2026-12-11",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -2008,24 +1998,22 @@
     {
       "id": "20261209-203724",
       "kind": "reel",
-      "status": "approved",
+      "status": "draft",
       "n": 0,
-      "not_before": "2026-12-13 22:30",
+      "not_before": "",
       "posted": "",
       "permalink": "",
       "caption": "rishta pakka karne ka confidence 💸\nus dost ko bhejo jo agle hafte uske papa se milne ja raha hai\n\n#bareillykibarfi #rajkummarrao #pankajtripathi #bollywoodmemes #thodarelatable",
       "title": "Bareilly Ki Barfi",
-      "media": {
-        "video": "media/20261209-203724.mp4"
-      },
+      "media": {},
       "thumb": "thumbs/20261209-203724.jpg",
       "perf": {},
       "perf_note": "",
       "review": null,
       "trial": false,
-      "bank": "",
+      "bank": "2026-12-19 22:30",
       "film": true,
-      "hold_reason": "",
+      "hold_reason": "held by user 2026-12-11",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -2034,16 +2022,14 @@
     {
       "id": "20261209-210352",
       "kind": "reel",
-      "status": "approved",
+      "status": "draft",
       "n": 0,
-      "not_before": "2026-12-13 19:30",
+      "not_before": "",
       "posted": "",
       "permalink": "",
       "caption": "har ghar mein ek aisa hr hota hai 🧓\nus dost ko bhejo jiske papa cab wale se bhi kundli milaate hain\n\n#piku #irrfankhan #amitabhbachchan #bollywoodmemes #thodarelatable",
       "title": "Piku",
-      "media": {
-        "video": "media/20261209-210352.mp4"
-      },
+      "media": {},
       "thumb": "thumbs/20261209-210352.jpg",
       "perf": {},
       "perf_note": "",
@@ -2056,9 +2042,9 @@
         "at": "2026-12-10 18:08"
       },
       "trial": false,
-      "bank": "",
+      "bank": "2026-12-23 13:00",
       "film": true,
-      "hold_reason": "",
+      "hold_reason": "held by user 2026-12-11",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -2270,13 +2256,13 @@
     },
     {
       "k": "Publishing",
-      "v": "9 scheduled · 8 posted",
+      "v": "2 scheduled · 8 posted",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Review scores stored",
-      "v": "5 of 16",
+      "v": "2 of 9",
       "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
@@ -2284,7 +2270,7 @@
       "k": "Rights",
       "v": "30 no permission · 18 original content · 12 unclear rights · 1 licensed",
       "level": "amber",
-      "note": "9 upcoming with unknown source (unclear rights). 7 scheduled post(s) wait for your rights tap (card in Needs you). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
+      "note": "9 upcoming with unknown source (unclear rights). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
     {
       "k": "Data checks",
@@ -2354,7 +2340,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-11 17:40",
+      "v": "last ok 2026-12-11 17:56",
       "level": "ok",
       "note": ""
     },
@@ -3518,15 +3504,7 @@
         "20261209-215134"
       ],
       "expired": [],
-      "waiting_ack": [
-        "20261209-192134",
-        "20261209-192439",
-        "20261209-193308",
-        "20261209-201722",
-        "20261209-202230",
-        "20261209-203724",
-        "20261209-210352"
-      ],
+      "waiting_ack": [],
       "acked": 0,
       "policy": "ack",
       "unlicensed_pending": 37
