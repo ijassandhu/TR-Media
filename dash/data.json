@@ -309,7 +309,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1796997543264,
+    "updatedTs": 1796997567834,
     "followers": 49,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -353,6 +353,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-11 19:29",
+        "m": "Harmanpreet + Gukesh are now reels with music (tomorrow 09:30, 13:00); all 4 news posts are reels"
+      },
       {
         "t": "2026-12-11 19:09",
         "m": "K3G is now a reel with music (cinema footage + SRK/Kajol photo), 19:30"
@@ -508,10 +512,6 @@
       {
         "t": "2026-12-09 18:30",
         "m": "Queued film reels: Stree 11 Dec, Munna Bhai 18 Dec, Bhool Bhulaiyaa 20 Dec, Dil Chahta Hai 26 Dec, Golmaal Again 28 Dec"
-      },
-      {
-        "t": "2026-12-09 18:15",
-        "m": "Film reels queued for 24, 25, 27, 28 Dec (Chennai Express, Dabangg, YJHD, Golmaal Again); DCH, Stree, Munna in review"
       }
     ],
     "paused": false
@@ -2406,7 +2406,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-11 19:25",
+      "v": "last ok 2026-12-11 19:29",
       "level": "ok",
       "note": ""
     },
