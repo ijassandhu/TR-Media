@@ -249,9 +249,9 @@
     "today": 0,
     "yesterday": 5,
     "needed": 248,
-    "rate": 5.2,
+    "rate": 5.1,
     "projected": 152,
-    "hoursOfData": 74.4
+    "hoursOfData": 74.7
   },
   "best": {
     "top": [
@@ -287,18 +287,13 @@
         "views": null
       },
       "reels": {
-        "n": 8,
-        "likes": 1.5,
+        "n": 9,
+        "likes": 1.3,
         "views": null
       }
     }
   },
   "health": [
-    {
-      "level": "amber",
-      "id": "norev-20261211-184529",
-      "msg": "No stored review score: 20261211-184529 (postmeta.py review)"
-    },
     {
       "level": "amber",
       "id": "norev-20261211-192856",
@@ -316,7 +311,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797008138002,
+    "updatedTs": 1797009034714,
     "followers": 49,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -335,15 +330,15 @@
       }
     ],
     "daysLeft": 20,
-    "updated": "2026-12-11 22:25",
+    "updated": "2026-12-11 22:40",
     "stats": [
       {
         "k": "posted",
-        "v": 9
+        "v": 10
       },
       {
         "k": "scheduled",
-        "v": 3
+        "v": 2
       },
       {
         "k": "deleted",
@@ -351,7 +346,7 @@
       },
       {
         "k": "next post",
-        "v": "2026-12-11 22:30",
+        "v": "2026-12-12 09:30",
         "time": true
       },
       {
@@ -2127,16 +2122,14 @@
     {
       "id": "20261211-184529",
       "kind": "reel",
-      "status": "approved",
+      "status": "posted",
       "n": 0,
       "not_before": "2026-12-11 22:30",
-      "posted": "",
-      "permalink": "",
+      "posted": "2026-12-11 22:30",
+      "permalink": "https://www.instagram.com/reel/Dg0NoLNNY9N/",
       "caption": "us ne h-1b ki minimum salary badha di, 9 feb 2027 se lagu 💸\ntumhare group mein US wala plan kiska hai?\n\n#h1b #h1bvisa #usvisa #indiansinusa #thodarelatable",
       "title": "",
-      "media": {
-        "video": "media/20261211-184529.mp4"
-      },
+      "media": {},
       "thumb": "thumbs/20261211-184529.jpg",
       "perf": {},
       "perf_note": "",
@@ -2330,7 +2323,7 @@
     },
     {
       "k": "Publishing",
-      "v": "3 scheduled · 9 posted",
+      "v": "2 scheduled · 10 posted",
       "level": "ok",
       "note": ""
     },
@@ -2402,7 +2395,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-11 22:00",
+      "v": "last ok 2026-12-11 22:30",
       "level": "ok",
       "note": ""
     },
@@ -2414,7 +2407,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-11 22:10",
+      "v": "last ok 2026-12-11 22:25",
       "level": "ok",
       "note": ""
     },
