@@ -20,7 +20,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797026134817,
+    "updatedTs": 1797026780822,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -31,7 +31,7 @@
       }
     ],
     "daysLeft": 109,
-    "updated": "2026-12-12 03:25",
+    "updated": "2026-12-12 03:36",
     "stats": [
       {
         "k": "posted",
@@ -177,7 +177,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-12 03:23",
+      "v": "last ok 2026-12-12 03:25",
       "level": "ok",
       "note": ""
     },
@@ -485,8 +485,9 @@
   "label": "lostinlines",
   "genre": "Punjabi lyric reels: rising releases in the own Ember lyric-view template",
   "mode": "lyrics",
+  "setup": false,
   "isDefault": false,
   "hub": "../../accounts.html",
-  "nAccounts": 2,
+  "nAccounts": 3,
   "events": []
 }

@@ -1,12 +1,13 @@
 {
-  "updated": "2026-12-12 03:25",
-  "updatedTs": 1797026134827,
+  "updated": "2026-12-12 03:36",
+  "updatedTs": 1797026781645,
   "accounts": [
     {
       "handle": "thoda.relatable",
       "label": "Thoda Relatable",
       "genre": "India trending updates as news cards with a Hinglish relatable twist",
       "mode": "news",
+      "setup": false,
       "url": "./",
       "followers": 49,
       "goal": 5000,
@@ -50,6 +51,7 @@
       "label": "lostinlines",
       "genre": "Punjabi lyric reels: rising releases in the own Ember lyric-view template",
       "mode": "lyrics",
+      "setup": false,
       "url": "a/lostinlines/",
       "followers": 0,
       "goal": 5000,
@@ -87,6 +89,47 @@
         "t": "2026-12-12 02:52",
         "m": "Lyric autopilot live: one Ember lyric reel a day, posted by hand with Use audio. First: Caramel - Amrinder Gill, from 0:42, around 19:30 today"
       }
+    },
+    {
+      "handle": "ezcodesnippets",
+      "label": "ezcodesnippets",
+      "genre": "Tech explained: animated how-it-works explainers + daily tech/AI news, Hinglish or English per topic",
+      "mode": "tech",
+      "setup": true,
+      "url": "a/ezcodesnippets/",
+      "followers": 0,
+      "goal": 5000,
+      "goalBy": "2027-03-31",
+      "today": 0,
+      "stats": [
+        {
+          "k": "posted",
+          "v": 0
+        },
+        {
+          "k": "scheduled",
+          "v": 0
+        },
+        {
+          "k": "deleted",
+          "v": 0
+        },
+        {
+          "k": "next post",
+          "v": "-",
+          "time": true
+        },
+        {
+          "k": "needed / day",
+          "v": 46
+        }
+      ],
+      "paused": false,
+      "red": 0,
+      "amber": 0,
+      "needs": 1,
+      "login": false,
+      "last": {}
     }
   ]
 }

@@ -1,0 +1,170 @@
+{
+  "growth": {
+    "series": [],
+    "today": 0,
+    "yesterday": null,
+    "needed": 46,
+    "rate": null,
+    "projected": null,
+    "hoursOfData": 0
+  },
+  "best": {
+    "top": [],
+    "avg": {}
+  },
+  "health": [],
+  "summary": {
+    "updatedTs": 1797026780834,
+    "followers": 0,
+    "goal": 5000,
+    "goalBy": "2027-03-31",
+    "checkpoints": [
+      {
+        "n": 5000,
+        "by": "2027-03-31"
+      }
+    ],
+    "daysLeft": 109,
+    "updated": "2026-12-12 03:36",
+    "stats": [
+      {
+        "k": "posted",
+        "v": 0
+      },
+      {
+        "k": "scheduled",
+        "v": 0
+      },
+      {
+        "k": "deleted",
+        "v": 0
+      },
+      {
+        "k": "next post",
+        "v": "-",
+        "time": true
+      },
+      {
+        "k": "needed / day",
+        "v": 46
+      }
+    ],
+    "activity": [],
+    "paused": false
+  },
+  "queue": [],
+  "asks": [
+    {
+      "id": "setup-ezcodesnippets",
+      "title": "Set up @ezcodesnippets (3 steps, about 10 min)",
+      "body": "1) Instagram app: switch the account to Professional (Creator), category Science, Technology & Engineering, and link it to a Facebook Page. 2) Archive the old posts and paste the new bio: tech jo roz use karte ho, ab samjho bhi / ai, phones, apps: 30 sec mein explained / new reel daily. Name field: <page name> | tech explained. 3) On the PC, in YOUR terminal: python -I pages/_tools/ig_post.py setup ezcodesnippets (never paste the token in chat). Reply done when finished. Nothing posts until you pick a look in the style test and approve each reel.",
+      "button": "Answer",
+      "input": "done / question",
+      "done": false
+    }
+  ],
+  "decisions": {},
+  "system": [
+    {
+      "k": "Publishing",
+      "v": "0 scheduled · 0 posted",
+      "level": "ok",
+      "note": ""
+    },
+    {
+      "k": "Review scores stored",
+      "v": "0 of 0",
+      "level": "ok",
+      "note": "needed to check the judge against real numbers"
+    },
+    {
+      "k": "Rights",
+      "v": "0 upcoming unlicensed film clips",
+      "level": "info",
+      "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
+    },
+    {
+      "k": "Data checks",
+      "v": "all valid",
+      "level": "ok",
+      "note": "0 queue items, 0 metric rows checked"
+    },
+    {
+      "k": "AI quota (Gemini)",
+      "v": "17 calls today · 2 model(s) refused",
+      "level": "amber",
+      "note": "gemini-3.8-flash, gemini-3.7-flash"
+    },
+    {
+      "k": "Job backup",
+      "v": "last ok 2026-12-12 02:31",
+      "level": "ok",
+      "note": ""
+    },
+    {
+      "k": "Job sync",
+      "v": "last ok 2026-12-12 03:25",
+      "level": "ok",
+      "note": ""
+    },
+    {
+      "k": "Backup",
+      "v": "last 2026-12-12 02:31 · restore test 2026-12-11 03:37",
+      "level": "amber",
+      "note": "only one copy, on this PC's disk (set [backup] mirror_dir)"
+    },
+    {
+      "k": "Strategy",
+      "v": "0 open · 0 judged",
+      "level": "info",
+      "note": "no recommendation yet: needs 5+ comparable posts per group"
+    },
+    {
+      "k": "Repetition / fatigue",
+      "v": "none",
+      "level": "ok",
+      "note": ""
+    }
+  ],
+  "intel": {
+    "at": null,
+    "metric": null,
+    "baseline": null,
+    "posted": null,
+    "comparable": null,
+    "strategy": null,
+    "disagreements": [],
+    "groups": {},
+    "experiments": [],
+    "recs": [],
+    "fatigue": {},
+    "objective": null,
+    "baselines": {},
+    "declining": [],
+    "metric_sources": {},
+    "rights": {
+      "by_risk": {},
+      "by_permission": {},
+      "missing_provenance": [],
+      "expired": [],
+      "waiting_ack": [],
+      "acked": 0,
+      "policy": "ack",
+      "unlicensed_pending": 0
+    },
+    "followers": {
+      "current": null,
+      "note": "no follower data yet"
+    },
+    "compare_age_h": 24.0
+  },
+  "handle": "ezcodesnippets",
+  "label": "ezcodesnippets",
+  "genre": "Tech explained: animated how-it-works explainers + daily tech/AI news, Hinglish or English per topic",
+  "mode": "tech",
+  "setup": true,
+  "isDefault": false,
+  "hub": "../../accounts.html",
+  "nAccounts": 3,
+  "events": []
+}
