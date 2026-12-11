@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12 02:26",
-  "updatedTs": 1797022582733,
+  "updated": "2026-12-12 02:40",
+  "updatedTs": 1797023441476,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -81,9 +81,12 @@
       "paused": false,
       "red": 0,
       "amber": 1,
-      "needs": 1,
+      "needs": 3,
       "login": false,
-      "last": {}
+      "last": {
+        "t": "2026-12-12 02:39",
+        "m": "Today's lyric reel is ready: Aa Khada Jatt (Use audio from 0:52); 4 line(s) need your check"
+      }
     }
   ]
 }
