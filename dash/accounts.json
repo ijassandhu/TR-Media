@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12 02:52",
-  "updatedTs": 1797024154999,
+  "updated": "2026-12-12 03:05",
+  "updatedTs": 1797024910777,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -36,13 +36,13 @@
         }
       ],
       "paused": false,
-      "red": 0,
-      "amber": 2,
+      "red": 1,
+      "amber": 0,
       "needs": 2,
       "login": true,
       "last": {
-        "t": "2026-12-12 02:26",
-        "m": "Dashboard check: 1 mismatch(es), Claude will fix: @bloop.burp: 20261212-022609 (approved) missing on the dashboard"
+        "t": "2026-12-12 03:05",
+        "m": "News drafts Lakshya + Eetha archived: no funny real reaction found (real reactions only)"
       }
     },
     {
@@ -79,7 +79,7 @@
         }
       ],
       "paused": false,
-      "red": 0,
+      "red": 1,
       "amber": 1,
       "needs": 3,
       "login": false,

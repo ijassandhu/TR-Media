@@ -260,6 +260,10 @@
       {
         "t": "2026-12-12 01:00",
         "f": 49
+      },
+      {
+        "t": "2026-12-12 02:00",
+        "f": 49
       }
     ],
     "today": 0,
@@ -267,7 +271,7 @@
     "needed": 261,
     "rate": 4.9,
     "projected": 141,
-    "hoursOfData": 78.9
+    "hoursOfData": 79.1
   },
   "best": {
     "top": [
@@ -311,18 +315,13 @@
   },
   "health": [
     {
-      "level": "amber",
-      "id": "newsdraft-20261212-012143",
-      "msg": "News reel waiting for your OK: Lakshya Sen beats the world champion. Open Posts > Drafts and tap approve before 09:21. It uses the official clip (third-party): your approve tap is also your rights OK."
-    },
-    {
-      "level": "amber",
-      "id": "newsdraft-20261212-012209",
-      "msg": "News reel waiting for your OK: Eetha's day 8 beats its opening day. Open Posts > Drafts and tap approve before 09:22. It uses the official clip (third-party): your approve tap is also your rights OK."
+      "level": "red",
+      "id": "sys-job-sync",
+      "msg": "Job sync: last run error: RuntimeError: git add failed (3221225786): "
     }
   ],
   "summary": {
-    "updatedTs": 1797024154959,
+    "updatedTs": 1797024910737,
     "followers": 49,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -341,7 +340,7 @@
       }
     ],
     "daysLeft": 19,
-    "updated": "2026-12-12 02:52",
+    "updated": "2026-12-12 03:05",
     "stats": [
       {
         "k": "posted",
@@ -366,6 +365,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-12 03:05",
+        "m": "News drafts Lakshya + Eetha archived: no funny real reaction found (real reactions only)"
+      },
       {
         "t": "2026-12-12 02:26",
         "m": "Dashboard check: 1 mismatch(es), Claude will fix: @bloop.burp: 20261212-022609 (approved) missing on the dashboard"
@@ -521,10 +524,6 @@
       {
         "t": "2026-12-09 20:29",
         "m": "Hindi Medium lehenga reel queued 21 Dec 13:00; 2 drawn-reel slots left to refill"
-      },
-      {
-        "t": "2026-12-09 19:43",
-        "m": "Drawn reels set back to drafts (user: film only); 7 new film reels in progress for their slots"
       }
     ],
     "paused": false
@@ -925,58 +924,6 @@
       "note": "",
       "verdict": "",
       "error": ""
-    },
-    {
-      "id": "20261212-012143",
-      "kind": "reel",
-      "status": "draft",
-      "n": 0,
-      "not_before": "",
-      "posted": "",
-      "permalink": "",
-      "caption": "lakshya sen beat reigning world champion alex lanier 21-12, 21-13 in 45 minutes to reach the world tour finals semis 🏸\n45 minute mein aaj tumne kya kiya?\n\n#lakshyasen #badminton #bwfworldtourfinals #indiansport #thodarelatable",
-      "title": "Lakshya Sen beats the world champion",
-      "media": {
-        "video": "media/20261212-012143.mp4"
-      },
-      "thumb": "thumbs/20261212-012143.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": null,
-      "trial": false,
-      "bank": "",
-      "film": true,
-      "hold_reason": "",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
-    },
-    {
-      "id": "20261212-012209",
-      "kind": "reel",
-      "status": "draft",
-      "n": 0,
-      "not_before": "",
-      "posted": "",
-      "permalink": "",
-      "caption": "eetha made more on its second friday than on its opening day, near 60 crore in india in eight days 🍿\n8 din mein tumhara kitna bacha?\n\n#eetha #shraddhakapoor #boxoffice #bollywoodnews #thodarelatable",
-      "title": "Eetha's day 8 beats its opening day",
-      "media": {
-        "video": "media/20261212-012209.mp4"
-      },
-      "thumb": "thumbs/20261212-012209.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": null,
-      "trial": false,
-      "bank": "",
-      "film": true,
-      "hold_reason": "",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
     }
   ],
   "asks": [
@@ -1115,7 +1062,7 @@
     },
     {
       "k": "Rights",
-      "v": "4 no permission · 4 licensed · 3 unclear rights · 3 original content",
+      "v": "4 licensed · 3 unclear rights · 3 original content · 2 no permission",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -1123,7 +1070,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "87 queue items, 2945 metric rows checked"
+      "note": "87 queue items, 3044 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -1157,7 +1104,7 @@
     },
     {
       "k": "Job insights",
-      "v": "last ok 2026-12-12 01:55",
+      "v": "last ok 2026-12-12 02:55",
       "level": "ok",
       "note": ""
     },
@@ -1182,8 +1129,8 @@
     {
       "k": "Job sync",
       "v": "last ok 2026-12-12 02:52",
-      "level": "ok",
-      "note": ""
+      "level": "red",
+      "note": "last run error: RuntimeError: git add failed (3221225786): "
     },
     {
       "k": "Job trend_watch",
@@ -1988,98 +1935,98 @@
       "followers_count": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-12 01:55",
-        "last_ok": "2026-12-12 01:55",
+        "checked": "2026-12-12 02:55",
+        "last_ok": "2026-12-12 02:55",
         "needs": "instagram_basic"
       },
       "views": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-12 01:55",
+        "checked": "2026-12-12 02:55",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reach": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-12 01:55",
+        "checked": "2026-12-12 02:55",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "shares": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-12 01:55",
+        "checked": "2026-12-12 02:55",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "saved": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-12 01:55",
+        "checked": "2026-12-12 02:55",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "total_interactions": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-12 01:55",
+        "checked": "2026-12-12 02:55",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "follows": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-12 01:55",
+        "checked": "2026-12-12 02:55",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "profile_visits": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-12 01:55",
+        "checked": "2026-12-12 02:55",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "likes": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-12 01:55",
-        "last_ok": "2026-12-12 01:55",
+        "checked": "2026-12-12 02:55",
+        "last_ok": "2026-12-12 02:55",
         "needs": "instagram_manage_insights"
       },
       "comments": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-12 01:55",
-        "last_ok": "2026-12-12 01:55",
+        "checked": "2026-12-12 02:55",
+        "last_ok": "2026-12-12 02:55",
         "needs": "instagram_manage_insights"
       },
       "ig_reels_avg_watch_time": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-12 01:55",
+        "checked": "2026-12-12 02:55",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "ig_reels_video_view_total_time": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-12 01:55",
+        "checked": "2026-12-12 02:55",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reels_skip_rate": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-12 01:55",
+        "checked": "2026-12-12 02:55",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reach_by_follow_type": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-12 01:55",
+        "checked": "2026-12-12 02:55",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       }
@@ -2333,13 +2280,13 @@
     },
     "rights": {
       "by_risk": {
-        "high": 7,
+        "high": 5,
         "low": 7
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 4,
+        "NO_PERMISSION": 2,
         "LICENSED": 4
       },
       "missing_provenance": [],
@@ -2347,19 +2294,19 @@
       "waiting_ack": [],
       "acked": 0,
       "policy": "ack",
-      "unlicensed_pending": 2
+      "unlicensed_pending": 0
     },
     "followers": {
       "current": 49,
-      "at": "2026-12-12 01:55",
+      "at": "2026-12-12 02:55",
       "goal": 5000,
       "goal_by": "2026-12-31",
-      "history_days": 3.2,
+      "history_days": 3.3,
       "net_1d": 0,
       "net_7d": null,
       "net_30d": null,
-      "avg_per_day": 5.0,
-      "growth_pct_per_day": 15.0,
+      "avg_per_day": 4.9,
+      "growth_pct_per_day": 14.81,
       "remaining": 4951,
       "progress_pct": 1.0,
       "days_left": 20,
