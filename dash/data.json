@@ -280,22 +280,12 @@
   "health": [
     {
       "level": "amber",
-      "id": "norev-20261211-175237",
-      "msg": "No stored review score: 20261211-175237 (postmeta.py review)"
-    },
-    {
-      "level": "amber",
-      "id": "norev-20261211-175238",
-      "msg": "No stored review score: 20261211-175238 (postmeta.py review)"
-    },
-    {
-      "level": "amber",
       "id": "ins-denied",
       "msg": "Instagram numbers: 11 metrics blocked (views, reach, shares...). Add instagram_manage_insights to the token, then tell Claude 'done'."
     }
   ],
   "summary": {
-    "updatedTs": 1796992834906,
+    "updatedTs": 1796992873755,
     "followers": 49,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -314,7 +304,7 @@
       }
     ],
     "daysLeft": 20,
-    "updated": "2026-12-11 18:10",
+    "updated": "2026-12-11 18:11",
     "stats": [
       {
         "k": "posted",
@@ -322,7 +312,7 @@
       },
       {
         "k": "scheduled",
-        "v": 2
+        "v": 0
       },
       {
         "k": "deleted",
@@ -330,7 +320,7 @@
       },
       {
         "k": "next post",
-        "v": "2026-12-11 19:30",
+        "v": "-",
         "time": true
       },
       {
@@ -2106,7 +2096,7 @@
     {
       "id": "20261211-175237",
       "kind": "reel",
-      "status": "approved",
+      "status": "draft",
       "n": 0,
       "not_before": "2026-12-11 19:30",
       "posted": "",
@@ -2123,7 +2113,7 @@
       "trial": false,
       "bank": "",
       "film": false,
-      "hold_reason": "",
+      "hold_reason": "held 2026-12-11",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -2132,7 +2122,7 @@
     {
       "id": "20261211-175238",
       "kind": "reel",
-      "status": "approved",
+      "status": "draft",
       "n": 0,
       "not_before": "2026-12-11 22:30",
       "posted": "",
@@ -2149,7 +2139,7 @@
       "trial": false,
       "bank": "",
       "film": false,
-      "hold_reason": "",
+      "hold_reason": "held 2026-12-11",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -2256,13 +2246,13 @@
     },
     {
       "k": "Publishing",
-      "v": "2 scheduled · 8 posted",
+      "v": "0 scheduled · 8 posted",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Review scores stored",
-      "v": "2 of 9",
+      "v": "2 of 7",
       "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
@@ -2340,7 +2330,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-11 17:59",
+      "v": "last ok 2026-12-11 18:10",
       "level": "ok",
       "note": ""
     },
