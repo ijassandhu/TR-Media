@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11 12:55",
-  "updatedTs": 1796973934424,
+  "updated": "2026-12-11 13:10",
+  "updatedTs": 1796974847930,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -19,7 +19,7 @@
         },
         {
           "k": "scheduled",
-          "v": 7
+          "v": 8
         },
         {
           "k": "deleted",
@@ -41,8 +41,8 @@
       "needs": 6,
       "login": true,
       "last": {
-        "t": "2026-12-11 12:25",
-        "m": "Bank: re-checked and scheduled 20261209-165356 for 2026-12-12 13:00"
+        "t": "2026-12-11 13:10",
+        "m": "Bank: re-checked and scheduled 20261209-201435 for 2026-12-14 13:00"
       }
     }
   ]
