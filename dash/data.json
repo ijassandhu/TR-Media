@@ -254,8 +254,8 @@
     "yesterday": 5,
     "needed": 248,
     "rate": 5.1,
-    "projected": 151,
-    "hoursOfData": 75.4
+    "projected": 150,
+    "hoursOfData": 75.7
   },
   "best": {
     "top": [
@@ -315,7 +315,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797011734712,
+    "updatedTs": 1797012641713,
     "followers": 49,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -334,7 +334,7 @@
       }
     ],
     "daysLeft": 20,
-    "updated": "2026-12-11 23:25",
+    "updated": "2026-12-11 23:40",
     "stats": [
       {
         "k": "posted",
@@ -2402,7 +2402,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-11 23:00",
+      "v": "last ok 2026-12-11 23:30",
       "level": "ok",
       "note": ""
     },
@@ -2414,7 +2414,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-11 23:10",
+      "v": "last ok 2026-12-11 23:25",
       "level": "ok",
       "note": ""
     },
@@ -2443,38 +2443,8 @@
       "note": "switched off in Task Scheduler"
     },
     {
-      "k": "Task TR-daily-content",
-      "v": "last result 0",
-      "level": "ok",
-      "note": ""
-    },
-    {
       "k": "Task TR-dash-sync",
       "v": "last result 267009",
-      "level": "ok",
-      "note": ""
-    },
-    {
-      "k": "Task TR-insights",
-      "v": "last result 0",
-      "level": "ok",
-      "note": ""
-    },
-    {
-      "k": "Task TR-post-due",
-      "v": "last result 0",
-      "level": "ok",
-      "note": ""
-    },
-    {
-      "k": "Task TR-react",
-      "v": "last result 0",
-      "level": "ok",
-      "note": ""
-    },
-    {
-      "k": "Task TR-trend-watch",
-      "v": "last result 0",
       "level": "ok",
       "note": ""
     },
@@ -3398,14 +3368,14 @@
       }
     },
     "next10": {
-      "at": "2026-12-11 22:25",
+      "at": "2026-12-11 23:40",
       "objective": "goal follows; per post shares > reach > saved; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "likes",
       "measured": 8,
       "mix": {
-        "scheduled": 3,
-        "trend": 0,
+        "scheduled": 2,
+        "trend": 1,
         "exploit": 0,
         "explore": 6,
         "experiment": 1
@@ -3414,21 +3384,6 @@
       "slots": [
         {
           "n": 1,
-          "slot": "2026-12-11 22:30",
-          "kind": "scheduled",
-          "category": "money",
-          "topic": null,
-          "title": "us ne h-1b ki minimum salary badha di, 9 feb 2027 se lagu 💸",
-          "hook_type": null,
-          "joke_structure": null,
-          "reason": "already approved for this slot",
-          "confidence": "-",
-          "warn": null,
-          "ready_draft": null,
-          "experiment": null
-        },
-        {
-          "n": 2,
           "slot": "2026-12-12 09:30",
           "kind": "scheduled",
           "category": "cricket",
@@ -3443,7 +3398,7 @@
           "experiment": null
         },
         {
-          "n": 3,
+          "n": 2,
           "slot": "2026-12-12 13:00",
           "kind": "scheduled",
           "category": "news",
@@ -3458,14 +3413,29 @@
           "experiment": null
         },
         {
-          "n": 4,
+          "n": 3,
           "slot": "2026-12-12 19:30",
+          "kind": "trend",
+          "category": "money",
+          "topic": "kfintech ipo allotment status",
+          "title": null,
+          "hook_type": "expectation_vs_reality",
+          "joke_structure": "situation_to_line",
+          "reason": "performance: no evidence yet (2 measured of 5 needed); trend: trend: kfintech ipo allotment status; novelty: 3 of the last/next 12 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": "20261208-204202",
+          "experiment": null
+        },
+        {
+          "n": 4,
+          "slot": "2026-12-12 22:30",
           "kind": "experiment",
           "category": "everyday",
           "topic": null,
           "title": null,
-          "hook_type": "expectation_vs_reality",
-          "joke_structure": "situation_to_line",
+          "hook_type": "question",
+          "joke_structure": "expectation_vs_reality",
           "reason": "experiment trial_reels_v1: make this post with trial = true (Trial Reels (shown to non-followers first) get more views than regular reels); performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 12 posts",
           "confidence": "low",
           "warn": null,
@@ -3474,13 +3444,13 @@
         },
         {
           "n": 5,
-          "slot": "2026-12-12 22:30",
+          "slot": "2026-12-13 13:00",
           "kind": "explore",
           "category": "friends",
           "topic": null,
           "title": null,
-          "hook_type": "question",
-          "joke_structure": "expectation_vs_reality",
+          "hook_type": "pov",
+          "joke_structure": "role_swap",
           "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 12 posts",
           "confidence": "low",
           "warn": null,
@@ -3489,13 +3459,13 @@
         },
         {
           "n": 6,
-          "slot": "2026-12-13 13:00",
+          "slot": "2026-12-13 19:30",
           "kind": "explore",
           "category": "motivation",
           "topic": null,
           "title": null,
-          "hook_type": "pov",
-          "joke_structure": "role_swap",
+          "hook_type": "comparison",
+          "joke_structure": "callback",
           "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 12 posts",
           "confidence": "low",
           "warn": null,
@@ -3504,13 +3474,13 @@
         },
         {
           "n": 7,
-          "slot": "2026-12-13 19:30",
+          "slot": "2026-12-13 22:30",
           "kind": "explore",
           "category": "tv",
           "topic": null,
           "title": null,
-          "hook_type": "comparison",
-          "joke_structure": "callback",
+          "hook_type": "callout",
+          "joke_structure": "exaggeration",
           "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 12 posts",
           "confidence": "low",
           "warn": null,
@@ -3519,13 +3489,13 @@
         },
         {
           "n": 8,
-          "slot": "2026-12-13 22:30",
+          "slot": "2026-12-14 13:00",
           "kind": "explore",
           "category": "weather",
           "topic": null,
           "title": null,
-          "hook_type": "callout",
-          "joke_structure": "exaggeration",
+          "hook_type": "dialogue",
+          "joke_structure": "literal_reading",
           "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 12 posts",
           "confidence": "low",
           "warn": null,
@@ -3534,13 +3504,13 @@
         },
         {
           "n": 9,
-          "slot": "2026-12-14 13:00",
+          "slot": "2026-12-14 19:30",
           "kind": "explore",
           "category": "family",
           "topic": null,
           "title": null,
-          "hook_type": "dialogue",
-          "joke_structure": "literal_reading",
+          "hook_type": "relatable_situation",
+          "joke_structure": "confession",
           "reason": "performance: no evidence yet (1 measured of 5 needed); trend: no live trend for this slot; novelty: 1 of the last/next 12 posts",
           "confidence": "low",
           "warn": null,
@@ -3549,13 +3519,13 @@
         },
         {
           "n": 10,
-          "slot": "2026-12-14 19:30",
+          "slot": "2026-12-14 22:30",
           "kind": "explore",
           "category": "movies",
           "topic": null,
           "title": null,
-          "hook_type": "relatable_situation",
-          "joke_structure": "confession",
+          "hook_type": "news_twist",
+          "joke_structure": "comparison",
           "reason": "performance: no evidence yet (1 measured of 5 needed); trend: no live trend for this slot; novelty: 1 of the last/next 12 posts",
           "confidence": "low",
           "warn": null,
