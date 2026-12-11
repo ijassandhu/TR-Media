@@ -61,7 +61,7 @@ function card(a){
   if(a.needs)tags.push(`<span class="tg">${a.needs} need${a.needs>1?"":"s"} you</span>`);
   if(!tags.length)tags.push('<span class="tg ok">all good</span>');
   return `<a class="acc" href="${okUrl(a.url)}"><span class="open">Open ›</span>
-    <div class="hd"><span class="av">${esc(ini)}</span><span><b>${esc(a.label||a.handle)}</b><small>@${esc(a.handle)} · ${esc(a.genre||"")}</small></span></div>
+    <div class="hd"><span class="av">${esc(ini)}</span><span><b>${esc(a.label||a.handle)}</b>${a.setup?` <em style="font-style:normal;font-size:11px;padding:1px 7px;border-radius:9px;background:#f5c542;color:#222">setup</em>`:""}<small>@${esc(a.handle)} · ${esc(a.genre||"")}</small></span></div>
     <div class="fol"><big>${f.toLocaleString()}</big>${a.today?`<span>${a.today>0?"+":""}${esc(a.today)} today</span>`:""}</div>
     <div class="bar"><i style="width:${Math.min(100,Math.max(1,f/g*100)).toFixed(1)}%"></i></div>
     <div class="goal">Goal ${g.toLocaleString()}${by?" by "+esc(by):""} · ${(f/g*100).toFixed(1)}%</div>
