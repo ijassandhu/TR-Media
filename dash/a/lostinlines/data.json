@@ -12,9 +12,15 @@
     "top": [],
     "avg": {}
   },
-  "health": [],
+  "health": [
+    {
+      "level": "amber",
+      "id": "lostinlines-norev-20261212-022609",
+      "msg": "No stored review score: Brownie - Cheema Y & Gur Sidhu (postmeta.py review)"
+    }
+  ],
   "summary": {
-    "updatedTs": 1797022563593,
+    "updatedTs": 1797022581941,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -33,7 +39,7 @@
       },
       {
         "k": "scheduled",
-        "v": 0
+        "v": 1
       },
       {
         "k": "deleted",
@@ -41,7 +47,7 @@
       },
       {
         "k": "next post",
-        "v": "-",
+        "v": "2026-12-12 19:30",
         "time": true
       },
       {
@@ -52,7 +58,34 @@
     "activity": [],
     "paused": false
   },
-  "queue": [],
+  "queue": [
+    {
+      "id": "20261212-022609",
+      "kind": "reel",
+      "status": "approved",
+      "n": 0,
+      "not_before": "2026-12-12 19:30",
+      "posted": "",
+      "permalink": "",
+      "caption": "brownie ⚡️\n\n🎧 brownie - cheema y & gur sidhu\n\n#cheemay #punjabi #lyrics #punjabisongs #lostinlines",
+      "title": "Brownie - Cheema Y & Gur Sidhu",
+      "media": {
+        "video": "media/20261212-022609.mp4"
+      },
+      "thumb": "thumbs/20261212-022609.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    }
+  ],
   "asks": [
     {
       "id": "objective-bloop-burp",
@@ -67,19 +100,19 @@
   "system": [
     {
       "k": "Publishing",
-      "v": "0 scheduled · 0 posted",
+      "v": "1 scheduled · 0 posted",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Review scores stored",
-      "v": "0 of 0",
-      "level": "ok",
+      "v": "0 of 1",
+      "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
     {
       "k": "Rights",
-      "v": "0 upcoming unlicensed film clips",
+      "v": "1 original content",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -87,7 +120,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "0 queue items, 0 metric rows checked"
+      "note": "1 queue items, 0 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -103,7 +136,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-12 02:12",
+      "v": "last ok 2026-12-12 02:26",
       "level": "ok",
       "note": ""
     },
@@ -386,8 +419,12 @@
       ]
     },
     "rights": {
-      "by_risk": {},
-      "by_permission": {},
+      "by_risk": {
+        "low": 1
+      },
+      "by_permission": {
+        "ORIGINAL_CONTENT": 1
+      },
       "missing_provenance": [],
       "expired": [],
       "waiting_ack": [],

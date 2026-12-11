@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-12 02:26",
-  "updatedTs": 1797022564439,
+  "updatedTs": 1797022582733,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -41,8 +41,8 @@
       "needs": 2,
       "login": true,
       "last": {
-        "t": "2026-12-12 01:22",
-        "m": "News reel ready for your OK: Eetha's day 8 beats its opening day (expires 09:22)"
+        "t": "2026-12-12 02:26",
+        "m": "Dashboard check: 1 mismatch(es), Claude will fix: @bloop.burp: 20261212-022609 (approved) missing on the dashboard"
       }
     },
     {
@@ -62,7 +62,7 @@
         },
         {
           "k": "scheduled",
-          "v": 0
+          "v": 1
         },
         {
           "k": "deleted",
@@ -70,7 +70,7 @@
         },
         {
           "k": "next post",
-          "v": "-",
+          "v": "2026-12-12 19:30",
           "time": true
         },
         {
@@ -80,7 +80,7 @@
       ],
       "paused": false,
       "red": 0,
-      "amber": 0,
+      "amber": 1,
       "needs": 1,
       "login": false,
       "last": {}
