@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11 18:45",
-  "updatedTs": 1796994946788,
+  "updated": "2026-12-11 18:47",
+  "updatedTs": 1796995023426,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -41,8 +41,8 @@
       "needs": 6,
       "login": true,
       "last": {
-        "t": "2026-12-11 17:56",
-        "m": "Bank: re-checked and scheduled 20261209-192134 for 2026-12-14 13:00"
+        "t": "2026-12-11 18:47",
+        "m": "4 news posts queued: K3G 19:30, H-1B reel 22:30, Harmanpreet 09:30, Gukesh 13:00 tomorrow"
       }
     }
   ]
