@@ -242,8 +242,8 @@
     "yesterday": 5,
     "needed": 248,
     "rate": 5.3,
-    "projected": 156,
-    "hoursOfData": 71.9
+    "projected": 155,
+    "hoursOfData": 72.2
   },
   "best": {
     "top": [
@@ -308,7 +308,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1796999182484,
+    "updatedTs": 1797000039012,
     "followers": 49,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -327,7 +327,7 @@
       }
     ],
     "daysLeft": 20,
-    "updated": "2026-12-11 19:56",
+    "updated": "2026-12-11 20:10",
     "stats": [
       {
         "k": "posted",
@@ -2394,7 +2394,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-11 19:30",
+      "v": "last ok 2026-12-11 20:00",
       "level": "ok",
       "note": ""
     },
@@ -2406,13 +2406,13 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-11 19:55",
+      "v": "last ok 2026-12-11 19:56",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job trend_watch",
-      "v": "last ok 2026-12-11 18:00",
+      "v": "last ok 2026-12-11 20:00",
       "level": "ok",
       "note": ""
     },
@@ -2442,7 +2442,7 @@
     },
     {
       "k": "Task TR-dash-sync",
-      "v": "last result 0",
+      "v": "last result 267009",
       "level": "ok",
       "note": ""
     },
@@ -3381,14 +3381,14 @@
       }
     },
     "next10": {
-      "at": "2026-12-11 19:02",
+      "at": "2026-12-11 20:10",
       "objective": "goal follows; per post shares > reach > saved; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "likes",
       "measured": 8,
       "mix": {
-        "scheduled": 4,
-        "trend": 0,
+        "scheduled": 3,
+        "trend": 1,
         "exploit": 0,
         "explore": 5,
         "experiment": 1
@@ -3397,21 +3397,6 @@
       "slots": [
         {
           "n": 1,
-          "slot": "2026-12-11 19:30",
-          "kind": "scheduled",
-          "category": "bollywood",
-          "topic": null,
-          "title": "k3g is back in theatres from today, 25 saal baad 🍿",
-          "hook_type": null,
-          "joke_structure": null,
-          "reason": "already approved for this slot",
-          "confidence": "-",
-          "warn": null,
-          "ready_draft": null,
-          "experiment": null
-        },
-        {
-          "n": 2,
           "slot": "2026-12-11 22:30",
           "kind": "scheduled",
           "category": "money",
@@ -3426,7 +3411,7 @@
           "experiment": null
         },
         {
-          "n": 3,
+          "n": 2,
           "slot": "2026-12-12 09:30",
           "kind": "scheduled",
           "category": "cricket",
@@ -3441,12 +3426,12 @@
           "experiment": null
         },
         {
-          "n": 4,
+          "n": 3,
           "slot": "2026-12-12 13:00",
           "kind": "scheduled",
           "category": "news",
           "topic": null,
-          "title": "gukesh loses the world chess title, sindarov is the new cham",
+          "title": "gukesh loses the world chess title, javokhir sindarov is the",
           "hook_type": null,
           "joke_structure": null,
           "reason": "already approved for this slot",
@@ -3456,14 +3441,29 @@
           "experiment": null
         },
         {
-          "n": 5,
+          "n": 4,
           "slot": "2026-12-12 19:30",
+          "kind": "trend",
+          "category": "cricket",
+          "topic": "al-qadsiah fc vs al fateh sc standings",
+          "title": null,
+          "hook_type": "expectation_vs_reality",
+          "joke_structure": "situation_to_line",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: trend: al-qadsiah fc vs al fateh sc standings; novelty: 1 of the last/next 12 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": "20261208-190024",
+          "experiment": null
+        },
+        {
+          "n": 5,
+          "slot": "2026-12-12 22:30",
           "kind": "experiment",
           "category": "everyday",
           "topic": null,
           "title": null,
-          "hook_type": "expectation_vs_reality",
-          "joke_structure": "situation_to_line",
+          "hook_type": "question",
+          "joke_structure": "expectation_vs_reality",
           "reason": "experiment trial_reels_v1: make this post with trial = true (Trial Reels (shown to non-followers first) get more views than regular reels); performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 12 posts",
           "confidence": "low",
           "warn": null,
@@ -3472,13 +3472,13 @@
         },
         {
           "n": 6,
-          "slot": "2026-12-12 22:30",
+          "slot": "2026-12-13 13:00",
           "kind": "explore",
           "category": "friends",
           "topic": null,
           "title": null,
-          "hook_type": "question",
-          "joke_structure": "expectation_vs_reality",
+          "hook_type": "pov",
+          "joke_structure": "role_swap",
           "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 12 posts",
           "confidence": "low",
           "warn": null,
@@ -3487,13 +3487,13 @@
         },
         {
           "n": 7,
-          "slot": "2026-12-13 13:00",
+          "slot": "2026-12-13 19:30",
           "kind": "explore",
           "category": "motivation",
           "topic": null,
           "title": null,
-          "hook_type": "pov",
-          "joke_structure": "role_swap",
+          "hook_type": "comparison",
+          "joke_structure": "callback",
           "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 12 posts",
           "confidence": "low",
           "warn": null,
@@ -3502,13 +3502,13 @@
         },
         {
           "n": 8,
-          "slot": "2026-12-13 19:30",
+          "slot": "2026-12-13 22:30",
           "kind": "explore",
           "category": "tv",
           "topic": null,
           "title": null,
-          "hook_type": "comparison",
-          "joke_structure": "callback",
+          "hook_type": "callout",
+          "joke_structure": "exaggeration",
           "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 12 posts",
           "confidence": "low",
           "warn": null,
@@ -3517,13 +3517,13 @@
         },
         {
           "n": 9,
-          "slot": "2026-12-13 22:30",
+          "slot": "2026-12-14 13:00",
           "kind": "explore",
           "category": "weather",
           "topic": null,
           "title": null,
-          "hook_type": "callout",
-          "joke_structure": "exaggeration",
+          "hook_type": "dialogue",
+          "joke_structure": "literal_reading",
           "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 12 posts",
           "confidence": "low",
           "warn": null,
@@ -3532,13 +3532,13 @@
         },
         {
           "n": 10,
-          "slot": "2026-12-14 13:00",
+          "slot": "2026-12-14 19:30",
           "kind": "explore",
           "category": "family",
           "topic": null,
           "title": null,
-          "hook_type": "dialogue",
-          "joke_structure": "literal_reading",
+          "hook_type": "relatable_situation",
+          "joke_structure": "confession",
           "reason": "performance: no evidence yet (1 measured of 5 needed); trend: no live trend for this slot; novelty: 1 of the last/next 12 posts",
           "confidence": "low",
           "warn": null,
