@@ -15,12 +15,12 @@
   "health": [
     {
       "level": "amber",
-      "id": "lostinlines-norev-20261212-023931",
-      "msg": "No stored review score: Aa Khada Jatt - Gippy Grewal (postmeta.py review)"
+      "id": "lostinlines-norev-20261212-025110",
+      "msg": "No stored review score: Caramel - Amrinder Gill & Raj Ranjodh (postmeta.py review)"
     }
   ],
   "summary": {
-    "updatedTs": 1797023439178,
+    "updatedTs": 1797024124983,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -31,7 +31,7 @@
       }
     ],
     "daysLeft": 109,
-    "updated": "2026-12-12 02:40",
+    "updated": "2026-12-12 02:52",
     "stats": [
       {
         "k": "posted",
@@ -57,6 +57,18 @@
     ],
     "activity": [
       {
+        "t": "2026-12-12 02:51",
+        "m": "Today's lyric reel is ready: Caramel (Use audio from 0:42)"
+      },
+      {
+        "t": "2026-12-12 02:48",
+        "m": "Today's lyric reel is ready: Caramel (Use audio from 0:44)"
+      },
+      {
+        "t": "2026-12-12 02:44",
+        "m": "Today's lyric reel is ready: Caramel (Use audio from 0:42)"
+      },
+      {
         "t": "2026-12-12 02:39",
         "m": "Today's lyric reel is ready: Aa Khada Jatt (Use audio from 0:52); 4 line(s) need your check"
       },
@@ -69,19 +81,19 @@
   },
   "queue": [
     {
-      "id": "20261212-023931",
+      "id": "20261212-025110",
       "kind": "reel",
       "status": "approved",
       "n": 0,
       "not_before": "2026-12-12 19:30",
       "posted": "",
       "permalink": "",
-      "caption": "aa khada jatt 🔥\n\n🎧 aa khada jatt - gippy grewal\n\n#gippygrewal #punjabi #lyrics #punjabisongs #lostinlines",
-      "title": "Aa Khada Jatt - Gippy Grewal",
+      "caption": "caramel 🫶🏻\n\n🎧 caramel - amrinder gill\n\n#amrindergill #punjabi #lyrics #punjabisongs #lostinlines",
+      "title": "Caramel - Amrinder Gill & Raj Ranjodh",
       "media": {
-        "video": "media/20261212-023931.mp4"
+        "video": "media/20261212-025110.mp4"
       },
-      "thumb": "thumbs/20261212-023931.jpg",
+      "thumb": "thumbs/20261212-025110.jpg",
       "perf": {},
       "perf_note": "",
       "review": null,
@@ -105,19 +117,19 @@
       "done": false
     },
     {
-      "id": "manual-20261212-023931",
-      "title": "Post by hand: Aa Khada Jatt - Gippy Grewal (Use audio from 0:52)",
-      "body": "1) Check the lines (word-perfect): 1. aa khada jatt jeeto hilda hala lo main keha / 2. aa khada jatt jeeto hilda hala lo / 3. hoye aunda ae patake paunda gaunda (CHECK: heard also as hoye aunda ae patake paunda | hoye aunda ae patake paunda dhaunda chhaunda gabru maidan kalla kari janda rede) / 4. shonda gabru maidaan kalla kari jaanda rade (CHECK: heard also as gaunda shouda gabbru | hoye aunda ae patake paunda dhaunda chhaunda gabru maidan kalla kari janda rede) / 5. shonda gabru maidaan kalla kari jaanda rade (CHECK: heard also as hoye aunda ae patake paunda dhaunda chhaunda gabru maidan kalla kari janda rede | maidaan kalla kari janda rade) / 6. jehda ehdi akh chadhe lade jede (CHECK: heard also as jehda edi akh chadhe lade jade ohde muhre maut khade | jehra ehdi akh chare lade chare). 2) Download the reel (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261212-023931/reel.mp4 . 3) Instagram: new reel, add this video, Audio, search \"Aa Khada Jatt Gippy Grewal\", start at 0:52, music 100 %, paste the caption: aa khada jatt 🔥\n\n🎧 aa khada jatt - gippy grewal\n\n#gippygrewal #punjabi #lyrics #punjabisongs #lostinlines . Post around 19:30. Reply: posted | fix 3: <the correct line> | skip.",
-      "button": "Answer",
-      "input": "posted / fix N: line / skip",
-      "done": false
-    },
-    {
       "id": "rights-<id>",
       "title": "Rights OK for 1 film post(s)?",
       "body": "These clips are third-party film scenes with no written permission (official uploads are not a licence). Your rule: each one publishes only after you OK it. Reply approve to OK every post listed (recorded per post), or hold to keep them all back. Posts: 20261212-023931: Aa Khada Jatt - Gippy Grewal (UNCLEAR_RIGHTS, 2026-12-12 19:30)",
       "button": "Answer",
       "input": "approve or hold",
+      "done": false
+    },
+    {
+      "id": "manual-20261212-025110",
+      "title": "Post by hand: Caramel - Amrinder Gill & Raj Ranjodh (Use audio from 0:42)",
+      "body": "1) Check the lines (word-perfect): 1. jinne tere pichhe kudiye ni / 2. sab muhre muhre laaye hoye aa / 3. ho sach ni sach ni mathe lat rahi / 4. jach ni mili jad di tu daag pe gaya / 5. zor te zor ni lagge jeona morh ni / 6. tere kad ke o saah le gaya / 7. ho ik geda shehar da tu sade naal laayi / 8. ho antiyan nu jealousy di milugi dawai / 9. ho ik vari akh vich akh jado paayi. 2) Download the reel (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261212-025110/reel.mp4 . 3) Instagram: new reel, add this video, Audio, search \"Caramel Amrinder Gill & Raj Ranjodh\", start at 0:42, music 100 %, paste the caption: caramel 🫶🏻\n\n🎧 caramel - amrinder gill\n\n#amrindergill #punjabi #lyrics #punjabisongs #lostinlines . Post around 19:30. Reply: posted | fix 3: <the correct line> | skip.",
+      "button": "Answer",
+      "input": "posted / fix N: line / skip",
       "done": false
     }
   ],
@@ -149,7 +161,7 @@
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "14 calls today · 2 model(s) refused",
+      "v": "17 calls today · 2 model(s) refused",
       "level": "amber",
       "note": "gemini-3.8-flash, gemini-3.7-flash"
     },
@@ -161,7 +173,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-12 02:26",
+      "v": "last ok 2026-12-12 02:40",
       "level": "ok",
       "note": ""
     },
@@ -453,7 +465,7 @@
       "missing_provenance": [],
       "expired": [],
       "waiting_ack": [
-        "20261212-023931"
+        "20261212-025110"
       ],
       "acked": 0,
       "policy": "ack",
