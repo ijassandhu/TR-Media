@@ -262,8 +262,8 @@
     "yesterday": 0,
     "needed": 261,
     "rate": 5.0,
-    "projected": 144,
-    "hoursOfData": 77.2
+    "projected": 143,
+    "hoursOfData": 77.4
   },
   "best": {
     "top": [
@@ -328,7 +328,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797018034902,
+    "updatedTs": 1797018738342,
     "followers": 49,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -347,7 +347,7 @@
       }
     ],
     "daysLeft": 19,
-    "updated": "2026-12-12 01:10",
+    "updated": "2026-12-12 01:22",
     "stats": [
       {
         "k": "posted",
@@ -372,6 +372,14 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-12 01:22",
+        "m": "News reel ready for your OK: Eetha's day 8 beats its opening day (expires 09:22)"
+      },
+      {
+        "t": "2026-12-12 01:22",
+        "m": "News reel ready for your OK: Lakshya Sen beats the world champion (expires 09:21)"
+      },
       {
         "t": "2026-12-12 01:09",
         "m": "Trend idea: chris hemsworth (general, 100+ searches) | Chris Hemsworth Interview | no bank reel fits yet"
@@ -523,14 +531,6 @@
       {
         "t": "2026-12-09 19:40",
         "m": "Uri josh queued 22 Dec 13:00; all Dec 10-31 days have film reels; genre mix: comedy, office, advice, motivational, mass"
-      },
-      {
-        "t": "2026-12-09 19:33",
-        "m": "Tamasha office reel queued 17 Dec 13:00 (correction: 5 genre reels this batch incl. Tamasha)"
-      },
-      {
-        "t": "2026-12-09 19:24",
-        "m": "5 genre film reels queued: Dangal (14 Dec), Dear Zindagi (19 Dec), Rockstar (21 Dec), Gully Boy (29 Dec); Tamasha in progress"
       }
     ],
     "paused": false
@@ -2241,6 +2241,58 @@
       "note": "",
       "verdict": "",
       "error": ""
+    },
+    {
+      "id": "20261212-012143",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "lakshya sen beat reigning world champion alex lanier 21-12, 21-13 in 45 minutes to reach the world tour finals semis 🏸\n45 minute mein aaj tumne kya kiya?\n\n#lakshyasen #badminton #bwfworldtourfinals #indiansport #thodarelatable",
+      "title": "",
+      "media": {
+        "video": "media/20261212-012143.mp4"
+      },
+      "thumb": "thumbs/20261212-012143.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261212-012209",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "eetha made more on its second friday than on its opening day, near 60 crore in india in eight days 🍿\n8 din mein tumhara kitna bacha?\n\n#eetha #shraddhakapoor #boxoffice #bollywoodnews #thodarelatable",
+      "title": "",
+      "media": {
+        "video": "media/20261212-012209.mp4"
+      },
+      "thumb": "thumbs/20261212-012209.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
     }
   ],
   "asks": [
@@ -2355,7 +2407,7 @@
     },
     {
       "k": "Rights",
-      "v": "30 no permission · 17 original content · 12 unclear rights · 4 licensed",
+      "v": "30 no permission · 17 original content · 12 unclear rights · 6 licensed",
       "level": "amber",
       "note": "9 upcoming with unknown source (unclear rights). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -2363,7 +2415,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "85 queue items, 2846 metric rows checked"
+      "note": "87 queue items, 2846 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -2433,7 +2485,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-12 00:56",
+      "v": "last ok 2026-12-12 01:10",
       "level": "ok",
       "note": ""
     },
@@ -3586,13 +3638,13 @@
     "rights": {
       "by_risk": {
         "high": 42,
-        "low": 21
+        "low": 23
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 12,
         "ORIGINAL_CONTENT": 17,
         "NO_PERMISSION": 30,
-        "LICENSED": 4
+        "LICENSED": 6
       },
       "missing_provenance": [
         "20261208-190024",
