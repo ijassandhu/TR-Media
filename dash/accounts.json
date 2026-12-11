@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11 12:10",
-  "updatedTs": 1796971240171,
+  "updated": "2026-12-11 12:14",
+  "updatedTs": 1796971499147,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -41,8 +41,8 @@
       "needs": 6,
       "login": true,
       "last": {
-        "t": "2026-12-11 04:49",
-        "m": "New format test queued: 2-film mashup (Karan Arjun x DDLJ, late delivery joke) for 14 Dec 19:30. Salary mashup dropped by the judge (overused payoff)."
+        "t": "2026-12-11 12:14",
+        "m": "2 old single-clip reels rebuilt as 2-film mashups: KHNH x Bhool Bhulaiyaa (tonight 22:30), Munna Bhai x Golmaal (12 Dec 13:00). 4 more rebuilding."
       }
     }
   ]
