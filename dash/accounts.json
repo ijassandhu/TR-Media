@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-11 17:57",
-  "updatedTs": 1796992041053,
+  "updated": "2026-12-11 17:59",
+  "updatedTs": 1796992186092,
   "accounts": [
     {
       "handle": "thoda.relatable",
       "label": "Thoda Relatable",
-      "genre": "Hinglish relatable memes from classic Bollywood film dialogue",
-      "mode": "film",
+      "genre": "India trending updates as news cards with a Hinglish relatable twist",
+      "mode": "news",
       "url": "./",
       "followers": 49,
       "goal": 5000,
