@@ -255,11 +255,11 @@
       }
     ],
     "today": 0,
-    "yesterday": 5,
-    "needed": 248,
-    "rate": 5.1,
-    "projected": 150,
-    "hoursOfData": 75.9
+    "yesterday": 0,
+    "needed": 261,
+    "rate": 5.0,
+    "projected": 145,
+    "hoursOfData": 76.2
   },
   "best": {
     "top": [
@@ -319,7 +319,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797013553606,
+    "updatedTs": 1797014434909,
     "followers": 49,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -337,8 +337,8 @@
         "by": "31 Dec"
       }
     ],
-    "daysLeft": 20,
-    "updated": "2026-12-11 23:55",
+    "daysLeft": 19,
+    "updated": "2026-12-12 00:10",
     "stats": [
       {
         "k": "posted",
@@ -359,7 +359,7 @@
       },
       {
         "k": "needed / day",
-        "v": 248
+        "v": 261
       }
     ],
     "activity": [
@@ -2406,7 +2406,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-11 23:30",
+      "v": "last ok 2026-12-12 00:00",
       "level": "ok",
       "note": ""
     },
@@ -2418,7 +2418,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-11 23:41",
+      "v": "last ok 2026-12-11 23:56",
       "level": "ok",
       "note": ""
     },
@@ -3579,8 +3579,8 @@
       "growth_pct_per_day": 15.4,
       "remaining": 4951,
       "progress_pct": 1.0,
-      "days_left": 21,
-      "needed_per_day": 235.8,
+      "days_left": 20,
+      "needed_per_day": 247.6,
       "on_pace": false,
       "attribution": "account-level only: per-post follows need the 'follows' metric (BLOCKED_BY_PERMISSION until the token has instagram_manage_insights); account growth is not split across posts"
     },
