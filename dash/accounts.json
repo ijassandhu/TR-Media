@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11 17:40",
-  "updatedTs": 1796991034356,
+  "updated": "2026-12-11 17:56",
+  "updatedTs": 1796991984172,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -19,7 +19,7 @@
         },
         {
           "k": "scheduled",
-          "v": 8
+          "v": 9
         },
         {
           "k": "deleted",
@@ -27,7 +27,7 @@
         },
         {
           "k": "next post",
-          "v": "2026-12-11 22:30",
+          "v": "2026-12-11 19:30",
           "time": true
         },
         {
@@ -37,12 +37,12 @@
       ],
       "paused": false,
       "red": 0,
-      "amber": 1,
+      "amber": 3,
       "needs": 6,
       "login": true,
       "last": {
-        "t": "2026-12-11 13:10",
-        "m": "Bank: re-checked and scheduled 20261209-201435 for 2026-12-14 13:00"
+        "t": "2026-12-11 17:56",
+        "m": "Bank: re-checked and scheduled 20261209-192134 for 2026-12-14 13:00"
       }
     }
   ]
