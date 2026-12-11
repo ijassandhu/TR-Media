@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11 19:02",
-  "updatedTs": 1796995976184,
+  "updated": "2026-12-11 19:09",
+  "updatedTs": 1796996375247,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -37,12 +37,12 @@
       ],
       "paused": false,
       "red": 0,
-      "amber": 2,
+      "amber": 3,
       "needs": 6,
       "login": true,
       "last": {
-        "t": "2026-12-11 18:47",
-        "m": "4 news posts queued: K3G 19:30, H-1B reel 22:30, Harmanpreet 09:30, Gukesh 13:00 tomorrow"
+        "t": "2026-12-11 19:09",
+        "m": "K3G is now a reel with music (cinema footage + SRK/Kajol photo), 19:30"
       }
     }
   ]

@@ -239,7 +239,7 @@
     "needed": 248,
     "rate": 5.4,
     "projected": 157,
-    "hoursOfData": 71.0
+    "hoursOfData": 71.2
   },
   "best": {
     "top": [
@@ -289,12 +289,17 @@
     },
     {
       "level": "amber",
+      "id": "norev-20261211-190913",
+      "msg": "No stored review score: 20261211-190913 (postmeta.py review)"
+    },
+    {
+      "level": "amber",
       "id": "ins-denied",
       "msg": "Instagram numbers: 11 metrics blocked (views, reach, shares...). Add instagram_manage_insights to the token, then tell Claude 'done'."
     }
   ],
   "summary": {
-    "updatedTs": 1796995976159,
+    "updatedTs": 1796996374341,
     "followers": 49,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -313,7 +318,7 @@
       }
     ],
     "daysLeft": 20,
-    "updated": "2026-12-11 19:02",
+    "updated": "2026-12-11 19:09",
     "stats": [
       {
         "k": "posted",
@@ -338,6 +343,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-11 19:09",
+        "m": "K3G is now a reel with music (cinema footage + SRK/Kajol photo), 19:30"
+      },
       {
         "t": "2026-12-11 18:47",
         "m": "4 news posts queued: K3G 19:30, H-1B reel 22:30, Harmanpreet 09:30, Gukesh 13:00 tomorrow"
@@ -493,10 +502,6 @@
       {
         "t": "2026-12-09 18:15",
         "m": "Film reels queued for 24, 25, 27, 28 Dec (Chennai Express, Dabangg, YJHD, Golmaal Again); DCH, Stree, Munna in review"
-      },
-      {
-        "t": "2026-12-09 17:23",
-        "m": "3 more film reels scheduled: Lagaan (16 Dec), K3G (23 Dec), DDLJ (31 Dec)"
       }
     ],
     "paused": false
@@ -2103,34 +2108,6 @@
       "error": ""
     },
     {
-      "id": "20261211-184526",
-      "kind": "post",
-      "status": "approved",
-      "n": 1,
-      "not_before": "2026-12-11 19:30",
-      "posted": "",
-      "permalink": "",
-      "caption": "k3g is back in theatres from today, 25 saal baad 🍿\nmummy papa ko le jaoge ya sirf bole chudiyan pe naachoge?\n\n#k3g #kabhikhushikabhiegham #shahrukhkhan #kajol #thodarelatable",
-      "title": "",
-      "media": {
-        "images": [
-          "media/20261211-184526/01.jpg"
-        ]
-      },
-      "thumb": "thumbs/20261211-184526.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": null,
-      "trial": false,
-      "bank": "",
-      "film": false,
-      "hold_reason": "",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
-    },
-    {
       "id": "20261211-184527",
       "kind": "post",
       "status": "approved",
@@ -2200,6 +2177,32 @@
         "video": "media/20261211-184529.mp4"
       },
       "thumb": "thumbs/20261211-184529.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261211-190913",
+      "kind": "reel",
+      "status": "approved",
+      "n": 0,
+      "not_before": "2026-12-11 19:30",
+      "posted": "",
+      "permalink": "",
+      "caption": "k3g is back in theatres from today, 25 saal baad 🍿\nmummy papa ko le jaoge ya sirf bole chudiyan pe naachoge?\n\n#k3g #kabhikhushikabhiegham #shahrukhkhan #kajol #thodarelatable",
+      "title": "",
+      "media": {
+        "video": "media/20261211-190913.mp4"
+      },
+      "thumb": "thumbs/20261211-190913.jpg",
       "perf": {},
       "perf_note": "",
       "review": null,
@@ -2319,7 +2322,7 @@
     },
     {
       "k": "Review scores stored",
-      "v": "2 of 8",
+      "v": "2 of 9",
       "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
@@ -2333,7 +2336,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "82 queue items, 2183 metric rows checked"
+      "note": "83 queue items, 2183 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -2397,7 +2400,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-11 18:55",
+      "v": "last ok 2026-12-11 19:03",
       "level": "ok",
       "note": ""
     },
