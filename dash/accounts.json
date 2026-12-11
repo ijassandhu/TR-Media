@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11 12:14",
-  "updatedTs": 1796971499147,
+  "updated": "2026-12-11 12:25",
+  "updatedTs": 1796972159232,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -19,7 +19,7 @@
         },
         {
           "k": "scheduled",
-          "v": 8
+          "v": 7
         },
         {
           "k": "deleted",
@@ -41,8 +41,8 @@
       "needs": 6,
       "login": true,
       "last": {
-        "t": "2026-12-11 12:14",
-        "m": "2 old single-clip reels rebuilt as 2-film mashups: KHNH x Bhool Bhulaiyaa (tonight 22:30), Munna Bhai x Golmaal (12 Dec 13:00). 4 more rebuilding."
+        "t": "2026-12-11 12:25",
+        "m": "Bank: re-checked and scheduled 20261209-165356 for 2026-12-12 13:00"
       }
     }
   ]

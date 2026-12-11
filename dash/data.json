@@ -214,8 +214,8 @@
     "yesterday": 5,
     "needed": 248,
     "rate": 6.0,
-    "projected": 169,
-    "hoursOfData": 64.2
+    "projected": 168,
+    "hoursOfData": 64.4
   },
   "best": {
     "top": [
@@ -270,7 +270,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1796971499074,
+    "updatedTs": 1796972159178,
     "followers": 49,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -289,7 +289,7 @@
       }
     ],
     "daysLeft": 20,
-    "updated": "2026-12-11 12:14",
+    "updated": "2026-12-11 12:25",
     "stats": [
       {
         "k": "posted",
@@ -297,7 +297,7 @@
       },
       {
         "k": "scheduled",
-        "v": 8
+        "v": 7
       },
       {
         "k": "deleted",
@@ -314,6 +314,14 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-11 12:25",
+        "m": "Bank: re-checked and scheduled 20261209-165356 for 2026-12-12 13:00"
+      },
+      {
+        "t": "2026-12-11 12:25",
+        "m": "Bank: re-checked and scheduled 20261209-172306 for 2026-12-11 22:30"
+      },
       {
         "t": "2026-12-11 12:14",
         "m": "2 old single-clip reels rebuilt as 2-film mashups: KHNH x Bhool Bhulaiyaa (tonight 22:30), Munna Bhai x Golmaal (12 Dec 13:00). 4 more rebuilding."
@@ -465,14 +473,6 @@
       {
         "t": "2026-12-09 03:32",
         "m": "2 more posts scheduled (21-22 Dec): geyser line, split bill."
-      },
-      {
-        "t": "2026-12-09 02:47",
-        "m": "Research in: reels reach most new people for small pages. Added safe fallbacks, search alt text, follower-jump tracking and series badges."
-      },
-      {
-        "t": "2026-12-09 02:43",
-        "m": "Night shift: 5 more original posts scheduled (13-20 Dec). Research on fast growth running."
       }
     ],
     "paused": false
@@ -1386,22 +1386,24 @@
     {
       "id": "20261209-165356",
       "kind": "reel",
-      "status": "draft",
+      "status": "approved",
       "n": 0,
-      "not_before": "",
+      "not_before": "2026-12-12 13:00",
       "posted": "",
       "permalink": "",
       "caption": "seedha likho toh ignore, lamba likho toh lecture 📧\noffice wale dost ko bhejo jo yeh roz jhelta hai\n\n#3idiots #officememes #corporatememes #bollywoodmemes #thodarelatable",
       "title": "3 Idiots",
-      "media": {},
+      "media": {
+        "video": "media/20261209-165356.mp4"
+      },
       "thumb": "thumbs/20261209-165356.jpg",
       "perf": {},
       "perf_note": "",
       "review": null,
       "trial": true,
-      "bank": "2026-12-15 19:30",
+      "bank": "",
       "film": true,
-      "hold_reason": "banked",
+      "hold_reason": "",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -1434,22 +1436,24 @@
     {
       "id": "20261209-172306",
       "kind": "reel",
-      "status": "draft",
+      "status": "approved",
       "n": 0,
-      "not_before": "",
+      "not_before": "2026-12-11 22:30",
       "posted": "",
       "permalink": "",
       "caption": "har shaadi mein ek chachaji ko chill pill chahiye 💊\ntumhare khandaan mein ye kaun hai?\n\n#shaadiseason #k3g #bollywoodmemes #hindimemes #thodarelatable",
       "title": "Kabhi Khushi Kabhie Gham",
-      "media": {},
+      "media": {
+        "video": "media/20261209-172306.mp4"
+      },
       "thumb": "thumbs/20261209-172306.jpg",
       "perf": {},
       "perf_note": "",
       "review": null,
       "trial": false,
-      "bank": "2026-12-23 19:30",
+      "bank": "",
       "film": true,
-      "hold_reason": "banked",
+      "hold_reason": "",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -2071,111 +2075,6 @@
       "note": "",
       "verdict": "",
       "error": ""
-    },
-    {
-      "id": "20261211-044920",
-      "kind": "reel",
-      "status": "approved",
-      "n": 0,
-      "not_before": "2026-12-14 19:30",
-      "posted": "",
-      "permalink": "",
-      "caption": "order late ho toh main karan arjun wali maa, delivery wala ddlj ka raj 📦\nus dost ko bhejo jiska parcel 3 din se \"out for delivery\" hai\n\n#bollywoodmemes #desimemes #relatablememes #shahrukhkhan #thodarelatable",
-      "title": "",
-      "media": {
-        "video": "media/20261211-044920.mp4"
-      },
-      "thumb": "thumbs/20261211-044920.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": {
-        "score": 5.0,
-        "verdict": "SHIP",
-        "predicted": "<200",
-        "hook": 5.5,
-        "share": 5.5,
-        "round": "2",
-        "src": "scene-kya-hai/reels/2026-12-11_delivery-karanarjun/work/review/v2/review.md",
-        "at": "2026-12-11 04:49"
-      },
-      "trial": false,
-      "bank": "",
-      "film": false,
-      "hold_reason": "",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
-    },
-    {
-      "id": "20261211-121402",
-      "kind": "reel",
-      "status": "approved",
-      "n": 0,
-      "not_before": "2026-12-11 22:30",
-      "posted": "",
-      "permalink": "",
-      "caption": "har group mein ek chhota sa pagal khana chalta hai 😭\ntumhare group ki sridevi kaun hai?\n\n#bollywoodmemes #desimemes #relatablememes #shahrukhkhan #thodarelatable",
-      "title": "",
-      "media": {
-        "video": "media/20261211-121402.mp4"
-      },
-      "thumb": "thumbs/20261211-121402.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": {
-        "score": 5.5,
-        "verdict": "SHIP",
-        "predicted": "<200",
-        "hook": 5.0,
-        "share": 5.5,
-        "round": "2",
-        "src": "scene-kya-hai/reels/2026-12-11_mashup-normal/work/review/v2",
-        "at": "2026-12-11 12:14"
-      },
-      "trial": false,
-      "bank": "",
-      "film": false,
-      "hold_reason": "",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
-    },
-    {
-      "id": "20261211-121443",
-      "kind": "reel",
-      "status": "approved",
-      "n": 0,
-      "not_before": "2026-12-12 13:00",
-      "posted": "",
-      "permalink": "",
-      "caption": "dahi shakkar khaya aur confidence seedha 300% 😌\nexam se pehle tumhare ghar bhi dahi shakkar milta tha?\n\n#exammemes #desimemes #bollywoodmemes #munnabhaimbbs #thodarelatable",
-      "title": "",
-      "media": {
-        "video": "media/20261211-121443.mp4"
-      },
-      "thumb": "thumbs/20261211-121443.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": {
-        "score": 5.5,
-        "verdict": "SHIP",
-        "predicted": "<200",
-        "hook": 5.5,
-        "share": 5.0,
-        "round": "2",
-        "src": "scene-kya-hai/reels/2026-12-11_mashup-dahi/work/review/v3",
-        "at": "2026-12-11 12:14"
-      },
-      "trial": false,
-      "bank": "",
-      "film": false,
-      "hold_reason": "",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
     }
   ],
   "asks": [
@@ -2278,21 +2177,21 @@
     },
     {
       "k": "Publishing",
-      "v": "8 scheduled · 8 posted",
+      "v": "7 scheduled · 8 posted",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Review scores stored",
-      "v": "5 of 15",
+      "v": "2 of 14",
       "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
     {
       "k": "Rights",
-      "v": "30 no permission · 20 original content · 12 unclear rights",
+      "v": "30 no permission · 17 original content · 12 unclear rights",
       "level": "amber",
-      "note": "9 upcoming with unknown source (unclear rights). 5 scheduled post(s) wait for your rights tap (card in Needs you). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
+      "note": "9 upcoming with unknown source (unclear rights). 7 scheduled post(s) wait for your rights tap (card in Needs you). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
     {
       "k": "Data checks",
@@ -2356,7 +2255,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-11 12:10",
+      "v": "last ok 2026-12-11 12:15",
       "level": "ok",
       "note": ""
     },
@@ -3413,11 +3312,11 @@
     "rights": {
       "by_risk": {
         "high": 42,
-        "low": 20
+        "low": 17
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 12,
-        "ORIGINAL_CONTENT": 20,
+        "ORIGINAL_CONTENT": 17,
         "NO_PERMISSION": 30
       },
       "missing_provenance": [
@@ -3435,6 +3334,8 @@
       "waiting_ack": [
         "20261209-150323",
         "20261209-161300",
+        "20261209-165356",
+        "20261209-172306",
         "20261209-190634",
         "20261209-190635",
         "20261209-215134"
