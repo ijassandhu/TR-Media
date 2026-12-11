@@ -270,8 +270,8 @@
     "yesterday": 0,
     "needed": 261,
     "rate": 4.8,
-    "projected": 141,
-    "hoursOfData": 79.7
+    "projected": 140,
+    "hoursOfData": 79.8
   },
   "best": {
     "top": [
@@ -318,10 +318,15 @@
       "level": "amber",
       "id": "newsdraft-20261212-032113",
       "msg": "News reel waiting for your OK: openai ka gpt-6.3 astra aa gaya. Open Posts > Drafts and tap approve before 11:21. It uses the official clip (clip: OpenAI): your approve tap is also your rights OK."
+    },
+    {
+      "level": "amber",
+      "id": "newsdraft-20261212-034515",
+      "msg": "News reel waiting for your OK: marvel made an india anthem for avengers doomsday. Open Posts > Drafts and tap approve before 11:45. It uses the official clip (clip: MarvelMusicVEVO): your approve tap is also your rights OK."
     }
   ],
   "summary": {
-    "updatedTs": 1797027035051,
+    "updatedTs": 1797027328616,
     "followers": 49,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -340,7 +345,7 @@
       }
     ],
     "daysLeft": 19,
-    "updated": "2026-12-12 03:40",
+    "updated": "2026-12-12 03:45",
     "stats": [
       {
         "k": "posted",
@@ -365,6 +370,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-12 03:45",
+        "m": "News reel ready for your OK: marvel made an india anthem for avengers doomsday (expires 11:45)"
+      },
       {
         "t": "2026-12-12 03:21",
         "m": "News reel ready for your OK: openai ka gpt-6.3 astra aa gaya (expires 11:21)"
@@ -520,10 +529,6 @@
       {
         "t": "2026-12-09 20:45",
         "m": "Pulled tonight's drawn reel; new hard gates: film reels only + no silent audio"
-      },
-      {
-        "t": "2026-12-09 20:37",
-        "m": "Bareilly Ki Barfi dhanteras flex queued 19 Dec 22:30; 1 slot left (22 Dec 19:30)"
       }
     ],
     "paused": false
@@ -950,6 +955,32 @@
       "note": "",
       "verdict": "",
       "error": ""
+    },
+    {
+      "id": "20261212-034515",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "marvel ne avengers doomsday ke liye india ka apna anthem banwaya, vailiyaan de sardaar 🎧\n17 tareekh wali ticket book ho gayi ya abhi soch rahe ho?\n\n#avengersdoomsday #marvelindia #shashwatsachdev #jasminesandlas #thodarelatable",
+      "title": "marvel made an india anthem for avengers doomsday",
+      "media": {
+        "video": "media/20261212-034515.mp4"
+      },
+      "thumb": "thumbs/20261212-034515.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
     }
   ],
   "asks": [
@@ -1088,7 +1119,7 @@
     },
     {
       "k": "Rights",
-      "v": "4 licensed · 3 unclear rights · 3 original content · 3 no permission",
+      "v": "4 no permission · 4 licensed · 3 unclear rights · 3 original content",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -1096,7 +1127,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "88 queue items, 3044 metric rows checked"
+      "note": "89 queue items, 3044 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -1136,7 +1167,7 @@
     },
     {
       "k": "Job news",
-      "v": "last ok 2026-12-12 03:21",
+      "v": "last ok 2026-12-12 03:43",
       "level": "ok",
       "note": ""
     },
@@ -1154,7 +1185,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-12 03:36",
+      "v": "last ok 2026-12-12 03:40",
       "level": "ok",
       "note": ""
     },
@@ -2306,13 +2337,13 @@
     },
     "rights": {
       "by_risk": {
-        "high": 6,
+        "high": 7,
         "low": 7
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 3,
+        "NO_PERMISSION": 4,
         "LICENSED": 4
       },
       "missing_provenance": [],
@@ -2320,7 +2351,7 @@
       "waiting_ack": [],
       "acked": 0,
       "policy": "ack",
-      "unlicensed_pending": 1
+      "unlicensed_pending": 2
     },
     "followers": {
       "current": 49,
