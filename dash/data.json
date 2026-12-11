@@ -239,7 +239,7 @@
     "needed": 248,
     "rate": 5.4,
     "projected": 156,
-    "hoursOfData": 71.5
+    "hoursOfData": 71.7
   },
   "best": {
     "top": [
@@ -275,8 +275,8 @@
         "views": null
       },
       "reels": {
-        "n": 7,
-        "likes": 1.3,
+        "n": 8,
+        "likes": 1.1,
         "views": null
       }
     }
@@ -286,11 +286,6 @@
       "level": "amber",
       "id": "norev-20261211-184529",
       "msg": "No stored review score: 20261211-184529 (postmeta.py review)"
-    },
-    {
-      "level": "amber",
-      "id": "norev-20261211-190913",
-      "msg": "No stored review score: 20261211-190913 (postmeta.py review)"
     },
     {
       "level": "amber",
@@ -309,7 +304,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1796997567834,
+    "updatedTs": 1796998234640,
     "followers": 49,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -328,15 +323,15 @@
       }
     ],
     "daysLeft": 20,
-    "updated": "2026-12-11 19:29",
+    "updated": "2026-12-11 19:40",
     "stats": [
       {
         "k": "posted",
-        "v": 8
+        "v": 9
       },
       {
         "k": "scheduled",
-        "v": 4
+        "v": 3
       },
       {
         "k": "deleted",
@@ -344,7 +339,7 @@
       },
       {
         "k": "next post",
-        "v": "2026-12-11 19:30",
+        "v": "2026-12-11 22:30",
         "time": true
       },
       {
@@ -2146,16 +2141,14 @@
     {
       "id": "20261211-190913",
       "kind": "reel",
-      "status": "approved",
+      "status": "posted",
       "n": 0,
       "not_before": "2026-12-11 19:30",
-      "posted": "",
-      "permalink": "",
+      "posted": "2026-12-11 19:30",
+      "permalink": "https://www.instagram.com/reel/Dgz5Bb_uwVX/",
       "caption": "k3g is back in theatres from today, 25 saal baad 🍿\nmummy papa ko le jaoge ya sirf bole chudiyan pe naachoge?\n\n#k3g #kabhikhushikabhiegham #shahrukhkhan #kajol #thodarelatable",
       "title": "",
-      "media": {
-        "video": "media/20261211-190913.mp4"
-      },
+      "media": {},
       "thumb": "thumbs/20261211-190913.jpg",
       "perf": {},
       "perf_note": "",
@@ -2322,7 +2315,7 @@
     },
     {
       "k": "Publishing",
-      "v": "4 scheduled · 8 posted",
+      "v": "3 scheduled · 9 posted",
       "level": "ok",
       "note": ""
     },
@@ -2394,7 +2387,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-11 19:00",
+      "v": "last ok 2026-12-11 19:30",
       "level": "ok",
       "note": ""
     },
