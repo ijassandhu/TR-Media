@@ -299,7 +299,7 @@
     "needed": 261,
     "rate": 4.1,
     "projected": 129,
-    "hoursOfData": 98.5
+    "hoursOfData": 98.6
   },
   "best": {
     "top": [
@@ -349,7 +349,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797094626367,
+    "updatedTs": 1797095218150,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -368,7 +368,7 @@
       }
     ],
     "daysLeft": 19,
-    "updated": "2026-12-12 22:27",
+    "updated": "2026-12-12 22:36",
     "stats": [
       {
         "k": "posted",
@@ -1076,6 +1076,14 @@
       "button": "Send score",
       "input": "score 1-10 + why",
       "done": false
+    },
+    {
+      "id": "rate-20261211-184529",
+      "title": "Rate it 1-10: US ne H-1B ki minimum salary badha di",
+      "body": "Posted 2026-12-11 22:30. https://www.instagram.com/reel/Dg0NoLNNY9N/ Your honest score teaches the page what you like (the judge agents are often wrong about humour). One number, plus one word why if you want.",
+      "button": "Send score",
+      "input": "score 1-10 + why",
+      "done": false
     }
   ],
   "decisions": {},
@@ -1108,7 +1116,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "91 queue items, 3797 metric rows checked"
+      "note": "92 queue items, 3797 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -1138,7 +1146,7 @@
       "k": "Job daily",
       "v": "last ok 2026-12-11 08:00",
       "level": "amber",
-      "note": "no success for 38 h (expected every 26 h)"
+      "note": "no success for 39 h (expected every 26 h)"
     },
     {
       "k": "Job insights",
@@ -1154,7 +1162,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-12 22:03",
+      "v": "last ok 2026-12-12 22:33",
       "level": "ok",
       "note": ""
     },
@@ -1166,7 +1174,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-12 22:25",
+      "v": "last ok 2026-12-12 22:27",
       "level": "ok",
       "note": ""
     },
