@@ -315,7 +315,7 @@
     "needed": 275,
     "rate": 4.0,
     "projected": 122,
-    "hoursOfData": 102.5
+    "hoursOfData": 102.6
   },
   "best": {
     "top": [
@@ -357,20 +357,9 @@
       }
     }
   },
-  "health": [
-    {
-      "level": "amber",
-      "id": "newsdraft-20261212-034515",
-      "msg": "News reel waiting for your OK: marvel made an india anthem for avengers doomsday. Open Posts > Drafts and tap approve before 23:30. It uses the official clip (clip: MarvelMusicVEVO): your approve tap is also your rights OK."
-    },
-    {
-      "level": "amber",
-      "id": "newsdraft-20261212-201524",
-      "msg": "News reel waiting for your OK: australia's big bash opened its season in chennai. Open Posts > Drafts and tap approve before 04:15. It uses the official clip (clip: The Big Bash and cricket.com.au): your approve tap is also your rights OK."
-    }
-  ],
+  "health": [],
   "summary": {
-    "updatedTs": 1797109183076,
+    "updatedTs": 1797109624620,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -389,7 +378,7 @@
       }
     ],
     "daysLeft": 18,
-    "updated": "2026-12-13 02:29",
+    "updated": "2026-12-13 02:37",
     "stats": [
       {
         "k": "posted",
@@ -397,7 +386,7 @@
       },
       {
         "k": "scheduled",
-        "v": 0
+        "v": 2
       },
       {
         "k": "deleted",
@@ -405,7 +394,7 @@
       },
       {
         "k": "next post",
-        "v": "-",
+        "v": "2026-12-13 13:00",
         "time": true
       },
       {
@@ -806,32 +795,6 @@
       "error": ""
     },
     {
-      "id": "20261209-172306",
-      "kind": "reel",
-      "status": "draft",
-      "n": 0,
-      "not_before": "2026-12-13 22:30",
-      "posted": "",
-      "permalink": "",
-      "caption": "har shaadi mein ek chachaji ko chill pill chahiye 💊\ntumhare khandaan mein ye kaun hai?\n\n#shaadiseason #k3g #bollywoodmemes #hindimemes #thodarelatable",
-      "title": "Kabhi Khushi Kabhie Gham",
-      "media": {
-        "video": "media/20261209-172306.mp4"
-      },
-      "thumb": "thumbs/20261209-172306.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": null,
-      "trial": false,
-      "bank": "",
-      "film": true,
-      "hold_reason": "SUN 22",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
-    },
-    {
       "id": "20261209-182411",
       "kind": "reel",
       "status": "draft",
@@ -852,32 +815,6 @@
       "bank": "",
       "film": true,
       "hold_reason": "SUN 16",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
-    },
-    {
-      "id": "20261209-190634",
-      "kind": "reel",
-      "status": "draft",
-      "n": 0,
-      "not_before": "2026-12-13 19:30",
-      "posted": "",
-      "permalink": "",
-      "caption": "cart mein 14 cheezein, dimaag mein sirf control uday 🛒\nsale dekh ke tum bhi yahi bolte ho na?\n\n#welcomemovie #nanapatekar #bollywoodmemes #hinglishmemes #thodarelatable",
-      "title": "Welcome",
-      "media": {
-        "video": "media/20261209-190634.mp4"
-      },
-      "thumb": "thumbs/20261209-190634.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": null,
-      "trial": true,
-      "bank": "",
-      "film": true,
-      "hold_reason": "SUN 19",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -1021,7 +958,7 @@
     {
       "id": "20261212-034515",
       "kind": "reel",
-      "status": "draft",
+      "status": "approved",
       "n": 0,
       "not_before": "2026-12-13 13:00",
       "posted": "",
@@ -1057,9 +994,9 @@
     {
       "id": "20261212-201524",
       "kind": "reel",
-      "status": "draft",
+      "status": "approved",
       "n": 0,
-      "not_before": "",
+      "not_before": "2026-12-13 19:30",
       "posted": "",
       "permalink": "",
       "caption": "australia's big bash league played its first ever match outside australia today, at chepauk in chennai 🏏\nbbl ka match chennai mein, dekhne jaate ya ghar pe hi theek hai?\n\n#bbl #bigbashleague #chepauk #chennaicricket #thodarelatable",
@@ -1084,7 +1021,7 @@
       "trial": false,
       "bank": "",
       "film": false,
-      "hold_reason": "reworked 22",
+      "hold_reason": "SUN 19",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -1239,19 +1176,19 @@
     },
     {
       "k": "Publishing",
-      "v": "0 scheduled · 11 posted",
+      "v": "2 scheduled · 11 posted",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Review scores stored",
-      "v": "5 of 10",
+      "v": "7 of 12",
       "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
     {
       "k": "Rights",
-      "v": "7 no permission · 3 unclear rights · 3 original content · 3 licensed",
+      "v": "5 no permission · 3 unclear rights · 3 original content · 3 licensed",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -1281,7 +1218,7 @@
     },
     {
       "k": "Job backup",
-      "v": "last ok 2026-12-12 02:31",
+      "v": "last ok 2026-12-13 02:31",
       "level": "ok",
       "note": ""
     },
@@ -1289,7 +1226,7 @@
       "k": "Job daily",
       "v": "last ok 2026-12-11 08:00",
       "level": "amber",
-      "note": "no success for 42 h (expected every 26 h)"
+      "note": "no success for 43 h (expected every 26 h)"
     },
     {
       "k": "Job insights",
@@ -1305,7 +1242,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-13 02:03",
+      "v": "last ok 2026-12-13 02:33",
       "level": "ok",
       "note": ""
     },
@@ -1317,7 +1254,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-13 02:25",
+      "v": "last ok 2026-12-13 02:29",
       "level": "ok",
       "note": ""
     },
@@ -1329,7 +1266,7 @@
     },
     {
       "k": "Backup",
-      "v": "last 2026-12-12 02:31 · restore test 2026-12-11 03:37",
+      "v": "last 2026-12-13 02:31 · restore test 2026-12-13 02:31",
       "level": "amber",
       "note": "only one copy, on this PC's disk (set [backup] mirror_dir)"
     },
@@ -2545,21 +2482,21 @@
     },
     "rights": {
       "by_risk": {
-        "high": 10,
+        "high": 8,
         "low": 6
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 7,
+        "NO_PERMISSION": 5,
         "LICENSED": 3
       },
       "missing_provenance": [],
       "expired": [],
       "waiting_ack": [],
-      "acked": 0,
+      "acked": 1,
       "policy": "ack",
-      "unlicensed_pending": 5
+      "unlicensed_pending": 3
     },
     "followers": {
       "current": 50,
