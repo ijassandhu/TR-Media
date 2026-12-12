@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12 12:55",
-  "updatedTs": 1797060340877,
+  "updated": "2026-12-12 15:54",
+  "updatedTs": 1797071075521,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -9,10 +9,10 @@
       "mode": "news",
       "setup": false,
       "url": "./",
-      "followers": 49,
+      "followers": 50,
       "goal": 5000,
       "goalBy": "2026-12-31",
-      "today": 0,
+      "today": 1,
       "stats": [
         {
           "k": "posted",
@@ -20,7 +20,7 @@
         },
         {
           "k": "scheduled",
-          "v": 1
+          "v": 0
         },
         {
           "k": "deleted",
@@ -28,7 +28,7 @@
         },
         {
           "k": "next post",
-          "v": "2026-12-12 13:00",
+          "v": "-",
           "time": true
         },
         {
@@ -42,8 +42,8 @@
       "needs": 2,
       "login": true,
       "last": {
-        "t": "2026-12-12 12:41",
-        "m": "New rules: trending audio only, auto-schedule above 7/10, standing OK for official channels, scan every 2 h. GPT / Doomsday / Love & War scored 4.8 / 5.9 / 5.9: dropped"
+        "t": "2026-12-12 15:54",
+        "m": "Gukesh reel held + archived: queued under the old rules (stock clip, our own joke, not scored)"
       }
     },
     {
@@ -64,7 +64,7 @@
         },
         {
           "k": "scheduled",
-          "v": 3
+          "v": 2
         },
         {
           "k": "deleted",
@@ -82,8 +82,8 @@
       ],
       "paused": false,
       "red": 0,
-      "amber": 3,
-      "needs": 3,
+      "amber": 2,
+      "needs": 2,
       "login": false,
       "last": {
         "t": "2026-12-12 12:55",
