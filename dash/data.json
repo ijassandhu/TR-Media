@@ -273,9 +273,9 @@
     "today": 0,
     "yesterday": 0,
     "needed": 261,
-    "rate": 4.4,
+    "rate": 4.3,
     "projected": 132,
-    "hoursOfData": 88.2
+    "hoursOfData": 88.4
   },
   "best": {
     "top": [
@@ -327,10 +327,15 @@
       "level": "amber",
       "id": "newsdraft-20261212-034515",
       "msg": "News reel waiting for your OK: marvel made an india anthem for avengers doomsday. Open Posts > Drafts and tap approve before 18:00. It uses the official clip (clip: MarvelMusicVEVO): your approve tap is also your rights OK."
+    },
+    {
+      "level": "amber",
+      "id": "newsdraft-20261212-122445",
+      "msg": "News reel waiting for your OK: love & war trailer crosses 100 million views. Open Posts > Drafts and tap approve before 20:24. It uses the official clip (clip: Bhansali Music): your approve tap is also your rights OK."
     }
   ],
   "summary": {
-    "updatedTs": 1797057778530,
+    "updatedTs": 1797058491811,
     "followers": 49,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -349,7 +354,7 @@
       }
     ],
     "daysLeft": 19,
-    "updated": "2026-12-12 12:12",
+    "updated": "2026-12-12 12:24",
     "stats": [
       {
         "k": "posted",
@@ -374,6 +379,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-12 12:24",
+        "m": "News reel ready for your OK: love & war trailer crosses 100 million views (expires 20:24)"
+      },
       {
         "t": "2026-12-12 12:12",
         "m": "GPT-6.3 Astra + Doomsday anthem drafts reopened until 18:00 (user)"
@@ -529,10 +538,6 @@
       {
         "t": "2026-12-09 21:30",
         "m": "Re-audited all 34 queued reels: fixed burnt-in subs (3) and a chopped last word (1)"
-      },
-      {
-        "t": "2026-12-09 21:04",
-        "m": "Piku driver-interview reel queued 22 Dec 19:30; all drawn slots now film reels"
       }
     ],
     "paused": false
@@ -983,6 +988,32 @@
       "note": "",
       "verdict": "",
       "error": ""
+    },
+    {
+      "id": "20261212-122445",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "love & war trailer crossed 100 million views in 24 hours 🎬\ntrailer dekh ke sabse pehle dimaag mein kya aaya tha?\n\n#loveandwar #ranbirkapoor #bollywood #trailer #thodarelatable",
+      "title": "love & war trailer crosses 100 million views",
+      "media": {
+        "video": "media/20261212-122445.mp4"
+      },
+      "thumb": "thumbs/20261212-122445.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
     }
   ],
   "asks": [
@@ -1121,7 +1152,7 @@
     },
     {
       "k": "Rights",
-      "v": "4 no permission · 4 licensed · 3 unclear rights · 3 original content",
+      "v": "5 no permission · 4 licensed · 3 unclear rights · 3 original content",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -1129,7 +1160,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "89 queue items, 3143 metric rows checked"
+      "note": "90 queue items, 3143 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -1187,7 +1218,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-12 12:10",
+      "v": "last ok 2026-12-12 12:13",
       "level": "ok",
       "note": ""
     },
@@ -2339,13 +2370,13 @@
     },
     "rights": {
       "by_risk": {
-        "high": 7,
+        "high": 8,
         "low": 7
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 4,
+        "NO_PERMISSION": 5,
         "LICENSED": 4
       },
       "missing_provenance": [],
@@ -2353,7 +2384,7 @@
       "waiting_ack": [],
       "acked": 0,
       "policy": "ack",
-      "unlicensed_pending": 2
+      "unlicensed_pending": 3
     },
     "followers": {
       "current": 49,

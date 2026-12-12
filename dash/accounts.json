@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12 12:12",
-  "updatedTs": 1797057778609,
+  "updated": "2026-12-12 12:24",
+  "updatedTs": 1797058492798,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -38,12 +38,12 @@
       ],
       "paused": false,
       "red": 0,
-      "amber": 2,
+      "amber": 3,
       "needs": 2,
       "login": true,
       "last": {
-        "t": "2026-12-12 12:12",
-        "m": "GPT-6.3 Astra + Doomsday anthem drafts reopened until 18:00 (user)"
+        "t": "2026-12-12 12:24",
+        "m": "News reel ready for your OK: love & war trailer crosses 100 million views (expires 20:24)"
       }
     },
     {
