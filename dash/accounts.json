@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12 12:42",
-  "updatedTs": 1797059532063,
+  "updated": "2026-12-12 12:55",
+  "updatedTs": 1797060340877,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -64,7 +64,7 @@
         },
         {
           "k": "scheduled",
-          "v": 2
+          "v": 3
         },
         {
           "k": "deleted",
@@ -82,12 +82,12 @@
       ],
       "paused": false,
       "red": 0,
-      "amber": 2,
-      "needs": 2,
+      "amber": 3,
+      "needs": 3,
       "login": false,
       "last": {
-        "t": "2026-12-12 12:42",
-        "m": "Today's lyric reel is ready: Luxury (Use audio from 0:08); 9 line(s) need your check"
+        "t": "2026-12-12 12:55",
+        "m": "Today's lyric reel is ready: Pakhiaan (Use audio from 1:23); 4 line(s) need your check"
       }
     },
     {

@@ -22,10 +22,15 @@
       "level": "amber",
       "id": "lostinlines-norev-20261212-124135",
       "msg": "No stored review score: Luxury - Cheema Y & Gur Sidhu (postmeta.py review)"
+    },
+    {
+      "level": "amber",
+      "id": "lostinlines-norev-20261212-125459",
+      "msg": "No stored review score: Pakhiaan - Himmat Sandhu (postmeta.py review)"
     }
   ],
   "summary": {
-    "updatedTs": 1797059530472,
+    "updatedTs": 1797060339328,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -36,7 +41,7 @@
       }
     ],
     "daysLeft": 109,
-    "updated": "2026-12-12 12:42",
+    "updated": "2026-12-12 12:55",
     "stats": [
       {
         "k": "posted",
@@ -44,7 +49,7 @@
       },
       {
         "k": "scheduled",
-        "v": 2
+        "v": 3
       },
       {
         "k": "deleted",
@@ -61,6 +66,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-12 12:55",
+        "m": "Today's lyric reel is ready: Pakhiaan (Use audio from 1:23); 4 line(s) need your check"
+      },
       {
         "t": "2026-12-12 12:42",
         "m": "Today's lyric reel is ready: Luxury (Use audio from 0:08); 9 line(s) need your check"
@@ -144,6 +153,32 @@
       "note": "",
       "verdict": "",
       "error": ""
+    },
+    {
+      "id": "20261212-125459",
+      "kind": "reel",
+      "status": "approved",
+      "n": 0,
+      "not_before": "2026-12-14 19:30",
+      "posted": "",
+      "permalink": "",
+      "caption": "pakhiaan 🫶🏻\n\n🎧 pakhiaan - himmat sandhu\n\n#himmatsandhu #punjabi #lyrics #punjabisongs #lostinlines",
+      "title": "Pakhiaan - Himmat Sandhu",
+      "media": {
+        "video": "media/20261212-125459.mp4"
+      },
+      "thumb": "thumbs/20261212-125459.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
     }
   ],
   "asks": [
@@ -162,37 +197,45 @@
       "button": "Answer",
       "input": "posted / fix N: line / skip",
       "done": false
+    },
+    {
+      "id": "manual-20261212-125459",
+      "title": "Post by hand: Pakhiaan - Himmat Sandhu (Use audio from 1:23)",
+      "body": "1) Check the lines (word-perfect): 1. tu beh zulfan di chhaaven (CHECK: heard also as jhalla pakhiyaan tu beh zulfan | pakkhiyaan tu beh zulfan di chhaavein) / 2. zulfan di chhaaven (CHECK: heard also as ) / 3. oh boli utte boli ve main paon lag pai / 4. tere utte hakk jeha jataan lag pai (CHECK: heard also as gayi tere utte hakk je jataun lag gayi | tere utte haq jeha jataon lag pai) / 5. tainu jo pasand rang saare lai rahe / 6. chaavan naal suit main sowaon lag pai (CHECK: heard also as chaawan naal suit main suwaan lag pai | lai rahe chaavan naal suit main savaun lag gayi). 2) Download the reel (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261212-125459/reel.mp4 . 3) Instagram: new reel, add this video, Audio, search \"Pakhiaan Himmat Sandhu\", start at 1:23, music 100 %, paste the caption: pakhiaan 🫶🏻\n\n🎧 pakhiaan - himmat sandhu\n\n#himmatsandhu #punjabi #lyrics #punjabisongs #lostinlines . Post around 19:30. Reply: posted | fix 3: <the correct line> | skip.",
+      "button": "Answer",
+      "input": "posted / fix N: line / skip",
+      "done": false
     }
   ],
   "decisions": {},
   "system": [
     {
       "k": "Publishing",
-      "v": "2 scheduled · 0 posted",
+      "v": "3 scheduled · 0 posted",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Review scores stored",
-      "v": "0 of 2",
+      "v": "0 of 3",
       "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
     {
       "k": "Rights",
-      "v": "2 unclear rights",
+      "v": "3 unclear rights",
       "level": "amber",
-      "note": "2 scheduled post(s) wait for your rights tap (card in Needs you). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
+      "note": "3 scheduled post(s) wait for your rights tap (card in Needs you). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
     {
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "2 queue items, 0 metric rows checked"
+      "note": "3 queue items, 0 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "20 calls today · 2 model(s) refused",
+      "v": "23 calls today · 2 model(s) refused",
       "level": "amber",
       "note": "gemini-3.8-flash, gemini-3.7-flash"
     },
@@ -204,7 +247,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-12 12:41",
+      "v": "last ok 2026-12-12 12:42",
       "level": "ok",
       "note": ""
     },
@@ -488,16 +531,17 @@
     },
     "rights": {
       "by_risk": {
-        "medium": 2
+        "medium": 3
       },
       "by_permission": {
-        "UNCLEAR_RIGHTS": 2
+        "UNCLEAR_RIGHTS": 3
       },
       "missing_provenance": [],
       "expired": [],
       "waiting_ack": [
         "20261212-025110",
-        "20261212-124135"
+        "20261212-124135",
+        "20261212-125459"
       ],
       "acked": 0,
       "policy": "ack",
