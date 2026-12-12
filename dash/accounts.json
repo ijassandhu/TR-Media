@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12 12:10",
-  "updatedTs": 1797057635840,
+  "updated": "2026-12-12 12:12",
+  "updatedTs": 1797057778609,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -38,12 +38,12 @@
       ],
       "paused": false,
       "red": 0,
-      "amber": 0,
+      "amber": 2,
       "needs": 2,
       "login": true,
       "last": {
-        "t": "2026-12-12 03:45",
-        "m": "News reel ready for your OK: marvel made an india anthem for avengers doomsday (expires 11:45)"
+        "t": "2026-12-12 12:12",
+        "m": "GPT-6.3 Astra + Doomsday anthem drafts reopened until 18:00 (user)"
       }
     },
     {
