@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12 12:40",
-  "updatedTs": 1797059434849,
+  "updated": "2026-12-12 12:41",
+  "updatedTs": 1797059481632,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -38,12 +38,12 @@
       ],
       "paused": false,
       "red": 0,
-      "amber": 1,
+      "amber": 0,
       "needs": 2,
       "login": true,
       "last": {
-        "t": "2026-12-12 12:24",
-        "m": "News reel ready for your OK: love & war trailer crosses 100 million views (expires 20:24)"
+        "t": "2026-12-12 12:41",
+        "m": "New rules: trending audio only, auto-schedule above 7/10, standing OK for official channels, scan every 2 h. GPT / Doomsday / Love & War scored 4.8 / 5.9 / 5.9: dropped"
       }
     },
     {

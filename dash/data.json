@@ -317,15 +317,9 @@
       }
     }
   },
-  "health": [
-    {
-      "level": "amber",
-      "id": "newsdraft-20261212-122445",
-      "msg": "News reel waiting for your OK: love & war trailer crosses 100 million views. Open Posts > Drafts and tap approve before 20:24. It uses the official clip (clip: Bhansali Music): your approve tap is also your rights OK."
-    }
-  ],
+  "health": [],
   "summary": {
-    "updatedTs": 1797059434778,
+    "updatedTs": 1797059481543,
     "followers": 49,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -344,7 +338,7 @@
       }
     ],
     "daysLeft": 19,
-    "updated": "2026-12-12 12:40",
+    "updated": "2026-12-12 12:41",
     "stats": [
       {
         "k": "posted",
@@ -369,6 +363,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-12 12:41",
+        "m": "New rules: trending audio only, auto-schedule above 7/10, standing OK for official channels, scan every 2 h. GPT / Doomsday / Love & War scored 4.8 / 5.9 / 5.9: dropped"
+      },
       {
         "t": "2026-12-12 12:24",
         "m": "News reel ready for your OK: love & war trailer crosses 100 million views (expires 20:24)"
@@ -524,10 +522,6 @@
       {
         "t": "2026-12-09 21:51",
         "m": "BKB phone-call reel queued 26 Dec 13:00"
-      },
-      {
-        "t": "2026-12-09 21:30",
-        "m": "Re-audited all 34 queued reels: fixed burnt-in subs (3) and a chopped last word (1)"
       }
     ],
     "paused": false
@@ -926,32 +920,6 @@
       "note": "",
       "verdict": "",
       "error": ""
-    },
-    {
-      "id": "20261212-122445",
-      "kind": "reel",
-      "status": "draft",
-      "n": 0,
-      "not_before": "",
-      "posted": "",
-      "permalink": "",
-      "caption": "love & war trailer crossed 100 million views in 24 hours 🎬\ntrailer dekh ke sabse pehle dimaag mein kya aaya tha?\n\n#loveandwar #ranbirkapoor #bollywood #trailer #thodarelatable",
-      "title": "love & war trailer crosses 100 million views",
-      "media": {
-        "video": "media/20261212-122445.mp4"
-      },
-      "thumb": "thumbs/20261212-122445.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": null,
-      "trial": false,
-      "bank": "",
-      "film": false,
-      "hold_reason": "",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
     }
   ],
   "asks": [
@@ -1090,7 +1058,7 @@
     },
     {
       "k": "Rights",
-      "v": "4 licensed · 3 unclear rights · 3 original content · 3 no permission",
+      "v": "4 licensed · 3 unclear rights · 3 original content · 2 no permission",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -1156,7 +1124,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-12 12:25",
+      "v": "last ok 2026-12-12 12:40",
       "level": "ok",
       "note": ""
     },
@@ -2308,13 +2276,13 @@
     },
     "rights": {
       "by_risk": {
-        "high": 6,
+        "high": 5,
         "low": 7
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 3,
+        "NO_PERMISSION": 2,
         "LICENSED": 4
       },
       "missing_provenance": [],
@@ -2322,7 +2290,7 @@
       "waiting_ack": [],
       "acked": 0,
       "policy": "ack",
-      "unlicensed_pending": 1
+      "unlicensed_pending": 0
     },
     "followers": {
       "current": 49,
