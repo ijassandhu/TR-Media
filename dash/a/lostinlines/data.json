@@ -25,7 +25,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797109835140,
+    "updatedTs": 1797109844642,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -216,7 +216,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-13 02:37",
+      "v": "last ok 2026-12-13 02:40",
       "level": "ok",
       "note": ""
     },
@@ -332,7 +332,7 @@
       }
     },
     "next10": {
-      "at": "2026-12-13 01:40",
+      "at": "2026-12-13 02:40",
       "objective": "goal follows; per post not set; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": false,
       "metric": "likes",

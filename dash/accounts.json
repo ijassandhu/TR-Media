@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-13 02:40",
-  "updatedTs": 1797109835164,
+  "updatedTs": 1797109844671,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -16,7 +16,7 @@
       "stats": [
         {
           "k": "posted",
-          "v": 11
+          "v": 12
         },
         {
           "k": "scheduled",
@@ -42,8 +42,8 @@
       "needs": 5,
       "login": true,
       "last": {
-        "t": "2026-12-12 23:18",
-        "m": "News scan now picks only stories already spreading today: viral moments, celeb & film buzz, cricket & IPL, everyday India"
+        "t": "2026-12-13 02:40",
+        "m": "Posted now (your call): Avengers: Doomsday India anthem reel with Vailiyaan De Sardaar"
       }
     },
     {
