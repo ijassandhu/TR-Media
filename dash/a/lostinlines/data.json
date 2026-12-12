@@ -17,10 +17,15 @@
       "level": "amber",
       "id": "lostinlines-norev-20261212-025110",
       "msg": "No stored review score: Caramel - Amrinder Gill & Raj Ranjodh (postmeta.py review)"
+    },
+    {
+      "level": "amber",
+      "id": "lostinlines-norev-20261212-124135",
+      "msg": "No stored review score: Luxury - Cheema Y & Gur Sidhu (postmeta.py review)"
     }
   ],
   "summary": {
-    "updatedTs": 1797059481609,
+    "updatedTs": 1797059530472,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -31,7 +36,7 @@
       }
     ],
     "daysLeft": 109,
-    "updated": "2026-12-12 12:41",
+    "updated": "2026-12-12 12:42",
     "stats": [
       {
         "k": "posted",
@@ -39,7 +44,7 @@
       },
       {
         "k": "scheduled",
-        "v": 1
+        "v": 2
       },
       {
         "k": "deleted",
@@ -56,6 +61,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-12 12:42",
+        "m": "Today's lyric reel is ready: Luxury (Use audio from 0:08); 9 line(s) need your check"
+      },
       {
         "t": "2026-12-12 02:52",
         "m": "Lyric autopilot live: one Ember lyric reel a day, posted by hand with Use audio. First: Caramel - Amrinder Gill, from 0:42, around 19:30 today"
@@ -109,6 +118,32 @@
       "note": "",
       "verdict": "",
       "error": ""
+    },
+    {
+      "id": "20261212-124135",
+      "kind": "reel",
+      "status": "approved",
+      "n": 0,
+      "not_before": "2026-12-13 19:30",
+      "posted": "",
+      "permalink": "",
+      "caption": "luxury ⚡️\n\n🎧 luxury - cheema y & gur sidhu\n\n#cheemay #punjabi #lyrics #punjabisongs #lostinlines",
+      "title": "Luxury - Cheema Y & Gur Sidhu",
+      "media": {
+        "video": "media/20261212-124135.mp4"
+      },
+      "thumb": "thumbs/20261212-124135.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
     }
   ],
   "asks": [
@@ -119,33 +154,41 @@
       "button": "Answer",
       "input": "e.g. shares reach saves",
       "done": false
+    },
+    {
+      "id": "manual-20261212-124135",
+      "title": "Post by hand: Luxury - Cheema Y & Gur Sidhu (Use audio from 0:08)",
+      "body": "1) Check the lines (word-perfect): 1. dino din gallan gallan vich jatt juari lagda ni (CHECK: heard also as dino din gala vad hundey juari lagda | tainu galla galla vich main juajwari lagda) / 2. ni main sone diyan ittan da vyapari lagda (CHECK: heard also as lagda ni main sohne diyan ittan da | lagda ni main sone diyan ittan da vyapari lagda) / 3. mera shonk aa main latti utte laat rakhni (CHECK: heard also as lagda mera shaunk aa main laat utte laat rakhani | vyapari lagda mera shonki aam lataan utte laat rakhni) / 4. par reejh kadi koi ni kuwari shadida (CHECK: heard also as laat rakhni par reejh kade koi ni kuwari | par reejh kade koi ni kawari chadada) / 5. assi lutt ke vi koumi utton waar devange (CHECK: heard also as asi lutt ke vi qaumi ton vaar devange | shad da assi lutt ke vi qaumi utthon) / 6. ni bande jehde vekhan ch thag lagde (CHECK: heard also as ni bande jehde vekhne ch thag lagde | vaar devange ni bande jehde vekhan ch) / 7. yaar mere adhe tan canada vich ne (CHECK: heard also as thug lagde yaar mere jamme tan canada | yaar mere jinne taan canada vich ne) / 8. par pishiyon doabe wale jatt vajde (CHECK: heard also as ne par pichhon doabe wale jatt vajjde | vich ne par pichhiyon doabe wale) / 9. saan sohniye ni pehlwan sohniye (CHECK: heard also as jatt wajde saan sohniye ni pehlwan | shaan sohniye ni pehlwan sohniye | vajjde saan sohniye ni pehlwan sohniye). 2) Download the reel (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261212-124135/reel.mp4 . 3) Instagram: new reel, add this video, Audio, search \"Luxury Cheema Y & Gur Sidhu\", start at 0:08, music 100 %, paste the caption: luxury ⚡️\n\n🎧 luxury - cheema y & gur sidhu\n\n#cheemay #punjabi #lyrics #punjabisongs #lostinlines . Post around 19:30. Reply: posted | fix 3: <the correct line> | skip.",
+      "button": "Answer",
+      "input": "posted / fix N: line / skip",
+      "done": false
     }
   ],
   "decisions": {},
   "system": [
     {
       "k": "Publishing",
-      "v": "1 scheduled · 0 posted",
+      "v": "2 scheduled · 0 posted",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Review scores stored",
-      "v": "0 of 1",
+      "v": "0 of 2",
       "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
     {
       "k": "Rights",
-      "v": "1 unclear rights",
+      "v": "2 unclear rights",
       "level": "amber",
-      "note": "1 scheduled post(s) wait for your rights tap (card in Needs you). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
+      "note": "2 scheduled post(s) wait for your rights tap (card in Needs you). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
     {
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "1 queue items, 0 metric rows checked"
+      "note": "2 queue items, 0 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -161,7 +204,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-12 12:40",
+      "v": "last ok 2026-12-12 12:41",
       "level": "ok",
       "note": ""
     },
@@ -445,15 +488,16 @@
     },
     "rights": {
       "by_risk": {
-        "medium": 1
+        "medium": 2
       },
       "by_permission": {
-        "UNCLEAR_RIGHTS": 1
+        "UNCLEAR_RIGHTS": 2
       },
       "missing_provenance": [],
       "expired": [],
       "waiting_ack": [
-        "20261212-025110"
+        "20261212-025110",
+        "20261212-124135"
       ],
       "acked": 0,
       "policy": "ack",

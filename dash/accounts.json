@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12 12:41",
-  "updatedTs": 1797059481632,
+  "updated": "2026-12-12 12:42",
+  "updatedTs": 1797059532063,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -64,7 +64,7 @@
         },
         {
           "k": "scheduled",
-          "v": 1
+          "v": 2
         },
         {
           "k": "deleted",
@@ -82,12 +82,12 @@
       ],
       "paused": false,
       "red": 0,
-      "amber": 1,
-      "needs": 1,
+      "amber": 2,
+      "needs": 2,
       "login": false,
       "last": {
-        "t": "2026-12-12 02:52",
-        "m": "Lyric autopilot live: one Ember lyric reel a day, posted by hand with Use audio. First: Caramel - Amrinder Gill, from 0:42, around 19:30 today"
+        "t": "2026-12-12 12:42",
+        "m": "Today's lyric reel is ready: Luxury (Use audio from 0:08); 9 line(s) need your check"
       }
     },
     {
