@@ -25,7 +25,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797101736777,
+    "updatedTs": 1797102639615,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -36,7 +36,7 @@
       }
     ],
     "daysLeft": 108,
-    "updated": "2026-12-13 00:25",
+    "updated": "2026-12-13 00:40",
     "stats": [
       {
         "k": "posted",
@@ -216,7 +216,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-13 00:10",
+      "v": "last ok 2026-12-13 00:25",
       "level": "ok",
       "note": ""
     },
@@ -332,7 +332,7 @@
       }
     },
     "next10": {
-      "at": "2026-12-12 23:32",
+      "at": "2026-12-13 00:40",
       "objective": "goal follows; per post not set; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": false,
       "metric": "likes",
