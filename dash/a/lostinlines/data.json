@@ -25,7 +25,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797094100324,
+    "updatedTs": 1797094535675,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -36,7 +36,7 @@
       }
     ],
     "daysLeft": 109,
-    "updated": "2026-12-12 22:18",
+    "updated": "2026-12-12 22:25",
     "stats": [
       {
         "k": "posted",
@@ -208,7 +208,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-12 22:10",
+      "v": "last ok 2026-12-12 22:18",
       "level": "ok",
       "note": ""
     },
@@ -324,7 +324,7 @@
       }
     },
     "next10": {
-      "at": "2026-12-12 21:25",
+      "at": "2026-12-12 22:25",
       "objective": "goal follows; per post not set; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": false,
       "metric": "likes",
@@ -340,7 +340,7 @@
       "slots": [
         {
           "n": 1,
-          "slot": "2026-12-12 22:30",
+          "slot": "2026-12-13 13:00",
           "kind": "explore",
           "category": "bollywood",
           "topic": null,
@@ -355,21 +355,6 @@
         },
         {
           "n": 2,
-          "slot": "2026-12-13 13:00",
-          "kind": "explore",
-          "category": "college",
-          "topic": null,
-          "title": null,
-          "hook_type": "expectation_vs_reality",
-          "joke_structure": "expectation_vs_reality",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 2 posts",
-          "confidence": "low",
-          "warn": null,
-          "ready_draft": null,
-          "experiment": null
-        },
-        {
-          "n": 3,
           "slot": "2026-12-13 19:30",
           "kind": "scheduled",
           "category": "music",
@@ -384,8 +369,23 @@
           "experiment": null
         },
         {
-          "n": 4,
+          "n": 3,
           "slot": "2026-12-13 22:30",
+          "kind": "explore",
+          "category": "college",
+          "topic": null,
+          "title": null,
+          "hook_type": "expectation_vs_reality",
+          "joke_structure": "expectation_vs_reality",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 2 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 4,
+          "slot": "2026-12-14 13:00",
           "kind": "explore",
           "category": "cricket",
           "topic": null,
@@ -400,7 +400,7 @@
         },
         {
           "n": 5,
-          "slot": "2026-12-14 13:00",
+          "slot": "2026-12-14 19:30",
           "kind": "explore",
           "category": "everyday",
           "topic": null,
@@ -415,7 +415,7 @@
         },
         {
           "n": 6,
-          "slot": "2026-12-14 19:30",
+          "slot": "2026-12-14 22:30",
           "kind": "explore",
           "category": "family",
           "topic": null,
@@ -430,7 +430,7 @@
         },
         {
           "n": 7,
-          "slot": "2026-12-14 22:30",
+          "slot": "2026-12-15 13:00",
           "kind": "explore",
           "category": "festival",
           "topic": null,
@@ -445,7 +445,7 @@
         },
         {
           "n": 8,
-          "slot": "2026-12-15 13:00",
+          "slot": "2026-12-15 19:30",
           "kind": "explore",
           "category": "food",
           "topic": null,
@@ -460,7 +460,7 @@
         },
         {
           "n": 9,
-          "slot": "2026-12-15 19:30",
+          "slot": "2026-12-15 22:30",
           "kind": "explore",
           "category": "friends",
           "topic": null,
@@ -475,7 +475,7 @@
         },
         {
           "n": 10,
-          "slot": "2026-12-15 22:30",
+          "slot": "2026-12-16 13:00",
           "kind": "explore",
           "category": "money",
           "topic": null,
