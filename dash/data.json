@@ -303,7 +303,7 @@
     "needed": 261,
     "rate": 4.1,
     "projected": 128,
-    "hoursOfData": 99.4
+    "hoursOfData": 99.5
   },
   "best": {
     "top": [
@@ -353,7 +353,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797098134977,
+    "updatedTs": 1797098569084,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -372,7 +372,7 @@
       }
     ],
     "daysLeft": 19,
-    "updated": "2026-12-12 23:25",
+    "updated": "2026-12-12 23:32",
     "stats": [
       {
         "k": "posted",
@@ -1150,7 +1150,7 @@
       "k": "Job daily",
       "v": "last ok 2026-12-11 08:00",
       "level": "amber",
-      "note": "no success for 39 h (expected every 26 h)"
+      "note": "no success for 40 h (expected every 26 h)"
     },
     {
       "k": "Job insights",
@@ -1178,7 +1178,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-12 23:18",
+      "v": "last ok 2026-12-12 23:25",
       "level": "ok",
       "note": ""
     },
@@ -1232,7 +1232,7 @@
     },
     {
       "k": "Task TR-react",
-      "v": "last result 267009",
+      "v": "last result 0",
       "level": "ok",
       "note": ""
     },
@@ -2229,16 +2229,16 @@
       }
     },
     "next10": {
-      "at": "2026-12-12 22:25",
+      "at": "2026-12-12 23:32",
       "objective": "goal follows; per post shares > reach > saved; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "likes",
       "measured": 10,
       "mix": {
         "scheduled": 0,
-        "trend": 2,
+        "trend": 3,
         "exploit": 0,
-        "explore": 7,
+        "explore": 6,
         "experiment": 1
       },
       "note": "Mostly exploring: too few measured posts for evidence-led choices.",
@@ -2276,12 +2276,27 @@
         {
           "n": 3,
           "slot": "2026-12-13 22:30",
+          "kind": "trend",
+          "category": "cricket",
+          "topic": "दक्षिण अफ्रीका बनाम बांगलादेश",
+          "title": null,
+          "hook_type": "pov",
+          "joke_structure": "role_swap",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: trend: दक्षिण अफ्रीका बनाम बांगलादेश; novelty: 1 of the last/next 10 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 4,
+          "slot": "2026-12-14 13:00",
           "kind": "experiment",
           "category": "college",
           "topic": null,
           "title": null,
-          "hook_type": "pov",
-          "joke_structure": "role_swap",
+          "hook_type": "comparison",
+          "joke_structure": "callback",
           "reason": "experiment length_v1: make this post with length = >12s (Reels longer than 12 s get fewer views than 7-12 s reels); performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
           "confidence": "low",
           "warn": null,
@@ -2289,25 +2304,10 @@
           "experiment": "length_v1"
         },
         {
-          "n": 4,
-          "slot": "2026-12-14 13:00",
-          "kind": "explore",
-          "category": "everyday",
-          "topic": null,
-          "title": null,
-          "hook_type": "comparison",
-          "joke_structure": "callback",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
-          "confidence": "low",
-          "warn": null,
-          "ready_draft": null,
-          "experiment": null
-        },
-        {
           "n": 5,
           "slot": "2026-12-14 19:30",
           "kind": "explore",
-          "category": "festival",
+          "category": "everyday",
           "topic": null,
           "title": null,
           "hook_type": "callout",
@@ -2322,7 +2322,7 @@
           "n": 6,
           "slot": "2026-12-14 22:30",
           "kind": "explore",
-          "category": "food",
+          "category": "festival",
           "topic": null,
           "title": null,
           "hook_type": "relatable_situation",
@@ -2337,7 +2337,7 @@
           "n": 7,
           "slot": "2026-12-15 13:00",
           "kind": "explore",
-          "category": "friends",
+          "category": "food",
           "topic": null,
           "title": null,
           "hook_type": "dialogue",
@@ -2352,7 +2352,7 @@
           "n": 8,
           "slot": "2026-12-15 19:30",
           "kind": "explore",
-          "category": "motivation",
+          "category": "friends",
           "topic": null,
           "title": null,
           "hook_type": "news_twist",
@@ -2367,7 +2367,7 @@
           "n": 9,
           "slot": "2026-12-15 22:30",
           "kind": "explore",
-          "category": "travel",
+          "category": "motivation",
           "topic": null,
           "title": null,
           "hook_type": "expectation_vs_reality",
@@ -2382,7 +2382,7 @@
           "n": 10,
           "slot": "2026-12-16 13:00",
           "kind": "explore",
-          "category": "tv",
+          "category": "travel",
           "topic": null,
           "title": null,
           "hook_type": "question",
