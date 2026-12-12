@@ -264,14 +264,18 @@
       {
         "t": "2026-12-12 02:00",
         "f": 49
+      },
+      {
+        "t": "2026-12-12 12:00",
+        "f": 49
       }
     ],
     "today": 0,
     "yesterday": 0,
     "needed": 261,
-    "rate": 4.8,
-    "projected": 140,
-    "hoursOfData": 79.8
+    "rate": 4.4,
+    "projected": 132,
+    "hoursOfData": 88.1
   },
   "best": {
     "top": [
@@ -313,20 +317,9 @@
       }
     }
   },
-  "health": [
-    {
-      "level": "amber",
-      "id": "newsdraft-20261212-032113",
-      "msg": "News reel waiting for your OK: openai ka gpt-6.3 astra aa gaya. Open Posts > Drafts and tap approve before 11:21. It uses the official clip (clip: OpenAI): your approve tap is also your rights OK."
-    },
-    {
-      "level": "amber",
-      "id": "newsdraft-20261212-034515",
-      "msg": "News reel waiting for your OK: marvel made an india anthem for avengers doomsday. Open Posts > Drafts and tap approve before 11:45. It uses the official clip (clip: MarvelMusicVEVO): your approve tap is also your rights OK."
-    }
-  ],
+  "health": [],
   "summary": {
-    "updatedTs": 1797027328616,
+    "updatedTs": 1797057229577,
     "followers": 49,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -345,7 +338,7 @@
       }
     ],
     "daysLeft": 19,
-    "updated": "2026-12-12 03:45",
+    "updated": "2026-12-12 12:03",
     "stats": [
       {
         "k": "posted",
@@ -353,7 +346,7 @@
       },
       {
         "k": "scheduled",
-        "v": 2
+        "v": 1
       },
       {
         "k": "deleted",
@@ -361,7 +354,7 @@
       },
       {
         "k": "next post",
-        "v": "2026-12-12 09:30",
+        "v": "2026-12-12 13:00",
         "time": true
       },
       {
@@ -863,7 +856,7 @@
     {
       "id": "20261211-192856",
       "kind": "reel",
-      "status": "approved",
+      "status": "publishing",
       "n": 0,
       "not_before": "2026-12-12 09:30",
       "posted": "",
@@ -1107,19 +1100,19 @@
     },
     {
       "k": "Publishing",
-      "v": "2 scheduled · 10 posted",
+      "v": "1 scheduled · 10 posted",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Review scores stored",
-      "v": "6 of 11",
+      "v": "5 of 10",
       "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
     {
       "k": "Rights",
-      "v": "4 no permission · 4 licensed · 3 unclear rights · 3 original content",
+      "v": "4 no permission · 3 unclear rights · 3 original content · 3 licensed",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -1127,7 +1120,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "89 queue items, 3044 metric rows checked"
+      "note": "89 queue items, 3143 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -1156,12 +1149,12 @@
     {
       "k": "Job daily",
       "v": "last ok 2026-12-11 08:00",
-      "level": "ok",
-      "note": ""
+      "level": "amber",
+      "note": "no success for 28 h (expected every 26 h)"
     },
     {
       "k": "Job insights",
-      "v": "last ok 2026-12-12 02:55",
+      "v": "last ok 2026-12-12 12:03",
       "level": "ok",
       "note": ""
     },
@@ -1174,8 +1167,8 @@
     {
       "k": "Job post_due",
       "v": "last ok 2026-12-12 00:00",
-      "level": "ok",
-      "note": ""
+      "level": "amber",
+      "note": "no success for 12 h (expected every 1.5 h)"
     },
     {
       "k": "Job react",
@@ -1185,13 +1178,13 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-12 03:40",
-      "level": "ok",
-      "note": ""
+      "v": "last ok 2026-12-12 03:45",
+      "level": "amber",
+      "note": "no success for 8 h (expected every 1 h)"
     },
     {
       "k": "Job trend_watch",
-      "v": "last ok 2026-12-12 03:08",
+      "v": "last ok 2026-12-12 12:03",
       "level": "ok",
       "note": ""
     },
@@ -1215,13 +1208,13 @@
     },
     {
       "k": "Task TR-daily-content",
-      "v": "last result 0",
+      "v": "last result 267009",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Task TR-dash-sync",
-      "v": "last result 0",
+      "v": "last result 267009",
       "level": "ok",
       "note": ""
     },
@@ -1233,7 +1226,7 @@
     },
     {
       "k": "Task TR-post-due",
-      "v": "last result 0",
+      "v": "last result 267009",
       "level": "ok",
       "note": ""
     },
@@ -1264,12 +1257,12 @@
     {
       "k": "AI review calibration",
       "level": "info",
-      "v": "0 of your scores · 12 judge scores",
+      "v": "0 of your scores · 16 judge scores",
       "note": "needs 5 posts with both a judge score and your score (has 0)"
     }
   ],
   "intel": {
-    "at": "2026-12-12 02:11",
+    "at": "2026-12-12 12:03",
     "metric": "likes",
     "baseline": 1.0,
     "posted": 10,
@@ -1992,113 +1985,113 @@
       "followers_count": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-12 02:55",
-        "last_ok": "2026-12-12 02:55",
+        "checked": "2026-12-12 12:03",
+        "last_ok": "2026-12-12 12:03",
         "needs": "instagram_basic"
       },
       "views": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-12 02:55",
+        "checked": "2026-12-12 12:03",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reach": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-12 02:55",
+        "checked": "2026-12-12 12:03",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "shares": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-12 02:55",
+        "checked": "2026-12-12 12:03",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "saved": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-12 02:55",
+        "checked": "2026-12-12 12:03",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "total_interactions": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-12 02:55",
+        "checked": "2026-12-12 12:03",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "follows": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-12 02:55",
+        "checked": "2026-12-12 12:03",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "profile_visits": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-12 02:55",
+        "checked": "2026-12-12 12:03",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "likes": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-12 02:55",
-        "last_ok": "2026-12-12 02:55",
+        "checked": "2026-12-12 12:03",
+        "last_ok": "2026-12-12 12:03",
         "needs": "instagram_manage_insights"
       },
       "comments": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-12 02:55",
-        "last_ok": "2026-12-12 02:55",
+        "checked": "2026-12-12 12:03",
+        "last_ok": "2026-12-12 12:03",
         "needs": "instagram_manage_insights"
       },
       "ig_reels_avg_watch_time": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-12 02:55",
+        "checked": "2026-12-12 12:03",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "ig_reels_video_view_total_time": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-12 02:55",
+        "checked": "2026-12-12 12:03",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reels_skip_rate": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-12 02:55",
+        "checked": "2026-12-12 12:03",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reach_by_follow_type": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-12 02:55",
+        "checked": "2026-12-12 12:03",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       }
     },
     "calibration": {
-      "reviewed": 12,
+      "reviewed": 16,
       "human_scored": 0,
       "reviewers": {
         "judge": {
-          "n": 12,
+          "n": 16,
           "n_with_human": 0,
           "n_with_audience": 2,
           "spread": {
-            "min": 5.0,
-            "median": 5.5,
+            "min": 4.5,
+            "median": 5.25,
             "max": 7.5
           },
           "human_note": "needs 5 posts with both a judge score and your score (has 0)",
@@ -2130,9 +2123,9 @@
         }
       },
       "judge_verdicts": {
-        "SHIP": 7,
-        "REVISE": 1,
-        "n": 12
+        "SHIP": 10,
+        "REVISE": 2,
+        "n": 16
       },
       "shipped_underperform": "needs 5 measured SHIP posts (has 1)",
       "rejected_note": "Posts you rejected are never published, so whether they would have done well cannot be measured.",
@@ -2155,8 +2148,8 @@
         "note": "rates from 5 decisions (has 0)"
       },
       "judge_rates": {
-        "ship": 0.58,
-        "revise": 0.08
+        "ship": 0.62,
+        "revise": 0.12
       },
       "ai_vs_you": {
         "n": 0,
@@ -2169,37 +2162,22 @@
       }
     },
     "next10": {
-      "at": "2026-12-12 03:21",
+      "at": "2026-12-12 12:03",
       "objective": "goal follows; per post shares > reach > saved; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "likes",
       "measured": 8,
       "mix": {
-        "scheduled": 2,
+        "scheduled": 1,
         "trend": 2,
         "exploit": 0,
-        "explore": 5,
+        "explore": 6,
         "experiment": 1
       },
       "note": "Mostly exploring: too few measured posts for evidence-led choices.",
       "slots": [
         {
           "n": 1,
-          "slot": "2026-12-12 09:30",
-          "kind": "scheduled",
-          "category": "cricket",
-          "topic": null,
-          "title": "At 37, Harmanpreet Kaur hits her first Test century",
-          "hook_type": null,
-          "joke_structure": null,
-          "reason": "already approved for this slot",
-          "confidence": "-",
-          "warn": null,
-          "ready_draft": null,
-          "experiment": null
-        },
-        {
-          "n": 2,
           "slot": "2026-12-12 13:00",
           "kind": "scheduled",
           "category": "news",
@@ -2214,37 +2192,37 @@
           "experiment": null
         },
         {
-          "n": 3,
+          "n": 2,
           "slot": "2026-12-12 19:30",
           "kind": "trend",
           "category": "bollywood",
-          "topic": "kiss",
+          "topic": "pabbar movie",
           "title": null,
           "hook_type": "expectation_vs_reality",
           "joke_structure": "situation_to_line",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: trend: kiss; novelty: 1 of the last/next 12 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: trend: pabbar movie; novelty: 1 of the last/next 11 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
           "experiment": null
         },
         {
-          "n": 4,
+          "n": 3,
           "slot": "2026-12-12 22:30",
           "kind": "trend",
           "category": "news",
-          "topic": "gpt 6.3 astra",
+          "topic": "व्हिस्की",
           "title": null,
           "hook_type": "question",
           "joke_structure": "expectation_vs_reality",
-          "reason": "performance: no evidence yet (1 measured of 5 needed); trend: trend: gpt 6.3 astra; novelty: 2 of the last/next 12 posts",
+          "reason": "performance: no evidence yet (1 measured of 5 needed); trend: trend: व्हिस्की; novelty: 2 of the last/next 11 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": "20261212-032113",
           "experiment": null
         },
         {
-          "n": 5,
+          "n": 4,
           "slot": "2026-12-13 13:00",
           "kind": "experiment",
           "category": "college",
@@ -2252,22 +2230,37 @@
           "title": null,
           "hook_type": "pov",
           "joke_structure": "role_swap",
-          "reason": "experiment length_v1: make this post with length = >12s (Reels longer than 12 s get fewer views than 7-12 s reels); performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 12 posts",
+          "reason": "experiment length_v1: make this post with length = >12s (Reels longer than 12 s get fewer views than 7-12 s reels); performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 11 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
           "experiment": "length_v1"
         },
         {
-          "n": 6,
+          "n": 5,
           "slot": "2026-12-13 19:30",
           "kind": "explore",
-          "category": "everyday",
+          "category": "cricket",
           "topic": null,
           "title": null,
           "hook_type": "comparison",
           "joke_structure": "callback",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 12 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 11 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 6,
+          "slot": "2026-12-13 22:30",
+          "kind": "explore",
+          "category": "everyday",
+          "topic": null,
+          "title": null,
+          "hook_type": "callout",
+          "joke_structure": "exaggeration",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 11 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -2275,14 +2268,14 @@
         },
         {
           "n": 7,
-          "slot": "2026-12-13 22:30",
+          "slot": "2026-12-14 13:00",
           "kind": "explore",
           "category": "festival",
           "topic": null,
           "title": null,
-          "hook_type": "callout",
-          "joke_structure": "exaggeration",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 12 posts",
+          "hook_type": "dialogue",
+          "joke_structure": "literal_reading",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 11 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -2290,14 +2283,14 @@
         },
         {
           "n": 8,
-          "slot": "2026-12-14 13:00",
+          "slot": "2026-12-14 19:30",
           "kind": "explore",
           "category": "food",
           "topic": null,
           "title": null,
-          "hook_type": "dialogue",
-          "joke_structure": "literal_reading",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 12 posts",
+          "hook_type": "relatable_situation",
+          "joke_structure": "confession",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 11 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -2305,14 +2298,14 @@
         },
         {
           "n": 9,
-          "slot": "2026-12-14 19:30",
+          "slot": "2026-12-14 22:30",
           "kind": "explore",
           "category": "friends",
           "topic": null,
           "title": null,
-          "hook_type": "relatable_situation",
-          "joke_structure": "confession",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 12 posts",
+          "hook_type": "news_twist",
+          "joke_structure": "comparison",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 11 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -2320,14 +2313,14 @@
         },
         {
           "n": 10,
-          "slot": "2026-12-14 22:30",
+          "slot": "2026-12-15 13:00",
           "kind": "explore",
           "category": "motivation",
           "topic": null,
           "title": null,
-          "hook_type": "news_twist",
-          "joke_structure": "comparison",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 12 posts",
+          "hook_type": "expectation_vs_reality",
+          "joke_structure": "reaction",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 11 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -2338,13 +2331,13 @@
     "rights": {
       "by_risk": {
         "high": 7,
-        "low": 7
+        "low": 6
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
         "NO_PERMISSION": 4,
-        "LICENSED": 4
+        "LICENSED": 3
       },
       "missing_provenance": [],
       "expired": [],
@@ -2355,15 +2348,15 @@
     },
     "followers": {
       "current": 49,
-      "at": "2026-12-12 02:55",
+      "at": "2026-12-12 12:03",
       "goal": 5000,
       "goal_by": "2026-12-31",
-      "history_days": 3.3,
+      "history_days": 3.7,
       "net_1d": 0,
       "net_7d": null,
       "net_30d": null,
-      "avg_per_day": 4.9,
-      "growth_pct_per_day": 14.81,
+      "avg_per_day": 4.4,
+      "growth_pct_per_day": 13.27,
       "remaining": 4951,
       "progress_pct": 1.0,
       "days_left": 20,
