@@ -302,12 +302,12 @@
         "f": 50
       }
     ],
-    "today": 1,
-    "yesterday": 0,
-    "needed": 261,
+    "today": 0,
+    "yesterday": 1,
+    "needed": 275,
     "rate": 4.1,
-    "projected": 128,
-    "hoursOfData": 100.0
+    "projected": 123,
+    "hoursOfData": 100.1
   },
   "best": {
     "top": [
@@ -354,10 +354,15 @@
       "level": "amber",
       "id": "newsdraft-20261212-201524",
       "msg": "News reel waiting for your OK: australia's big bash opened its season in chennai. Open Posts > Drafts and tap approve before 04:15. It uses the official clip (clip: The Big Bash and cricket.com.au): your approve tap is also your rights OK."
+    },
+    {
+      "level": "amber",
+      "id": "newsdraft-20261212-234348",
+      "msg": "News reel waiting for your OK: 16 lakh ki car ke liye aath din khade. Open Posts > Drafts and tap approve before 07:43. It uses the official clip (clip: Kitchen tales by Sangita): your approve tap is also your rights OK."
     }
   ],
   "summary": {
-    "updatedTs": 1797100198699,
+    "updatedTs": 1797100717423,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -375,8 +380,8 @@
         "by": "31 Dec"
       }
     ],
-    "daysLeft": 19,
-    "updated": "2026-12-12 23:59",
+    "daysLeft": 18,
+    "updated": "2026-12-13 00:08",
     "stats": [
       {
         "k": "posted",
@@ -397,7 +402,7 @@
       },
       {
         "k": "needed / day",
-        "v": 261
+        "v": 275
       }
     ],
     "activity": [
@@ -962,6 +967,42 @@
       "note": "",
       "verdict": "",
       "error": ""
+    },
+    {
+      "id": "20261212-234348",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "muzaffarpur ke mall mein 16 lakh ki car jeetne ke liye log aath din se gaadi pakad kar khade hain 🚗\naap kitne din tak haath lagaye rakh sakte ho?\n\n#muzaffarpur #bihar #touchthecar #viralindia #thodarelatable",
+      "title": "16 lakh ki car ke liye aath din khade",
+      "media": {
+        "video": "media/20261212-234348.mp4"
+      },
+      "thumb": "thumbs/20261212-234348.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": {
+        "parts": {
+          "hook": 1.3,
+          "joke": 1.5,
+          "footage": 1.2,
+          "card": 0.8,
+          "send": 2.0
+        },
+        "why": "Strong, genuinely-spreading Bihar story and a reveal that lands (32 mein se 6 bache), but the clip is a mall vlogger talking to camera - no hand on the car, no contestants, so the reel never shows the thing people would forward.",
+        "fix": "Cut the first second to the contest's own footage (row of people with one hand on the car at Icon Plaza, from the original uploader) instead of the vlogger's talking head; the number beat then pops over the moment it describes."
+      },
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "scored 6.8/10 (needs above 7)",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
     }
   ],
   "asks": [
@@ -1092,6 +1133,14 @@
       "button": "Send score",
       "input": "score 1-10 + why",
       "done": false
+    },
+    {
+      "id": "shots-20261213",
+      "title": "Sunday: Insights screenshots + Account Status (every account)",
+      "body": "1) In the Instagram app open each post from this week > View insights, screenshot the page (reach, views, shares, saves, follows). Send the screenshots to Claude on the PC (not in a GitHub issue: issues are public). 2) Settings > Account status: screenshot it too, so a reach limit or originality warning is caught early.",
+      "button": "Sent them",
+      "input": "anything to add (optional)",
+      "done": false
     }
   ],
   "decisions": {},
@@ -1116,7 +1165,7 @@
     },
     {
       "k": "Rights",
-      "v": "3 unclear rights · 3 original content · 3 no permission · 3 licensed",
+      "v": "4 no permission · 3 unclear rights · 3 original content · 3 licensed",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -1128,7 +1177,7 @@
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "25 calls today · 2 model(s) refused",
+      "v": "0 calls today · 2 model(s) refused",
       "level": "amber",
       "note": "gemini-3.8-flash, gemini-3.7-flash"
     },
@@ -1170,13 +1219,13 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-12 23:33",
+      "v": "last ok 2026-12-13 00:03",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job react",
-      "v": "last ok 2026-12-12 23:46",
+      "v": "last ok 2026-12-13 00:00",
       "level": "ok",
       "note": ""
     },
@@ -1261,18 +1310,17 @@
     {
       "k": "AI review calibration",
       "level": "info",
-      "v": "0 of your scores · 19 judge scores",
+      "v": "1 of your scores · 27 judge scores",
       "note": "needs 5 posts with both a judge score and your score (has 0)"
     }
   ],
   "intel": {
-    "at": "2026-12-12 18:07",
+    "at": "2026-12-13 00:08",
     "metric": "likes",
     "baseline": 1.0,
     "posted": 11,
-    "comparable": 9,
+    "comparable": 10,
     "strategy": [
-      "Not enough comparable posts for strategy claims (9 of 10 needed). Keep the format mix steady and make sure every post gets numbers (insights permission or logs).",
       "Comparing on likes only: views/reach/shares are not available yet, so reach-based conclusions are not possible."
     ],
     "disagreements": [
@@ -1286,12 +1334,12 @@
     "groups": {
       "category": {
         "money": {
-          "n": 2,
-          "median_ratio": 2.5,
-          "mean_ratio": 2.5,
-          "iqr": 1.5,
-          "cv": 0.6,
-          "noisy": false,
+          "n": 3,
+          "median_ratio": 1.0,
+          "mean_ratio": 1.67,
+          "iqr": 2.0,
+          "cv": 1.02,
+          "noisy": true,
           "within_family": true,
           "label": "too few"
         },
@@ -1377,22 +1425,22 @@
           "within_family": true,
           "label": "too few"
         },
+        "news_twist": {
+          "n": 3,
+          "median_ratio": 0.0,
+          "mean_ratio": 1.0,
+          "iqr": 1.5,
+          "cv": 1.41,
+          "noisy": true,
+          "within_family": true,
+          "label": "too few"
+        },
         "dialogue": {
           "n": 2,
           "median_ratio": 2.5,
           "mean_ratio": 2.5,
           "iqr": 1.5,
           "cv": 0.6,
-          "noisy": false,
-          "within_family": true,
-          "label": "too few"
-        },
-        "news_twist": {
-          "n": 2,
-          "median_ratio": 1.5,
-          "mean_ratio": 1.5,
-          "iqr": 1.5,
-          "cv": 1.0,
           "noisy": false,
           "within_family": true,
           "label": "too few"
@@ -1429,6 +1477,16 @@
           "within_family": true,
           "label": "too few"
         },
+        "irony": {
+          "n": 2,
+          "median_ratio": 0.0,
+          "mean_ratio": 0.0,
+          "iqr": 0.0,
+          "cv": null,
+          "noisy": false,
+          "within_family": true,
+          "label": "too few"
+        },
         "film_dialogue": {
           "n": 2,
           "median_ratio": 1.5,
@@ -1445,16 +1503,6 @@
           "mean_ratio": 1.0,
           "iqr": 0.0,
           "cv": 0.0,
-          "noisy": false,
-          "within_family": true,
-          "label": "too few"
-        },
-        "irony": {
-          "n": 1,
-          "median_ratio": 0.0,
-          "mean_ratio": 0.0,
-          "iqr": 0.0,
-          "cv": null,
           "noisy": false,
           "within_family": true,
           "label": "too few"
@@ -1501,6 +1549,16 @@
           "within_family": false,
           "label": "early"
         },
+        "newscard": {
+          "n": 2,
+          "median_ratio": 1.5,
+          "mean_ratio": 1.5,
+          "iqr": 1.5,
+          "cv": 1.0,
+          "noisy": false,
+          "within_family": false,
+          "label": "too few"
+        },
         "anim_reel": {
           "n": 1,
           "median_ratio": 0.0,
@@ -1525,16 +1583,6 @@
           "n": 1,
           "median_ratio": 1.0,
           "mean_ratio": 1.0,
-          "iqr": 0.0,
-          "cv": 0.0,
-          "noisy": false,
-          "within_family": false,
-          "label": "too few"
-        },
-        "newscard": {
-          "n": 1,
-          "median_ratio": 3.0,
-          "mean_ratio": 3.0,
           "iqr": 0.0,
           "cv": 0.0,
           "noisy": false,
@@ -1612,6 +1660,16 @@
           "noisy": false,
           "within_family": true,
           "label": "too few"
+        },
+        "22h": {
+          "n": 1,
+          "median_ratio": 0.0,
+          "mean_ratio": 0.0,
+          "iqr": 0.0,
+          "cv": null,
+          "noisy": false,
+          "within_family": true,
+          "label": "too few"
         }
       },
       "length": {
@@ -1626,12 +1684,12 @@
           "label": "too few"
         },
         "?": {
-          "n": 2,
-          "median_ratio": 2.0,
-          "mean_ratio": 2.0,
-          "iqr": 1.0,
-          "cv": 0.5,
-          "noisy": false,
+          "n": 3,
+          "median_ratio": 1.0,
+          "mean_ratio": 1.33,
+          "iqr": 1.5,
+          "cv": 0.94,
+          "noisy": true,
           "within_family": true,
           "label": "too few"
         },
@@ -1658,11 +1716,11 @@
       },
       "timing": {
         "evergreen": {
-          "n": 6,
-          "median_ratio": 1.5,
-          "mean_ratio": 2.0,
-          "iqr": 1.75,
-          "cv": 0.58,
+          "n": 7,
+          "median_ratio": 1.0,
+          "mean_ratio": 1.71,
+          "iqr": 1.5,
+          "cv": 0.75,
           "noisy": false,
           "within_family": true,
           "label": "early"
@@ -1680,38 +1738,38 @@
       },
       "trial": {
         "regular": {
-          "n": 9,
+          "n": 10,
           "median_ratio": 1.0,
-          "mean_ratio": 1.44,
-          "iqr": 1.0,
-          "cv": 0.87,
+          "mean_ratio": 1.3,
+          "iqr": 1.5,
+          "cv": 0.98,
           "noisy": true,
           "within_family": false,
-          "label": "early"
+          "label": "usable"
         }
       },
       "emotion": {
         "?": {
-          "n": 9,
+          "n": 10,
           "median_ratio": 1.0,
-          "mean_ratio": 1.44,
-          "iqr": 1.0,
-          "cv": 0.87,
+          "mean_ratio": 1.3,
+          "iqr": 1.5,
+          "cv": 0.98,
           "noisy": true,
           "within_family": true,
-          "label": "early"
+          "label": "usable"
         }
       },
       "segment": {
         "?": {
-          "n": 9,
+          "n": 10,
           "median_ratio": 1.0,
-          "mean_ratio": 1.44,
-          "iqr": 1.0,
-          "cv": 0.87,
+          "mean_ratio": 1.3,
+          "iqr": 1.5,
+          "cv": 0.98,
           "noisy": true,
           "within_family": true,
-          "label": "early"
+          "label": "usable"
         }
       },
       "audio": {
@@ -1726,14 +1784,14 @@
           "label": "early"
         },
         "?": {
-          "n": 4,
-          "median_ratio": 0.5,
-          "mean_ratio": 1.0,
-          "iqr": 1.5,
-          "cv": 1.22,
+          "n": 5,
+          "median_ratio": 0.0,
+          "mean_ratio": 0.8,
+          "iqr": 1.0,
+          "cv": 1.46,
           "noisy": true,
           "within_family": true,
-          "label": "too few"
+          "label": "early"
         }
       },
       "source": {
@@ -1768,11 +1826,11 @@
           "label": "too few"
         },
         "licensed": {
-          "n": 1,
-          "median_ratio": 3.0,
-          "mean_ratio": 3.0,
-          "iqr": 0.0,
-          "cv": 0.0,
+          "n": 2,
+          "median_ratio": 1.5,
+          "mean_ratio": 1.5,
+          "iqr": 1.5,
+          "cv": 1.0,
           "noisy": false,
           "within_family": true,
           "label": "too few"
@@ -1810,11 +1868,11 @@
           "label": "too few"
         },
         "Fri": {
-          "n": 1,
-          "median_ratio": 3.0,
-          "mean_ratio": 3.0,
-          "iqr": 0.0,
-          "cv": 0.0,
+          "n": 2,
+          "median_ratio": 1.5,
+          "mean_ratio": 1.5,
+          "iqr": 1.5,
+          "cv": 1.0,
           "noisy": false,
           "within_family": true,
           "label": "too few"
@@ -1822,26 +1880,26 @@
       },
       "joke_structure": {
         "?": {
-          "n": 9,
+          "n": 10,
           "median_ratio": 1.0,
-          "mean_ratio": 1.44,
-          "iqr": 1.0,
-          "cv": 0.87,
+          "mean_ratio": 1.3,
+          "iqr": 1.5,
+          "cv": 0.98,
           "noisy": true,
           "within_family": true,
-          "label": "early"
+          "label": "usable"
         }
       },
       "caption_structure": {
         "statement+question": {
-          "n": 4,
-          "median_ratio": 2.5,
-          "mean_ratio": 2.25,
-          "iqr": 1.75,
-          "cv": 0.66,
-          "noisy": false,
+          "n": 5,
+          "median_ratio": 2.0,
+          "mean_ratio": 1.8,
+          "iqr": 3.0,
+          "cv": 0.89,
+          "noisy": true,
           "within_family": true,
-          "label": "too few"
+          "label": "early"
         },
         "statement+none": {
           "n": 2,
@@ -1986,7 +2044,7 @@
           "msg": "format_kind = film fell (2.50x -> 1.00x) but too few other posts in the same period to tell fatigue from a general dip"
         }
       ],
-      "measured": 9
+      "measured": 10
     },
     "objective": "goal follows; per post shares > reach > saved; measuring likes as a stand-in (the others are not available yet)",
     "baselines": {
@@ -2031,23 +2089,23 @@
         "own": false
       },
       "newscard|regular": {
-        "n": 1,
-        "median": 3.0,
-        "mean": 3.0,
-        "q1": 3.0,
-        "q3": 3.0,
-        "iqr": 0.0,
-        "cv": 0.0,
+        "n": 2,
+        "median": 1.5,
+        "mean": 1.5,
+        "q1": 0.75,
+        "q3": 2.25,
+        "iqr": 1.5,
+        "cv": 1.0,
         "own": false
       },
       "account|regular": {
-        "n": 9,
+        "n": 10,
         "median": 1.0,
-        "mean": 1.44,
-        "q1": 1.0,
-        "q3": 2.0,
-        "iqr": 1.0,
-        "cv": 0.87,
+        "mean": 1.3,
+        "q1": 0.25,
+        "q3": 1.75,
+        "iqr": 1.5,
+        "cv": 0.98,
         "own": true
       }
     },
@@ -2153,20 +2211,20 @@
       }
     },
     "calibration": {
-      "reviewed": 19,
-      "human_scored": 0,
+      "reviewed": 27,
+      "human_scored": 1,
       "reviewers": {
         "judge": {
           "n": 16,
           "n_with_human": 0,
-          "n_with_audience": 3,
+          "n_with_audience": 4,
           "spread": {
             "min": 4.5,
             "median": 5.25,
             "max": 7.5
           },
           "human_note": "needs 5 posts with both a judge score and your score (has 0)",
-          "audience_note": "needs 5 measured posts with a judge score (has 3)"
+          "audience_note": "needs 5 measured posts with a judge score (has 4)"
         },
         "hook": {
           "n": 3,
@@ -2196,9 +2254,9 @@
       "judge_verdicts": {
         "SHIP": 10,
         "REVISE": 2,
-        "n": 19
+        "n": 27
       },
-      "shipped_underperform": "needs 5 measured SHIP posts (has 2)",
+      "shipped_underperform": "needs 5 measured SHIP posts (has 3)",
       "rejected_note": "Posts you rejected are never published, so whether they would have done well cannot be measured.",
       "other_types": {
         "n": 3,
@@ -2219,8 +2277,8 @@
         "note": "rates from 5 decisions (has 0)"
       },
       "judge_rates": {
-        "ship": 0.53,
-        "revise": 0.11
+        "ship": 0.37,
+        "revise": 0.07
       },
       "ai_vs_you": {
         "n": 0,
@@ -2401,13 +2459,13 @@
     },
     "rights": {
       "by_risk": {
-        "high": 6,
+        "high": 7,
         "low": 6
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 3,
+        "NO_PERMISSION": 4,
         "LICENSED": 3
       },
       "missing_provenance": [],
@@ -2415,7 +2473,7 @@
       "waiting_ack": [],
       "acked": 0,
       "policy": "ack",
-      "unlicensed_pending": 1
+      "unlicensed_pending": 2
     },
     "followers": {
       "current": 50,

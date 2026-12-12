@@ -25,7 +25,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797100198726,
+    "updatedTs": 1797100719062,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -35,8 +35,8 @@
         "by": "2027-03-31"
       }
     ],
-    "daysLeft": 109,
-    "updated": "2026-12-12 23:59",
+    "daysLeft": 108,
+    "updated": "2026-12-13 00:08",
     "stats": [
       {
         "k": "posted",
@@ -166,6 +166,14 @@
       "button": "Answer",
       "input": "scheduled / skip N",
       "done": false
+    },
+    {
+      "id": "shots-20261213",
+      "title": "Sunday: Insights screenshots + Account Status (every account)",
+      "body": "1) In the Instagram app open each post from this week > View insights, screenshot the page (reach, views, shares, saves, follows). Send the screenshots to Claude on the PC (not in a GitHub issue: issues are public). 2) Settings > Account status: screenshot it too, so a reach limit or originality warning is caught early.",
+      "button": "Sent them",
+      "input": "anything to add (optional)",
+      "done": false
     }
   ],
   "decisions": {},
@@ -196,7 +204,7 @@
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "25 calls today · 2 model(s) refused",
+      "v": "0 calls today · 2 model(s) refused",
       "level": "amber",
       "note": "gemini-3.8-flash, gemini-3.7-flash"
     },
@@ -238,7 +246,7 @@
     }
   ],
   "intel": {
-    "at": "2026-12-12 18:07",
+    "at": "2026-12-13 00:08",
     "metric": "likes",
     "baseline": null,
     "posted": 0,
