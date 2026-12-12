@@ -350,15 +350,10 @@
       "level": "amber",
       "id": "newsdraft-20261212-201524",
       "msg": "News reel waiting for your OK: australia's big bash opened its season in chennai. Open Posts > Drafts and tap approve before 04:15. It uses the official clip (clip: The Big Bash and cricket.com.au): your approve tap is also your rights OK."
-    },
-    {
-      "level": "amber",
-      "id": "newsdraft-20261212-230101",
-      "msg": "News reel waiting for your OK: dangal ke director ne rajamouli ka record toda. Open Posts > Drafts and tap approve before 07:01. It uses the official clip (clip: UTV Motion Pictures): your approve tap is also your rights OK."
     }
   ],
   "summary": {
-    "updatedTs": 1797097238475,
+    "updatedTs": 1797097319586,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -377,7 +372,7 @@
       }
     ],
     "daysLeft": 19,
-    "updated": "2026-12-12 23:10",
+    "updated": "2026-12-12 23:11",
     "stats": [
       {
         "k": "posted",
@@ -963,32 +958,6 @@
       "note": "",
       "verdict": "",
       "error": ""
-    },
-    {
-      "id": "20261212-230101",
-      "kind": "reel",
-      "status": "draft",
-      "n": 0,
-      "not_before": "",
-      "posted": "",
-      "permalink": "",
-      "caption": "dangal aur ramayana banane wale nitesh tiwari ab india ke sabse zyada kamai karne wale director hain 🎬\ndangal aapne aakhri baar kab dekhi thi?\n\n#dangal #ramayana #boxoffice #bollywood #thodarelatable",
-      "title": "dangal ke director ne rajamouli ka record toda",
-      "media": {
-        "video": "media/20261212-230101.mp4"
-      },
-      "thumb": "thumbs/20261212-230101.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": null,
-      "trial": false,
-      "bank": "",
-      "film": false,
-      "hold_reason": "",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
     }
   ],
   "asks": [
@@ -1143,7 +1112,7 @@
     },
     {
       "k": "Rights",
-      "v": "4 no permission · 3 unclear rights · 3 original content · 3 licensed",
+      "v": "3 unclear rights · 3 original content · 3 no permission · 3 licensed",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -1209,7 +1178,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-12 22:59",
+      "v": "last ok 2026-12-12 23:10",
       "level": "ok",
       "note": ""
     },
@@ -2428,13 +2397,13 @@
     },
     "rights": {
       "by_risk": {
-        "high": 7,
+        "high": 6,
         "low": 6
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 4,
+        "NO_PERMISSION": 3,
         "LICENSED": 3
       },
       "missing_provenance": [],
@@ -2442,7 +2411,7 @@
       "waiting_ack": [],
       "acked": 0,
       "policy": "ack",
-      "unlicensed_pending": 2
+      "unlicensed_pending": 1
     },
     "followers": {
       "current": 50,
