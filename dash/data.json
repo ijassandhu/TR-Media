@@ -286,8 +286,8 @@
     "yesterday": 0,
     "needed": 261,
     "rate": 4.3,
-    "projected": 133,
-    "hoursOfData": 93.9
+    "projected": 132,
+    "hoursOfData": 94.1
   },
   "best": {
     "top": [
@@ -331,7 +331,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797078346355,
+    "updatedTs": 1797079042502,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -350,7 +350,7 @@
       }
     ],
     "daysLeft": 19,
-    "updated": "2026-12-12 17:55",
+    "updated": "2026-12-12 18:07",
     "stats": [
       {
         "k": "posted",
@@ -1092,7 +1092,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-12 17:33",
+      "v": "last ok 2026-12-12 18:03",
       "level": "ok",
       "note": ""
     },
@@ -1104,7 +1104,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-12 17:48",
+      "v": "last ok 2026-12-12 17:55",
       "level": "ok",
       "note": ""
     },
@@ -1140,7 +1140,7 @@
     },
     {
       "k": "Task TR-dash-sync",
-      "v": "last result 267009",
+      "v": "last result 0",
       "level": "ok",
       "note": ""
     },
@@ -1178,26 +1178,33 @@
       "k": "Repetition / fatigue",
       "v": "1 warning(s)",
       "level": "amber",
-      "note": "5 of the last/next 5 posts are audio = original (cap 80%)"
+      "note": "4 of the last/next 4 posts are audio = original (cap 80%)"
     },
     {
       "k": "AI review calibration",
       "level": "info",
-      "v": "0 of your scores · 16 judge scores",
+      "v": "0 of your scores · 19 judge scores",
       "note": "needs 5 posts with both a judge score and your score (has 0)"
     }
   ],
   "intel": {
-    "at": "2026-12-12 12:03",
+    "at": "2026-12-12 18:07",
     "metric": "likes",
     "baseline": 1.0,
-    "posted": 10,
-    "comparable": 8,
+    "posted": 11,
+    "comparable": 9,
     "strategy": [
-      "Not enough comparable posts for strategy claims (8 of 10 needed). Keep the format mix steady and make sure every post gets numbers (insights permission or logs).",
+      "Not enough comparable posts for strategy claims (9 of 10 needed). Keep the format mix steady and make sure every post gets numbers (insights permission or logs).",
       "Comparing on likes only: views/reach/shares are not available yet, so reach-based conclusions are not possible."
     ],
-    "disagreements": [],
+    "disagreements": [
+      {
+        "id": "20261211-190913",
+        "title": "K3G is back in theatres from today",
+        "why": "judge 5 predicted poorly, it beat the baseline",
+        "kind": "ai_false_negative"
+      }
+    ],
     "groups": {
       "category": {
         "money": {
@@ -1269,6 +1276,16 @@
           "noisy": false,
           "within_family": true,
           "label": "too few"
+        },
+        "bollywood": {
+          "n": 1,
+          "median_ratio": 3.0,
+          "mean_ratio": 3.0,
+          "iqr": 0.0,
+          "cv": 0.0,
+          "noisy": false,
+          "within_family": true,
+          "label": "too few"
         }
       },
       "hook_type": {
@@ -1293,11 +1310,11 @@
           "label": "too few"
         },
         "news_twist": {
-          "n": 1,
-          "median_ratio": 0.0,
-          "mean_ratio": 0.0,
-          "iqr": 0.0,
-          "cv": null,
+          "n": 2,
+          "median_ratio": 1.5,
+          "mean_ratio": 1.5,
+          "iqr": 1.5,
+          "cv": 1.0,
           "noisy": false,
           "within_family": true,
           "label": "too few"
@@ -1383,6 +1400,16 @@
           "noisy": false,
           "within_family": true,
           "label": "too few"
+        },
+        "nostalgia": {
+          "n": 1,
+          "median_ratio": 3.0,
+          "mean_ratio": 3.0,
+          "iqr": 0.0,
+          "cv": 0.0,
+          "noisy": false,
+          "within_family": true,
+          "label": "too few"
         }
       },
       "format_kind": {
@@ -1425,15 +1452,25 @@
           "noisy": false,
           "within_family": false,
           "label": "too few"
+        },
+        "newscard": {
+          "n": 1,
+          "median_ratio": 3.0,
+          "mean_ratio": 3.0,
+          "iqr": 0.0,
+          "cv": 0.0,
+          "noisy": false,
+          "within_family": false,
+          "label": "too few"
         }
       },
       "slot": {
         "19h": {
-          "n": 2,
+          "n": 3,
           "median_ratio": 1.0,
-          "mean_ratio": 1.0,
-          "iqr": 0.0,
-          "cv": 0.0,
+          "mean_ratio": 1.67,
+          "iqr": 1.0,
+          "cv": 0.57,
           "noisy": false,
           "within_family": true,
           "label": "too few"
@@ -1510,22 +1547,22 @@
           "within_family": true,
           "label": "too few"
         },
+        "?": {
+          "n": 2,
+          "median_ratio": 2.0,
+          "mean_ratio": 2.0,
+          "iqr": 1.0,
+          "cv": 0.5,
+          "noisy": false,
+          "within_family": true,
+          "label": "too few"
+        },
         "8-12s": {
           "n": 2,
           "median_ratio": 3.0,
           "mean_ratio": 3.0,
           "iqr": 1.0,
           "cv": 0.33,
-          "noisy": false,
-          "within_family": true,
-          "label": "too few"
-        },
-        "?": {
-          "n": 1,
-          "median_ratio": 1.0,
-          "mean_ratio": 1.0,
-          "iqr": 0.0,
-          "cv": 0.0,
           "noisy": false,
           "within_family": true,
           "label": "too few"
@@ -1543,11 +1580,11 @@
       },
       "timing": {
         "evergreen": {
-          "n": 5,
-          "median_ratio": 1.0,
-          "mean_ratio": 1.8,
-          "iqr": 1.0,
-          "cv": 0.65,
+          "n": 6,
+          "median_ratio": 1.5,
+          "mean_ratio": 2.0,
+          "iqr": 1.75,
+          "cv": 0.58,
           "noisy": false,
           "within_family": true,
           "label": "early"
@@ -1565,11 +1602,11 @@
       },
       "trial": {
         "regular": {
-          "n": 8,
+          "n": 9,
           "median_ratio": 1.0,
-          "mean_ratio": 1.25,
-          "iqr": 0.5,
-          "cv": 0.96,
+          "mean_ratio": 1.44,
+          "iqr": 1.0,
+          "cv": 0.87,
           "noisy": true,
           "within_family": false,
           "label": "early"
@@ -1577,11 +1614,11 @@
       },
       "emotion": {
         "?": {
-          "n": 8,
+          "n": 9,
           "median_ratio": 1.0,
-          "mean_ratio": 1.25,
-          "iqr": 0.5,
-          "cv": 0.96,
+          "mean_ratio": 1.44,
+          "iqr": 1.0,
+          "cv": 0.87,
           "noisy": true,
           "within_family": true,
           "label": "early"
@@ -1589,11 +1626,11 @@
       },
       "segment": {
         "?": {
-          "n": 8,
+          "n": 9,
           "median_ratio": 1.0,
-          "mean_ratio": 1.25,
-          "iqr": 0.5,
-          "cv": 0.96,
+          "mean_ratio": 1.44,
+          "iqr": 1.0,
+          "cv": 0.87,
           "noisy": true,
           "within_family": true,
           "label": "early"
@@ -1611,11 +1648,11 @@
           "label": "early"
         },
         "?": {
-          "n": 3,
-          "median_ratio": 0.0,
-          "mean_ratio": 0.33,
-          "iqr": 0.5,
-          "cv": 1.41,
+          "n": 4,
+          "median_ratio": 0.5,
+          "mean_ratio": 1.0,
+          "iqr": 1.5,
+          "cv": 1.22,
           "noisy": true,
           "within_family": true,
           "label": "too few"
@@ -1651,6 +1688,16 @@
           "noisy": false,
           "within_family": true,
           "label": "too few"
+        },
+        "licensed": {
+          "n": 1,
+          "median_ratio": 3.0,
+          "mean_ratio": 3.0,
+          "iqr": 0.0,
+          "cv": 0.0,
+          "noisy": false,
+          "within_family": true,
+          "label": "too few"
         }
       },
       "weekday": {
@@ -1683,15 +1730,25 @@
           "noisy": false,
           "within_family": true,
           "label": "too few"
+        },
+        "Fri": {
+          "n": 1,
+          "median_ratio": 3.0,
+          "mean_ratio": 3.0,
+          "iqr": 0.0,
+          "cv": 0.0,
+          "noisy": false,
+          "within_family": true,
+          "label": "too few"
         }
       },
       "joke_structure": {
         "?": {
-          "n": 8,
+          "n": 9,
           "median_ratio": 1.0,
-          "mean_ratio": 1.25,
-          "iqr": 0.5,
-          "cv": 0.96,
+          "mean_ratio": 1.44,
+          "iqr": 1.0,
+          "cv": 0.87,
           "noisy": true,
           "within_family": true,
           "label": "early"
@@ -1699,12 +1756,12 @@
       },
       "caption_structure": {
         "statement+question": {
-          "n": 3,
-          "median_ratio": 2.0,
-          "mean_ratio": 2.0,
-          "iqr": 2.0,
-          "cv": 0.82,
-          "noisy": true,
+          "n": 4,
+          "median_ratio": 2.5,
+          "mean_ratio": 2.25,
+          "iqr": 1.75,
+          "cv": 0.66,
+          "noisy": false,
           "within_family": true,
           "label": "too few"
         },
@@ -1839,8 +1896,8 @@
           "dimension": "audio",
           "value": "original",
           "share": 1.0,
-          "n": 5,
-          "msg": "5 of the last/next 5 posts are audio = original (cap 80%)"
+          "n": 4,
+          "msg": "4 of the last/next 4 posts are audio = original (cap 80%)"
         }
       ],
       "performance": [
@@ -1851,7 +1908,7 @@
           "msg": "format_kind = film fell (2.50x -> 1.00x) but too few other posts in the same period to tell fatigue from a general dip"
         }
       ],
-      "measured": 8
+      "measured": 9
     },
     "objective": "goal follows; per post shares > reach > saved; measuring likes as a stand-in (the others are not available yet)",
     "baselines": {
@@ -1895,14 +1952,24 @@
         "cv": 0.0,
         "own": false
       },
+      "newscard|regular": {
+        "n": 1,
+        "median": 3.0,
+        "mean": 3.0,
+        "q1": 3.0,
+        "q3": 3.0,
+        "iqr": 0.0,
+        "cv": 0.0,
+        "own": false
+      },
       "account|regular": {
-        "n": 8,
+        "n": 9,
         "median": 1.0,
-        "mean": 1.25,
-        "q1": 0.75,
-        "q3": 1.25,
-        "iqr": 0.5,
-        "cv": 0.96,
+        "mean": 1.44,
+        "q1": 1.0,
+        "q3": 2.0,
+        "iqr": 1.0,
+        "cv": 0.87,
         "own": true
       }
     },
@@ -2008,20 +2075,20 @@
       }
     },
     "calibration": {
-      "reviewed": 16,
+      "reviewed": 19,
       "human_scored": 0,
       "reviewers": {
         "judge": {
           "n": 16,
           "n_with_human": 0,
-          "n_with_audience": 2,
+          "n_with_audience": 3,
           "spread": {
             "min": 4.5,
             "median": 5.25,
             "max": 7.5
           },
           "human_note": "needs 5 posts with both a judge score and your score (has 0)",
-          "audience_note": "needs 5 measured posts with a judge score (has 2)"
+          "audience_note": "needs 5 measured posts with a judge score (has 3)"
         },
         "hook": {
           "n": 3,
@@ -2051,9 +2118,9 @@
       "judge_verdicts": {
         "SHIP": 10,
         "REVISE": 2,
-        "n": 16
+        "n": 19
       },
-      "shipped_underperform": "needs 5 measured SHIP posts (has 1)",
+      "shipped_underperform": "needs 5 measured SHIP posts (has 2)",
       "rejected_note": "Posts you rejected are never published, so whether they would have done well cannot be measured.",
       "other_types": {
         "n": 3,
@@ -2074,8 +2141,8 @@
         "note": "rates from 5 decisions (has 0)"
       },
       "judge_rates": {
-        "ship": 0.62,
-        "revise": 0.12
+        "ship": 0.53,
+        "revise": 0.11
       },
       "ai_vs_you": {
         "n": 0,
@@ -2088,7 +2155,7 @@
       }
     },
     "next10": {
-      "at": "2026-12-12 16:55",
+      "at": "2026-12-12 18:07",
       "objective": "goal follows; per post shares > reach > saved; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "likes",

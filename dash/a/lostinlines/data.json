@@ -25,7 +25,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797078346393,
+    "updatedTs": 1797079042575,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -36,7 +36,7 @@
       }
     ],
     "daysLeft": 109,
-    "updated": "2026-12-12 17:55",
+    "updated": "2026-12-12 18:07",
     "stats": [
       {
         "k": "posted",
@@ -162,7 +162,7 @@
     {
       "id": "batch-bloop.burp-12121550",
       "title": "Schedule 2 lyric reel(s) in Instagram (about 4 min)",
-      "body": "In the Instagram app, for each reel: new reel, pick the video, Audio, search the song, set the start, music 100 %, paste the caption, Advanced settings, Schedule, set the date and time. 1. Sat 12 Dec 19:30: Caramel - Amrinder Gill & Raj Ranjodh, Use audio from 0:42. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261212-025110/reel.mp4 Caption: caramel 🫶🏻 /  / 🎧 caramel - amrinder gill /  / #amrindergill #punjabi #lyrics #punjabisongs #lostinlines || 2. Sun 13 Dec 19:30: Pakhiaan - Himmat Sandhu, Use audio from 1:36. Video (no music): (link comes when the upload works; retried every run) Caption: pakhiaan 🫶🏻 /  / 🎧 pakhiaan - himmat sandhu /  / #himmatsandhu #punjabi #lyrics #punjabisongs #lostinlines || Reply: scheduled (all done) | skip N (drop reel N).",
+      "body": "In the Instagram app, for each reel: new reel, pick the video, Audio, search the song, set the start, music 100 %, paste the caption, Advanced settings, Schedule, set the date and time. 1. Sat 12 Dec 19:30: Caramel - Amrinder Gill & Raj Ranjodh, Use audio from 0:42. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261212-025110/reel.mp4 Caption: caramel 🫶🏻 /  / 🎧 caramel - amrinder gill /  / #amrindergill #punjabi #lyrics #punjabisongs #lostinlines || 2. Sun 13 Dec 19:30: Pakhiaan - Himmat Sandhu, Use audio from 1:36. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261212-155229/reel.mp4 Caption: pakhiaan 🫶🏻 /  / 🎧 pakhiaan - himmat sandhu /  / #himmatsandhu #punjabi #lyrics #punjabisongs #lostinlines || Reply: scheduled (all done) | skip N (drop reel N).",
       "button": "Answer",
       "input": "scheduled / skip N",
       "done": false
@@ -208,7 +208,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-12 17:48",
+      "v": "last ok 2026-12-12 17:55",
       "level": "ok",
       "note": ""
     },
@@ -238,7 +238,7 @@
     }
   ],
   "intel": {
-    "at": "2026-12-12 12:03",
+    "at": "2026-12-12 18:07",
     "metric": "likes",
     "baseline": null,
     "posted": 0,
@@ -324,7 +324,7 @@
       }
     },
     "next10": {
-      "at": "2026-12-12 16:55",
+      "at": "2026-12-12 18:07",
       "objective": "goal follows; per post not set; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": false,
       "metric": "likes",
