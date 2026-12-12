@@ -274,8 +274,8 @@
     "yesterday": 0,
     "needed": 261,
     "rate": 4.3,
-    "projected": 132,
-    "hoursOfData": 88.4
+    "projected": 131,
+    "hoursOfData": 88.7
   },
   "best": {
     "top": [
@@ -320,22 +320,12 @@
   "health": [
     {
       "level": "amber",
-      "id": "newsdraft-20261212-032113",
-      "msg": "News reel waiting for your OK: openai ka gpt-6.3 astra aa gaya. Open Posts > Drafts and tap approve before 18:00. It uses the official clip (clip: OpenAI): your approve tap is also your rights OK."
-    },
-    {
-      "level": "amber",
-      "id": "newsdraft-20261212-034515",
-      "msg": "News reel waiting for your OK: marvel made an india anthem for avengers doomsday. Open Posts > Drafts and tap approve before 18:00. It uses the official clip (clip: MarvelMusicVEVO): your approve tap is also your rights OK."
-    },
-    {
-      "level": "amber",
       "id": "newsdraft-20261212-122445",
       "msg": "News reel waiting for your OK: love & war trailer crosses 100 million views. Open Posts > Drafts and tap approve before 20:24. It uses the official clip (clip: Bhansali Music): your approve tap is also your rights OK."
     }
   ],
   "summary": {
-    "updatedTs": 1797058535506,
+    "updatedTs": 1797059434778,
     "followers": 49,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -354,7 +344,7 @@
       }
     ],
     "daysLeft": 19,
-    "updated": "2026-12-12 12:25",
+    "updated": "2026-12-12 12:40",
     "stats": [
       {
         "k": "posted",
@@ -938,58 +928,6 @@
       "error": ""
     },
     {
-      "id": "20261212-032113",
-      "kind": "reel",
-      "status": "draft",
-      "n": 0,
-      "not_before": "",
-      "posted": "",
-      "permalink": "",
-      "caption": "openai ne gpt-6.3 astra launch kar diya, paid users ko ab 3x zyada usage milega 🤖\ntumhara limit kitni der mein khatam ho jaata hai?\n\n#chatgpt #openai #gpt63astra #aitools #thodarelatable",
-      "title": "openai ka gpt-6.3 astra aa gaya",
-      "media": {
-        "video": "media/20261212-032113.mp4"
-      },
-      "thumb": "thumbs/20261212-032113.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": null,
-      "trial": false,
-      "bank": "",
-      "film": false,
-      "hold_reason": "",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
-    },
-    {
-      "id": "20261212-034515",
-      "kind": "reel",
-      "status": "draft",
-      "n": 0,
-      "not_before": "",
-      "posted": "",
-      "permalink": "",
-      "caption": "marvel ne avengers doomsday ke liye india ka apna anthem banwaya, vailiyaan de sardaar 🎧\n17 tareekh wali ticket book ho gayi ya abhi soch rahe ho?\n\n#avengersdoomsday #marvelindia #shashwatsachdev #jasminesandlas #thodarelatable",
-      "title": "marvel made an india anthem for avengers doomsday",
-      "media": {
-        "video": "media/20261212-034515.mp4"
-      },
-      "thumb": "thumbs/20261212-034515.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": null,
-      "trial": false,
-      "bank": "",
-      "film": false,
-      "hold_reason": "",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
-    },
-    {
       "id": "20261212-122445",
       "kind": "reel",
       "status": "draft",
@@ -1152,7 +1090,7 @@
     },
     {
       "k": "Rights",
-      "v": "5 no permission · 4 licensed · 3 unclear rights · 3 original content",
+      "v": "4 licensed · 3 unclear rights · 3 original content · 3 no permission",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -1164,7 +1102,7 @@
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "17 calls today · 2 model(s) refused",
+      "v": "20 calls today · 2 model(s) refused",
       "level": "amber",
       "note": "gemini-3.8-flash, gemini-3.7-flash"
     },
@@ -1190,7 +1128,7 @@
       "k": "Job daily",
       "v": "last ok 2026-12-11 08:00",
       "level": "amber",
-      "note": "no success for 28 h (expected every 26 h)"
+      "note": "no success for 29 h (expected every 26 h)"
     },
     {
       "k": "Job insights",
@@ -1206,7 +1144,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-12 12:04",
+      "v": "last ok 2026-12-12 12:33",
       "level": "ok",
       "note": ""
     },
@@ -1218,7 +1156,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-12 12:13",
+      "v": "last ok 2026-12-12 12:25",
       "level": "ok",
       "note": ""
     },
@@ -2370,13 +2308,13 @@
     },
     "rights": {
       "by_risk": {
-        "high": 8,
+        "high": 6,
         "low": 7
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 5,
+        "NO_PERMISSION": 3,
         "LICENSED": 4
       },
       "missing_provenance": [],
@@ -2384,7 +2322,7 @@
       "waiting_ack": [],
       "acked": 0,
       "policy": "ack",
-      "unlicensed_pending": 3
+      "unlicensed_pending": 1
     },
     "followers": {
       "current": 49,
