@@ -315,7 +315,7 @@
     "needed": 275,
     "rate": 4.0,
     "projected": 122,
-    "hoursOfData": 101.9
+    "hoursOfData": 102.0
   },
   "best": {
     "top": [
@@ -360,17 +360,17 @@
   "health": [
     {
       "level": "amber",
-      "id": "newsdraft-20261212-201524",
-      "msg": "News reel waiting for your OK: australia's big bash opened its season in chennai. Open Posts > Drafts and tap approve before 04:15. It uses the official clip (clip: The Big Bash and cricket.com.au): your approve tap is also your rights OK."
+      "id": "newsdraft-20261212-034515",
+      "msg": "News reel waiting for your OK: marvel made an india anthem for avengers doomsday. Open Posts > Drafts and tap approve before 23:00. It uses the official clip (clip: MarvelMusicVEVO): your approve tap is also your rights OK."
     },
     {
       "level": "amber",
-      "id": "newsdraft-20261212-234348",
-      "msg": "News reel waiting for your OK: 16 lakh ki car ke liye aath din khade. Open Posts > Drafts and tap approve before 14:00. It uses the official clip (clip: Kitchen tales by Sangita): your approve tap is also your rights OK."
+      "id": "newsdraft-20261212-201524",
+      "msg": "News reel waiting for your OK: australia's big bash opened its season in chennai. Open Posts > Drafts and tap approve before 04:15. It uses the official clip (clip: The Big Bash and cricket.com.au): your approve tap is also your rights OK."
     }
   ],
   "summary": {
-    "updatedTs": 1797107151951,
+    "updatedTs": 1797107513860,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -389,7 +389,7 @@
       }
     ],
     "daysLeft": 18,
-    "updated": "2026-12-13 01:55",
+    "updated": "2026-12-13 02:01",
     "stats": [
       {
         "k": "posted",
@@ -752,6 +752,30 @@
       "error": ""
     },
     {
+      "id": "20261209-150324",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "avengers doomsday aa rahi hai, picture abhi baaki hai 🍿\ntag that marvel friend who cried in endgame\n\n#avengersdoomsday #marvelindia #bollywoodmemes #desimemes #thodarelatable",
+      "title": "Om Shanti Om",
+      "media": {},
+      "thumb": "thumbs/20261209-150324.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": true,
+      "bank": "2026-12-17 19:30",
+      "film": true,
+      "hold_reason": "PAST PICK (Avengers",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
       "id": "20261209-150453",
       "kind": "reel",
       "status": "posted",
@@ -800,6 +824,32 @@
       "bank": "",
       "film": true,
       "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-190634",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "cart mein 14 cheezein, dimaag mein sirf control uday 🛒\nsale dekh ke tum bhi yahi bolte ho na?\n\n#welcomemovie #nanapatekar #bollywoodmemes #hinglishmemes #thodarelatable",
+      "title": "Welcome",
+      "media": {
+        "video": "media/20261209-190634.mp4"
+      },
+      "thumb": "thumbs/20261209-190634.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": true,
+      "bank": "",
+      "film": true,
+      "hold_reason": "PAST PICK (year-end sales now)",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -941,6 +991,42 @@
       "error": ""
     },
     {
+      "id": "20261212-034515",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "marvel ne avengers doomsday ke liye india ka apna anthem banwaya, vailiyaan de sardaar 🎧\n17 tareekh wali ticket book ho gayi ya abhi soch rahe ho?\n\n#avengersdoomsday #marvelindia #shashwatsachdev #jasminesandlas #thodarelatable",
+      "title": "marvel made an india anthem for avengers doomsday",
+      "media": {
+        "video": "media/20261212-034515.mp4"
+      },
+      "thumb": "thumbs/20261212-034515.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": {
+        "parts": {
+          "hook": 1.5,
+          "joke": 2.0,
+          "footage": 1.0,
+          "card": 1.0,
+          "send": 0.4
+        },
+        "why": "Real credited 1.3k-like comment and a clean readable card, but half the reel's visible area above the card is washed-out or near-empty (4.8 s and the 9.1 s ending), the 'before gta 7' line is a worn template the owner would call predictable, and the caption breaks the rules with an emoji plus a bait question ('ticket book ho gayi ya abhi soch rahe ho?').",
+        "fix": "Recut so every shot above the card is a readable Marvel moment (face or action) - kill the blown-out 4.8 s frame and end on a strong face instead of the empty 9.1 s wash; then strip the caption to one lowercase line, no emoji, no question."
+      },
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "PAST PICK (Avengers",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
       "id": "20261212-201524",
       "kind": "reel",
       "status": "draft",
@@ -971,50 +1057,6 @@
       "bank": "",
       "film": false,
       "hold_reason": "reworked 22",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
-    },
-    {
-      "id": "20261212-234348",
-      "kind": "reel",
-      "status": "draft",
-      "n": 0,
-      "not_before": "",
-      "posted": "",
-      "permalink": "",
-      "caption": "muzaffarpur ke mall mein 16 lakh ki car jeetne ke liye log aath din se gaadi pakad kar khade hain 🚗\naap kitne din tak haath lagaye rakh sakte ho?\n\n#muzaffarpur #bihar #touchthecar #viralindia #thodarelatable",
-      "title": "16 lakh ki car ke liye aath din khade",
-      "media": {
-        "video": "media/20261212-234348.mp4"
-      },
-      "thumb": "thumbs/20261212-234348.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": {
-        "parts": {
-          "hook": 1.1,
-          "joke": 1.4,
-          "footage": 1.0,
-          "card": 1.0,
-          "send": 2.4
-        },
-        "why": "Strong, genuinely-spreading Bihar story with a clean card and a caption that follows the rule, but the reel never shows the thing it is about - three people talking to a camera in a mall, no wide shot of hands on the car - and the last 3 s of 9.5 s is a static face with the same card and the same reveal pill, so there is no second beat after 2.2 s.",
-        "fix": "Open (and close) on the uploader's wide shot of the contestants standing with their hands on the car, so the first second shows the spectacle instead of a mall-vlog interview and the last third gets a new image.",
-        "eyes": {
-          "watch_score": 7,
-          "sound_ok": true,
-          "sound_problem": "",
-          "ending": "clean: cuts naturally on the third contestant at 9.7s",
-          "one_line": "A bizarre, highly shareable Bihar story packaged neatly, though it misses a wide shot showing everyone touching the car at once.",
-          "_model": "gemini-3.8-flash"
-        }
-      },
-      "trial": false,
-      "bank": "",
-      "film": false,
-      "hold_reason": "scored 6.9/10 after the video model watc",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -1181,7 +1223,7 @@
     },
     {
       "k": "Rights",
-      "v": "4 no permission · 3 unclear rights · 3 original content · 3 licensed",
+      "v": "6 no permission · 3 unclear rights · 3 original content · 3 licensed",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -1247,7 +1289,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-13 01:40",
+      "v": "last ok 2026-12-13 01:55",
       "level": "ok",
       "note": ""
     },
@@ -2475,13 +2517,13 @@
     },
     "rights": {
       "by_risk": {
-        "high": 7,
+        "high": 9,
         "low": 6
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 4,
+        "NO_PERMISSION": 6,
         "LICENSED": 3
       },
       "missing_provenance": [],
@@ -2489,7 +2531,7 @@
       "waiting_ack": [],
       "acked": 0,
       "policy": "ack",
-      "unlicensed_pending": 2
+      "unlicensed_pending": 4
     },
     "followers": {
       "current": 50,
