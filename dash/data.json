@@ -299,7 +299,7 @@
     "needed": 261,
     "rate": 4.2,
     "projected": 129,
-    "hoursOfData": 97.9
+    "hoursOfData": 98.0
   },
   "best": {
     "top": [
@@ -341,9 +341,15 @@
       }
     }
   },
-  "health": [],
+  "health": [
+    {
+      "level": "amber",
+      "id": "newsdraft-20261212-201524",
+      "msg": "News reel waiting for your OK: australia's big bash opened its season in chennai. Open Posts > Drafts and tap approve before 04:15. It uses the official clip (clip: The Big Bash and cricket.com.au): your approve tap is also your rights OK."
+    }
+  ],
   "summary": {
-    "updatedTs": 1797092747668,
+    "updatedTs": 1797092878643,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -362,7 +368,7 @@
       }
     ],
     "daysLeft": 19,
-    "updated": "2026-12-12 21:55",
+    "updated": "2026-12-12 21:57",
     "stats": [
       {
         "k": "posted",
@@ -912,6 +918,42 @@
       "note": "",
       "verdict": "",
       "error": ""
+    },
+    {
+      "id": "20261212-201524",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "australia's big bash league played its first ever match outside australia today, at chepauk in chennai 🏏\nbbl ka match chennai mein, dekhne jaate ya ghar pe hi theek hai?\n\n#bbl #bigbashleague #chepauk #chennaicricket #thodarelatable",
+      "title": "australia's big bash opened its season in chennai",
+      "media": {
+        "video": "media/20261212-201524.mp4"
+      },
+      "thumb": "thumbs/20261212-201524.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": {
+        "parts": {
+          "hook": 1.0,
+          "joke": 1.5,
+          "footage": 1.0,
+          "card": 1.5,
+          "send": 0.5
+        },
+        "why": "Real credited X reaction and a rule-perfect caption, but the reel opens on its darkest, softest, most distant crowd frames and the punch is 'look at the broadcasting quality' over exactly those muddy frames, so the joke argues against the picture it sits on.",
+        "fix": "Start on the sharp, bright shot (the Turner helmet close-up or the green-field KFC board shot) instead of the dim night crowd wide, and land the broadcast-quality line over it - a face plus crisp picture in second one fixes hook and joke at once; keep the dark crowd stands for the tail if at all."
+      },
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "scored 5.5/10 (opens on dark crowd shots",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
     }
   ],
   "asks": [
@@ -1058,7 +1100,7 @@
     },
     {
       "k": "Rights",
-      "v": "3 unclear rights · 3 original content · 3 licensed · 2 no permission",
+      "v": "3 unclear rights · 3 original content · 3 no permission · 3 licensed",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -1124,7 +1166,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-12 21:40",
+      "v": "last ok 2026-12-12 21:55",
       "level": "ok",
       "note": ""
     },
@@ -2343,13 +2385,13 @@
     },
     "rights": {
       "by_risk": {
-        "high": 5,
+        "high": 6,
         "low": 6
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 2,
+        "NO_PERMISSION": 3,
         "LICENSED": 3
       },
       "missing_provenance": [],
@@ -2357,7 +2399,7 @@
       "waiting_ack": [],
       "acked": 0,
       "policy": "ack",
-      "unlicensed_pending": 0
+      "unlicensed_pending": 1
     },
     "followers": {
       "current": 50,
