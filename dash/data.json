@@ -363,7 +363,7 @@
     "needed": 291,
     "rate": 3.2,
     "projected": 105,
-    "hoursOfData": 126.9
+    "hoursOfData": 127.0
   },
   "best": {
     "top": [
@@ -408,17 +408,12 @@
   "health": [
     {
       "level": "amber",
-      "id": "newsdraft-20261213-213429",
-      "msg": "News reel waiting for your OK: Kohli aur Rohit dono ki century, phir bhi haare. Open Posts > Drafts and tap approve before 05:34. It uses the official clip (clip: Star Sports): your approve tap is also your rights OK."
-    },
-    {
-      "level": "amber",
       "id": "newsdraft-20261213-230321",
       "msg": "News reel waiting for your OK: Shah Rukh Khan ka King trailer aaj. Open Posts > Drafts and tap approve before 07:03. It uses the official clip (clip: Red Chillies Entertainment): your approve tap is also your rights OK."
     }
   ],
   "summary": {
-    "updatedTs": 1797197134958,
+    "updatedTs": 1797197479988,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -437,7 +432,7 @@
       }
     ],
     "daysLeft": 17,
-    "updated": "2026-12-14 02:55",
+    "updated": "2026-12-14 03:01",
     "stats": [
       {
         "k": "posted",
@@ -1151,50 +1146,6 @@
       "error": ""
     },
     {
-      "id": "20261213-213429",
-      "kind": "reel",
-      "status": "draft",
-      "n": 0,
-      "not_before": "2026-12-14 00:45",
-      "posted": "",
-      "permalink": "",
-      "caption": "virat kohli ne vizag mein sachin ka list a centuries ka record tod diya 🏏\naap match live dekh rahe the ya highlights pe kaam chala liya?\n\n#viratkohli #indvssl #cricket #teamindia #thodarelatable",
-      "title": "Kohli aur Rohit dono ki century, phir bhi haare",
-      "media": {
-        "video": "media/20261213-213429.mp4"
-      },
-      "thumb": "thumbs/20261213-213429.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": {
-        "parts": {
-          "hook": 1.3,
-          "joke": 1.4,
-          "footage": 0.9,
-          "card": 0.9,
-          "send": 2.5
-        },
-        "why": "Hot national cricket story with a headline that names Kohli/Rohit and two real number beats (341 chase, then Sachin ka record), but almost half the reel (4.5-6.5 s dark indoor shelf cut, 9.0-13.4 s generic interview b-roll) shows nothing of the match, and the Sachin pill sits on the batsman's face.",
-        "fix": "Swap the two indoor b-roll shots for the actual story moments - Mendis/Rathnayake finishing the 341 chase and Kohli's hundred celebration - and nudge the reveal2 pill off the player's face.",
-        "eyes": {
-          "watch_score": 6,
-          "sound_ok": true,
-          "sound_problem": "",
-          "ending": "clean",
-          "one_line": "Strong, high-retention cricket hook with clear text overlays, but let down by irrelevant indoor b-roll instead of match highlights or Sri Lanka's chase.",
-          "_model": "gemini-3.8-flash"
-        }
-      },
-      "trial": false,
-      "bank": "",
-      "film": false,
-      "hold_reason": "scored 7.0/10; the 00",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
-    },
-    {
       "id": "20261213-230321",
       "kind": "reel",
       "status": "draft",
@@ -1407,7 +1358,7 @@
     },
     {
       "k": "Rights",
-      "v": "7 no permission · 4 licensed · 3 unclear rights · 3 original content",
+      "v": "6 no permission · 4 licensed · 3 unclear rights · 3 original content",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -1473,7 +1424,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-14 02:40",
+      "v": "last ok 2026-12-14 02:55",
       "level": "ok",
       "note": ""
     },
@@ -2564,7 +2515,7 @@
       }
     },
     "next10": {
-      "at": "2026-12-14 02:00",
+      "at": "2026-12-14 03:01",
       "objective": "goal follows; per post shares > reach > saved; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "likes",
@@ -2732,13 +2683,13 @@
     },
     "rights": {
       "by_risk": {
-        "high": 10,
+        "high": 9,
         "low": 7
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 7,
+        "NO_PERMISSION": 6,
         "LICENSED": 4
       },
       "missing_provenance": [],
@@ -2746,7 +2697,7 @@
       "waiting_ack": [],
       "acked": 1,
       "policy": "ack",
-      "unlicensed_pending": 3
+      "unlicensed_pending": 2
     },
     "followers": {
       "current": 50,
