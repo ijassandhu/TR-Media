@@ -343,7 +343,7 @@
     "needed": 275,
     "rate": 3.4,
     "projected": 110,
-    "hoursOfData": 121.5
+    "hoursOfData": 121.7
   },
   "best": {
     "top": [
@@ -379,8 +379,8 @@
         "views": null
       },
       "reels": {
-        "n": 11,
-        "likes": 1.9,
+        "n": 12,
+        "likes": 1.8,
         "views": null
       }
     }
@@ -388,17 +388,17 @@
   "health": [
     {
       "level": "amber",
-      "id": "late-20261212-201524",
-      "msg": "Overdue 118 min: australia's big bash opened its season in chennai (waiting for the 3 h gap, or the posting job is not running)"
+      "id": "newsdraft-20261213-140827",
+      "msg": "News reel waiting for your OK: Mumbai locals ka dhakka ab railway ka kharcha hai. Open Posts > Drafts and tap approve before 22:08."
     },
     {
       "level": "amber",
-      "id": "newsdraft-20261213-140827",
-      "msg": "News reel waiting for your OK: Mumbai locals ka dhakka ab railway ka kharcha hai. Open Posts > Drafts and tap approve before 22:08."
+      "id": "newsdraft-20261213-213429",
+      "msg": "News reel waiting for your OK: Virat Kohli passes Sachin in Vizag. Open Posts > Drafts and tap approve before 05:34. It uses the official clip (clip: Star Sports): your approve tap is also your rights OK."
     }
   ],
   "summary": {
-    "updatedTs": 1797177520154,
+    "updatedTs": 1797178236402,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -417,15 +417,15 @@
       }
     ],
     "daysLeft": 18,
-    "updated": "2026-12-13 21:28",
+    "updated": "2026-12-13 21:40",
     "stats": [
       {
         "k": "posted",
-        "v": 12
+        "v": 13
       },
       {
         "k": "scheduled",
-        "v": 1
+        "v": 0
       },
       {
         "k": "deleted",
@@ -433,7 +433,7 @@
       },
       {
         "k": "next post",
-        "v": "2026-12-13 19:30",
+        "v": "-",
         "time": true
       },
       {
@@ -442,6 +442,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-13 21:35",
+        "m": "Trend: bangladesh national cricket team vs south africa national cricket team match scorecard (100,000+ searches) fits bank reel 'chakde-sattar': reaction job started"
+      },
       {
         "t": "2026-12-13 14:13",
         "m": "News reel ready for your OK (6.5/10): Mumbai locals ka dhakka ab railway ka kharcha hai (expires 22:08)"
@@ -597,10 +601,6 @@
       {
         "t": "2026-12-10 17:50",
         "m": "Re-cut 4 long queued reels to 10.8-13.1 s on complete lines (Tamasha, Rockstar, 12th Fail, Piku); all pass the first-second gate"
-      },
-      {
-        "t": "2026-12-10 17:34",
-        "m": "event bank ready for the ODI: Chak De (pre-match), Karan Arjun (collapse/comeback), DDLJ (small mistake), Deewaar (money)"
       }
     ],
     "paused": false
@@ -1008,16 +1008,14 @@
     {
       "id": "20261212-201524",
       "kind": "reel",
-      "status": "approved",
+      "status": "posted",
       "n": 0,
       "not_before": "2026-12-13 19:30",
-      "posted": "",
-      "permalink": "",
+      "posted": "2026-12-13 21:37",
+      "permalink": "https://www.instagram.com/reel/Dg5REzch43O/",
       "caption": "australia's big bash league played its first ever match outside australia today, at chepauk in chennai 🏏\nbbl ka match chennai mein, dekhne jaate ya ghar pe hi theek hai?\n\n#bbl #bigbashleague #chepauk #chennaicricket #thodarelatable",
       "title": "australia's big bash opened its season in chennai",
-      "media": {
-        "video": "media/20261212-201524.mp4"
-      },
+      "media": {},
       "thumb": "thumbs/20261212-201524.jpg",
       "perf": {},
       "perf_note": "",
@@ -1124,6 +1122,32 @@
       "bank": "",
       "film": false,
       "hold_reason": "scored 6.5/10 (auto-post needs above 7)",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261213-213429",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "virat kohli ne vizag mein sachin ka list a centuries ka record tod diya 🏏\naap match live dekh rahe the ya highlights pe kaam chala liya?\n\n#viratkohli #indvssl #cricket #teamindia #thodarelatable",
+      "title": "Virat Kohli passes Sachin in Vizag",
+      "media": {
+        "video": "media/20261213-213429.mp4"
+      },
+      "thumb": "thumbs/20261213-213429.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -1286,7 +1310,7 @@
     },
     {
       "k": "Publishing",
-      "v": "1 scheduled · 12 posted",
+      "v": "0 scheduled · 13 posted",
       "level": "ok",
       "note": ""
     },
@@ -1298,7 +1322,7 @@
     },
     {
       "k": "Rights",
-      "v": "5 no permission · 4 licensed · 3 unclear rights · 3 original content",
+      "v": "6 no permission · 4 licensed · 3 unclear rights · 3 original content",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -1306,7 +1330,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "98 queue items, 5175 metric rows checked"
+      "note": "99 queue items, 5175 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -1352,9 +1376,9 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-13 15:35",
-      "level": "amber",
-      "note": "no success for 6 h (expected every 1.5 h)"
+      "v": "last ok 2026-12-13 21:37",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Job react",
@@ -1364,15 +1388,15 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-13 15:55",
-      "level": "amber",
-      "note": "no success for 6 h (expected every 1 h)"
+      "v": "last ok 2026-12-13 21:28",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Job trend_watch",
-      "v": "last ok 2026-12-13 15:35",
-      "level": "amber",
-      "note": "no success for 6 h (expected every 4 h)"
+      "v": "last ok 2026-12-13 21:35",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Backup",
@@ -2623,13 +2647,13 @@
     },
     "rights": {
       "by_risk": {
-        "high": 8,
+        "high": 9,
         "low": 7
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 5,
+        "NO_PERMISSION": 6,
         "LICENSED": 4
       },
       "missing_provenance": [],
