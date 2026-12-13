@@ -331,7 +331,7 @@
     "needed": 275,
     "rate": 3.6,
     "projected": 114,
-    "hoursOfData": 113.9
+    "hoursOfData": 114.1
   },
   "best": {
     "top": [
@@ -377,11 +377,11 @@
     {
       "level": "amber",
       "id": "newsdraft-20261213-114851",
-      "msg": "News reel waiting for your OK: Mitchell Marsh ne IPL chhod diya. Open Posts > Drafts and tap approve before 19:48. It uses the official clip (clip: Lucknow Super Giants): your approve tap is also your rights OK."
+      "msg": "News reel waiting for your OK: Mitchell Marsh ne itna paisa chhod ke PSL chuni. Open Posts > Drafts and tap approve before 19:48. It uses the official clip (clip: Lucknow Super Giants): your approve tap is also your rights OK."
     }
   ],
   "summary": {
-    "updatedTs": 1797150337141,
+    "updatedTs": 1797150915435,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -400,7 +400,7 @@
       }
     ],
     "daysLeft": 18,
-    "updated": "2026-12-13 13:55",
+    "updated": "2026-12-13 14:05",
     "stats": [
       {
         "k": "posted",
@@ -1033,7 +1033,7 @@
       "posted": "",
       "permalink": "",
       "caption": "mitchell marsh ne 10 season baad ipl chhod diya, ab psl khelenge 🏏\n11 hafte ka kaam chhod ke 5 hafte wala milta to aap kya karte?\n\n#mitchellmarsh #ipl2027 #iplauction #lsg #thodarelatable",
-      "title": "Mitchell Marsh ne IPL chhod diya",
+      "title": "Mitchell Marsh ne itna paisa chhod ke PSL chuni",
       "media": {
         "video": "media/20261213-114851.mp4"
       },
@@ -1043,26 +1043,26 @@
       "review": {
         "parts": {
           "hook": 1.5,
-          "joke": 1.5,
-          "footage": 1.0,
-          "card": 0.8,
+          "joke": 1.2,
+          "footage": 1.2,
+          "card": 1.0,
           "send": 2.0
         },
-        "why": "Clean card, correct caption and a real trending-today IPL-auction story with a landing number beat, but the footage is anonymous nets b-roll - the face is only in the first 1.5 s, 4.8 s is a headless torso with a second person in frame and the last 3 s is the back of a head walking away, so after the card you never see who the story is about.",
-        "fix": "Recut on shots where Marsh's face is actually visible (and move the reveal badge off his head - at 3.2 s it sits right over his face), or shorten to ~7 s so the reel ends before the anonymous walk-away.",
+        "why": "Clean IPL-auction card that names Marsh in the first words and lands the 3.40 crore answer at ~1.5 s with a clean, non-clashing song and a clean end, but 3-6 s is four near-identical nets walking shots with no new beat, and the reveal repeats the money the headline already teased instead of the real surprise (11 weeks vs 5), so the pull fades before the end.",
+        "fix": "Kill the dead 3-6 s stretch: cut to a different shot there and pop a second beat with the actually surprising fact - '11 hafte ka IPL chhod ke 5 hafte ka PSL' - so the money pill is the setup and the reason is the payoff.",
         "eyes": {
           "watch_score": 8,
           "sound_ok": true,
           "sound_problem": "",
-          "ending": "clean: 9.0s video wraps smoothly as Marsh walks away with a natural music stop",
-          "one_line": "A punchy, well-timed cricket news reel with great visual pacing and a compelling financial hook for IPL fans.",
+          "ending": "clean",
+          "one_line": "A punchy, well-paced cricket news reel with clear graphics and crisp LSG practice footage that delivers instant value.",
           "_model": "gemini-3.8-flash"
         }
       },
       "trial": false,
       "bank": "",
       "film": false,
-      "hold_reason": "scored 6.8/10 (auto-post needs above 7)",
+      "hold_reason": "scored 6.9/10 (auto-post needs above 7)",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -1303,7 +1303,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-13 13:40",
+      "v": "last ok 2026-12-13 13:55",
       "level": "ok",
       "note": ""
     },
