@@ -340,14 +340,18 @@
       {
         "t": "2026-12-13 22:00",
         "f": 50
+      },
+      {
+        "t": "2026-12-13 23:00",
+        "f": 50
       }
     ],
     "today": 0,
     "yesterday": 1,
     "needed": 275,
     "rate": 3.3,
-    "projected": 110,
-    "hoursOfData": 123.4
+    "projected": 109,
+    "hoursOfData": 123.7
   },
   "best": {
     "top": [
@@ -402,7 +406,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797184534127,
+    "updatedTs": 1797185451293,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -421,7 +425,7 @@
       }
     ],
     "daysLeft": 18,
-    "updated": "2026-12-13 23:25",
+    "updated": "2026-12-13 23:40",
     "stats": [
       {
         "k": "posted",
@@ -1399,7 +1403,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "100 queue items, 5304 metric rows checked"
+      "note": "100 queue items, 5433 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -1433,7 +1437,7 @@
     },
     {
       "k": "Job insights",
-      "v": "last ok 2026-12-13 22:40",
+      "v": "last ok 2026-12-13 23:40",
       "level": "ok",
       "note": ""
     },
@@ -1445,7 +1449,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-13 23:05",
+      "v": "last ok 2026-12-13 23:35",
       "level": "ok",
       "note": ""
     },
@@ -1457,13 +1461,13 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-13 23:10",
+      "v": "last ok 2026-12-13 23:25",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job trend_watch",
-      "v": "last ok 2026-12-13 21:35",
+      "v": "last ok 2026-12-13 23:35",
       "level": "ok",
       "note": ""
     },
@@ -2370,98 +2374,98 @@
       "followers_count": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-13 22:40",
-        "last_ok": "2026-12-13 22:40",
+        "checked": "2026-12-13 23:40",
+        "last_ok": "2026-12-13 23:40",
         "needs": "instagram_basic"
       },
       "views": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-13 22:40",
+        "checked": "2026-12-13 23:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reach": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-13 22:40",
+        "checked": "2026-12-13 23:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "shares": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-13 22:40",
+        "checked": "2026-12-13 23:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "saved": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-13 22:40",
+        "checked": "2026-12-13 23:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "total_interactions": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-13 22:40",
+        "checked": "2026-12-13 23:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "follows": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-13 22:40",
+        "checked": "2026-12-13 23:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "profile_visits": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-13 22:40",
+        "checked": "2026-12-13 23:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "likes": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-13 22:40",
-        "last_ok": "2026-12-13 22:40",
+        "checked": "2026-12-13 23:40",
+        "last_ok": "2026-12-13 23:40",
         "needs": "instagram_manage_insights"
       },
       "comments": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-13 22:40",
-        "last_ok": "2026-12-13 22:40",
+        "checked": "2026-12-13 23:40",
+        "last_ok": "2026-12-13 23:40",
         "needs": "instagram_manage_insights"
       },
       "ig_reels_avg_watch_time": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-13 22:40",
+        "checked": "2026-12-13 23:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "ig_reels_video_view_total_time": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-13 22:40",
+        "checked": "2026-12-13 23:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reels_skip_rate": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-13 22:40",
+        "checked": "2026-12-13 23:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reach_by_follow_type": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-13 22:40",
+        "checked": "2026-12-13 23:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       }
@@ -2548,11 +2552,11 @@
       }
     },
     "next10": {
-      "at": "2026-12-13 22:40",
+      "at": "2026-12-13 23:40",
       "objective": "goal follows; per post shares > reach > saved; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "likes",
-      "measured": 11,
+      "measured": 12,
       "mix": {
         "scheduled": 0,
         "trend": 3,
@@ -2569,7 +2573,7 @@
           "category": "cricket",
           "topic": "bangladesh national cricket team vs south africa national cr",
           "title": null,
-          "hook_type": "expectation_vs_reality",
+          "hook_type": "news_twist",
           "joke_structure": "situation_to_line",
           "reason": "performance: no evidence yet (1 measured of 5 needed); trend: HOT trend: bangladesh national cricket team vs south africa national cr; novelty: 1 of the last/next 10 posts",
           "confidence": "low",
@@ -2584,7 +2588,7 @@
           "category": "bollywood",
           "topic": "govinda son",
           "title": null,
-          "hook_type": "question",
+          "hook_type": "news_twist",
           "joke_structure": "expectation_vs_reality",
           "reason": "performance: no evidence yet (1 measured of 5 needed); trend: trend: govinda son; novelty: 1 of the last/next 10 posts",
           "confidence": "low",
@@ -2599,7 +2603,7 @@
           "category": "money",
           "topic": "13 december 2026",
           "title": null,
-          "hook_type": "pov",
+          "hook_type": "news_twist",
           "joke_structure": "role_swap",
           "reason": "performance: no evidence yet (3 measured of 5 needed); trend: trend: 13 december 2026; novelty: 1 of the last/next 10 posts",
           "confidence": "low",
@@ -2614,7 +2618,7 @@
           "category": "college",
           "topic": null,
           "title": null,
-          "hook_type": "comparison",
+          "hook_type": "news_twist",
           "joke_structure": "callback",
           "reason": "experiment length_v1: make this post with length = >12s (Reels longer than 12 s get fewer views than 7-12 s reels); performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
           "confidence": "low",
@@ -2629,7 +2633,7 @@
           "category": "everyday",
           "topic": null,
           "title": null,
-          "hook_type": "dialogue",
+          "hook_type": "news_twist",
           "joke_structure": "exaggeration",
           "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
           "confidence": "low",
@@ -2644,7 +2648,7 @@
           "category": "festival",
           "topic": null,
           "title": null,
-          "hook_type": "callout",
+          "hook_type": "news_twist",
           "joke_structure": "literal_reading",
           "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
           "confidence": "low",
@@ -2659,7 +2663,7 @@
           "category": "food",
           "topic": null,
           "title": null,
-          "hook_type": "relatable_situation",
+          "hook_type": "news_twist",
           "joke_structure": "confession",
           "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
           "confidence": "low",
@@ -2689,7 +2693,7 @@
           "category": "motivation",
           "topic": null,
           "title": null,
-          "hook_type": "expectation_vs_reality",
+          "hook_type": "news_twist",
           "joke_structure": "reaction",
           "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
           "confidence": "low",
@@ -2704,7 +2708,7 @@
           "category": "relationships",
           "topic": null,
           "title": null,
-          "hook_type": "question",
+          "hook_type": "news_twist",
           "joke_structure": "motivation_line",
           "reason": "performance: no evidence yet (1 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
           "confidence": "low",
@@ -2734,7 +2738,7 @@
     },
     "followers": {
       "current": 50,
-      "at": "2026-12-13 22:40",
+      "at": "2026-12-13 23:40",
       "goal": 5000,
       "goal_by": "2026-12-31",
       "history_days": 5.1,
@@ -2742,7 +2746,7 @@
       "net_7d": null,
       "net_30d": null,
       "avg_per_day": 3.3,
-      "growth_pct_per_day": 10.11,
+      "growth_pct_per_day": 10.03,
       "remaining": 4950,
       "progress_pct": 1.0,
       "days_left": 19,
