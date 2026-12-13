@@ -331,7 +331,7 @@
     "needed": 275,
     "rate": 3.6,
     "projected": 114,
-    "hoursOfData": 114.2
+    "hoursOfData": 114.3
   },
   "best": {
     "top": [
@@ -386,7 +386,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797151400002,
+    "updatedTs": 1797151727566,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -405,7 +405,7 @@
       }
     ],
     "daysLeft": 18,
-    "updated": "2026-12-13 14:13",
+    "updated": "2026-12-13 14:18",
     "stats": [
       {
         "k": "posted",
@@ -1049,25 +1049,25 @@
         "parts": {
           "hook": 1.5,
           "joke": 1.2,
-          "footage": 1.2,
+          "footage": 1.5,
           "card": 1.0,
-          "send": 2.0
+          "send": 1.5
         },
-        "why": "Clean IPL-auction card that names Marsh in the first words and lands the 3.40 crore answer at ~1.5 s with a clean, non-clashing song and a clean end, but 3-6 s is four near-identical nets walking shots with no new beat, and the reveal repeats the money the headline already teased instead of the real surprise (11 weeks vs 5), so the pull fades before the end.",
-        "fix": "Kill the dead 3-6 s stretch: cut to a different shot there and pop a second beat with the actually surprising fact - '11 hafte ka IPL chhod ke 5 hafte ka PSL' - so the money pill is the setup and the reason is the payoff.",
+        "why": "Clean, readable IPL news card with the name first and a ₹3.40 crore reveal that does answer the headline, but the story is a foreign player's contract/scheduling call - interesting to auction-watchers, not something an 18-25 Indian forwards today.",
+        "fix": "Make the reveal a second number that starts an argument instead of a trade stat - what the 5-week PSL stint pays him against the ₹3.40 crore he walks away from (two-source only); that turns 'player leaves IPL' into 'would you take less money for half the work', which is the only angle here people actually send.",
         "eyes": {
           "watch_score": 8,
           "sound_ok": true,
           "sound_problem": "",
           "ending": "clean",
-          "one_line": "A punchy, well-paced cricket news reel with clear graphics and crisp LSG practice footage that delivers instant value.",
+          "one_line": "Sharp, cleanly edited IPL news beat that delivers the financial shock-factor quickly without unnecessary filler.",
           "_model": "gemini-3.8-flash"
         }
       },
       "trial": false,
       "bank": "",
       "film": false,
-      "hold_reason": "scored 6.9/10 (auto-post needs above 7)",
+      "hold_reason": "scored 6.7/10 (auto-post needs above 7)",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -1346,7 +1346,7 @@
     },
     {
       "k": "Job react",
-      "v": "last ok 2026-12-13 12:05",
+      "v": "last ok 2026-12-13 14:13",
       "level": "ok",
       "note": ""
     },
