@@ -323,7 +323,7 @@
     "needed": 275,
     "rate": 3.6,
     "projected": 116,
-    "hoursOfData": 111.9
+    "hoursOfData": 112.0
   },
   "best": {
     "top": [
@@ -378,7 +378,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797143152803,
+    "updatedTs": 1797143345851,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -397,7 +397,7 @@
       }
     ],
     "daysLeft": 18,
-    "updated": "2026-12-13 11:55",
+    "updated": "2026-12-13 11:59",
     "stats": [
       {
         "k": "posted",
@@ -422,6 +422,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-13 11:59",
+        "m": "News reel ready for your OK (6.8/10): Mitchell Marsh ne IPL chhod diya (expires 19:48)"
+      },
       {
         "t": "2026-12-13 11:55",
         "m": "News reel ready for your OK (6.5/10): Mitchell Marsh quits the IPL three days before auction (expires 19:46)"
@@ -577,10 +581,6 @@
       {
         "t": "2026-12-10 16:05",
         "m": "trend watcher on: checks Google Trends + X every 2 h; serious news pings you first, light news can trigger a film reaction"
-      },
-      {
-        "t": "2026-12-10 15:59",
-        "m": "posted Khan Sir get-well reel (news exception, user request)"
       }
     ],
     "paused": false
@@ -1081,11 +1081,29 @@
       "thumb": "thumbs/20261213-114851.jpg",
       "perf": {},
       "perf_note": "",
-      "review": null,
+      "review": {
+        "parts": {
+          "hook": 1.5,
+          "joke": 1.5,
+          "footage": 1.0,
+          "card": 0.8,
+          "send": 2.0
+        },
+        "why": "Clean card, correct caption and a real trending-today IPL-auction story with a landing number beat, but the footage is anonymous nets b-roll - the face is only in the first 1.5 s, 4.8 s is a headless torso with a second person in frame and the last 3 s is the back of a head walking away, so after the card you never see who the story is about.",
+        "fix": "Recut on shots where Marsh's face is actually visible (and move the reveal badge off his head - at 3.2 s it sits right over his face), or shorten to ~7 s so the reel ends before the anonymous walk-away.",
+        "eyes": {
+          "watch_score": 8,
+          "sound_ok": true,
+          "sound_problem": "",
+          "ending": "clean: 9.0s video wraps smoothly as Marsh walks away with a natural music stop",
+          "one_line": "A punchy, well-timed cricket news reel with great visual pacing and a compelling financial hook for IPL fans.",
+          "_model": "gemini-3.8-flash"
+        }
+      },
       "trial": false,
       "bank": "",
       "film": false,
-      "hold_reason": "",
+      "hold_reason": "scored 6.8/10 (auto-post needs above 7)",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -1312,7 +1330,7 @@
     },
     {
       "k": "Job react",
-      "v": "last ok 2026-12-13 00:00",
+      "v": "last ok 2026-12-13 11:55",
       "level": "ok",
       "note": ""
     },
