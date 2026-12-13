@@ -323,7 +323,7 @@
     "needed": 275,
     "rate": 3.7,
     "projected": 116,
-    "hoursOfData": 111.6
+    "hoursOfData": 111.7
   },
   "best": {
     "top": [
@@ -367,7 +367,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797142060250,
+    "updatedTs": 1797142234991,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -386,7 +386,7 @@
       }
     ],
     "daysLeft": 18,
-    "updated": "2026-12-13 11:37",
+    "updated": "2026-12-13 11:40",
     "stats": [
       {
         "k": "posted",
@@ -1237,9 +1237,9 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-13 03:10",
-      "level": "amber",
-      "note": "no success for 8 h (expected every 1 h)"
+      "v": "last ok 2026-12-13 11:37",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Job trend_watch",
