@@ -347,11 +347,11 @@
       }
     ],
     "today": 0,
-    "yesterday": 1,
-    "needed": 275,
+    "yesterday": 0,
+    "needed": 291,
     "rate": 3.3,
-    "projected": 109,
-    "hoursOfData": 123.9
+    "projected": 106,
+    "hoursOfData": 124.1
   },
   "best": {
     "top": [
@@ -402,11 +402,11 @@
     {
       "level": "amber",
       "id": "newsdraft-20261213-230321",
-      "msg": "News reel waiting for your OK: Shah Rukh Khan ka King trailer kal. Open Posts > Drafts and tap approve before 07:03. It uses the official clip (clip: Red Chillies Entertainment): your approve tap is also your rights OK."
+      "msg": "News reel waiting for your OK: Shah Rukh Khan ka King trailer aaj. Open Posts > Drafts and tap approve before 07:03. It uses the official clip (clip: Red Chillies Entertainment): your approve tap is also your rights OK."
     }
   ],
   "summary": {
-    "updatedTs": 1797186348666,
+    "updatedTs": 1797186960069,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -424,8 +424,8 @@
         "by": "31 Dec"
       }
     ],
-    "daysLeft": 18,
-    "updated": "2026-12-13 23:55",
+    "daysLeft": 17,
+    "updated": "2026-12-14 00:06",
     "stats": [
       {
         "k": "posted",
@@ -446,7 +446,7 @@
       },
       {
         "k": "needed / day",
-        "v": 275
+        "v": 291
       }
     ],
     "activity": [
@@ -1156,20 +1156,20 @@
       "perf_note": "",
       "review": {
         "parts": {
-          "hook": 1.4,
-          "joke": 1.0,
-          "footage": 1.0,
-          "card": 1.0,
-          "send": 2.0
+          "hook": 1.3,
+          "joke": 1.4,
+          "footage": 0.9,
+          "card": 0.9,
+          "send": 2.5
         },
-        "why": "Top-trending Indian cricket story with a clean, typo-free card and caption, but the picture is three cutaways of Kohli sitting in the dugout (half-smiling at 0-2 s under 'phir bhi haare') instead of the chase or the centuries, and reveal2 'India ke khilaf record chase' only re-labels the 341 instead of adding the Sachin List-A record the slug and why_now promise.",
-        "fix": "Replace the two Kohli-sitting cutaways (0.0-2.1 s and 5.6-7.2 s) with the actual story moments - Mendis/Rathnayake hitting the winning runs and a Kohli or Rohit century celebration - so the footage carries the defeat the headline sells; then make reveal2 the new fact ('Kohli ne Sachin ka List-A record toda - 56th ton') instead of repeating the chase.",
+        "why": "Hot national cricket story with a headline that names Kohli/Rohit and two real number beats (341 chase, then Sachin ka record), but almost half the reel (4.5-6.5 s dark indoor shelf cut, 9.0-13.4 s generic interview b-roll) shows nothing of the match, and the Sachin pill sits on the batsman's face.",
+        "fix": "Swap the two indoor b-roll shots for the actual story moments - Mendis/Rathnayake finishing the 341 chase and Kohli's hundred celebration - and nudge the reveal2 pill off the player's face.",
         "eyes": {
-          "watch_score": 4,
+          "watch_score": 6,
           "sound_ok": true,
           "sound_problem": "",
-          "ending": "clean: cuts naturally at 12.8s on Kohli smiling.",
-          "one_line": "The match stat is huge drama, but pairing a heartbreaking defeat with footage of Kohli smiling in an armchair completely ruins the vibe.",
+          "ending": "clean",
+          "one_line": "Strong, high-retention cricket hook with clear text overlays, but let down by irrelevant indoor b-roll instead of match highlights or Sri Lanka's chase.",
           "_model": "gemini-3.8-flash"
         }
       },
@@ -1187,11 +1187,11 @@
       "kind": "reel",
       "status": "draft",
       "n": 0,
-      "not_before": "",
+      "not_before": "2026-12-14 08:00",
       "posted": "",
       "permalink": "",
       "caption": "shah rukh khan ki film king ka trailer kal aa raha hai 👑\naap trailer ka wait kar rahe ho ya seedha ticket wali planning chalu hai?\n\n#shahrukhkhan #king #kingtrailer #bollywood #thodarelatable",
-      "title": "Shah Rukh Khan ka King trailer kal",
+      "title": "Shah Rukh Khan ka King trailer aaj",
       "media": {
         "video": "media/20261213-230321.mp4"
       },
@@ -1201,26 +1201,26 @@
       "review": {
         "parts": {
           "hook": 1.8,
-          "joke": 1.2,
-          "footage": 1.1,
-          "card": 1.0,
-          "send": 2.3
+          "joke": 1.5,
+          "footage": 1.8,
+          "card": 0.8,
+          "send": 2.5
         },
-        "why": "SRK + King trailer kal is exactly the India-today, 18-25-forwardable story the owner asked for, card and caption are clean and the sound/ending are clean, but the back half sits ~6 s on one near-identical extreme eye close-up (frames at 6.5, 7.8, 12.6 s) and '24 December ko release' is a useful but unsurprising second number, so the extra seconds barely earn themselves.",
-        "fix": "Cut away from the extreme eye close-up after the second number lands: give 8-13 s a different King shot (a mass/action beat from the teaser) so the last 5 s move, and the 13 s length pays off instead of reading as a held frame.",
+        "why": "SRK's King trailer is the one story India is actually spreading today and the reel earns it: swag-walk face plus a readable 'Shah Rukh Khan ka King trailer' card in frame one, 5 real trailer shots with punchy built-in sound and a clean ending, and two reveals that each add a fact (4 minute runtime, then 24 December release) instead of repeating the headline; the caption follows the rule exactly.",
+        "fix": "Lock the date word before it posts: the slug says 'kal' but the card and caption say 'trailer aaj' - that was wrong at the 22:50 Dec 13 render and goes stale the moment the trailer is out, so make the headline say 'aaj' only if it posts on Dec 14 before the drop, otherwise 'King ka trailer aa gaya'.",
         "eyes": {
           "watch_score": 8,
           "sound_ok": true,
           "sound_problem": "",
-          "ending": "clean: fades out naturally on SRK looking up from the pool table at 12.5s",
-          "one_line": "A crisp, high-hype Bollywood update reel with great visual impact and well-paced text reveals.",
+          "ending": "clean",
+          "one_line": "Slick, punchy action cut paired with an ultra-hyped SRK announcement that delivers high shareability.",
           "_model": "gemini-3.8-flash"
         }
       },
       "trial": false,
       "bank": "",
       "film": false,
-      "hold_reason": "",
+      "hold_reason": "scored 8.4/10",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -1407,7 +1407,7 @@
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "6 calls today · 1 model(s) refused",
+      "v": "0 calls today · 1 model(s) refused",
       "level": "amber",
       "note": "gemini-3.8-flash"
     },
@@ -1449,7 +1449,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-13 23:35",
+      "v": "last ok 2026-12-14 00:05",
       "level": "ok",
       "note": ""
     },
@@ -1461,7 +1461,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-13 23:40",
+      "v": "last ok 2026-12-13 23:55",
       "level": "ok",
       "note": ""
     },
@@ -2749,8 +2749,8 @@
       "growth_pct_per_day": 10.02,
       "remaining": 4950,
       "progress_pct": 1.0,
-      "days_left": 19,
-      "needed_per_day": 260.5,
+      "days_left": 18,
+      "needed_per_day": 275.0,
       "on_pace": false,
       "attribution": "account-level only: per-post follows need the 'follows' metric (BLOCKED_BY_PERMISSION until the token has instagram_manage_insights); account growth is not split across posts"
     },
