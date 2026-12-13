@@ -347,7 +347,7 @@
     "needed": 275,
     "rate": 3.3,
     "projected": 110,
-    "hoursOfData": 123.2
+    "hoursOfData": 123.3
   },
   "best": {
     "top": [
@@ -398,11 +398,11 @@
     {
       "level": "amber",
       "id": "newsdraft-20261213-230321",
-      "msg": "News reel waiting for your OK: Shah Rukh ka King trailer kal, aur kaafi lamba. Open Posts > Drafts and tap approve before 07:03. It uses the official clip (clip: Red Chillies Entertainment): your approve tap is also your rights OK."
+      "msg": "News reel waiting for your OK: Shah Rukh Khan ka King trailer kal. Open Posts > Drafts and tap approve before 07:03. It uses the official clip (clip: Red Chillies Entertainment): your approve tap is also your rights OK."
     }
   ],
   "summary": {
-    "updatedTs": 1797183637661,
+    "updatedTs": 1797184235765,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -421,7 +421,7 @@
       }
     ],
     "daysLeft": 18,
-    "updated": "2026-12-13 23:10",
+    "updated": "2026-12-13 23:20",
     "stats": [
       {
         "k": "posted",
@@ -446,6 +446,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-13 23:20",
+        "m": "News reel ready for your OK (7.4/10): Shah Rukh ka King trailer kal, aur kaafi lamba (expires 07:03)"
+      },
       {
         "t": "2026-12-13 21:35",
         "m": "Trend: bangladesh national cricket team vs south africa national cricket team match scorecard (100,000+ searches) fits bank reel 'chakde-sattar': reaction job started"
@@ -601,10 +605,6 @@
       {
         "t": "2026-12-10 19:41",
         "m": "Bank: re-checked and scheduled 20261209-190635 for 2026-12-13 19:30"
-      },
-      {
-        "t": "2026-12-10 17:50",
-        "m": "Re-cut 4 long queued reels to 10.8-13.1 s on complete lines (Tamasha, Rockstar, 12th Fail, Piku); all pass the first-second gate"
       }
     ],
     "paused": false
@@ -1187,14 +1187,32 @@
       "posted": "",
       "permalink": "",
       "caption": "shah rukh khan ki film king ka trailer kal aa raha hai 👑\naap trailer ka wait kar rahe ho ya seedha ticket wali planning chalu hai?\n\n#shahrukhkhan #king #kingtrailer #bollywood #thodarelatable",
-      "title": "Shah Rukh ka King trailer kal, aur kaafi lamba",
+      "title": "Shah Rukh Khan ka King trailer kal",
       "media": {
         "video": "media/20261213-230321.mp4"
       },
       "thumb": "thumbs/20261213-230321.jpg",
       "perf": {},
       "perf_note": "",
-      "review": null,
+      "review": {
+        "parts": {
+          "hook": 1.8,
+          "joke": 1.2,
+          "footage": 1.1,
+          "card": 1.0,
+          "send": 2.3
+        },
+        "why": "SRK + King trailer kal is exactly the India-today, 18-25-forwardable story the owner asked for, card and caption are clean and the sound/ending are clean, but the back half sits ~6 s on one near-identical extreme eye close-up (frames at 6.5, 7.8, 12.6 s) and '24 December ko release' is a useful but unsurprising second number, so the extra seconds barely earn themselves.",
+        "fix": "Cut away from the extreme eye close-up after the second number lands: give 8-13 s a different King shot (a mass/action beat from the teaser) so the last 5 s move, and the 13 s length pays off instead of reading as a held frame.",
+        "eyes": {
+          "watch_score": 8,
+          "sound_ok": true,
+          "sound_problem": "",
+          "ending": "clean: fades out naturally on SRK looking up from the pool table at 12.5s",
+          "one_line": "A crisp, high-hype Bollywood update reel with great visual impact and well-paced text reveals.",
+          "_model": "gemini-3.8-flash"
+        }
+      },
       "trial": false,
       "bank": "",
       "film": false,
@@ -1439,7 +1457,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-13 22:55",
+      "v": "last ok 2026-12-13 23:10",
       "level": "ok",
       "note": ""
     },
