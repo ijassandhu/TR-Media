@@ -321,9 +321,9 @@
     "today": 0,
     "yesterday": 1,
     "needed": 275,
-    "rate": 3.7,
+    "rate": 3.6,
     "projected": 116,
-    "hoursOfData": 111.7
+    "hoursOfData": 111.9
   },
   "best": {
     "top": [
@@ -365,9 +365,20 @@
       }
     }
   },
-  "health": [],
+  "health": [
+    {
+      "level": "amber",
+      "id": "newsdraft-20261213-114631",
+      "msg": "News reel waiting for your OK: Mitchell Marsh quits the IPL three days before auction. Open Posts > Drafts and tap approve before 19:46. It uses the official clip (clip: Lucknow Super Giants): your approve tap is also your rights OK."
+    },
+    {
+      "level": "amber",
+      "id": "newsdraft-20261213-114851",
+      "msg": "News reel waiting for your OK: Mitchell Marsh ne IPL chhod diya. Open Posts > Drafts and tap approve before 19:48. It uses the official clip (clip: Lucknow Super Giants): your approve tap is also your rights OK."
+    }
+  ],
   "summary": {
-    "updatedTs": 1797142234991,
+    "updatedTs": 1797143138879,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -386,7 +397,7 @@
       }
     ],
     "daysLeft": 18,
-    "updated": "2026-12-13 11:40",
+    "updated": "2026-12-13 11:55",
     "stats": [
       {
         "k": "posted",
@@ -1009,6 +1020,58 @@
       "note": "",
       "verdict": "",
       "error": ""
+    },
+    {
+      "id": "20261213-114631",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "mitchell marsh ne ipl chhod diya, auction se teen din pehle 🏏\n11 hafte wali job chhodne ke liye kitne paise chahiye?\n\n#mitchellmarsh #iplauction #ipl2027 #lsg #thodarelatable",
+      "title": "Mitchell Marsh quits the IPL three days before auction",
+      "media": {
+        "video": "media/20261213-114631.mp4"
+      },
+      "thumb": "thumbs/20261213-114631.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261213-114851",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "mitchell marsh ne 10 season baad ipl chhod diya, ab psl khelenge 🏏\n11 hafte ka kaam chhod ke 5 hafte wala milta to aap kya karte?\n\n#mitchellmarsh #ipl2027 #iplauction #lsg #thodarelatable",
+      "title": "Mitchell Marsh ne IPL chhod diya",
+      "media": {
+        "video": "media/20261213-114851.mp4"
+      },
+      "thumb": "thumbs/20261213-114851.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
     }
   ],
   "asks": [
@@ -1171,7 +1234,7 @@
     },
     {
       "k": "Rights",
-      "v": "4 no permission · 3 unclear rights · 3 original content · 3 licensed",
+      "v": "6 no permission · 3 unclear rights · 3 original content · 3 licensed",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -1179,7 +1242,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "95 queue items, 4580 metric rows checked"
+      "note": "97 queue items, 4580 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -1237,7 +1300,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-13 11:37",
+      "v": "last ok 2026-12-13 11:40",
       "level": "ok",
       "note": ""
     },
@@ -2496,13 +2559,13 @@
     },
     "rights": {
       "by_risk": {
-        "high": 7,
+        "high": 9,
         "low": 6
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 4,
+        "NO_PERMISSION": 6,
         "LICENSED": 3
       },
       "missing_provenance": [],
@@ -2510,7 +2573,7 @@
       "waiting_ack": [],
       "acked": 1,
       "policy": "ack",
-      "unlicensed_pending": 1
+      "unlicensed_pending": 3
     },
     "followers": {
       "current": 50,
