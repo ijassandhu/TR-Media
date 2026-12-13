@@ -35,7 +35,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797190837696,
+    "updatedTs": 1797191734367,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -46,7 +46,7 @@
       }
     ],
     "daysLeft": 107,
-    "updated": "2026-12-14 01:10",
+    "updated": "2026-12-14 01:25",
     "stats": [
       {
         "k": "posted",
@@ -278,7 +278,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-14 00:55",
+      "v": "last ok 2026-12-14 01:10",
       "level": "ok",
       "note": ""
     },
