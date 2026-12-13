@@ -378,7 +378,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797143138879,
+    "updatedTs": 1797143152803,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -422,6 +422,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-13 11:55",
+        "m": "News reel ready for your OK (6.5/10): Mitchell Marsh quits the IPL three days before auction (expires 19:46)"
+      },
       {
         "t": "2026-12-13 02:40",
         "m": "Posted now (your call): Avengers: Doomsday India anthem reel with Vailiyaan De Sardaar"
@@ -577,10 +581,6 @@
       {
         "t": "2026-12-10 15:59",
         "m": "posted Khan Sir get-well reel (news exception, user request)"
-      },
-      {
-        "t": "2026-12-10 12:08",
-        "m": "manual sound test for 11 Dec: Singham ~13:00 + Stree ~19:30, post by hand with a trending sound at 8-10% (kit in MANUAL_POST_2026-12-11.md)"
       }
     ],
     "paused": false
@@ -1037,11 +1037,29 @@
       "thumb": "thumbs/20261213-114631.jpg",
       "perf": {},
       "perf_note": "",
-      "review": null,
+      "review": {
+        "parts": {
+          "hook": 1.5,
+          "joke": 1.5,
+          "footage": 1.0,
+          "card": 1.0,
+          "send": 1.5
+        },
+        "why": "Clean, typo-free auction-week card and a real ₹3.40 crore reveal beat, but after 2.8 s it is one static net-cage wide for ~7 s with a tiny, net-obscured, unrecognisable figure (the bubble even covers his head at 3.2 s), and the story is cricket-feed news more than a group-chat forward.",
+        "fix": "Replace the single long nets wide with 2-3 recognisable Marsh shots (LSG jersey close-up, celebration, walking off) so the subject is big and identifiable and the second half keeps moving instead of holding one empty green frame.",
+        "eyes": {
+          "watch_score": 7,
+          "sound_ok": true,
+          "sound_problem": "",
+          "ending": "clean",
+          "one_line": "A punchy, well-paced IPL news snack that delivers the shock stat clearly over clean training footage.",
+          "_model": "gemini-3.8-flash"
+        }
+      },
       "trial": false,
       "bank": "",
       "film": false,
-      "hold_reason": "",
+      "hold_reason": "scored 6.5/10 (auto-post needs above 7)",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -1300,7 +1318,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-13 11:40",
+      "v": "last ok 2026-12-13 11:55",
       "level": "ok",
       "note": ""
     },
