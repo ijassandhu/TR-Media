@@ -323,7 +323,7 @@
     "needed": 275,
     "rate": 3.6,
     "projected": 116,
-    "hoursOfData": 112.0
+    "hoursOfData": 112.1
   },
   "best": {
     "top": [
@@ -368,17 +368,12 @@
   "health": [
     {
       "level": "amber",
-      "id": "newsdraft-20261213-114631",
-      "msg": "News reel waiting for your OK: Mitchell Marsh quits the IPL three days before auction. Open Posts > Drafts and tap approve before 19:46. It uses the official clip (clip: Lucknow Super Giants): your approve tap is also your rights OK."
-    },
-    {
-      "level": "amber",
       "id": "newsdraft-20261213-114851",
       "msg": "News reel waiting for your OK: Mitchell Marsh ne IPL chhod diya. Open Posts > Drafts and tap approve before 19:48. It uses the official clip (clip: Lucknow Super Giants): your approve tap is also your rights OK."
     }
   ],
   "summary": {
-    "updatedTs": 1797143563811,
+    "updatedTs": 1797143753143,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -397,7 +392,7 @@
       }
     ],
     "daysLeft": 18,
-    "updated": "2026-12-13 12:02",
+    "updated": "2026-12-13 12:05",
     "stats": [
       {
         "k": "posted",
@@ -1022,55 +1017,11 @@
       "error": ""
     },
     {
-      "id": "20261213-114631",
-      "kind": "reel",
-      "status": "draft",
-      "n": 0,
-      "not_before": "",
-      "posted": "",
-      "permalink": "",
-      "caption": "mitchell marsh ne ipl chhod diya, auction se teen din pehle 🏏\n11 hafte wali job chhodne ke liye kitne paise chahiye?\n\n#mitchellmarsh #iplauction #ipl2027 #lsg #thodarelatable",
-      "title": "Mitchell Marsh quits the IPL three days before auction",
-      "media": {
-        "video": "media/20261213-114631.mp4"
-      },
-      "thumb": "thumbs/20261213-114631.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": {
-        "parts": {
-          "hook": 1.5,
-          "joke": 1.5,
-          "footage": 1.0,
-          "card": 1.0,
-          "send": 1.5
-        },
-        "why": "Clean, typo-free auction-week card and a real ₹3.40 crore reveal beat, but after 2.8 s it is one static net-cage wide for ~7 s with a tiny, net-obscured, unrecognisable figure (the bubble even covers his head at 3.2 s), and the story is cricket-feed news more than a group-chat forward.",
-        "fix": "Replace the single long nets wide with 2-3 recognisable Marsh shots (LSG jersey close-up, celebration, walking off) so the subject is big and identifiable and the second half keeps moving instead of holding one empty green frame.",
-        "eyes": {
-          "watch_score": 7,
-          "sound_ok": true,
-          "sound_problem": "",
-          "ending": "clean",
-          "one_line": "A punchy, well-paced IPL news snack that delivers the shock stat clearly over clean training footage.",
-          "_model": "gemini-3.8-flash"
-        }
-      },
-      "trial": false,
-      "bank": "",
-      "film": false,
-      "hold_reason": "scored 6.5/10 (auto-post needs above 7)",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
-    },
-    {
       "id": "20261213-114851",
       "kind": "reel",
       "status": "draft",
       "n": 0,
-      "not_before": "",
+      "not_before": "2026-12-13 13:00",
       "posted": "",
       "permalink": "",
       "caption": "mitchell marsh ne 10 season baad ipl chhod diya, ab psl khelenge 🏏\n11 hafte ka kaam chhod ke 5 hafte wala milta to aap kya karte?\n\n#mitchellmarsh #ipl2027 #iplauction #lsg #thodarelatable",
@@ -1246,6 +1197,14 @@
       "button": "Sent them",
       "input": "anything to add (optional)",
       "done": false
+    },
+    {
+      "id": "rate-20261211-192856",
+      "title": "Rate it 1-10: At 37, Harmanpreet Kaur hits her first Test century",
+      "body": "Posted 2026-12-12 12:04. https://www.instagram.com/reel/Dg1qvAsI6t1/ Your honest score teaches the page what you like (the judge agents are often wrong about humour). One number, plus one word why if you want.",
+      "button": "Send score",
+      "input": "score 1-10 + why",
+      "done": false
     }
   ],
   "decisions": {},
@@ -1270,7 +1229,7 @@
     },
     {
       "k": "Rights",
-      "v": "6 no permission · 3 unclear rights · 3 original content · 3 licensed",
+      "v": "5 no permission · 3 unclear rights · 3 original content · 3 licensed",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -1330,13 +1289,13 @@
     },
     {
       "k": "Job react",
-      "v": "last ok 2026-12-13 11:55",
+      "v": "last ok 2026-12-13 12:05",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-13 11:55",
+      "v": "last ok 2026-12-13 12:02",
       "level": "ok",
       "note": ""
     },
@@ -2595,13 +2554,13 @@
     },
     "rights": {
       "by_risk": {
-        "high": 9,
+        "high": 8,
         "low": 6
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 6,
+        "NO_PERMISSION": 5,
         "LICENSED": 3
       },
       "missing_provenance": [],
@@ -2609,7 +2568,7 @@
       "waiting_ack": [],
       "acked": 1,
       "policy": "ack",
-      "unlicensed_pending": 3
+      "unlicensed_pending": 2
     },
     "followers": {
       "current": 50,
