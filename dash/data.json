@@ -383,7 +383,7 @@
     "needed": 291,
     "rate": 2.9,
     "projected": 99,
-    "hoursOfData": 141.1
+    "hoursOfData": 141.2
   },
   "best": {
     "top": [
@@ -433,7 +433,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797247992456,
+    "updatedTs": 1797248418371,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -452,7 +452,7 @@
       }
     ],
     "daysLeft": 17,
-    "updated": "2026-12-14 17:03",
+    "updated": "2026-12-14 17:10",
     "stats": [
       {
         "k": "posted",
@@ -477,6 +477,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-14 17:10",
+        "m": "News reel reworked 7.3 -> 7.9 (opens on the bat-kiss now): Bihar ka captain sirf 15 saal ka hai. Waiting for your OK (Sony LIV clip), expires 19:52"
+      },
       {
         "t": "2026-12-14 16:59",
         "m": "Dashboard check: 1 mismatch(es), Claude will fix: @ezcodesnippets: dashboard genre 'Tech explained: animated how-it-works explainers + daily tech/AI news, Hinglish or Eng"
@@ -632,10 +636,6 @@
       {
         "t": "2026-12-11 04:49",
         "m": "New format test queued: 2-film mashup (Karan Arjun x DDLJ, late delivery joke) for 14 Dec 19:30. Salary mashup dropped by the judge (overused payoff)."
-      },
-      {
-        "t": "2026-12-10 22:00",
-        "m": "Trend idea: sa vs ban (cricket, 20,000+ searches) | RSA vs BAN, 3rd ODI, Bangladesh tour of South Africa, 2026 - Commentary | no bank reel fits yet"
       }
     ],
     "paused": false
@@ -1228,22 +1228,15 @@
       "perf_note": "",
       "review": {
         "parts": {
-          "hook": 1.3,
+          "hook": 1.7,
           "joke": 1.7,
-          "footage": 1.0,
+          "footage": 1.2,
           "card": 0.9,
           "send": 2.4
         },
-        "why": "Top India story today with two real number beats (41 gend, then 13 chhakke) on a clean card and a correct caption, but it opens on a washed-out fade instead of the bat-kiss and the archive clip visibly shows ASIA CUP / UAE players under a VIJAY HAZARE kicker.",
-        "fix": "Start the reel on the bat-kiss close-up at full strength (drop the faded wide at 0.0-0.5 s and the walk-past-the-umpire shot with the UAE fielder) so the first frame is his face and bat, and crop the ASIA CUP jersey logo out of the closing shot.",
-        "eyes": {
-          "watch_score": 8,
-          "sound_ok": true,
-          "sound_problem": "",
-          "ending": "clean: cuts naturally as he walks off the pitch smiling at 13.5s",
-          "one_line": "High-impact cricket hype reel with irresistible stats, held back slightly by using India U19 archive clips instead of actual Vijay Hazare footage.",
-          "_model": "gemini-3.8-flash"
-        }
+        "why": "Biggest India search today (15-year-old Bihar captain, 41-ball ton) with a readable subject-first headline, two number beats that each add a new fact (41 gend at 2.6 s, 13 chhakke at 7 s) and a rule-perfect caption; held back because the picture is Asia Cup file footage in India-A blue, not today's Bihar innings, and the sound could not be verified this run.",
+        "fix": "Cut the same card over actual Vijay Hazare / Bihar footage of this innings (fan re-uploads are allowed per the owner's 2026-12-14 call) so the blue India-A kit and DP World boards stop contradicting 'Bihar ka captain' for the exact cricket fans this is aimed at.",
+        "eyes": null
       },
       "trial": false,
       "bank": "",
@@ -1489,7 +1482,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-14 16:59",
+      "v": "last ok 2026-12-14 17:03",
       "level": "ok",
       "note": ""
     },
