@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14 23:56",
-  "updatedTs": 1797272765314,
+  "updated": "2026-12-15 00:00",
+  "updatedTs": 1797273022326,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -33,7 +33,7 @@
         },
         {
           "k": "needed / day",
-          "v": 291
+          "v": 309
         }
       ],
       "paused": false,
@@ -130,8 +130,8 @@
       "needs": 4,
       "login": false,
       "last": {
-        "t": "2026-12-14 23:55",
-        "m": "ai-agents v3 (6 AI agents map, new dark glow look) rendered + 2 review rounds; held until the free Parler voice is in"
+        "t": "2026-12-15 00:00",
+        "m": "SETUP pdf now has the 6 AI agents page (live on the resource site); claude-reels v3 dropped (your call)"
       }
     }
   ]

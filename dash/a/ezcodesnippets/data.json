@@ -14,7 +14,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797272765306,
+    "updatedTs": 1797273022299,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -24,8 +24,8 @@
         "by": "2027-03-31"
       }
     ],
-    "daysLeft": 107,
-    "updated": "2026-12-14 23:56",
+    "daysLeft": 106,
+    "updated": "2026-12-15 00:00",
     "stats": [
       {
         "k": "posted",
@@ -50,6 +50,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-15 00:00",
+        "m": "SETUP pdf now has the 6 AI agents page (live on the resource site); claude-reels v3 dropped (your call)"
+      },
       {
         "t": "2026-12-14 23:55",
         "m": "ai-agents v3 (6 AI agents map, new dark glow look) rendered + 2 review rounds; held until the free Parler voice is in"
@@ -167,32 +171,6 @@
       "error": ""
     },
     {
-      "id": "20261214-210927",
-      "kind": "reel",
-      "status": "draft",
-      "n": 0,
-      "not_before": "",
-      "posted": "",
-      "permalink": "",
-      "caption": "is reel ko kisi insaan ne edit nahi kiya 🤖\ncomment \"SETUP\", poora setup + 4 copy-paste prompts, pdf ka link dm kar dunga\n\n1. study: claude code ne 9 tech pages ki 12 reels frame by frame dekhi\n2. plan: claude plan.json likhta hai, har number ke 2 sources\n3. animate: ai voice + word timings + hyperframes (free, open source)\n4. review: 3 ai reviewers, last tap humara\n\nai voice\n\n#claudeai #aitools #techinhindi #ai #ezcodesnippets",
-      "title": "How we make reels with Claude v3 (preview, placeholder voice)",
-      "media": {
-        "video": "media/20261214-210927.mp4"
-      },
-      "thumb": "thumbs/20261214-210927.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": null,
-      "trial": false,
-      "bank": "",
-      "film": false,
-      "hold_reason": "preview only",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
-    },
-    {
       "id": "20261214-235530",
       "kind": "reel",
       "status": "draft",
@@ -285,9 +263,9 @@
     },
     {
       "k": "Rights",
-      "v": "6 unclear rights",
+      "v": "5 unclear rights",
       "level": "amber",
-      "note": "6 upcoming with unknown source (unclear rights). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
+      "note": "5 upcoming with unknown source (unclear rights). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
     {
       "k": "Data checks",
@@ -309,7 +287,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-14 23:55",
+      "v": "last ok 2026-12-14 23:56",
       "level": "ok",
       "note": ""
     },
@@ -350,17 +328,16 @@
     "metric_sources": {},
     "rights": {
       "by_risk": {
-        "unrecorded": 6
+        "unrecorded": 5
       },
       "by_permission": {
-        "UNCLEAR_RIGHTS": 6
+        "UNCLEAR_RIGHTS": 5
       },
       "missing_provenance": [
         "20261212-181217",
         "20261212-181218",
         "20261212-181219",
         "20261212-183108",
-        "20261214-210927",
         "20261214-235530"
       ],
       "expired": [],
