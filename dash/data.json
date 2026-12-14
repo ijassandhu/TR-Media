@@ -371,7 +371,7 @@
     "needed": 291,
     "rate": 3.0,
     "projected": 100,
-    "hoursOfData": 137.9
+    "hoursOfData": 138.1
   },
   "best": {
     "top": [
@@ -407,15 +407,15 @@
         "views": null
       },
       "reels": {
-        "n": 12,
-        "likes": 1.8,
+        "n": 13,
+        "likes": 1.6,
         "views": null
       }
     }
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797236734717,
+    "updatedTs": 1797237445969,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -434,15 +434,15 @@
       }
     ],
     "daysLeft": 17,
-    "updated": "2026-12-14 13:55",
+    "updated": "2026-12-14 14:07",
     "stats": [
       {
         "k": "posted",
-        "v": 13
+        "v": 14
       },
       {
         "k": "scheduled",
-        "v": 1
+        "v": 0
       },
       {
         "k": "deleted",
@@ -450,7 +450,7 @@
       },
       {
         "k": "next post",
-        "v": "2026-12-14 19:30",
+        "v": "-",
         "time": true
       },
       {
@@ -1150,16 +1150,14 @@
     {
       "id": "20261213-230321",
       "kind": "reel",
-      "status": "approved",
+      "status": "posted",
       "n": 0,
-      "not_before": "2026-12-14 19:30",
-      "posted": "",
-      "permalink": "",
+      "not_before": "2026-12-14 14:06",
+      "posted": "2026-12-14 14:07",
+      "permalink": "https://www.instagram.com/reel/Dg7CXkIBNQ6/",
       "caption": "shah rukh khan ki film king ka trailer kal aa raha hai 👑\naap trailer ka wait kar rahe ho ya seedha ticket wali planning chalu hai?\n\n#shahrukhkhan #king #kingtrailer #bollywood #thodarelatable",
       "title": "Shah Rukh Khan ka King trailer aaj",
-      "media": {
-        "video": "media/20261213-230321.mp4"
-      },
+      "media": {},
       "thumb": "thumbs/20261213-230321.jpg",
       "perf": {},
       "perf_note": "",
@@ -1185,7 +1183,7 @@
       "trial": false,
       "bank": "",
       "film": false,
-      "hold_reason": "scored 8.4/10",
+      "hold_reason": "user 2026-12-14 14",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -1348,7 +1346,7 @@
     },
     {
       "k": "Publishing",
-      "v": "1 scheduled · 13 posted",
+      "v": "0 scheduled · 14 posted",
       "level": "ok",
       "note": ""
     },
@@ -1397,8 +1395,8 @@
     {
       "k": "Job daily",
       "v": "last ok 2026-12-13 11:59",
-      "level": "ok",
-      "note": ""
+      "level": "amber",
+      "note": "no success for 26 h (expected every 26 h)"
     },
     {
       "k": "Job insights",
@@ -1414,7 +1412,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-14 13:30",
+      "v": "last ok 2026-12-14 14:07",
       "level": "ok",
       "note": ""
     },
@@ -1426,15 +1424,15 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-14 13:40",
+      "v": "last ok 2026-12-14 13:55",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job trend_watch",
-      "v": "last ok 2026-12-14 03:35",
-      "level": "amber",
-      "note": "no success for 10 h (expected every 4 h)"
+      "v": "last ok 2026-12-14 14:00",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Backup",
@@ -2754,7 +2752,7 @@
       "waiting_ack": [],
       "acked": 2,
       "policy": "ack",
-      "unlicensed_pending": 2
+      "unlicensed_pending": 1
     },
     "followers": {
       "current": 50,
