@@ -14,7 +14,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797271834793,
+    "updatedTs": 1797272738867,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -25,7 +25,7 @@
       }
     ],
     "daysLeft": 107,
-    "updated": "2026-12-14 23:40",
+    "updated": "2026-12-14 23:55",
     "stats": [
       {
         "k": "posted",
@@ -50,6 +50,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-14 23:55",
+        "m": "ai-agents v3 (6 AI agents map, new dark glow look) rendered + 2 review rounds; held until the free Parler voice is in"
+      },
       {
         "t": "2026-12-14 23:00",
         "m": "claude-reels v3 preview: your verdict 'average' logged; voice = free Indic Parler (needs your Hugging Face login); next format copies a reel you paste"
@@ -187,6 +191,32 @@
       "note": "",
       "verdict": "",
       "error": ""
+    },
+    {
+      "id": "20261214-235530",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "ye page claude code ke 6 ai agents chalate hain, main bas aakhri tap karta hoon\ncomment \"SETUP\", poora setup + copy-paste prompts ki pdf dm kar dunga\n\n1. research: 9 tech pages ki 12 reels, frame by frame\n2. script: plan.json, har number ke 2 sources\n3. voice + editor: indic parler-tts, whisper word times, hyperframes animation\n4. review: 3 ai reviewers (hook, share, judge), kamzor hai toh wapas\n5. upload: instagram official api se schedule, approve mera\n\nai voice\n\n#claudeai #aiagents #aitools #techinhindi #ezcodesnippets",
+      "title": "",
+      "media": {
+        "video": "media/20261214-235530.mp4"
+      },
+      "thumb": "thumbs/20261214-235530.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
     }
   ],
   "asks": [
@@ -255,15 +285,15 @@
     },
     {
       "k": "Rights",
-      "v": "5 unclear rights",
+      "v": "6 unclear rights",
       "level": "amber",
-      "note": "5 upcoming with unknown source (unclear rights). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
+      "note": "6 upcoming with unknown source (unclear rights). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
     {
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "5 queue items, 0 metric rows checked"
+      "note": "6 queue items, 0 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -279,7 +309,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-14 23:26",
+      "v": "last ok 2026-12-14 23:40",
       "level": "ok",
       "note": ""
     },
@@ -320,17 +350,18 @@
     "metric_sources": {},
     "rights": {
       "by_risk": {
-        "unrecorded": 5
+        "unrecorded": 6
       },
       "by_permission": {
-        "UNCLEAR_RIGHTS": 5
+        "UNCLEAR_RIGHTS": 6
       },
       "missing_provenance": [
         "20261212-181217",
         "20261212-181218",
         "20261212-181219",
         "20261212-183108",
-        "20261214-210927"
+        "20261214-210927",
+        "20261214-235530"
       ],
       "expired": [],
       "waiting_ack": [],

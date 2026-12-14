@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14 23:40",
-  "updatedTs": 1797271834812,
+  "updated": "2026-12-14 23:55",
+  "updatedTs": 1797272738891,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -130,8 +130,8 @@
       "needs": 4,
       "login": false,
       "last": {
-        "t": "2026-12-14 23:00",
-        "m": "claude-reels v3 preview: your verdict 'average' logged; voice = free Indic Parler (needs your Hugging Face login); next format copies a reel you paste"
+        "t": "2026-12-14 23:55",
+        "m": "ai-agents v3 (6 AI agents map, new dark glow look) rendered + 2 review rounds; held until the free Parler voice is in"
       }
     }
   ]
