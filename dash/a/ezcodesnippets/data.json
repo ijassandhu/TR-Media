@@ -14,7 +14,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797252035322,
+    "updatedTs": 1797252584631,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -25,7 +25,7 @@
       }
     ],
     "daysLeft": 107,
-    "updated": "2026-12-14 18:10",
+    "updated": "2026-12-14 18:19",
     "stats": [
       {
         "k": "posted",
@@ -184,9 +184,17 @@
       "done": false
     },
     {
+      "id": "site-ezcodesnippets",
+      "title": "Free-notes site for @ezcodesnippets (one time, about 2 min)",
+      "body": "You picked a new GitHub site for the PDFs the keyword DMs send. On github.com, signed in as ijassandhu: 1) New repository -> name: ezcodesnippets -> Public -> tick 'Add a README file' -> Create repository. 2) In that repo: Settings -> Pages -> Build and deployment: Source 'Deploy from a branch', Branch 'main', folder '/ (root)' -> Save. Reply done; Claude pushes the UPI notes PDF and checks that https://ijassandhu.github.io/ezcodesnippets/ opens. ManyChat sends this one link for every keyword.",
+      "button": "Answer",
+      "input": "done / question",
+      "done": false
+    },
+    {
       "id": "manychat-ezcodesnippets",
       "title": "Comment keyword -> DM for @ezcodesnippets (ManyChat, one time, about 10 min)",
-      "body": "Do this after the setup card (ManyChat needs the Professional account). 1) manychat.com -> sign up free with the Facebook login that owns the Page -> Settings -> Instagram -> Connect -> pick @ezcodesnippets (allow messages: Instagram app -> Settings -> Messages -> Connected tools -> Allow access). 2) Automation -> New -> trigger 'User comments on your Post or Reel' -> All posts and Reels -> keywords: NOTES, LIST, PROMPT, SETUP, LINK. 3) Turn on the public reply ('DM bhej diya, check karo') and set the DM text to: yeh lo, sab yahan hai + the link Claude sends you here when the resource page is live. Free plan = 25 people a month; a paid plan only with your OK. Reply done; Claude then puts the keyword card in every explainer.",
+      "body": "Do this after the setup card (ManyChat needs the Professional account). 1) manychat.com -> sign up free with the Facebook login that owns the Page -> Settings -> Instagram -> Connect -> pick @ezcodesnippets (allow messages: Instagram app -> Settings -> Messages -> Connected tools -> Allow access). 2) Automation -> New -> trigger 'User comments on your Post or Reel' -> All posts and Reels -> keywords: NOTES, LIST, PROMPT, SETUP, LINK. 3) Turn on the public reply ('DM bhej diya, check karo') and set the DM text to: yeh lo, sab yahan hai: https://ijassandhu.github.io/ezcodesnippets/ (do the free-notes site card first so the link opens). Free plan = 25 people a month; a paid plan only with your OK. Reply done; Claude then puts the keyword card in every explainer.",
       "button": "Answer",
       "input": "done / question",
       "done": false
@@ -240,7 +248,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-14 17:55",
+      "v": "last ok 2026-12-14 18:10",
       "level": "ok",
       "note": ""
     },
