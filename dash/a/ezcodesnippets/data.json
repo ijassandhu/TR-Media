@@ -14,7 +14,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797261935279,
+    "updatedTs": 1797262848123,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -25,7 +25,7 @@
       }
     ],
     "daysLeft": 107,
-    "updated": "2026-12-14 20:55",
+    "updated": "2026-12-14 21:10",
     "stats": [
       {
         "k": "posted",
@@ -156,6 +156,32 @@
       "note": "",
       "verdict": "",
       "error": ""
+    },
+    {
+      "id": "20261214-210927",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "is reel ko kisi insaan ne edit nahi kiya 🤖\ncomment \"SETUP\", poora setup + 4 copy-paste prompts, pdf ka link dm kar dunga\n\n1. study: claude code ne 9 tech pages ki 12 reels frame by frame dekhi\n2. plan: claude plan.json likhta hai, har number ke 2 sources\n3. animate: ai voice + word timings + hyperframes (free, open source)\n4. review: 3 ai reviewers, last tap humara\n\nai voice\n\n#claudeai #aitools #techinhindi #ai #ezcodesnippets",
+      "title": "How we make reels with Claude v3 (preview, placeholder voice)",
+      "media": {
+        "video": "media/20261214-210927.mp4"
+      },
+      "thumb": "thumbs/20261214-210927.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "preview only",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
     }
   ],
   "asks": [
@@ -224,15 +250,15 @@
     },
     {
       "k": "Rights",
-      "v": "4 unclear rights",
+      "v": "5 unclear rights",
       "level": "amber",
-      "note": "4 upcoming with unknown source (unclear rights). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
+      "note": "5 upcoming with unknown source (unclear rights). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
     {
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "4 queue items, 0 metric rows checked"
+      "note": "5 queue items, 0 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -248,7 +274,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-14 20:40",
+      "v": "last ok 2026-12-14 20:55",
       "level": "ok",
       "note": ""
     },
@@ -289,16 +315,17 @@
     "metric_sources": {},
     "rights": {
       "by_risk": {
-        "unrecorded": 4
+        "unrecorded": 5
       },
       "by_permission": {
-        "UNCLEAR_RIGHTS": 4
+        "UNCLEAR_RIGHTS": 5
       },
       "missing_provenance": [
         "20261212-181217",
         "20261212-181218",
         "20261212-181219",
-        "20261212-183108"
+        "20261212-183108",
+        "20261214-210927"
       ],
       "expired": [],
       "waiting_ack": [],
