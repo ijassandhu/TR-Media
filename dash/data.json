@@ -370,8 +370,8 @@
     "yesterday": 0,
     "needed": 291,
     "rate": 3.0,
-    "projected": 101,
-    "hoursOfData": 137.3
+    "projected": 100,
+    "hoursOfData": 137.4
   },
   "best": {
     "top": [
@@ -417,11 +417,16 @@
     {
       "level": "amber",
       "id": "late-20261213-230321",
-      "msg": "Overdue 318 min: Shah Rukh Khan ka King trailer aaj (waiting for the 3 h gap, or the posting job is not running)"
+      "msg": "Overdue 325 min: Shah Rukh Khan ka King trailer aaj (waiting for the 3 h gap, or the posting job is not running)"
+    },
+    {
+      "level": "amber",
+      "id": "newsdraft-20261214-132355",
+      "msg": "News reel waiting for your OK: IndiGo ki flights Microsoft ke server se atki. Open Posts > Drafts and tap approve before 21:24."
     }
   ],
   "summary": {
-    "updatedTs": 1797234505341,
+    "updatedTs": 1797234937259,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -440,7 +445,7 @@
       }
     ],
     "daysLeft": 17,
-    "updated": "2026-12-14 13:18",
+    "updated": "2026-12-14 13:25",
     "stats": [
       {
         "k": "posted",
@@ -1196,6 +1201,32 @@
       "note": "",
       "verdict": "",
       "error": ""
+    },
+    {
+      "id": "20261214-132355",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "microsoft ke server down hone se indigo ki 230 se zyada flights cancel ho gayi ✈️\naaj aapki flight time pe thi?\n\n#indigo #microsoftoutage #flightcancelled #indianews #thodarelatable",
+      "title": "IndiGo ki flights Microsoft ke server se atki",
+      "media": {
+        "video": "media/20261214-132355.mp4"
+      },
+      "thumb": "thumbs/20261214-132355.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
     }
   ],
   "asks": [
@@ -1366,7 +1397,7 @@
     },
     {
       "k": "Rights",
-      "v": "6 no permission · 4 licensed · 3 unclear rights · 3 original content",
+      "v": "6 no permission · 5 licensed · 3 unclear rights · 3 original content",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -1374,7 +1405,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "100 queue items, 6207 metric rows checked"
+      "note": "101 queue items, 6207 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -1432,9 +1463,9 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-14 03:41",
-      "level": "amber",
-      "note": "no success for 10 h (expected every 1 h)"
+      "v": "last ok 2026-12-14 13:18",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Job trend_watch",
@@ -2747,13 +2778,13 @@
     "rights": {
       "by_risk": {
         "high": 9,
-        "low": 7
+        "low": 8
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
         "NO_PERMISSION": 6,
-        "LICENSED": 4
+        "LICENSED": 5
       },
       "missing_provenance": [],
       "expired": [],
