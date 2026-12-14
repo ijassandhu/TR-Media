@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14 16:40",
-  "updatedTs": 1797246635965,
+  "updated": "2026-12-14 16:58",
+  "updatedTs": 1797247734583,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -38,12 +38,12 @@
       ],
       "paused": false,
       "red": 0,
-      "amber": 0,
+      "amber": 1,
       "needs": 6,
       "login": true,
       "last": {
-        "t": "2026-12-13 23:20",
-        "m": "News reel ready for your OK (7.4/10): Shah Rukh ka King trailer kal, aur kaafi lamba (expires 07:03)"
+        "t": "2026-12-14 16:58",
+        "m": "News reel ready for your OK (7.3/10): Bihar ka captain sirf 15 saal ka hai (expires 19:52)"
       }
     },
     {
