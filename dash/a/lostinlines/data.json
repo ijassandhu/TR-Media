@@ -30,7 +30,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797270970261,
+    "updatedTs": 1797270994166,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -197,6 +197,14 @@
       "button": "Answer",
       "input": "scheduled / skip N",
       "done": false
+    },
+    {
+      "id": "objective-bloop-burp",
+      "title": "Growth goal for @bloop.burp?",
+      "body": "This account has no growth objective yet, so the planner measures on likes and leans on nothing. Reply with the order to lean on per post, e.g. 'shares reach saves' (follows stay the main goal), plus categories to prefer or avoid if any.",
+      "button": "Answer",
+      "input": "e.g. shares reach saves",
+      "done": false
     }
   ],
   "decisions": {},
@@ -239,7 +247,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-14 23:21",
+      "v": "last ok 2026-12-14 23:26",
       "level": "ok",
       "note": ""
     },
