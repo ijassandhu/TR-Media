@@ -30,7 +30,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797278135602,
+    "updatedTs": 1797279066479,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -41,7 +41,7 @@
       }
     ],
     "daysLeft": 106,
-    "updated": "2026-12-15 01:25",
+    "updated": "2026-12-15 01:41",
     "stats": [
       {
         "k": "posted",
@@ -282,7 +282,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-15 01:10",
+      "v": "last ok 2026-12-15 01:25",
       "level": "ok",
       "note": ""
     },
@@ -300,9 +300,9 @@
     },
     {
       "k": "Repetition / fatigue",
-      "v": "7 warning(s)",
-      "level": "amber",
-      "note": "4 of the last/next 4 posts are category = music (cap 50%); 2 of the last/next 4 posts are topic = Pakhiaan - Himmat Sandhu (cap 30%)"
+      "v": "none",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "AI review calibration",
@@ -312,7 +312,7 @@
     }
   ],
   "intel": {
-    "at": "2026-12-14 19:25",
+    "at": "2026-12-15 01:41",
     "metric": "likes",
     "baseline": null,
     "posted": 0,
@@ -327,70 +327,11 @@
     "recs": [],
     "fatigue": {
       "account": "bloop.burp",
-      "repetition": [
-        {
-          "kind": "REPETITION",
-          "dimension": "category",
-          "value": "music",
-          "share": 1.0,
-          "n": 4,
-          "msg": "4 of the last/next 4 posts are category = music (cap 50%)"
-        },
-        {
-          "kind": "REPETITION",
-          "dimension": "topic",
-          "value": "Pakhiaan - Himmat Sandhu",
-          "share": 0.5,
-          "n": 4,
-          "msg": "2 of the last/next 4 posts are topic = Pakhiaan - Himmat Sandhu (cap 30%)"
-        },
-        {
-          "kind": "REPETITION",
-          "dimension": "hook_type",
-          "value": "lyric_line",
-          "share": 1.0,
-          "n": 4,
-          "msg": "4 of the last/next 4 posts are hook_type = lyric_line (cap 60%)"
-        },
-        {
-          "kind": "REPETITION",
-          "dimension": "humour_type",
-          "value": "none",
-          "share": 1.0,
-          "n": 4,
-          "msg": "4 of the last/next 4 posts are humour_type = none (cap 60%)"
-        },
-        {
-          "kind": "REPETITION",
-          "dimension": "film",
-          "value": "pakhiaan - himmat sandhu",
-          "share": 0.5,
-          "n": 4,
-          "msg": "2 of the last/next 4 posts are film = pakhiaan - himmat sandhu (cap 30%)"
-        },
-        {
-          "kind": "REPETITION",
-          "dimension": "format",
-          "value": "lyric_ember",
-          "share": 1.0,
-          "n": 4,
-          "msg": "4 of the last/next 4 posts are format = lyric_ember (cap 80%)"
-        },
-        {
-          "kind": "REPETITION",
-          "dimension": "caption",
-          "value": "pakhiaan",
-          "ids": [
-            "20261212-155229",
-            "20261213-120339"
-          ],
-          "msg": "near-identical caption lines: 20261212-155229 / 20261213-120339"
-        }
-      ],
+      "repetition": [],
       "performance": [],
       "measured": 0
     },
-    "objective": "goal follows; per post not set; measuring likes as a stand-in (the others are not available yet)",
+    "objective": "goal follows; per post views > shares > saved; measuring likes as a stand-in (the others are not available yet)",
     "baselines": {},
     "declining": [],
     "metric_sources": {},
@@ -457,7 +398,7 @@
       }
     },
     "next10": {
-      "at": "2026-12-15 00:29",
+      "at": "2026-12-15 01:41",
       "objective": "goal follows; per post views > shares > saved; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "likes",
