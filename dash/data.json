@@ -407,7 +407,7 @@
     "needed": 291,
     "rate": 2.8,
     "projected": 97,
-    "hoursOfData": 146.4
+    "hoursOfData": 146.6
   },
   "best": {
     "top": [
@@ -457,7 +457,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797267358503,
+    "updatedTs": 1797267883386,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -476,7 +476,7 @@
       }
     ],
     "daysLeft": 17,
-    "updated": "2026-12-14 22:25",
+    "updated": "2026-12-14 22:34",
     "stats": [
       {
         "k": "posted",
@@ -501,6 +501,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-14 22:34",
+        "m": "News reel ready for your OK (6.4/10): Salman Khan ki Monster Eid se hat gayi (expires 01:12)"
+      },
       {
         "t": "2026-12-14 22:00",
         "m": "Trend: clat 2027 provisional allotment list (20,000+ searches) fits bank reel 'chakde-sattar': reaction job started"
@@ -656,10 +660,6 @@
       {
         "t": "2026-12-11 13:10",
         "m": "Bank: re-checked and scheduled 20261209-201435 for 2026-12-14 13:00"
-      },
-      {
-        "t": "2026-12-11 12:25",
-        "m": "Bank: re-checked and scheduled 20261209-165356 for 2026-12-12 13:00"
       }
     ],
     "paused": false
@@ -1288,11 +1288,22 @@
       "thumb": "thumbs/20261214-221220.jpg",
       "perf": {},
       "perf_note": "",
-      "review": null,
+      "review": {
+        "parts": {
+          "hook": 1.7,
+          "joke": 1.0,
+          "footage": 1.1,
+          "card": 0.8,
+          "send": 1.8
+        },
+        "why": "Strong first second (Salman's face + a headline that names him) and a clean card/caption, but the 3.2 s 'Eid 2027 ab Shakti Shalini ki' reveal sits over an empty parking lot with no subject, and the 7 s second beat 'pehle 24 December ko aani thi' adds no new fact about Salman and reads as if Monster was the 24 December film, so the last 6 seconds are dead air on what is ultimately a release-date shuffle.",
+        "fix": "Drop reveal2 and end at ~9.5 s, and put the 'Eid 2027 ab Shakti Shalini ki' reveal over a face shot (Nayanthara arrival or the Salman close-up) instead of the empty bike-parking frame.",
+        "eyes": null
+      },
       "trial": false,
       "bank": "",
       "film": false,
-      "hold_reason": "",
+      "hold_reason": "scored 6.4/10 (auto-post needs above 7)",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -1505,7 +1516,7 @@
       "k": "Job daily",
       "v": "last ok 2026-12-13 11:59",
       "level": "amber",
-      "note": "no success for 34 h (expected every 26 h)"
+      "note": "no success for 35 h (expected every 26 h)"
     },
     {
       "k": "Job insights",
@@ -1521,7 +1532,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-14 22:00",
+      "v": "last ok 2026-12-14 22:30",
       "level": "ok",
       "note": ""
     },
@@ -1533,7 +1544,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-14 22:10",
+      "v": "last ok 2026-12-14 22:26",
       "level": "ok",
       "note": ""
     },
