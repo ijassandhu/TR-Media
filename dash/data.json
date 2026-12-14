@@ -383,7 +383,7 @@
     "needed": 291,
     "rate": 2.9,
     "projected": 99,
-    "hoursOfData": 140.4
+    "hoursOfData": 140.5
   },
   "best": {
     "top": [
@@ -427,7 +427,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797245754265,
+    "updatedTs": 1797245958210,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -446,7 +446,7 @@
       }
     ],
     "daysLeft": 17,
-    "updated": "2026-12-14 16:25",
+    "updated": "2026-12-14 16:29",
     "stats": [
       {
         "k": "posted",
@@ -1411,7 +1411,7 @@
       "k": "Job daily",
       "v": "last ok 2026-12-13 11:59",
       "level": "amber",
-      "note": "no success for 28 h (expected every 26 h)"
+      "note": "no success for 29 h (expected every 26 h)"
     },
     {
       "k": "Job insights",
@@ -1439,7 +1439,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-14 16:19",
+      "v": "last ok 2026-12-14 16:26",
       "level": "ok",
       "note": ""
     },
@@ -1475,7 +1475,7 @@
     },
     {
       "k": "Task TR-dash-sync",
-      "v": "last result 267009",
+      "v": "last result 0",
       "level": "ok",
       "note": ""
     },
@@ -1493,9 +1493,9 @@
     },
     {
       "k": "Task TR-react",
-      "v": "last result 0",
-      "level": "ok",
-      "note": ""
+      "v": "last result -1073741510",
+      "level": "amber",
+      "note": "last run 14-12-2026 16:00:01"
     },
     {
       "k": "Task TR-trend-watch",
