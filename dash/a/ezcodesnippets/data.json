@@ -14,7 +14,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797253913344,
+    "updatedTs": 1797253980163,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -25,7 +25,7 @@
       }
     ],
     "daysLeft": 107,
-    "updated": "2026-12-14 18:41",
+    "updated": "2026-12-14 18:43",
     "stats": [
       {
         "k": "posted",
@@ -185,8 +185,8 @@
     },
     {
       "id": "site-ezcodesnippets",
-      "title": "Free-notes site for @ezcodesnippets (one time, about 2 min)",
-      "body": "You picked a new GitHub site for the PDFs the keyword DMs send. On github.com, signed in as ijassandhu: 1) New repository -> name: ezcodesnippets -> Public -> tick 'Add a README file' -> Create repository. 2) In that repo: Settings -> Pages -> Build and deployment: Source 'Deploy from a branch', Branch 'main', folder '/ (root)' -> Save. Reply done; Claude pushes the UPI notes PDF and checks that https://ijassandhu.github.io/ezcodesnippets/ opens. ManyChat sends this one link for every keyword.",
+      "title": "Free-notes site: one last switch (1 min)",
+      "body": "Repo done and the UPI notes are pushed to it (branch main). GitHub Pages is still off: open github.com/ijassandhu/ezcodesnippets -> Settings -> Pages -> Build and deployment: Source 'Deploy from a branch', Branch 'main', folder '/ (root)' -> Save. Reply done; Claude checks that https://ijassandhu.github.io/ezcodesnippets/ opens (GitHub takes 1-2 min to publish).",
       "button": "Answer",
       "input": "done / question",
       "done": false
@@ -248,7 +248,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-14 18:40",
+      "v": "last ok 2026-12-14 18:41",
       "level": "ok",
       "note": ""
     },
