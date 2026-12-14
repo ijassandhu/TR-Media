@@ -86,6 +86,12 @@ details.plus[open] .cv{transform:rotate(45deg)}
 .rb video{width:auto;max-width:100%;height:250px;border-radius:14px;background:#000;display:block;margin:6px 0 8px}
 .btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:22px;background:var(--ink);color:#fff;font:600 12.5px inherit;font-family:inherit;padding:9px 16px;text-decoration:none;cursor:pointer}
 .btn.w{background:#fff;color:var(--ink);box-shadow:0 4px 14px rgba(40,46,70,.08)}
+.lr{border-top:1px solid rgba(40,46,70,.08);padding:10px 0}
+.lrh{font-size:12px;color:var(--mute)}.lrh b{color:var(--ink)}
+.lrs{font-size:15px;font-weight:600;margin:2px 0}.lrs span{font-weight:400;color:var(--mute);font-size:12.5px}
+.lrt{font-size:13px;color:#5b6070;margin-bottom:8px}.lrt b{font-size:20px;color:var(--ink);margin-left:4px}
+.lrb{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0}
+.lrw{font-size:11.5px;color:#b5542a}
 /* guide promo */
 .promo{background:linear-gradient(135deg,#dfe2e8,#cfd3dc);position:relative;overflow:hidden;display:flex;flex-direction:column}
 .promo::after{content:"";position:absolute;right:-60px;bottom:-70px;width:330px;height:260px;border-radius:50%;background:repeating-radial-gradient(circle at 30% 30%,transparent 0 6px,rgba(255,255,255,.5) 6px 7px);opacity:.7;transform:rotate(-18deg)}
@@ -408,8 +414,23 @@ function renderAsks(){
   const em=id=>({token:"🔑",twofa:"🛡",bio:"✍",comments:"💬",newfilms:"🎬",supabase:"☁"}[id]||"!");
   $("asks").innerHTML=op.length?op.map(a=>`<details class="row plus"><summary class="rh"><span class="sq" aria-hidden="true" style="border-radius:50%">${em(a.id)}</span>
     <div><div class="rt"><span class="t">${esc(a.title)}</span></div><div class="rs">${mine["done "+a.id]?"opened · submit the issue":"waiting on you"}</div></div><span class="cv" aria-hidden="true">+</span></summary>
-    <div class="rb"><p>${esc(a.body)}</p><a class="btn" target="_blank" rel="noopener" data-k="${esc("done "+a.id)}" href="${issue("done "+a.id,(a.input?a.input+": \n\n":"")+"(write anything here, then tap Submit)")}">${esc(a.button||"Done")} ›</a></div></details>`).join(""):'<p class="empty">Nothing waiting on you. 🎉</p>';
+    ${a.reels?reelCard(a):`<div class="rb"><p>${esc(a.body)}</p><a class="btn" target="_blank" rel="noopener" data-k="${esc("done "+a.id)}" href="${issue("done "+a.id,(a.input?a.input+": \n\n":"")+"(write anything here, then tap Submit)")}">${esc(a.button||"Done")} ›</a></div>`}</details>`).join(""):'<p class="empty">Nothing waiting on you. 🎉</p>';
 }
+/* weekly lyric batch (2026-12-15, "lighter tap"): one block per reel with save / copy buttons and the song start in big type */
+const REELS={};
+function reelCard(a){REELS[a.id]=a.reels;
+  return`<div class="rb"><p>For each reel: <b>Save video</b>, then in Instagram tap + → Reel → pick it → <b>Audio</b>: paste the song, set the start below → Next → paste the caption → Advanced settings → <b>Schedule</b> for the date and time below.</p>`+
+  a.reels.map((r,i)=>`<div class="lr"><div class="lrh">${esc(r.n)}. ${esc(r.when)} · <b>${esc(r.time)}</b>${r.check?' <span class="lrw">check its lines first</span>':""}</div>
+    <div class="lrs">${esc(r.song)} <span>${esc(r.artist)}</span></div><div class="lrt">start the song at <b>${esc(r.start)}</b></div>
+    <div class="lrb">${r.url?`<a class="btn" href="${esc(r.url)}" target="_blank" rel="noopener" download>Save video</a>`:'<span class="lrw">video link comes soon</span>'}
+    <button class="btn w" data-cp="${esc(a.id)}|${i}|caption">Copy caption</button><button class="btn w" data-cp="${esc(a.id)}|${i}|song">Copy song</button></div></div>`).join("")+
+  `<div class="lrb"><a class="btn" target="_blank" rel="noopener" data-k="${esc("done "+a.id)}" href="${issue("done "+a.id,"scheduled")}">All scheduled ✓</a>
+   <a class="btn w" target="_blank" rel="noopener" data-k="${esc("done "+a.id)}" href="${issue("done "+a.id,"skip \n\n(after skip write the numbers of the reels to drop, then tap Submit)")}">Skip some</a></div></div>`}
+async function copyText(t,b){try{await navigator.clipboard.writeText(t)}catch(e){const x=document.createElement("textarea");x.value=t;document.body.appendChild(x);x.select();document.execCommand("copy");x.remove()}
+  const o=b.textContent;b.textContent="Copied ✓";setTimeout(()=>b.textContent=o,1500)}
+document.addEventListener("click",e=>{const b=e.target.closest("button[data-cp]");if(!b)return;e.preventDefault();
+  const [id,i,what]=b.dataset.cp.split("|");const r=(REELS[id]||[])[+i];if(!r)return;
+  copyText(what==="song"?`${r.song.replace(/\s*\(.*?\)/g,"")} ${r.artist.split(/[&,]/)[0].trim()}`:r.caption,b)});
 function listFor(f){const q=data.queue||[];
   if(f==="draft")return q.filter(p=>p.status==="draft"||p.status==="failed");
   if(f==="posted")return q.filter(p=>p.status==="posted"||p.status==="deleted").sort((a,b)=>(b.posted||"").localeCompare(a.posted||""));
