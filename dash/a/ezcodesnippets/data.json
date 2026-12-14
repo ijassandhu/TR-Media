@@ -14,7 +14,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797272738867,
+    "updatedTs": 1797272765306,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -25,7 +25,7 @@
       }
     ],
     "daysLeft": 107,
-    "updated": "2026-12-14 23:55",
+    "updated": "2026-12-14 23:56",
     "stats": [
       {
         "k": "posted",
@@ -201,7 +201,7 @@
       "posted": "",
       "permalink": "",
       "caption": "ye page claude code ke 6 ai agents chalate hain, main bas aakhri tap karta hoon\ncomment \"SETUP\", poora setup + copy-paste prompts ki pdf dm kar dunga\n\n1. research: 9 tech pages ki 12 reels, frame by frame\n2. script: plan.json, har number ke 2 sources\n3. voice + editor: indic parler-tts, whisper word times, hyperframes animation\n4. review: 3 ai reviewers (hook, share, judge), kamzor hai toh wapas\n5. upload: instagram official api se schedule, approve mera\n\nai voice\n\n#claudeai #aiagents #aitools #techinhindi #ezcodesnippets",
-      "title": "",
+      "title": "6 AI agents map v3 (dark glow look; preview, placeholder voice)",
       "media": {
         "video": "media/20261214-235530.mp4"
       },
@@ -212,7 +212,7 @@
       "trial": false,
       "bank": "",
       "film": false,
-      "hold_reason": "",
+      "hold_reason": "preview only",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -309,7 +309,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-14 23:40",
+      "v": "last ok 2026-12-14 23:55",
       "level": "ok",
       "note": ""
     },
