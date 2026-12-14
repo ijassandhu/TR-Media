@@ -1,6 +1,11 @@
 {
   "growth": {
-    "series": [],
+    "series": [
+      {
+        "t": "2026-12-15 04:00",
+        "f": 0
+      }
+    ],
     "today": 0,
     "yesterday": null,
     "needed": 47,
@@ -14,7 +19,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797289860152,
+    "updatedTs": 1797290633996,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -25,7 +30,7 @@
       }
     ],
     "daysLeft": 106,
-    "updated": "2026-12-15 04:41",
+    "updated": "2026-12-15 04:53",
     "stats": [
       {
         "k": "posted",
@@ -245,10 +250,24 @@
       "button": "Sent them",
       "input": "anything to add (optional)",
       "done": false
+    },
+    {
+      "id": "objective-ezcodesnippets",
+      "title": "Growth goal for @ezcodesnippets?",
+      "body": "This account has no growth objective yet, so the planner measures on likes and leans on nothing. Reply with the order to lean on per post, e.g. 'shares reach saves' (follows stay the main goal), plus categories to prefer or avoid if any.",
+      "button": "Answer",
+      "input": "e.g. shares reach saves",
+      "done": false
     }
   ],
   "decisions": {},
   "system": [
+    {
+      "k": "Instagram numbers",
+      "v": "all 2 live",
+      "level": "ok",
+      "note": ""
+    },
     {
       "k": "Publishing",
       "v": "0 scheduled · 0 posted",
@@ -263,9 +282,9 @@
     },
     {
       "k": "Rights",
-      "v": "5 unclear rights",
-      "level": "amber",
-      "note": "5 upcoming with unknown source (unclear rights). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
+      "v": "5 original content",
+      "level": "info",
+      "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
     {
       "k": "Data checks",
@@ -280,14 +299,26 @@
       "note": "gemini-3.8-flash"
     },
     {
+      "k": "Instagram login",
+      "v": "valid · expires never",
+      "level": "ok",
+      "note": ""
+    },
+    {
       "k": "Job backup",
       "v": "last ok 2026-12-15 02:32",
       "level": "ok",
       "note": ""
     },
     {
+      "k": "Job insights",
+      "v": "last ok 2026-12-15 04:53",
+      "level": "ok",
+      "note": ""
+    },
+    {
       "k": "Job sync",
-      "v": "last ok 2026-12-15 04:25",
+      "v": "last ok 2026-12-15 04:41",
       "level": "ok",
       "note": ""
     },
@@ -308,38 +339,290 @@
       "v": "none",
       "level": "ok",
       "note": ""
+    },
+    {
+      "k": "AI review calibration",
+      "level": "info",
+      "v": "0 of your scores · 0 judge scores",
+      "note": "needs 5 posts with both a judge score and your score (has 0)"
     }
   ],
   "intel": {
-    "at": null,
-    "metric": null,
+    "at": "2026-12-15 04:53",
+    "metric": "likes",
     "baseline": null,
-    "posted": null,
-    "comparable": null,
-    "strategy": null,
+    "posted": 0,
+    "comparable": 0,
+    "strategy": [
+      "Not enough comparable posts for strategy claims (0 of 10 needed). Keep the format mix steady and make sure every post gets numbers (insights permission or logs).",
+      "Comparing on likes only: views/reach/shares are not available yet, so reach-based conclusions are not possible."
+    ],
     "disagreements": [],
     "groups": {},
     "experiments": [],
     "recs": [],
-    "fatigue": {},
-    "objective": null,
+    "fatigue": {
+      "account": "ezcodesnippets",
+      "repetition": [],
+      "performance": [],
+      "measured": 0
+    },
+    "objective": "goal follows; per post not set; measuring likes as a stand-in (the others are not available yet)",
     "baselines": {},
     "declining": [],
-    "metric_sources": {},
+    "metric_sources": {
+      "followers_count": {
+        "status": "LIVE",
+        "source": "graph_fields",
+        "checked": "2026-12-15 04:53",
+        "last_ok": "2026-12-15 04:53",
+        "needs": "instagram_basic"
+      },
+      "reach_by_follow_type": {
+        "status": "LIVE",
+        "source": "graph_insights",
+        "checked": "2026-12-15 04:53",
+        "last_ok": "2026-12-15 04:53",
+        "needs": "instagram_manage_insights"
+      }
+    },
+    "calibration": {
+      "reviewed": 0,
+      "human_scored": 0,
+      "reviewers": {
+        "judge": {
+          "n": 0,
+          "n_with_human": 0,
+          "n_with_audience": 0,
+          "human_note": "needs 5 posts with both a judge score and your score (has 0)",
+          "audience_note": "needs 5 measured posts with a judge score (has 0)"
+        },
+        "hook": {
+          "n": 0,
+          "n_with_human": 0,
+          "n_with_audience": 0,
+          "human_note": "needs 5 posts with both a hook score and your score (has 0)",
+          "audience_note": "needs 5 measured posts with a hook score (has 0)"
+        },
+        "share": {
+          "n": 0,
+          "n_with_human": 0,
+          "n_with_audience": 0,
+          "human_note": "needs 5 posts with both a share score and your score (has 0)",
+          "audience_note": "needs 5 measured posts with a share score (has 0)"
+        }
+      },
+      "judge_verdicts": {
+        "SHIP": 0,
+        "REVISE": 0,
+        "n": 0
+      },
+      "shipped_underperform": "needs 5 measured SHIP posts (has 0)",
+      "rejected_note": "Posts you rejected are never published, so whether they would have done well cannot be measured.",
+      "other_types": {
+        "n": 3,
+        "mean_gap": 4.0,
+        "items": [
+          "forest-solo-reel-v4",
+          "forest-solo-reel-v8",
+          "deadpan-sea-v5"
+        ],
+        "note": "other content types (cinematic, humour), not this account"
+      },
+      "min_n": 5,
+      "your_decisions": {
+        "n": 0,
+        "approve": 0,
+        "hold": 0,
+        "skip": 0,
+        "note": "rates from 5 decisions (has 0)"
+      },
+      "judge_rates": "needs 5 judged posts (has 0)",
+      "ai_vs_you": {
+        "n": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "agree": 0,
+        "fp_ids": [],
+        "fn_ids": [],
+        "note": "needs 5 posts with both a judge verdict and your decision (has 0)"
+      }
+    },
+    "next10": {
+      "at": "2026-12-15 04:53",
+      "objective": "goal follows; per post not set; measuring likes as a stand-in (the others are not available yet)",
+      "objective_configured": false,
+      "metric": "likes",
+      "measured": 0,
+      "mix": {
+        "scheduled": 0,
+        "trend": 0,
+        "exploit": 0,
+        "explore": 10,
+        "experiment": 0
+      },
+      "note": "Mostly exploring: too few measured posts for evidence-led choices.",
+      "slots": [
+        {
+          "n": 1,
+          "slot": "2026-12-15 13:00",
+          "kind": "explore",
+          "category": "bollywood",
+          "topic": null,
+          "title": null,
+          "hook_type": "relatable_situation",
+          "joke_structure": "situation_to_line",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 0 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 2,
+          "slot": "2026-12-15 19:30",
+          "kind": "explore",
+          "category": "college",
+          "topic": null,
+          "title": null,
+          "hook_type": "expectation_vs_reality",
+          "joke_structure": "expectation_vs_reality",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 0 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 3,
+          "slot": "2026-12-15 22:30",
+          "kind": "explore",
+          "category": "cricket",
+          "topic": null,
+          "title": null,
+          "hook_type": "question",
+          "joke_structure": "role_swap",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 0 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 4,
+          "slot": "2026-12-16 13:00",
+          "kind": "explore",
+          "category": "everyday",
+          "topic": null,
+          "title": null,
+          "hook_type": "pov",
+          "joke_structure": "callback",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 0 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 5,
+          "slot": "2026-12-16 19:30",
+          "kind": "explore",
+          "category": "family",
+          "topic": null,
+          "title": null,
+          "hook_type": "callout",
+          "joke_structure": "exaggeration",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 0 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 6,
+          "slot": "2026-12-16 22:30",
+          "kind": "explore",
+          "category": "festival",
+          "topic": null,
+          "title": null,
+          "hook_type": "news_twist",
+          "joke_structure": "literal_reading",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 0 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 7,
+          "slot": "2026-12-17 13:00",
+          "kind": "explore",
+          "category": "food",
+          "topic": null,
+          "title": null,
+          "hook_type": "comparison",
+          "joke_structure": "confession",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 0 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 8,
+          "slot": "2026-12-17 19:30",
+          "kind": "explore",
+          "category": "friends",
+          "topic": null,
+          "title": null,
+          "hook_type": "dialogue",
+          "joke_structure": "comparison",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 0 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 9,
+          "slot": "2026-12-17 22:30",
+          "kind": "explore",
+          "category": "money",
+          "topic": null,
+          "title": null,
+          "hook_type": "relatable_situation",
+          "joke_structure": "reaction",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 0 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 10,
+          "slot": "2026-12-18 13:00",
+          "kind": "explore",
+          "category": "motivation",
+          "topic": null,
+          "title": null,
+          "hook_type": "expectation_vs_reality",
+          "joke_structure": "motivation_line",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 0 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        }
+      ]
+    },
     "rights": {
       "by_risk": {
-        "unrecorded": 5
+        "low": 5
       },
       "by_permission": {
-        "UNCLEAR_RIGHTS": 5
+        "ORIGINAL_CONTENT": 5
       },
-      "missing_provenance": [
-        "20261212-181217",
-        "20261212-181218",
-        "20261212-181219",
-        "20261212-183108",
-        "20261214-235530"
-      ],
+      "missing_provenance": [],
       "expired": [],
       "waiting_ack": [],
       "acked": 0,
@@ -347,8 +630,22 @@
       "unlicensed_pending": 0
     },
     "followers": {
-      "current": null,
-      "note": "no follower data yet"
+      "current": 0,
+      "at": "2026-12-15 04:53",
+      "goal": 5000,
+      "goal_by": "2027-03-31",
+      "history_days": 0.0,
+      "net_1d": null,
+      "net_7d": null,
+      "net_30d": null,
+      "avg_per_day": null,
+      "growth_pct_per_day": null,
+      "remaining": 5000,
+      "progress_pct": 0.0,
+      "days_left": 107,
+      "needed_per_day": 46.7,
+      "on_pace": null,
+      "attribution": "account-level only: per-post follows need the 'follows' metric (BLOCKED_BY_PERMISSION until the token has instagram_manage_insights); account growth is not split across posts"
     },
     "compare_age_h": 24.0
   },
@@ -356,7 +653,7 @@
   "label": "ezcodesnippets",
   "genre": "Tech, faceless animated: how-it-works explainers, AI tool / Claude drops, how we make reels with Claude, daily tech news (Hinglish or English per topic)",
   "mode": "tech",
-  "setup": true,
+  "setup": false,
   "isDefault": false,
   "hub": "../../accounts.html",
   "nAccounts": 3,

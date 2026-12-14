@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15 04:41",
-  "updatedTs": 1797289860171,
+  "updated": "2026-12-15 04:53",
+  "updatedTs": 1797290634780,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -95,7 +95,7 @@
       "label": "ezcodesnippets",
       "genre": "Tech, faceless animated: how-it-works explainers, AI tool / Claude drops, how we make reels with Claude, daily tech news (Hinglish or English per topic)",
       "mode": "tech",
-      "setup": true,
+      "setup": false,
       "url": "a/ezcodesnippets/",
       "followers": 0,
       "goal": 5000,
@@ -127,8 +127,8 @@
       "paused": false,
       "red": 0,
       "amber": 0,
-      "needs": 3,
-      "login": false,
+      "needs": 4,
+      "login": true,
       "last": {
         "t": "2026-12-15 00:00",
         "m": "SETUP pdf now has the 6 AI agents page (live on the resource site); claude-reels v3 dropped (your call)"
