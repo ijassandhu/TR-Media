@@ -14,7 +14,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797247734567,
+    "updatedTs": 1797247992536,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -25,7 +25,7 @@
       }
     ],
     "daysLeft": 107,
-    "updated": "2026-12-14 16:58",
+    "updated": "2026-12-14 17:03",
     "stats": [
       {
         "k": "posted",
@@ -162,7 +162,7 @@
     {
       "id": "setup-ezcodesnippets",
       "title": "Set up @ezcodesnippets (3 steps, about 10 min)",
-      "body": "1) Instagram app: switch the account to Professional (Creator), category Science, Technology & Engineering, and link it to a Facebook Page. 2) Archive the old posts and paste the new bio: tech jo roz use karte ho, ab samjho bhi / ai, phones, apps: 30 sec mein explained / new reel daily. Name field: <page name> | tech explained. 3) On the PC, in YOUR terminal: python -I pages/_tools/ig_post.py setup ezcodesnippets (never paste the token in chat). Reply done when finished. Nothing posts until you pick a look in the style test and approve each reel.",
+      "body": "1) Instagram app: switch the account to Professional (Creator), category Science, Technology & Engineering, and link it to a Facebook Page. 2) Archive the old posts and paste the new bio: tech jo roz use karte ho, ab samjho bhi / ai, phones, apps: 60 sec mein explained / new reel daily. Name field: <page name> | tech explained. 3) On the PC, in YOUR terminal: python -I pages/_tools/ig_post.py setup ezcodesnippets (never paste the token in chat). Reply done when finished. Nothing posts until you pick a look in the style test and approve each reel.",
       "button": "Answer",
       "input": "done / question",
       "done": false
@@ -178,9 +178,17 @@
     {
       "id": "voice-ezcodesnippets",
       "title": "Voice test: Sarvam vs ElevenLabs (2 setups on the PC, about 5 min each)",
-      "body": "The free voice sounded too AI, so the test is now the 2 most human-sounding AI voices on the same fast UPI reel. Do these in YOUR terminal on the PC (never paste keys in chat; what you paste stays hidden). 1) Sarvam (Indian voices, about Rs 1-2 a reel, Rs 100 free credit): sign up at dashboard.sarvam.ai, copy your API key, run: python -I pages/_tools/tts_voices.py setup sarvam . 2) ElevenLabs (most human AI): sign up at elevenlabs.io (the free plan is enough for this test; posting later needs Starter, about $6 a month, for the commercial licence), create an API key under Developers -> API keys, run: python -I pages/_tools/tts_voices.py setup eleven . Reply which ones are done; Claude picks a Hindi voice, renders the reel with each and puts both in Drafts.",
+      "body": "The free voice sounded too AI, so the test is now the 2 most human-sounding AI voices on the same fast UPI reel. Do these in YOUR terminal on the PC (never paste keys in chat; what you paste stays hidden). 1) Sarvam (Indian voices, about Rs 1-2 a reel, Rs 100 free credit): sign up at dashboard.sarvam.ai, copy your API key, run: python -I pages/_tools/tts_voices.py setup sarvam . 2) ElevenLabs (most human AI): sign up at elevenlabs.io (the free plan is enough for this test; posting later needs Starter, about $6 a month, for the commercial licence), create an API key under Developers -> API keys, run: python -I pages/_tools/tts_voices.py setup eleven . Reply which ones are done; Claude picks a Hindi voice, renders the reel with each and puts both in Drafts. Ready and waiting for your keys: the full UPI reel v3 (52 s, built on the 9 accounts you gave: mascot, step list, the QR link decoded, quiz, comment NOTES card), so both voices are judged on the real format.",
       "button": "Answer",
       "input": "sarvam done / eleven done / question",
+      "done": false
+    },
+    {
+      "id": "manychat-ezcodesnippets",
+      "title": "Comment keyword -> DM for @ezcodesnippets (ManyChat, one time, about 10 min)",
+      "body": "Do this after the setup card (ManyChat needs the Professional account). 1) manychat.com -> sign up free with the Facebook login that owns the Page -> Settings -> Instagram -> Connect -> pick @ezcodesnippets (allow messages: Instagram app -> Settings -> Messages -> Connected tools -> Allow access). 2) Automation -> New -> trigger 'User comments on your Post or Reel' -> All posts and Reels -> keywords: NOTES, LIST, PROMPT, SETUP, LINK. 3) Turn on the public reply ('DM bhej diya, check karo') and set the DM text to: yeh lo, sab yahan hai + the link Claude sends you here when the resource page is live. Free plan = 25 people a month; a paid plan only with your OK. Reply done; Claude then puts the keyword card in every explainer.",
+      "button": "Answer",
+      "input": "done / question",
       "done": false
     },
     {
@@ -232,7 +240,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-14 16:40",
+      "v": "last ok 2026-12-14 16:59",
       "level": "ok",
       "note": ""
     },
@@ -298,7 +306,7 @@
   },
   "handle": "ezcodesnippets",
   "label": "ezcodesnippets",
-  "genre": "Tech explained: animated how-it-works explainers + daily tech/AI news, Hinglish or English per topic",
+  "genre": "Tech, faceless animated: how-it-works explainers, AI tool / Claude drops, how we make reels with Claude, daily tech news (Hinglish or English per topic)",
   "mode": "tech",
   "setup": true,
   "isDefault": false,

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14 16:58",
-  "updatedTs": 1797247734583,
+  "updated": "2026-12-14 17:03",
+  "updatedTs": 1797247993322,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -42,8 +42,8 @@
       "needs": 6,
       "login": true,
       "last": {
-        "t": "2026-12-14 16:58",
-        "m": "News reel ready for your OK (7.3/10): Bihar ka captain sirf 15 saal ka hai (expires 19:52)"
+        "t": "2026-12-14 16:59",
+        "m": "Dashboard check: 1 mismatch(es), Claude will fix: @ezcodesnippets: dashboard genre 'Tech explained: animated how-it-works explainers + daily tech/AI news, Hinglish or Eng"
       }
     },
     {
@@ -93,7 +93,7 @@
     {
       "handle": "ezcodesnippets",
       "label": "ezcodesnippets",
-      "genre": "Tech explained: animated how-it-works explainers + daily tech/AI news, Hinglish or English per topic",
+      "genre": "Tech, faceless animated: how-it-works explainers, AI tool / Claude drops, how we make reels with Claude, daily tech news (Hinglish or English per topic)",
       "mode": "tech",
       "setup": true,
       "url": "a/ezcodesnippets/",
@@ -127,7 +127,7 @@
       "paused": false,
       "red": 0,
       "amber": 0,
-      "needs": 3,
+      "needs": 4,
       "login": false,
       "last": {}
     }
