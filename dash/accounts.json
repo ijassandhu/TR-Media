@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14 18:40",
-  "updatedTs": 1797253835894,
+  "updated": "2026-12-14 18:41",
+  "updatedTs": 1797253913360,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -16,7 +16,7 @@
       "stats": [
         {
           "k": "posted",
-          "v": 14
+          "v": 15
         },
         {
           "k": "scheduled",
@@ -38,12 +38,12 @@
       ],
       "paused": false,
       "red": 0,
-      "amber": 1,
+      "amber": 0,
       "needs": 6,
       "login": true,
       "last": {
-        "t": "2026-12-14 17:10",
-        "m": "News reel reworked 7.3 -> 7.9 (opens on the bat-kiss now): Bihar ka captain sirf 15 saal ka hai. Waiting for your OK (Sony LIV clip), expires 19:52"
+        "t": "2026-12-14 18:40",
+        "m": "Dashboard check: 1 mismatch(es), Claude will fix: @thoda.relatable: 20261214-165246 dashboard draft - vs queue publishing 2026-12-14 18:40"
       }
     },
     {

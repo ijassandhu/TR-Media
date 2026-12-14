@@ -427,21 +427,15 @@
         "views": null
       },
       "reels": {
-        "n": 13,
-        "likes": 1.6,
+        "n": 14,
+        "likes": 1.5,
         "views": null
       }
     }
   },
-  "health": [
-    {
-      "level": "amber",
-      "id": "newsdraft-20261214-165246",
-      "msg": "News reel waiting for your OK: Bihar ka captain sirf 15 saal ka hai. Open Posts > Drafts and tap approve before 19:52. It uses the official clip (clip: Sony LIV): your approve tap is also your rights OK."
-    }
-  ],
+  "health": [],
   "summary": {
-    "updatedTs": 1797253835815,
+    "updatedTs": 1797253912452,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -460,11 +454,11 @@
       }
     ],
     "daysLeft": 17,
-    "updated": "2026-12-14 18:40",
+    "updated": "2026-12-14 18:41",
     "stats": [
       {
         "k": "posted",
-        "v": 14
+        "v": 15
       },
       {
         "k": "scheduled",
@@ -485,6 +479,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-14 18:40",
+        "m": "Dashboard check: 1 mismatch(es), Claude will fix: @thoda.relatable: 20261214-165246 dashboard draft - vs queue publishing 2026-12-14 18:40"
+      },
       {
         "t": "2026-12-14 17:10",
         "m": "News reel reworked 7.3 -> 7.9 (opens on the bat-kiss now): Bihar ka captain sirf 15 saal ka hai. Waiting for your OK (Sony LIV clip), expires 19:52"
@@ -640,10 +638,6 @@
       {
         "t": "2026-12-11 12:14",
         "m": "2 old single-clip reels rebuilt as 2-film mashups: KHNH x Bhool Bhulaiyaa (tonight 22:30), Munna Bhai x Golmaal (12 Dec 13:00). 4 more rebuilding."
-      },
-      {
-        "t": "2026-12-11 04:49",
-        "m": "New format test queued: 2-film mashup (Karan Arjun x DDLJ, late delivery joke) for 14 Dec 19:30. Salary mashup dropped by the judge (overused payoff)."
       }
     ],
     "paused": false
@@ -1221,16 +1215,14 @@
     {
       "id": "20261214-165246",
       "kind": "reel",
-      "status": "draft",
+      "status": "posted",
       "n": 0,
-      "not_before": "",
-      "posted": "",
-      "permalink": "",
+      "not_before": "2026-12-14 18:40",
+      "posted": "2026-12-14 18:41",
+      "permalink": "https://www.instagram.com/reel/Dg7hwiyBArK/",
       "caption": "bihar ke 15 saal ke captain ne pehle hi match mein 41 gend par century maar di 🏏\nis umar mein aap kya kar rahe the?\n\n#vaibhavsooryavanshi #vijayhazaretrophy #cricketindia #biharcricket #thodarelatable",
       "title": "Bihar ka captain sirf 15 saal ka hai",
-      "media": {
-        "video": "media/20261214-165246.mp4"
-      },
+      "media": {},
       "thumb": "thumbs/20261214-165246.jpg",
       "perf": {},
       "perf_note": "",
@@ -1412,13 +1404,13 @@
     },
     {
       "k": "Publishing",
-      "v": "0 scheduled · 14 posted",
+      "v": "0 scheduled · 15 posted",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Review scores stored",
-      "v": "8 of 13",
+      "v": "9 of 14",
       "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
@@ -1478,7 +1470,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-14 18:30",
+      "v": "last ok 2026-12-14 18:41",
       "level": "ok",
       "note": ""
     },
@@ -1490,7 +1482,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-14 18:26",
+      "v": "last ok 2026-12-14 18:40",
       "level": "ok",
       "note": ""
     },
@@ -1526,7 +1518,7 @@
     },
     {
       "k": "Task TR-dash-sync",
-      "v": "last result 267009",
+      "v": "last result 0",
       "level": "ok",
       "note": ""
     },
@@ -1544,9 +1536,9 @@
     },
     {
       "k": "Task TR-react",
-      "v": "last result -1073741510",
-      "level": "amber",
-      "note": "last run 14-12-2026 16:00:01"
+      "v": "last result 0",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Task TR-trend-watch",
@@ -2816,9 +2808,9 @@
       "missing_provenance": [],
       "expired": [],
       "waiting_ack": [],
-      "acked": 2,
+      "acked": 3,
       "policy": "ack",
-      "unlicensed_pending": 2
+      "unlicensed_pending": 1
     },
     "followers": {
       "current": 50,
