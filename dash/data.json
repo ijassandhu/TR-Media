@@ -447,7 +447,7 @@
     "needed": 309,
     "rate": 2.5,
     "projected": 90,
-    "hoursOfData": 163.2
+    "hoursOfData": 163.3
   },
   "best": {
     "top": [
@@ -483,8 +483,8 @@
         "views": null
       },
       "reels": {
-        "n": 14,
-        "likes": 1.5,
+        "n": 15,
+        "likes": 1.4,
         "views": null
       }
     }
@@ -497,7 +497,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797327639954,
+    "updatedTs": 1797328021909,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -516,11 +516,11 @@
       }
     ],
     "daysLeft": 16,
-    "updated": "2026-12-15 15:10",
+    "updated": "2026-12-15 15:17",
     "stats": [
       {
         "k": "posted",
-        "v": 15
+        "v": 16
       },
       {
         "k": "scheduled",
@@ -1389,16 +1389,14 @@
     {
       "id": "20261215-141317",
       "kind": "reel",
-      "status": "publishing",
+      "status": "posted",
       "n": 0,
       "not_before": "2026-12-15 14:41",
-      "posted": "",
-      "permalink": "",
+      "posted": "2026-12-15 15:11",
+      "permalink": "https://www.instagram.com/reel/Dg9udHPx7QH/",
       "caption": "king ka trailer aa gaya aur abhishek bachchan is film ke main villain hain 👑\nsrk ke saamne abhishek ya anil kapoor, villain kaun zyada jama?\n\n#king #shahrukhkhan #kingtrailer #abhishekbachchan #thodarelatable",
       "title": "King trailer mein SRK ka villain kaun",
-      "media": {
-        "video": "media/20261215-141317.mp4"
-      },
+      "media": {},
       "thumb": "thumbs/20261215-141317.jpg",
       "perf": {},
       "perf_note": "",
@@ -1587,19 +1585,19 @@
     },
     {
       "k": "Publishing",
-      "v": "0 scheduled · 15 posted",
+      "v": "0 scheduled · 16 posted",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Review scores stored",
-      "v": "9 of 14",
+      "v": "10 of 15",
       "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
     {
       "k": "Rights",
-      "v": "9 no permission · 4 licensed · 3 unclear rights · 3 original content",
+      "v": "10 no permission · 4 licensed · 3 unclear rights · 3 original content",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -1653,7 +1651,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-15 14:40",
+      "v": "last ok 2026-12-15 15:11",
       "level": "ok",
       "note": ""
     },
@@ -1665,7 +1663,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-15 14:55",
+      "v": "last ok 2026-12-15 15:10",
       "level": "ok",
       "note": ""
     },
@@ -3037,13 +3035,13 @@
     },
     "rights": {
       "by_risk": {
-        "high": 12,
+        "high": 13,
         "low": 7
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 9,
+        "NO_PERMISSION": 10,
         "LICENSED": 4
       },
       "missing_provenance": [],
