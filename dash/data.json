@@ -443,7 +443,7 @@
     "needed": 309,
     "rate": 2.5,
     "projected": 90,
-    "hoursOfData": 161.7
+    "hoursOfData": 161.9
   },
   "best": {
     "top": [
@@ -493,7 +493,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797322260385,
+    "updatedTs": 1797323138182,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -512,7 +512,7 @@
       }
     ],
     "daysLeft": 16,
-    "updated": "2026-12-15 13:41",
+    "updated": "2026-12-15 13:55",
     "stats": [
       {
         "k": "posted",
@@ -1617,7 +1617,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-15 13:25",
+      "v": "last ok 2026-12-15 13:41",
       "level": "ok",
       "note": ""
     },
@@ -1653,7 +1653,7 @@
     },
     {
       "k": "Task TR-dash-sync",
-      "v": "last result 0",
+      "v": "last result 267009",
       "level": "ok",
       "note": ""
     },
@@ -1665,7 +1665,7 @@
     },
     {
       "k": "Task TR-lyric-catchup",
-      "v": "last result 267011",
+      "v": "last result 0",
       "level": "ok",
       "note": ""
     },
