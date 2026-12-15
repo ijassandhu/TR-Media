@@ -28,14 +28,18 @@
       {
         "t": "2026-12-15 16:00",
         "f": 2
+      },
+      {
+        "t": "2026-12-15 17:00",
+        "f": 2
       }
     ],
     "today": 2,
     "yesterday": null,
     "needed": 47,
-    "rate": 3.6,
-    "projected": 381,
-    "hoursOfData": 13.4
+    "rate": 3.5,
+    "projected": 374,
+    "hoursOfData": 13.7
   },
   "best": {
     "top": [
@@ -44,29 +48,29 @@
         "title": "6 AI agents map v6 (approved preview, Bunty voice, 60 fps)",
         "score": 43.5,
         "likes": 5,
-        "views": 148,
+        "views": 153,
         "permalink": "https://www.instagram.com/reel/Dg9Y2G6wnE2/"
       },
       {
         "id": "20261215-161414",
         "title": "Claude setup part 2 v3 (Bunty voice, 60 fps)",
-        "score": 0.0,
-        "likes": 0,
-        "views": 0,
+        "score": 4.2,
+        "likes": 1,
+        "views": 124,
         "permalink": "https://www.instagram.com/reel/Dg92Yf7tnyi/"
       }
     ],
     "avg": {
       "reels": {
         "n": 2,
-        "likes": 2.5,
-        "views": 74
+        "likes": 3.0,
+        "views": 138
       }
     }
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797335735406,
+    "updatedTs": 1797336655821,
     "followers": 2,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -77,7 +81,7 @@
       }
     ],
     "daysLeft": 106,
-    "updated": "2026-12-15 17:25",
+    "updated": "2026-12-15 17:40",
     "stats": [
       {
         "k": "posted",
@@ -239,8 +243,8 @@
       "media": {},
       "thumb": "thumbs/20261214-235530.jpg",
       "perf": {
-        "views": 148,
-        "reach": 117,
+        "views": 153,
+        "reach": 120,
         "likes": 5,
         "comments": 6,
         "shares": 5,
@@ -270,12 +274,12 @@
       "media": {},
       "thumb": "thumbs/20261215-161414.jpg",
       "perf": {
-        "views": 0,
-        "reach": 0,
-        "likes": 0,
+        "views": 124,
+        "reach": 115,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
-        "saved": 0
+        "saved": 1
       },
       "perf_note": "",
       "review": "judge round 2 REVISE 5.5/10 applied -> v3",
@@ -377,7 +381,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "7 queue items, 70 metric rows checked"
+      "note": "7 queue items, 90 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -399,19 +403,19 @@
     },
     {
       "k": "Job insights",
-      "v": "last ok 2026-12-15 16:40",
+      "v": "last ok 2026-12-15 17:40",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-15 17:10",
+      "v": "last ok 2026-12-15 17:40",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-15 17:24",
+      "v": "last ok 2026-12-15 17:25",
       "level": "ok",
       "note": ""
     },
@@ -467,85 +471,85 @@
       "followers_count": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-15 16:40",
-        "last_ok": "2026-12-15 16:40",
+        "checked": "2026-12-15 17:40",
+        "last_ok": "2026-12-15 17:40",
         "needs": "instagram_basic"
       },
       "reach_by_follow_type": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-15 16:40",
-        "last_ok": "2026-12-15 16:40",
+        "checked": "2026-12-15 17:40",
+        "last_ok": "2026-12-15 17:40",
         "needs": "instagram_manage_insights"
       },
       "views": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-15 16:40",
-        "last_ok": "2026-12-15 16:40",
+        "checked": "2026-12-15 17:40",
+        "last_ok": "2026-12-15 17:40",
         "needs": "instagram_manage_insights"
       },
       "reach": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-15 16:40",
-        "last_ok": "2026-12-15 16:40",
+        "checked": "2026-12-15 17:40",
+        "last_ok": "2026-12-15 17:40",
         "needs": "instagram_manage_insights"
       },
       "likes": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-15 16:40",
-        "last_ok": "2026-12-15 16:40",
+        "checked": "2026-12-15 17:40",
+        "last_ok": "2026-12-15 17:40",
         "needs": "instagram_manage_insights"
       },
       "comments": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-15 16:40",
-        "last_ok": "2026-12-15 16:40",
+        "checked": "2026-12-15 17:40",
+        "last_ok": "2026-12-15 17:40",
         "needs": "instagram_manage_insights"
       },
       "shares": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-15 16:40",
-        "last_ok": "2026-12-15 16:40",
+        "checked": "2026-12-15 17:40",
+        "last_ok": "2026-12-15 17:40",
         "needs": "instagram_manage_insights"
       },
       "saved": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-15 16:40",
-        "last_ok": "2026-12-15 16:40",
+        "checked": "2026-12-15 17:40",
+        "last_ok": "2026-12-15 17:40",
         "needs": "instagram_manage_insights"
       },
       "total_interactions": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-15 16:40",
-        "last_ok": "2026-12-15 16:40",
+        "checked": "2026-12-15 17:40",
+        "last_ok": "2026-12-15 17:40",
         "needs": "instagram_manage_insights"
       },
       "ig_reels_avg_watch_time": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-15 16:40",
-        "last_ok": "2026-12-15 16:40",
+        "checked": "2026-12-15 17:40",
+        "last_ok": "2026-12-15 17:40",
         "needs": "instagram_manage_insights"
       },
       "ig_reels_video_view_total_time": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-15 16:40",
-        "last_ok": "2026-12-15 16:40",
+        "checked": "2026-12-15 17:40",
+        "last_ok": "2026-12-15 17:40",
         "needs": "instagram_manage_insights"
       },
       "reels_skip_rate": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-15 16:40",
-        "last_ok": "2026-12-15 16:40",
+        "checked": "2026-12-15 17:40",
+        "last_ok": "2026-12-15 17:40",
         "needs": "instagram_manage_insights"
       }
     },
@@ -794,7 +798,7 @@
     },
     "followers": {
       "current": 2,
-      "at": "2026-12-15 16:40",
+      "at": "2026-12-15 17:40",
       "goal": 5000,
       "goal_by": "2027-03-31",
       "history_days": 0.5,
