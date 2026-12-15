@@ -9,28 +9,43 @@
     "hoursOfData": 0
   },
   "best": {
-    "top": [],
-    "avg": {}
-  },
-  "health": [
-    {
-      "level": "amber",
-      "id": "lostinlines-norev-20261212-025110",
-      "msg": "No stored review score: Caramel - Amrinder Gill & Raj Ranjodh (postmeta.py review)"
-    },
-    {
-      "level": "amber",
-      "id": "lostinlines-norev-20261212-155229",
-      "msg": "No stored review score: Pakhiaan - Himmat Sandhu (postmeta.py review)"
-    },
-    {
-      "level": "amber",
-      "id": "lostinlines-norev-20261213-121002",
-      "msg": "No stored review score: Perfume (feat. Sargi Maan) - Cheema Y & Gur Sidhu (postmeta.py review)"
+    "top": [
+      {
+        "id": "20261212-025110",
+        "title": "Caramel - Amrinder Gill & Raj Ranjodh",
+        "score": 0.0,
+        "likes": null,
+        "views": null,
+        "permalink": ""
+      },
+      {
+        "id": "20261212-155229",
+        "title": "Pakhiaan - Himmat Sandhu",
+        "score": 0.0,
+        "likes": null,
+        "views": null,
+        "permalink": ""
+      },
+      {
+        "id": "20261213-121002",
+        "title": "Perfume (feat. Sargi Maan) - Cheema Y & Gur Sidhu",
+        "score": 0.0,
+        "likes": null,
+        "views": null,
+        "permalink": ""
+      }
+    ],
+    "avg": {
+      "reels": {
+        "n": 3,
+        "likes": 0.0,
+        "views": null
+      }
     }
-  ],
+  },
+  "health": [],
   "summary": {
-    "updatedTs": 1797328022811,
+    "updatedTs": 1797328135488,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -41,15 +56,15 @@
       }
     ],
     "daysLeft": 106,
-    "updated": "2026-12-15 15:17",
+    "updated": "2026-12-15 15:18",
     "stats": [
       {
         "k": "posted",
-        "v": 0
+        "v": 3
       },
       {
         "k": "scheduled",
-        "v": 3
+        "v": 0
       },
       {
         "k": "deleted",
@@ -57,7 +72,7 @@
       },
       {
         "k": "next post",
-        "v": "2026-12-15 19:30",
+        "v": "-",
         "time": true
       },
       {
@@ -66,6 +81,18 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-15 15:17",
+        "m": "You scheduled Pakhiaan - Himmat Sandhu for 2026-12-17 19:30"
+      },
+      {
+        "t": "2026-12-15 15:17",
+        "m": "You scheduled Caramel - Amrinder Gill & Raj Ranjodh for 2026-12-16 19:30"
+      },
+      {
+        "t": "2026-12-15 15:17",
+        "m": "You scheduled Perfume (feat. Sargi Maan) - Cheema Y & Gur Sidhu for 2026-12-15 19:30"
+      },
       {
         "t": "2026-12-12 12:55",
         "m": "Today's lyric reel is ready: Pakhiaan (Use audio from 1:23); 4 line(s) need your check"
@@ -105,16 +132,14 @@
     {
       "id": "20261212-025110",
       "kind": "reel",
-      "status": "approved",
+      "status": "posted",
       "n": 0,
       "not_before": "2026-12-16 19:30",
-      "posted": "",
+      "posted": "2026-12-16 19:30",
       "permalink": "",
       "caption": "caramel 🫶🏻\n\n🎧 caramel - amrinder gill\n\n#amrindergill #punjabi #lyrics #punjabisongs #lostinlines",
       "title": "Caramel - Amrinder Gill & Raj Ranjodh",
-      "media": {
-        "video": "media/20261212-025110.mp4"
-      },
+      "media": {},
       "thumb": "thumbs/20261212-025110.jpg",
       "perf": {},
       "perf_note": "",
@@ -131,16 +156,14 @@
     {
       "id": "20261212-155229",
       "kind": "reel",
-      "status": "approved",
+      "status": "posted",
       "n": 0,
       "not_before": "2026-12-17 19:30",
-      "posted": "",
+      "posted": "2026-12-17 19:30",
       "permalink": "",
       "caption": "pakhiaan 🫶🏻\n\n🎧 pakhiaan - himmat sandhu\n\n#himmatsandhu #punjabi #lyrics #punjabisongs #lostinlines",
       "title": "Pakhiaan - Himmat Sandhu",
-      "media": {
-        "video": "media/20261212-155229.mp4"
-      },
+      "media": {},
       "thumb": "thumbs/20261212-155229.jpg",
       "perf": {},
       "perf_note": "",
@@ -157,16 +180,14 @@
     {
       "id": "20261213-121002",
       "kind": "reel",
-      "status": "approved",
+      "status": "posted",
       "n": 0,
       "not_before": "2026-12-15 19:30",
-      "posted": "",
+      "posted": "2026-12-15 19:30",
       "permalink": "",
       "caption": "perfume 🫶🏻\n\n🎧 perfume - cheema y & gur sidhu\n\n#cheemay #punjabi #lyrics #punjabisongs #lostinlines",
       "title": "Perfume (feat. Sargi Maan) - Cheema Y & Gur Sidhu",
-      "media": {
-        "video": "media/20261213-121002.mp4"
-      },
+      "media": {},
       "thumb": "thumbs/20261213-121002.jpg",
       "perf": {},
       "perf_note": "",
@@ -204,7 +225,7 @@
       "body": "In the Instagram app, for each reel: new reel, pick the video, Audio, search the song, set the start, music 100 %, paste the caption, Advanced settings, Schedule, set the date and time. 1. Tue 15 Dec 19:30: Perfume (feat. Sargi Maan) - Cheema Y & Gur Sidhu, Use audio from 0:36. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261213-121002/reel.mp4 Caption: perfume 🫶🏻 /  / 🎧 perfume - cheema y & gur sidhu /  / #cheemay #punjabi #lyrics #punjabisongs #lostinlines || 2. Wed 16 Dec 19:30: Caramel - Amrinder Gill & Raj Ranjodh, Use audio from 0:42. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261212-025110/reel.mp4 Caption: caramel 🫶🏻 /  / 🎧 caramel - amrinder gill /  / #amrindergill #punjabi #lyrics #punjabisongs #lostinlines || 3. Thu 17 Dec 19:30: Pakhiaan - Himmat Sandhu, Use audio from 1:36. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261212-155229/reel.mp4 Caption: pakhiaan 🫶🏻 /  / 🎧 pakhiaan - himmat sandhu /  / #himmatsandhu #punjabi #lyrics #punjabisongs #lostinlines || Reply: scheduled (all done) | skip N (drop reel N).",
       "button": "Answer",
       "input": "scheduled / skip N",
-      "done": false,
+      "done": true,
       "reels": [
         {
           "n": 1,
@@ -246,7 +267,7 @@
   "system": [
     {
       "k": "Publishing",
-      "v": "3 scheduled · 0 posted",
+      "v": "0 scheduled · 3 posted",
       "level": "ok",
       "note": ""
     },
@@ -259,8 +280,8 @@
     {
       "k": "Rights",
       "v": "3 unclear rights",
-      "level": "amber",
-      "note": "3 scheduled post(s) wait for your rights tap (card in Needs you). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
+      "level": "info",
+      "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
     {
       "k": "Data checks",
@@ -282,7 +303,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-15 15:10",
+      "v": "last ok 2026-12-15 15:17",
       "level": "ok",
       "note": ""
     },
@@ -573,12 +594,8 @@
       },
       "missing_provenance": [],
       "expired": [],
-      "waiting_ack": [
-        "20261212-025110",
-        "20261212-155229",
-        "20261213-121002"
-      ],
-      "acked": 0,
+      "waiting_ack": [],
+      "acked": 3,
       "policy": "ack",
       "unlicensed_pending": 0
     },

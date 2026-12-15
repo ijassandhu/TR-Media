@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15 15:17",
-  "updatedTs": 1797328022923,
+  "updated": "2026-12-15 15:18",
+  "updatedTs": 1797328137859,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -16,7 +16,7 @@
       "stats": [
         {
           "k": "posted",
-          "v": 16
+          "v": 17
         },
         {
           "k": "scheduled",
@@ -38,7 +38,7 @@
       ],
       "paused": false,
       "red": 0,
-      "amber": 1,
+      "amber": 0,
       "needs": 6,
       "login": true,
       "last": {
@@ -60,11 +60,11 @@
       "stats": [
         {
           "k": "posted",
-          "v": 0
+          "v": 3
         },
         {
           "k": "scheduled",
-          "v": 3
+          "v": 0
         },
         {
           "k": "deleted",
@@ -72,7 +72,7 @@
         },
         {
           "k": "next post",
-          "v": "2026-12-15 19:30",
+          "v": "-",
           "time": true
         },
         {
@@ -82,12 +82,12 @@
       ],
       "paused": false,
       "red": 0,
-      "amber": 3,
-      "needs": 2,
+      "amber": 0,
+      "needs": 1,
       "login": false,
       "last": {
-        "t": "2026-12-12 12:55",
-        "m": "Today's lyric reel is ready: Pakhiaan (Use audio from 1:23); 4 line(s) need your check"
+        "t": "2026-12-15 15:17",
+        "m": "You scheduled Pakhiaan - Himmat Sandhu for 2026-12-17 19:30"
       }
     },
     {
