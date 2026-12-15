@@ -66,8 +66,8 @@
     "yesterday": 2,
     "needed": 48,
     "rate": 2.2,
-    "projected": 237,
-    "hoursOfData": 21.4
+    "projected": 236,
+    "hoursOfData": 21.5
   },
   "best": {
     "top": [
@@ -86,19 +86,27 @@
         "likes": 1,
         "views": 127,
         "permalink": "https://www.instagram.com/reel/Dg92Yf7tnyi/"
+      },
+      {
+        "id": "20261216-010240",
+        "title": "Skydive v5 (OpenAI launch footage, Bunty voice, 60 fps)",
+        "score": 0.0,
+        "likes": null,
+        "views": null,
+        "permalink": "https://www.instagram.com/reel/Dg-1RR4s2pw/"
       }
     ],
     "avg": {
       "reels": {
-        "n": 2,
-        "likes": 3.0,
-        "views": 152
+        "n": 3,
+        "likes": 2.0,
+        "views": 101
       }
     }
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797364535672,
+    "updatedTs": 1797364804816,
     "followers": 2,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -109,11 +117,11 @@
       }
     ],
     "daysLeft": 105,
-    "updated": "2026-12-16 01:25",
+    "updated": "2026-12-16 01:30",
     "stats": [
       {
         "k": "posted",
-        "v": 2
+        "v": 3
       },
       {
         "k": "scheduled",
@@ -329,16 +337,14 @@
     {
       "id": "20261216-010240",
       "kind": "reel",
-      "status": "draft",
+      "status": "posted",
       "n": 0,
       "not_before": "",
-      "posted": "",
-      "permalink": "",
+      "posted": "2026-12-16 01:29",
+      "permalink": "https://www.instagram.com/reel/Dg-1RR4s2pw/",
       "caption": "computer chhua nahi, phir bhi kaam ho gaya ☕\nchatgpt ka naya skydive: bas bolo, computer khud kaam karta hai\n\n1. meeting kal pe shift\n2. recipe se ingredient list\n3. playlist on\n4. email ka reply khud likha\n5. tum isse sabse pehle kya karwaoge? comment karo\n\nabhi chatgpt mac app pe (pro / business premium), windows pe \"soon\" · openai, 14 dec\nvideo: openai (official skydive launch video)\nai voice (elevenlabs)\n\n#chatgpt #aitools #technews #techinhindi #ezcodesnippets",
       "title": "Skydive v5 (OpenAI launch footage, Bunty voice, 60 fps)",
-      "media": {
-        "video": "media/20261216-010240.mp4"
-      },
+      "media": {},
       "thumb": "thumbs/20261216-010240.jpg",
       "perf": {},
       "perf_note": "",
@@ -352,7 +358,7 @@
       "trial": false,
       "bank": "",
       "film": false,
-      "hold_reason": "waits for the user",
+      "hold_reason": "",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -427,13 +433,13 @@
     },
     {
       "k": "Publishing",
-      "v": "0 scheduled · 2 posted",
+      "v": "0 scheduled · 3 posted",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Review scores stored",
-      "v": "1 of 2",
+      "v": "2 of 3",
       "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
@@ -475,13 +481,13 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-16 01:10",
+      "v": "last ok 2026-12-16 01:29",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-16 01:10",
+      "v": "last ok 2026-12-16 01:25",
       "level": "ok",
       "note": ""
     },
@@ -867,7 +873,7 @@
       "waiting_ack": [],
       "acked": 0,
       "policy": "ack",
-      "unlicensed_pending": 1
+      "unlicensed_pending": 0
     },
     "followers": {
       "current": 2,

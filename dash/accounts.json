@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16 01:25",
-  "updatedTs": 1797364535684,
+  "updated": "2026-12-16 01:30",
+  "updatedTs": 1797364805640,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -42,8 +42,8 @@
       "needs": 6,
       "login": true,
       "last": {
-        "t": "2026-12-15 16:20",
-        "m": "posted: Claude setup part 2 https://www.instagram.com/reel/Dg92Yf7tnyi/ (reply to SETUP comments with the PDF link until ManyChat is on) @ezcodesnippets"
+        "t": "2026-12-16 01:30",
+        "m": "ezcodesnippets: Skydive v5 posted (ChatGPT Skydive hype on OpenAI launch footage) https://www.instagram.com/reel/Dg-1RR4s2pw/"
       }
     },
     {
@@ -104,7 +104,7 @@
       "stats": [
         {
           "k": "posted",
-          "v": 2
+          "v": 3
         },
         {
           "k": "scheduled",
