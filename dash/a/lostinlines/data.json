@@ -53,10 +53,20 @@
       "level": "amber",
       "id": "lostinlines-norev-20261215-162005",
       "msg": "No stored review score: LAAVAN - Jasmine Sandlas & Mofusion (postmeta.py review)"
+    },
+    {
+      "level": "amber",
+      "id": "lostinlines-norev-20261215-163154",
+      "msg": "No stored review score: Banere Te - Amrinder Gill & Raj Ranjodh (postmeta.py review)"
+    },
+    {
+      "level": "amber",
+      "id": "lostinlines-norev-20261215-163757",
+      "msg": "No stored review score: Laare - Mankirt Aulakh, Avvy Sra, Saabi Bhinder & Hashmat Sultana (postmeta.py review)"
     }
   ],
   "summary": {
-    "updatedTs": 1797332134996,
+    "updatedTs": 1797333063925,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -67,7 +77,7 @@
       }
     ],
     "daysLeft": 106,
-    "updated": "2026-12-15 16:25",
+    "updated": "2026-12-15 16:41",
     "stats": [
       {
         "k": "posted",
@@ -75,7 +85,7 @@
       },
       {
         "k": "scheduled",
-        "v": 2
+        "v": 4
       },
       {
         "k": "deleted",
@@ -267,6 +277,58 @@
       "note": "",
       "verdict": "",
       "error": ""
+    },
+    {
+      "id": "20261215-163154",
+      "kind": "reel",
+      "status": "approved",
+      "n": 0,
+      "not_before": "2026-12-20 19:30",
+      "posted": "",
+      "permalink": "",
+      "caption": "banere te 🫶🏻\n\n🎧 banere te - amrinder gill & raj ranjodh\n\n#amrindergill #punjabi #lyrics #punjabisongs #lostinlines",
+      "title": "Banere Te - Amrinder Gill & Raj Ranjodh",
+      "media": {
+        "video": "media/20261215-163154.mp4"
+      },
+      "thumb": "thumbs/20261215-163154.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261215-163757",
+      "kind": "reel",
+      "status": "approved",
+      "n": 0,
+      "not_before": "2026-12-21 19:30",
+      "posted": "",
+      "permalink": "",
+      "caption": "laare 🫶🏻\n\n🎧 laare - mankirt aulakh ft. hashmat sultana\n\n#mankirtaulakh #punjabi #lyrics #punjabisongs #lostinlines",
+      "title": "Laare - Mankirt Aulakh, Avvy Sra, Saabi Bhinder & Hashmat Sultana",
+      "media": {
+        "video": "media/20261215-163757.mp4"
+      },
+      "thumb": "thumbs/20261215-163757.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
     }
   ],
   "asks": [
@@ -330,9 +392,17 @@
       ]
     },
     {
+      "id": "manual-20261215-162005",
+      "title": "Post by hand: LAAVAN - Jasmine Sandlas & Mofusion (Use audio from 0:15)",
+      "body": "1) Check the lines (word-perfect): 1. ve sohneya (CHECK: heard also as sohneya) / 2. jaddon sohneya tu laina mera naam / 3. khallo jaa othe tha / 4. te phad meri baanh sohneya / 5. lai ja door / 6. main ishq ch choor (CHECK: heard also as ishqe ch choor te | main ishqe ch choor) / 7. te mere vallon haan / 8. tu mood te bana sohneya / 9. jaddon sohneya tu laina mera naam. 2) Download the reel (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-162005/reel.mp4 . 3) Instagram: new reel, add this video, Audio, search \"LAAVAN Jasmine Sandlas & Mofusion\", start at 0:15, music 100 %, paste the caption: laavan 🫶🏻\n\n🎧 laavan - jasmine sandlas & mofusion\n\n#jasminesandlas #punjabi #lyrics #punjabisongs #lostinlines . Post around 19:30. Reply: posted | fix 3: <the correct line> | skip.",
+      "button": "Answer",
+      "input": "posted / fix N: line / skip",
+      "done": false
+    },
+    {
       "id": "batch-bloop.burp-12151616",
-      "title": "Schedule 1 lyric reel(s) in Instagram (about 2 min)",
-      "body": "In the Instagram app, for each reel: new reel, pick the video, Audio, search the song, set the start, music 100 %, paste the caption, Advanced settings, Schedule, set the date and time. 1. Fri 18 Dec 19:30: Chain Gawacha - Varinder Brar, Jyotica Tangri & Deep Jandu, Use audio from 1:33. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-160000/reel.mp4 Caption: chain gawacha 🫶🏻 /  / 🎧 chain gawacha - varinder brar & jyotica tangri /  / #varinderbrar #punjabi #lyrics #punjabisongs #lostinlines || Reply: scheduled (all done) | skip N (drop reel N).",
+      "title": "Schedule 4 lyric reel(s) in Instagram (about 8 min)",
+      "body": "In the Instagram app, for each reel: new reel, pick the video, Audio, search the song, set the start, music 100 %, paste the caption, Advanced settings, Schedule, set the date and time. 1. Fri 18 Dec 19:30: Chain Gawacha - Varinder Brar, Jyotica Tangri & Deep Jandu, Use audio from 1:33. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-160000/reel.mp4 Caption: chain gawacha 🫶🏻 /  / 🎧 chain gawacha - varinder brar & jyotica tangri /  / #varinderbrar #punjabi #lyrics #punjabisongs #lostinlines || 2. Sat 19 Dec 19:30: LAAVAN - Jasmine Sandlas & Mofusion, Use audio from 0:15 [check its lines on its own card first]. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-162005/reel.mp4 Caption: laavan 🫶🏻 /  / 🎧 laavan - jasmine sandlas & mofusion /  / #jasminesandlas #punjabi #lyrics #punjabisongs #lostinlines || 3. Sun 20 Dec 19:30: Banere Te - Amrinder Gill & Raj Ranjodh, Use audio from 0:33. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-163154/reel.mp4 Caption: banere te 🫶🏻 /  / 🎧 banere te - amrinder gill & raj ranjodh /  / #amrindergill #punjabi #lyrics #punjabisongs #lostinlines || 4. Mon 21 Dec 19:30: Laare - Mankirt Aulakh, Avvy Sra, Saabi Bhinder & Hashmat Sultana, Use audio from 0:52. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-163757/reel.mp4 Caption: laare 🫶🏻 /  / 🎧 laare - mankirt aulakh ft. hashmat sultana /  / #mankirtaulakh #punjabi #lyrics #punjabisongs #lostinlines || Reply: scheduled (all done) | skip N (drop reel N).",
       "button": "Answer",
       "input": "scheduled / skip N",
       "done": false,
@@ -347,47 +417,72 @@
           "check": false,
           "caption": "chain gawacha 🫶🏻\n\n🎧 chain gawacha - varinder brar & jyotica tangri\n\n#varinderbrar #punjabi #lyrics #punjabisongs #lostinlines",
           "url": "https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-160000/reel.mp4"
+        },
+        {
+          "n": 2,
+          "when": "Sat 19 Dec",
+          "time": "19:30",
+          "song": "LAAVAN",
+          "artist": "Jasmine Sandlas & Mofusion",
+          "start": "0:15",
+          "check": true,
+          "caption": "laavan 🫶🏻\n\n🎧 laavan - jasmine sandlas & mofusion\n\n#jasminesandlas #punjabi #lyrics #punjabisongs #lostinlines",
+          "url": "https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-162005/reel.mp4"
+        },
+        {
+          "n": 3,
+          "when": "Sun 20 Dec",
+          "time": "19:30",
+          "song": "Banere Te",
+          "artist": "Amrinder Gill & Raj Ranjodh",
+          "start": "0:33",
+          "check": false,
+          "caption": "banere te 🫶🏻\n\n🎧 banere te - amrinder gill & raj ranjodh\n\n#amrindergill #punjabi #lyrics #punjabisongs #lostinlines",
+          "url": "https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-163154/reel.mp4"
+        },
+        {
+          "n": 4,
+          "when": "Mon 21 Dec",
+          "time": "19:30",
+          "song": "Laare",
+          "artist": "Mankirt Aulakh, Avvy Sra, Saabi Bhinder & Hashmat Sultana",
+          "start": "0:52",
+          "check": false,
+          "caption": "laare 🫶🏻\n\n🎧 laare - mankirt aulakh ft. hashmat sultana\n\n#mankirtaulakh #punjabi #lyrics #punjabisongs #lostinlines",
+          "url": "https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-163757/reel.mp4"
         }
       ]
-    },
-    {
-      "id": "manual-20261215-162005",
-      "title": "Post by hand: LAAVAN - Jasmine Sandlas & Mofusion (Use audio from 0:15)",
-      "body": "1) Check the lines (word-perfect): 1. ve sohneya (CHECK: heard also as sohneya) / 2. jaddon sohneya tu laina mera naam / 3. khallo jaa othe tha / 4. te phad meri baanh sohneya / 5. lai ja door / 6. main ishq ch choor (CHECK: heard also as ishqe ch choor te | main ishqe ch choor) / 7. te mere vallon haan / 8. tu mood te bana sohneya / 9. jaddon sohneya tu laina mera naam. 2) Download the reel (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-162005/reel.mp4 . 3) Instagram: new reel, add this video, Audio, search \"LAAVAN Jasmine Sandlas & Mofusion\", start at 0:15, music 100 %, paste the caption: laavan 🫶🏻\n\n🎧 laavan - jasmine sandlas & mofusion\n\n#jasminesandlas #punjabi #lyrics #punjabisongs #lostinlines . Post around 19:30. Reply: posted | fix 3: <the correct line> | skip.",
-      "button": "Answer",
-      "input": "posted / fix N: line / skip",
-      "done": false
     }
   ],
   "decisions": {},
   "system": [
     {
       "k": "Publishing",
-      "v": "2 scheduled · 3 posted",
+      "v": "4 scheduled · 3 posted",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Review scores stored",
-      "v": "0 of 5",
+      "v": "0 of 7",
       "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
     {
       "k": "Rights",
-      "v": "5 unclear rights",
+      "v": "7 unclear rights",
       "level": "amber",
-      "note": "2 scheduled post(s) wait for your rights tap (card in Needs you). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
+      "note": "4 scheduled post(s) wait for your rights tap (card in Needs you). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
     {
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "6 queue items, 0 metric rows checked"
+      "note": "8 queue items, 0 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "13 calls today · 2 model(s) refused",
+      "v": "20 calls today · 2 model(s) refused",
       "level": "amber",
       "note": "gemini-3.7-flash, gemini-3.8-flash"
     },
@@ -399,7 +494,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-15 16:20",
+      "v": "last ok 2026-12-15 16:25",
       "level": "ok",
       "note": ""
     },
@@ -683,16 +778,18 @@
     },
     "rights": {
       "by_risk": {
-        "medium": 5
+        "medium": 7
       },
       "by_permission": {
-        "UNCLEAR_RIGHTS": 5
+        "UNCLEAR_RIGHTS": 7
       },
       "missing_provenance": [],
       "expired": [],
       "waiting_ack": [
         "20261215-160000",
-        "20261215-162005"
+        "20261215-162005",
+        "20261215-163154",
+        "20261215-163757"
       ],
       "acked": 3,
       "policy": "ack",
