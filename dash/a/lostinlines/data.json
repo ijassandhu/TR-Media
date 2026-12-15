@@ -30,7 +30,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797317739985,
+    "updatedTs": 1797318660339,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -41,7 +41,7 @@
       }
     ],
     "daysLeft": 106,
-    "updated": "2026-12-15 12:25",
+    "updated": "2026-12-15 12:41",
     "stats": [
       {
         "k": "posted",
@@ -282,7 +282,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-15 12:18",
+      "v": "last ok 2026-12-15 12:25",
       "level": "ok",
       "note": ""
     },
@@ -398,7 +398,7 @@
       }
     },
     "next10": {
-      "at": "2026-12-15 11:40",
+      "at": "2026-12-15 12:40",
       "objective": "goal follows; per post views > shares > saved; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "likes",
@@ -414,21 +414,6 @@
       "slots": [
         {
           "n": 1,
-          "slot": "2026-12-15 13:00",
-          "kind": "explore",
-          "category": "bollywood",
-          "topic": null,
-          "title": null,
-          "hook_type": "relatable_situation",
-          "joke_structure": "situation_to_line",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 3 posts",
-          "confidence": "low",
-          "warn": null,
-          "ready_draft": null,
-          "experiment": null
-        },
-        {
-          "n": 2,
           "slot": "2026-12-15 19:30",
           "kind": "scheduled",
           "category": "music",
@@ -443,8 +428,23 @@
           "experiment": null
         },
         {
-          "n": 3,
+          "n": 2,
           "slot": "2026-12-15 22:30",
+          "kind": "explore",
+          "category": "bollywood",
+          "topic": null,
+          "title": null,
+          "hook_type": "relatable_situation",
+          "joke_structure": "situation_to_line",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 3 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 3,
+          "slot": "2026-12-16 13:00",
           "kind": "explore",
           "category": "college",
           "topic": null,
@@ -459,21 +459,6 @@
         },
         {
           "n": 4,
-          "slot": "2026-12-16 13:00",
-          "kind": "explore",
-          "category": "cricket",
-          "topic": null,
-          "title": null,
-          "hook_type": "question",
-          "joke_structure": "role_swap",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 3 posts",
-          "confidence": "low",
-          "warn": null,
-          "ready_draft": null,
-          "experiment": null
-        },
-        {
-          "n": 5,
           "slot": "2026-12-16 19:30",
           "kind": "scheduled",
           "category": "music",
@@ -488,8 +473,23 @@
           "experiment": null
         },
         {
-          "n": 6,
+          "n": 5,
           "slot": "2026-12-16 22:30",
+          "kind": "explore",
+          "category": "cricket",
+          "topic": null,
+          "title": null,
+          "hook_type": "question",
+          "joke_structure": "role_swap",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 3 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 6,
+          "slot": "2026-12-17 13:00",
           "kind": "explore",
           "category": "everyday",
           "topic": null,
@@ -504,21 +504,6 @@
         },
         {
           "n": 7,
-          "slot": "2026-12-17 13:00",
-          "kind": "explore",
-          "category": "family",
-          "topic": null,
-          "title": null,
-          "hook_type": "callout",
-          "joke_structure": "exaggeration",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 3 posts",
-          "confidence": "low",
-          "warn": null,
-          "ready_draft": null,
-          "experiment": null
-        },
-        {
-          "n": 8,
           "slot": "2026-12-17 19:30",
           "kind": "scheduled",
           "category": "music",
@@ -533,8 +518,23 @@
           "experiment": null
         },
         {
-          "n": 9,
+          "n": 8,
           "slot": "2026-12-17 22:30",
+          "kind": "explore",
+          "category": "family",
+          "topic": null,
+          "title": null,
+          "hook_type": "callout",
+          "joke_structure": "exaggeration",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 3 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 9,
+          "slot": "2026-12-18 13:00",
           "kind": "explore",
           "category": "festival",
           "topic": null,
@@ -549,7 +549,7 @@
         },
         {
           "n": 10,
-          "slot": "2026-12-18 13:00",
+          "slot": "2026-12-18 19:30",
           "kind": "explore",
           "category": "food",
           "topic": null,
