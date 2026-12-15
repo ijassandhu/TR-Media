@@ -447,7 +447,7 @@
     "needed": 309,
     "rate": 2.5,
     "projected": 90,
-    "hoursOfData": 162.9
+    "hoursOfData": 163.2
   },
   "best": {
     "top": [
@@ -497,7 +497,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797326735140,
+    "updatedTs": 1797327639954,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -516,7 +516,7 @@
       }
     ],
     "daysLeft": 16,
-    "updated": "2026-12-15 14:55",
+    "updated": "2026-12-15 15:10",
     "stats": [
       {
         "k": "posted",
@@ -524,7 +524,7 @@
       },
       {
         "k": "scheduled",
-        "v": 1
+        "v": 0
       },
       {
         "k": "deleted",
@@ -532,7 +532,7 @@
       },
       {
         "k": "next post",
-        "v": "2026-12-15 14:41",
+        "v": "-",
         "time": true
       },
       {
@@ -1389,7 +1389,7 @@
     {
       "id": "20261215-141317",
       "kind": "reel",
-      "status": "approved",
+      "status": "publishing",
       "n": 0,
       "not_before": "2026-12-15 14:41",
       "posted": "",
@@ -1587,19 +1587,19 @@
     },
     {
       "k": "Publishing",
-      "v": "1 scheduled · 15 posted",
+      "v": "0 scheduled · 15 posted",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Review scores stored",
-      "v": "10 of 15",
+      "v": "9 of 14",
       "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
     {
       "k": "Rights",
-      "v": "10 no permission · 4 licensed · 3 unclear rights · 3 original content",
+      "v": "9 no permission · 4 licensed · 3 unclear rights · 3 original content",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -1665,7 +1665,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-15 14:40",
+      "v": "last ok 2026-12-15 14:55",
       "level": "ok",
       "note": ""
     },
@@ -1719,7 +1719,7 @@
     },
     {
       "k": "Task TR-post-due",
-      "v": "last result 0",
+      "v": "last result 267009",
       "level": "ok",
       "note": ""
     },
@@ -3037,13 +3037,13 @@
     },
     "rights": {
       "by_risk": {
-        "high": 13,
+        "high": 12,
         "low": 7
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 10,
+        "NO_PERMISSION": 9,
         "LICENSED": 4
       },
       "missing_provenance": [],
@@ -3051,7 +3051,7 @@
       "waiting_ack": [],
       "acked": 3,
       "policy": "ack",
-      "unlicensed_pending": 4
+      "unlicensed_pending": 3
     },
     "followers": {
       "current": 50,
