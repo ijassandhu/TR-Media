@@ -94,7 +94,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797363191292,
+    "updatedTs": 1797363228464,
     "followers": 2,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -306,7 +306,13 @@
         "saved": 1
       },
       "perf_note": "",
-      "review": "judge round 2 REVISE 5.5/10 applied -> v3",
+      "review": {
+        "score": 5.5,
+        "verdict": "REVISE",
+        "predicted": null,
+        "round": 2,
+        "src": "judge round 2 REVISE 5.5/10 applied -> v3"
+      },
       "trial": false,
       "bank": "",
       "film": false,
@@ -332,7 +338,13 @@
       "thumb": "thumbs/20261216-010240.jpg",
       "perf": {},
       "perf_note": "",
-      "review": "judge round 2 REVISE 5/10 applied -> v5",
+      "review": {
+        "score": 5.0,
+        "verdict": "REVISE",
+        "predicted": "<200",
+        "round": 2,
+        "src": "judge round 2 REVISE 5/10 applied -> v5 (work/review/v4/review.md)"
+      },
       "trial": false,
       "bank": "",
       "film": false,
@@ -465,7 +477,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-16 00:55",
+      "v": "last ok 2026-12-16 01:03",
       "level": "ok",
       "note": ""
     },
@@ -490,15 +502,15 @@
     {
       "k": "AI review calibration",
       "level": "info",
-      "v": "0 of your scores · 0 judge scores",
+      "v": "0 of your scores · 2 judge scores",
       "note": "needs 5 posts with both a judge score and your score (has 0)"
     }
   ],
   "intel": {
-    "at": "2026-12-15 11:40",
+    "at": "2026-12-16 01:03",
     "metric": "likes",
     "baseline": null,
-    "posted": 0,
+    "posted": 2,
     "comparable": 0,
     "strategy": [
       "Not enough comparable posts for strategy claims (0 of 10 needed). Keep the format mix steady and make sure every post gets numbers (insights permission or logs).",
@@ -604,13 +616,18 @@
       }
     },
     "calibration": {
-      "reviewed": 0,
+      "reviewed": 2,
       "human_scored": 0,
       "reviewers": {
         "judge": {
-          "n": 0,
+          "n": 2,
           "n_with_human": 0,
           "n_with_audience": 0,
+          "spread": {
+            "min": 5.0,
+            "median": 5.25,
+            "max": 5.5
+          },
           "human_note": "needs 5 posts with both a judge score and your score (has 0)",
           "audience_note": "needs 5 measured posts with a judge score (has 0)"
         },
@@ -631,8 +648,8 @@
       },
       "judge_verdicts": {
         "SHIP": 0,
-        "REVISE": 0,
-        "n": 0
+        "REVISE": 2,
+        "n": 2
       },
       "shipped_underperform": "needs 5 measured SHIP posts (has 0)",
       "rejected_note": "Posts you rejected are never published, so whether they would have done well cannot be measured.",
@@ -654,7 +671,7 @@
         "skip": 0,
         "note": "rates from 5 decisions (has 0)"
       },
-      "judge_rates": "needs 5 judged posts (has 0)",
+      "judge_rates": "needs 5 judged posts (has 2)",
       "ai_vs_you": {
         "n": 0,
         "false_positive": 0,
@@ -666,7 +683,7 @@
       }
     },
     "next10": {
-      "at": "2026-12-15 15:55",
+      "at": "2026-12-16 01:03",
       "objective": "goal follows; per post not set; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": false,
       "metric": "likes",
@@ -682,14 +699,14 @@
       "slots": [
         {
           "n": 1,
-          "slot": "2026-12-15 19:30",
+          "slot": "2026-12-16 13:00",
           "kind": "explore",
           "category": "bollywood",
           "topic": null,
           "title": null,
           "hook_type": "relatable_situation",
           "joke_structure": "situation_to_line",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 1 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 2 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -697,14 +714,14 @@
         },
         {
           "n": 2,
-          "slot": "2026-12-15 22:30",
+          "slot": "2026-12-16 19:30",
           "kind": "explore",
           "category": "college",
           "topic": null,
           "title": null,
           "hook_type": "expectation_vs_reality",
           "joke_structure": "expectation_vs_reality",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 1 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 2 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -712,14 +729,14 @@
         },
         {
           "n": 3,
-          "slot": "2026-12-16 13:00",
+          "slot": "2026-12-16 22:30",
           "kind": "explore",
           "category": "cricket",
           "topic": null,
           "title": null,
           "hook_type": "question",
           "joke_structure": "role_swap",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 1 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 2 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -727,14 +744,14 @@
         },
         {
           "n": 4,
-          "slot": "2026-12-16 19:30",
+          "slot": "2026-12-17 13:00",
           "kind": "explore",
           "category": "everyday",
           "topic": null,
           "title": null,
           "hook_type": "pov",
           "joke_structure": "callback",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 1 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 2 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -742,14 +759,14 @@
         },
         {
           "n": 5,
-          "slot": "2026-12-16 22:30",
+          "slot": "2026-12-17 19:30",
           "kind": "explore",
           "category": "family",
           "topic": null,
           "title": null,
           "hook_type": "callout",
           "joke_structure": "exaggeration",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 1 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 2 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -757,14 +774,14 @@
         },
         {
           "n": 6,
-          "slot": "2026-12-17 13:00",
+          "slot": "2026-12-17 22:30",
           "kind": "explore",
           "category": "festival",
           "topic": null,
           "title": null,
           "hook_type": "news_twist",
           "joke_structure": "literal_reading",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 1 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 2 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -772,14 +789,14 @@
         },
         {
           "n": 7,
-          "slot": "2026-12-17 19:30",
+          "slot": "2026-12-18 13:00",
           "kind": "explore",
           "category": "food",
           "topic": null,
           "title": null,
           "hook_type": "comparison",
           "joke_structure": "confession",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 1 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 2 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -787,14 +804,14 @@
         },
         {
           "n": 8,
-          "slot": "2026-12-17 22:30",
+          "slot": "2026-12-18 19:30",
           "kind": "explore",
           "category": "friends",
           "topic": null,
           "title": null,
           "hook_type": "dialogue",
           "joke_structure": "comparison",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 1 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 2 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -802,14 +819,14 @@
         },
         {
           "n": 9,
-          "slot": "2026-12-18 13:00",
+          "slot": "2026-12-18 22:30",
           "kind": "explore",
           "category": "money",
           "topic": null,
           "title": null,
           "hook_type": "relatable_situation",
           "joke_structure": "reaction",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 1 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 2 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -817,14 +834,14 @@
         },
         {
           "n": 10,
-          "slot": "2026-12-18 19:30",
+          "slot": "2026-12-19 13:00",
           "kind": "explore",
           "category": "motivation",
           "topic": null,
           "title": null,
           "hook_type": "expectation_vs_reality",
           "joke_structure": "motivation_line",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 1 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 2 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
