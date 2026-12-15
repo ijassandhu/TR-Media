@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15 12:01",
-  "updatedTs": 1797316305497,
+  "updated": "2026-12-15 12:03",
+  "updatedTs": 1797316414306,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -104,7 +104,7 @@
       "stats": [
         {
           "k": "posted",
-          "v": 0
+          "v": 1
         },
         {
           "k": "scheduled",

@@ -15,15 +15,30 @@
     "needed": 47,
     "rate": null,
     "projected": null,
-    "hoursOfData": 8.0
+    "hoursOfData": 8.1
   },
   "best": {
-    "top": [],
-    "avg": {}
+    "top": [
+      {
+        "id": "20261214-235530",
+        "title": "6 AI agents map v6 (approved preview, Bunty voice, 60 fps)",
+        "score": 0.0,
+        "likes": null,
+        "views": null,
+        "permalink": "https://www.instagram.com/reel/Dg9Y2G6wnE2/"
+      }
+    ],
+    "avg": {
+      "reels": {
+        "n": 1,
+        "likes": 0.0,
+        "views": null
+      }
+    }
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797316305488,
+    "updatedTs": 1797316413527,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -34,11 +49,11 @@
       }
     ],
     "daysLeft": 106,
-    "updated": "2026-12-15 12:01",
+    "updated": "2026-12-15 12:03",
     "stats": [
       {
         "k": "posted",
-        "v": 0
+        "v": 1
       },
       {
         "k": "scheduled",
@@ -182,16 +197,14 @@
     {
       "id": "20261214-235530",
       "kind": "reel",
-      "status": "publishing",
+      "status": "posted",
       "n": 0,
       "not_before": "",
-      "posted": "",
-      "permalink": "",
+      "posted": "2026-12-15 12:02",
+      "permalink": "https://www.instagram.com/reel/Dg9Y2G6wnE2/",
       "caption": "ye reel maine nahi, claude code ke 6 ai agents ne banayi hai 🤖\ncomment \"SETUP\", poora setup + copy-paste prompts ki pdf dm kar dunga\n\n1. research: 9 tech pages ki 12 reels, frame by frame\n2. script: plan.json, har fact ke 2 sources\n3. voice + editor: elevenlabs ai voice, whisper word times, hyperframes animation\n4. review: 3 ai reviewers (hook, share, judge), weak hai toh wapas\n5. upload: instagram official api se schedule, approve mera ek click\n\nai voice\n\n#claudeai #aiagents #aitools #techinhindi #ezcodesnippets",
       "title": "6 AI agents map v6 (approved preview, Bunty voice, 60 fps)",
-      "media": {
-        "video": "media/20261214-235530.mp4"
-      },
+      "media": {},
       "thumb": "thumbs/20261214-235530.jpg",
       "perf": {},
       "perf_note": "",
@@ -274,19 +287,19 @@
     },
     {
       "k": "Publishing",
-      "v": "0 scheduled · 0 posted",
+      "v": "0 scheduled · 1 posted",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Review scores stored",
-      "v": "0 of 0",
-      "level": "ok",
+      "v": "0 of 1",
+      "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
     {
       "k": "Rights",
-      "v": "4 original content",
+      "v": "5 original content",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -322,7 +335,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-15 11:40",
+      "v": "last ok 2026-12-15 12:02",
       "level": "ok",
       "note": ""
     },
@@ -627,10 +640,10 @@
     },
     "rights": {
       "by_risk": {
-        "low": 4
+        "low": 5
       },
       "by_permission": {
-        "ORIGINAL_CONTENT": 4
+        "ORIGINAL_CONTENT": 5
       },
       "missing_provenance": [],
       "expired": [],
