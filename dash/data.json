@@ -495,7 +495,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797331827199,
+    "updatedTs": 1797331841540,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -539,6 +539,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-15 16:20",
+        "m": "posted: Claude setup part 2 https://www.instagram.com/reel/Dg92Yf7tnyi/ (reply to SETUP comments with the PDF link until ManyChat is on) @ezcodesnippets"
+      },
       {
         "t": "2026-12-15 16:14",
         "m": "made: Claude setup part 2 (4 steps, real version check), v3 waiting for your OK @ezcodesnippets"
@@ -694,10 +698,6 @@
       {
         "t": "2026-12-11 17:56",
         "m": "Bank: re-checked and scheduled 20261209-193308 for 2026-12-12 22:30"
-      },
-      {
-        "t": "2026-12-11 17:56",
-        "m": "Bank: re-checked and scheduled 20261209-201722 for 2026-12-12 19:30"
       }
     ],
     "paused": false
@@ -1659,7 +1659,7 @@
     },
     {
       "k": "Job react",
-      "v": "last ok 2026-12-15 14:21",
+      "v": "last ok 2026-12-15 16:20",
       "level": "ok",
       "note": ""
     },

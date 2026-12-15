@@ -56,7 +56,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797331829915,
+    "updatedTs": 1797331841590,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -92,6 +92,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-15 16:20",
+        "m": "Today's lyric reel is ready: LAAVAN (Use audio from 0:15); 2 line(s) need your check"
+      },
       {
         "t": "2026-12-15 15:17",
         "m": "You scheduled Pakhiaan - Himmat Sandhu for 2026-12-17 19:30"
@@ -345,6 +349,14 @@
           "url": "https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-160000/reel.mp4"
         }
       ]
+    },
+    {
+      "id": "manual-20261215-162005",
+      "title": "Post by hand: LAAVAN - Jasmine Sandlas & Mofusion (Use audio from 0:15)",
+      "body": "1) Check the lines (word-perfect): 1. ve sohneya (CHECK: heard also as sohneya) / 2. jaddon sohneya tu laina mera naam / 3. khallo jaa othe tha / 4. te phad meri baanh sohneya / 5. lai ja door / 6. main ishq ch choor (CHECK: heard also as ishqe ch choor te | main ishqe ch choor) / 7. te mere vallon haan / 8. tu mood te bana sohneya / 9. jaddon sohneya tu laina mera naam. 2) Download the reel (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-162005/reel.mp4 . 3) Instagram: new reel, add this video, Audio, search \"LAAVAN Jasmine Sandlas & Mofusion\", start at 0:15, music 100 %, paste the caption: laavan 🫶🏻\n\n🎧 laavan - jasmine sandlas & mofusion\n\n#jasminesandlas #punjabi #lyrics #punjabisongs #lostinlines . Post around 19:30. Reply: posted | fix 3: <the correct line> | skip.",
+      "button": "Answer",
+      "input": "posted / fix N: line / skip",
+      "done": false
     }
   ],
   "decisions": {},
