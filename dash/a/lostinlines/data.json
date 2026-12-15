@@ -45,7 +45,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797329455949,
+    "updatedTs": 1797330336197,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -56,7 +56,7 @@
       }
     ],
     "daysLeft": 106,
-    "updated": "2026-12-15 15:40",
+    "updated": "2026-12-15 15:55",
     "stats": [
       {
         "k": "posted",
@@ -291,9 +291,9 @@
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "3 calls today · 2 model(s) refused",
+      "v": "8 calls today · 1 model(s) refused",
       "level": "amber",
-      "note": "gemini-3.8-flash, gemini-3.7-flash"
+      "note": "gemini-3.7-flash"
     },
     {
       "k": "Job backup",
@@ -303,7 +303,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-15 15:26",
+      "v": "last ok 2026-12-15 15:41",
       "level": "ok",
       "note": ""
     },
@@ -419,16 +419,16 @@
       }
     },
     "next10": {
-      "at": "2026-12-15 14:55",
+      "at": "2026-12-15 15:55",
       "objective": "goal follows; per post views > shares > saved; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "likes",
       "measured": 0,
       "mix": {
-        "scheduled": 3,
+        "scheduled": 0,
         "trend": 0,
         "exploit": 0,
-        "explore": 7,
+        "explore": 10,
         "experiment": 0
       },
       "note": "Mostly exploring: too few measured posts for evidence-led choices.",
@@ -436,21 +436,6 @@
         {
           "n": 1,
           "slot": "2026-12-15 19:30",
-          "kind": "scheduled",
-          "category": "music",
-          "topic": null,
-          "title": "Perfume (feat. Sargi Maan) - Cheema Y & Gur Sidhu",
-          "hook_type": null,
-          "joke_structure": null,
-          "reason": "already approved for this slot",
-          "confidence": "-",
-          "warn": "waits for your rights tap",
-          "ready_draft": null,
-          "experiment": null
-        },
-        {
-          "n": 2,
-          "slot": "2026-12-15 22:30",
           "kind": "explore",
           "category": "bollywood",
           "topic": null,
@@ -464,8 +449,8 @@
           "experiment": null
         },
         {
-          "n": 3,
-          "slot": "2026-12-16 13:00",
+          "n": 2,
+          "slot": "2026-12-15 22:30",
           "kind": "explore",
           "category": "college",
           "topic": null,
@@ -479,23 +464,8 @@
           "experiment": null
         },
         {
-          "n": 4,
-          "slot": "2026-12-16 19:30",
-          "kind": "scheduled",
-          "category": "music",
-          "topic": null,
-          "title": "Caramel - Amrinder Gill & Raj Ranjodh",
-          "hook_type": null,
-          "joke_structure": null,
-          "reason": "already approved for this slot",
-          "confidence": "-",
-          "warn": "waits for your rights tap",
-          "ready_draft": null,
-          "experiment": null
-        },
-        {
-          "n": 5,
-          "slot": "2026-12-16 22:30",
+          "n": 3,
+          "slot": "2026-12-16 13:00",
           "kind": "explore",
           "category": "cricket",
           "topic": null,
@@ -509,8 +479,8 @@
           "experiment": null
         },
         {
-          "n": 6,
-          "slot": "2026-12-17 13:00",
+          "n": 4,
+          "slot": "2026-12-16 19:30",
           "kind": "explore",
           "category": "everyday",
           "topic": null,
@@ -524,23 +494,8 @@
           "experiment": null
         },
         {
-          "n": 7,
-          "slot": "2026-12-17 19:30",
-          "kind": "scheduled",
-          "category": "music",
-          "topic": null,
-          "title": "Pakhiaan - Himmat Sandhu",
-          "hook_type": null,
-          "joke_structure": null,
-          "reason": "already approved for this slot",
-          "confidence": "-",
-          "warn": "waits for your rights tap",
-          "ready_draft": null,
-          "experiment": null
-        },
-        {
-          "n": 8,
-          "slot": "2026-12-17 22:30",
+          "n": 5,
+          "slot": "2026-12-16 22:30",
           "kind": "explore",
           "category": "family",
           "topic": null,
@@ -554,8 +509,8 @@
           "experiment": null
         },
         {
-          "n": 9,
-          "slot": "2026-12-18 13:00",
+          "n": 6,
+          "slot": "2026-12-17 13:00",
           "kind": "explore",
           "category": "festival",
           "topic": null,
@@ -569,14 +524,59 @@
           "experiment": null
         },
         {
-          "n": 10,
-          "slot": "2026-12-18 19:30",
+          "n": 7,
+          "slot": "2026-12-17 19:30",
           "kind": "explore",
           "category": "food",
           "topic": null,
           "title": null,
           "hook_type": "comparison",
           "joke_structure": "confession",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 3 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 8,
+          "slot": "2026-12-17 22:30",
+          "kind": "explore",
+          "category": "friends",
+          "topic": null,
+          "title": null,
+          "hook_type": "dialogue",
+          "joke_structure": "comparison",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 3 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 9,
+          "slot": "2026-12-18 13:00",
+          "kind": "explore",
+          "category": "money",
+          "topic": null,
+          "title": null,
+          "hook_type": "relatable_situation",
+          "joke_structure": "reaction",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 3 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 10,
+          "slot": "2026-12-18 19:30",
+          "kind": "explore",
+          "category": "motivation",
+          "topic": null,
+          "title": null,
+          "hook_type": "expectation_vs_reality",
+          "joke_structure": "motivation_line",
           "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 3 posts",
           "confidence": "low",
           "warn": null,
