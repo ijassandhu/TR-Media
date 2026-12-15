@@ -23,7 +23,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797315934998,
+    "updatedTs": 1797316002014,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -34,7 +34,7 @@
       }
     ],
     "daysLeft": 106,
-    "updated": "2026-12-15 11:55",
+    "updated": "2026-12-15 11:56",
     "stats": [
       {
         "k": "posted",
@@ -187,8 +187,8 @@
       "not_before": "",
       "posted": "",
       "permalink": "",
-      "caption": "ye reel maine nahi, claude code ke 6 ai agents ne banayi hai 🤖\ncomment \"SETUP\", poora setup + copy-paste prompts ki pdf dm kar dunga\n\n1. research: 9 tech pages ki 12 reels, frame by frame\n2. script: plan.json, har fact ke 2 sources\n3. voice + editor: voxcpm2 ai voice, whisper word times, hyperframes animation\n4. review: 3 ai reviewers (hook, share, judge), weak hai toh wapas\n5. upload: instagram official api se schedule, approve mera ek click\n\nai voice\n\n#claudeai #aiagents #aitools #techinhindi #ezcodesnippets",
-      "title": "6 AI agents map v6 (VoxCPM2 voice, 60 fps; review round 3 SHIP 6/10)",
+      "caption": "ye reel maine nahi, claude code ke 6 ai agents ne banayi hai 🤖\ncomment \"SETUP\", poora setup + copy-paste prompts ki pdf dm kar dunga\n\n1. research: 9 tech pages ki 12 reels, frame by frame\n2. script: plan.json, har fact ke 2 sources\n3. voice + editor: elevenlabs ai voice, whisper word times, hyperframes animation\n4. review: 3 ai reviewers (hook, share, judge), weak hai toh wapas\n5. upload: instagram official api se schedule, approve mera ek click\n\nai voice\n\n#claudeai #aiagents #aitools #techinhindi #ezcodesnippets",
+      "title": "6 AI agents map v6 (approved preview, Bunty voice, 60 fps)",
       "media": {
         "video": "media/20261214-235530.mp4"
       },
@@ -199,7 +199,7 @@
       "trial": false,
       "bank": "",
       "film": false,
-      "hold_reason": "voice",
+      "hold_reason": "waiting for the ManyChat SETUP keyword",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -328,7 +328,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-15 11:50",
+      "v": "last ok 2026-12-15 11:55",
       "level": "ok",
       "note": ""
     },
