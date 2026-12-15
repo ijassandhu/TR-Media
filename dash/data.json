@@ -475,7 +475,7 @@
     "needed": 309,
     "rate": 2.4,
     "projected": 88,
-    "hoursOfData": 170.4
+    "hoursOfData": 170.7
   },
   "best": {
     "top": [
@@ -517,15 +517,9 @@
       }
     }
   },
-  "health": [
-    {
-      "level": "red",
-      "id": "sys-job-sync",
-      "msg": "Job sync: last run error: RuntimeError: git commit failed (1): On branch main\nYour branch is ahead of 'origin/main' "
-    }
-  ],
+  "health": [],
   "summary": {
-    "updatedTs": 1797353735672,
+    "updatedTs": 1797354635444,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -544,7 +538,7 @@
       }
     ],
     "daysLeft": 16,
-    "updated": "2026-12-15 22:25",
+    "updated": "2026-12-15 22:40",
     "stats": [
       {
         "k": "posted",
@@ -1683,7 +1677,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-15 22:10",
+      "v": "last ok 2026-12-15 22:40",
       "level": "ok",
       "note": ""
     },
@@ -1695,9 +1689,9 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-15 21:56",
-      "level": "red",
-      "note": "last run error: RuntimeError: git commit failed (1): On branch main\nYour branch is ahead of 'origin/main' "
+      "v": "last ok 2026-12-15 22:25",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Job trend_watch",
