@@ -60,14 +60,18 @@
       {
         "t": "2026-12-16 01:00",
         "f": 2
+      },
+      {
+        "t": "2026-12-16 02:00",
+        "f": 2
       }
     ],
     "today": 0,
     "yesterday": 2,
     "needed": 48,
     "rate": 2.2,
-    "projected": 232,
-    "hoursOfData": 21.9
+    "projected": 229,
+    "hoursOfData": 22.2
   },
   "best": {
     "top": [
@@ -90,23 +94,23 @@
       {
         "id": "20261216-010240",
         "title": "Skydive v5 (OpenAI launch footage, Bunty voice, 60 fps)",
-        "score": 0.0,
-        "likes": null,
-        "views": null,
+        "score": 1.9,
+        "likes": 1,
+        "views": 89,
         "permalink": "https://www.instagram.com/reel/Dg-1RR4s2pw/"
       }
     ],
     "avg": {
       "reels": {
         "n": 3,
-        "likes": 2.0,
-        "views": 101
+        "likes": 2.3,
+        "views": 131
       }
     }
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797366336039,
+    "updatedTs": 1797367264117,
     "followers": 2,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -117,7 +121,7 @@
       }
     ],
     "daysLeft": 105,
-    "updated": "2026-12-16 01:55",
+    "updated": "2026-12-16 02:11",
     "stats": [
       {
         "k": "posted",
@@ -280,7 +284,7 @@
       "thumb": "thumbs/20261214-235530.jpg",
       "perf": {
         "views": 177,
-        "reach": 135,
+        "reach": 136,
         "likes": 5,
         "comments": 6,
         "shares": 5,
@@ -346,7 +350,14 @@
       "title": "Skydive v5 (OpenAI launch footage, Bunty voice, 60 fps)",
       "media": {},
       "thumb": "thumbs/20261216-010240.jpg",
-      "perf": {},
+      "perf": {
+        "views": 89,
+        "reach": 27,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0
+      },
       "perf_note": "",
       "review": {
         "score": 5.0,
@@ -453,7 +464,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "8 queue items, 250 metric rows checked"
+      "note": "8 queue items, 280 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -475,19 +486,19 @@
     },
     {
       "k": "Job insights",
-      "v": "last ok 2026-12-16 01:10",
+      "v": "last ok 2026-12-16 02:11",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-16 01:40",
+      "v": "last ok 2026-12-16 02:10",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-16 01:40",
+      "v": "last ok 2026-12-16 01:55",
       "level": "ok",
       "note": ""
     },
@@ -543,85 +554,85 @@
       "followers_count": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-16 01:10",
-        "last_ok": "2026-12-16 01:10",
+        "checked": "2026-12-16 02:11",
+        "last_ok": "2026-12-16 02:11",
         "needs": "instagram_basic"
       },
       "reach_by_follow_type": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-16 01:10",
-        "last_ok": "2026-12-16 01:10",
+        "checked": "2026-12-16 02:11",
+        "last_ok": "2026-12-16 02:11",
         "needs": "instagram_manage_insights"
       },
       "views": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-16 01:10",
-        "last_ok": "2026-12-16 01:10",
+        "checked": "2026-12-16 02:11",
+        "last_ok": "2026-12-16 02:11",
         "needs": "instagram_manage_insights"
       },
       "reach": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-16 01:10",
-        "last_ok": "2026-12-16 01:10",
+        "checked": "2026-12-16 02:11",
+        "last_ok": "2026-12-16 02:11",
         "needs": "instagram_manage_insights"
       },
       "likes": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-16 01:10",
-        "last_ok": "2026-12-16 01:10",
+        "checked": "2026-12-16 02:11",
+        "last_ok": "2026-12-16 02:11",
         "needs": "instagram_manage_insights"
       },
       "comments": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-16 01:10",
-        "last_ok": "2026-12-16 01:10",
+        "checked": "2026-12-16 02:11",
+        "last_ok": "2026-12-16 02:11",
         "needs": "instagram_manage_insights"
       },
       "shares": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-16 01:10",
-        "last_ok": "2026-12-16 01:10",
+        "checked": "2026-12-16 02:11",
+        "last_ok": "2026-12-16 02:11",
         "needs": "instagram_manage_insights"
       },
       "saved": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-16 01:10",
-        "last_ok": "2026-12-16 01:10",
+        "checked": "2026-12-16 02:11",
+        "last_ok": "2026-12-16 02:11",
         "needs": "instagram_manage_insights"
       },
       "total_interactions": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-16 01:10",
-        "last_ok": "2026-12-16 01:10",
+        "checked": "2026-12-16 02:11",
+        "last_ok": "2026-12-16 02:11",
         "needs": "instagram_manage_insights"
       },
       "ig_reels_avg_watch_time": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-16 01:10",
-        "last_ok": "2026-12-16 01:10",
+        "checked": "2026-12-16 02:11",
+        "last_ok": "2026-12-16 02:11",
         "needs": "instagram_manage_insights"
       },
       "ig_reels_video_view_total_time": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-16 01:10",
-        "last_ok": "2026-12-16 01:10",
+        "checked": "2026-12-16 02:11",
+        "last_ok": "2026-12-16 02:11",
         "needs": "instagram_manage_insights"
       },
       "reels_skip_rate": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-16 01:10",
-        "last_ok": "2026-12-16 01:10",
+        "checked": "2026-12-16 02:11",
+        "last_ok": "2026-12-16 02:11",
         "needs": "instagram_manage_insights"
       }
     },
@@ -693,7 +704,7 @@
       }
     },
     "next10": {
-      "at": "2026-12-16 01:03",
+      "at": "2026-12-16 02:11",
       "objective": "goal follows; per post not set; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": false,
       "metric": "likes",
@@ -716,7 +727,7 @@
           "title": null,
           "hook_type": "relatable_situation",
           "joke_structure": "situation_to_line",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 2 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 3 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -731,7 +742,7 @@
           "title": null,
           "hook_type": "expectation_vs_reality",
           "joke_structure": "expectation_vs_reality",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 2 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 3 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -744,9 +755,9 @@
           "category": "cricket",
           "topic": null,
           "title": null,
-          "hook_type": "question",
+          "hook_type": "pov",
           "joke_structure": "role_swap",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 2 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 3 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -759,9 +770,9 @@
           "category": "everyday",
           "topic": null,
           "title": null,
-          "hook_type": "pov",
+          "hook_type": "callout",
           "joke_structure": "callback",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 2 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 3 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -774,9 +785,9 @@
           "category": "family",
           "topic": null,
           "title": null,
-          "hook_type": "callout",
+          "hook_type": "news_twist",
           "joke_structure": "exaggeration",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 2 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 3 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -789,9 +800,9 @@
           "category": "festival",
           "topic": null,
           "title": null,
-          "hook_type": "news_twist",
+          "hook_type": "comparison",
           "joke_structure": "literal_reading",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 2 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 3 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -804,9 +815,9 @@
           "category": "food",
           "topic": null,
           "title": null,
-          "hook_type": "comparison",
+          "hook_type": "dialogue",
           "joke_structure": "confession",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 2 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 3 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -819,9 +830,9 @@
           "category": "friends",
           "topic": null,
           "title": null,
-          "hook_type": "dialogue",
+          "hook_type": "question",
           "joke_structure": "comparison",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 2 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 3 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -836,7 +847,7 @@
           "title": null,
           "hook_type": "relatable_situation",
           "joke_structure": "reaction",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 2 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 3 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -851,7 +862,7 @@
           "title": null,
           "hook_type": "expectation_vs_reality",
           "joke_structure": "motivation_line",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 2 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 3 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -877,10 +888,10 @@
     },
     "followers": {
       "current": 2,
-      "at": "2026-12-16 01:10",
+      "at": "2026-12-16 02:11",
       "goal": 5000,
       "goal_by": "2027-03-31",
-      "history_days": 0.8,
+      "history_days": 0.9,
       "net_1d": null,
       "net_7d": null,
       "net_30d": null,
