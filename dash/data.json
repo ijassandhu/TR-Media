@@ -489,7 +489,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797318660298,
+    "updatedTs": 1797318675146,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -533,6 +533,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-15 12:41",
+        "m": "News reel ready for your OK (7.5/10): Assam cab driver ne ₹300 udhaar leke ticket liya (expires 15:25)"
+      },
       {
         "t": "2026-12-14 22:34",
         "m": "News reel ready for your OK (6.4/10): Salman Khan ki Monster Eid se hat gayi (expires 01:12)"
@@ -688,10 +692,6 @@
       {
         "t": "2026-12-11 17:55",
         "m": "news cards live: GTA 6 (19:30) + Ramayana OTT (22:30) queued; 8 film reels held"
-      },
-      {
-        "t": "2026-12-11 13:10",
-        "m": "Bank: re-checked and scheduled 20261209-201435 for 2026-12-14 13:00"
       }
     ],
     "paused": false
@@ -1357,7 +1357,18 @@
       "thumb": "thumbs/20261215-122506.jpg",
       "perf": {},
       "perf_note": "",
-      "review": null,
+      "review": {
+        "parts": {
+          "hook": 1.7,
+          "joke": 1.7,
+          "footage": 1.2,
+          "card": 0.9,
+          "send": 2.0
+        },
+        "why": "Headline names the cab driver and the Rs 300 in frame one over a real face, the 55 lakh badge lands on the Mercedes star and 'bech ke zameen lega' is a genuine second fact, but the last 5 s sit on one shot with unchanged text and the sound was never watched.",
+        "fix": "Trim to ~11 s (or give the closing winners shot its own beat) so the reel does not hold one near-identical shot with the same badge from 7 s to 15 s.",
+        "eyes": null
+      },
       "trial": false,
       "bank": "",
       "film": false,
@@ -1602,7 +1613,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-15 12:25",
+      "v": "last ok 2026-12-15 12:41",
       "level": "ok",
       "note": ""
     },
