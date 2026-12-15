@@ -48,10 +48,15 @@
       "level": "amber",
       "id": "lostinlines-norev-20261215-160000",
       "msg": "No stored review score: Chain Gawacha - Varinder Brar, Jyotica Tangri & Deep Jandu (postmeta.py review)"
+    },
+    {
+      "level": "amber",
+      "id": "lostinlines-norev-20261215-162005",
+      "msg": "No stored review score: LAAVAN - Jasmine Sandlas & Mofusion (postmeta.py review)"
     }
   ],
   "summary": {
-    "updatedTs": 1797331467829,
+    "updatedTs": 1797331829915,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -62,7 +67,7 @@
       }
     ],
     "daysLeft": 106,
-    "updated": "2026-12-15 16:14",
+    "updated": "2026-12-15 16:20",
     "stats": [
       {
         "k": "posted",
@@ -70,7 +75,7 @@
       },
       {
         "k": "scheduled",
-        "v": 1
+        "v": 2
       },
       {
         "k": "deleted",
@@ -232,6 +237,32 @@
       "note": "",
       "verdict": "",
       "error": ""
+    },
+    {
+      "id": "20261215-162005",
+      "kind": "reel",
+      "status": "approved",
+      "n": 0,
+      "not_before": "2026-12-19 19:30",
+      "posted": "",
+      "permalink": "",
+      "caption": "laavan 🫶🏻\n\n🎧 laavan - jasmine sandlas & mofusion\n\n#jasminesandlas #punjabi #lyrics #punjabisongs #lostinlines",
+      "title": "LAAVAN - Jasmine Sandlas & Mofusion",
+      "media": {
+        "video": "media/20261215-162005.mp4"
+      },
+      "thumb": "thumbs/20261215-162005.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
     }
   ],
   "asks": [
@@ -293,39 +324,60 @@
           "url": "https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261212-155229/reel.mp4"
         }
       ]
+    },
+    {
+      "id": "batch-bloop.burp-12151616",
+      "title": "Schedule 1 lyric reel(s) in Instagram (about 2 min)",
+      "body": "In the Instagram app, for each reel: new reel, pick the video, Audio, search the song, set the start, music 100 %, paste the caption, Advanced settings, Schedule, set the date and time. 1. Fri 18 Dec 19:30: Chain Gawacha - Varinder Brar, Jyotica Tangri & Deep Jandu, Use audio from 1:33. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-160000/reel.mp4 Caption: chain gawacha 🫶🏻 /  / 🎧 chain gawacha - varinder brar & jyotica tangri /  / #varinderbrar #punjabi #lyrics #punjabisongs #lostinlines || Reply: scheduled (all done) | skip N (drop reel N).",
+      "button": "Answer",
+      "input": "scheduled / skip N",
+      "done": false,
+      "reels": [
+        {
+          "n": 1,
+          "when": "Fri 18 Dec",
+          "time": "19:30",
+          "song": "Chain Gawacha",
+          "artist": "Varinder Brar, Jyotica Tangri & Deep Jandu",
+          "start": "1:33",
+          "check": false,
+          "caption": "chain gawacha 🫶🏻\n\n🎧 chain gawacha - varinder brar & jyotica tangri\n\n#varinderbrar #punjabi #lyrics #punjabisongs #lostinlines",
+          "url": "https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-160000/reel.mp4"
+        }
+      ]
     }
   ],
   "decisions": {},
   "system": [
     {
       "k": "Publishing",
-      "v": "1 scheduled · 3 posted",
+      "v": "2 scheduled · 3 posted",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Review scores stored",
-      "v": "0 of 4",
+      "v": "0 of 5",
       "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
     {
       "k": "Rights",
-      "v": "4 unclear rights",
+      "v": "5 unclear rights",
       "level": "amber",
-      "note": "1 scheduled post(s) wait for your rights tap (card in Needs you). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
+      "note": "2 scheduled post(s) wait for your rights tap (card in Needs you). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
     {
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "5 queue items, 0 metric rows checked"
+      "note": "6 queue items, 0 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "9 calls today · 1 model(s) refused",
+      "v": "12 calls today · 2 model(s) refused",
       "level": "amber",
-      "note": "gemini-3.7-flash"
+      "note": "gemini-3.7-flash, gemini-3.8-flash"
     },
     {
       "k": "Job backup",
@@ -335,7 +387,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-15 16:10",
+      "v": "last ok 2026-12-15 16:14",
       "level": "ok",
       "note": ""
     },
@@ -619,15 +671,16 @@
     },
     "rights": {
       "by_risk": {
-        "medium": 4
+        "medium": 5
       },
       "by_permission": {
-        "UNCLEAR_RIGHTS": 4
+        "UNCLEAR_RIGHTS": 5
       },
       "missing_provenance": [],
       "expired": [],
       "waiting_ack": [
-        "20261215-160000"
+        "20261215-160000",
+        "20261215-162005"
       ],
       "acked": 3,
       "policy": "ack",

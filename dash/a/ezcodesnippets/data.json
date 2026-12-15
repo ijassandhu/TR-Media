@@ -30,8 +30,8 @@
     "yesterday": null,
     "needed": 47,
     "rate": 3.9,
-    "projected": 418,
-    "hoursOfData": 12.2
+    "projected": 414,
+    "hoursOfData": 12.3
   },
   "best": {
     "top": [
@@ -42,19 +42,27 @@
         "likes": 5,
         "views": 140,
         "permalink": "https://www.instagram.com/reel/Dg9Y2G6wnE2/"
+      },
+      {
+        "id": "20261215-161414",
+        "title": "Claude setup part 2 v3 (Bunty voice, 60 fps)",
+        "score": 0.0,
+        "likes": null,
+        "views": null,
+        "permalink": "https://www.instagram.com/reel/Dg92Yf7tnyi/"
       }
     ],
     "avg": {
       "reels": {
-        "n": 1,
-        "likes": 5.0,
-        "views": 140
+        "n": 2,
+        "likes": 2.5,
+        "views": 70
       }
     }
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797331472638,
+    "updatedTs": 1797331831532,
     "followers": 2,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -65,11 +73,11 @@
       }
     ],
     "daysLeft": 106,
-    "updated": "2026-12-15 16:14",
+    "updated": "2026-12-15 16:20",
     "stats": [
       {
         "k": "posted",
-        "v": 1
+        "v": 2
       },
       {
         "k": "scheduled",
@@ -248,16 +256,14 @@
     {
       "id": "20261215-161414",
       "kind": "reel",
-      "status": "draft",
+      "status": "posted",
       "n": 0,
       "not_before": "",
-      "posted": "",
-      "permalink": "",
+      "posted": "2026-12-15 16:20",
+      "permalink": "https://www.instagram.com/reel/Dg92Yf7tnyi/",
       "caption": "claude code se reels sab dikhate hain, setup koi nahi batata. ye raha asli setup 🛠️\ncomment \"SETUP\", setup + 4 copy-paste prompts ki pdf dm kar dunga\n\n1. tools: claude code (paid plan), node 22+, ffmpeg, hyperframes (free)\n2. folder: reel-maker/ ke andar reference/ aur reels/\n3. study: 5 pasand ki reels, claude rules playbook.md mein likhta hai\n4. banao: topic do, claude plan likhta hai, elevenlabs voice, hyperframes render\n5. review: 3 ai reviewers, weak nikla toh dobara\n\nai voice\n\n#claudeai #aitools #coding #techinhindi #ezcodesnippets",
       "title": "Claude setup part 2 v3 (Bunty voice, 60 fps)",
-      "media": {
-        "video": "media/20261215-161414.mp4"
-      },
+      "media": {},
       "thumb": "thumbs/20261215-161414.jpg",
       "perf": {},
       "perf_note": "",
@@ -340,13 +346,13 @@
     },
     {
       "k": "Publishing",
-      "v": "0 scheduled · 1 posted",
+      "v": "0 scheduled · 2 posted",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Review scores stored",
-      "v": "0 of 1",
+      "v": "1 of 2",
       "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
@@ -364,9 +370,9 @@
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "9 calls today · 1 model(s) refused",
+      "v": "12 calls today · 2 model(s) refused",
       "level": "amber",
-      "note": "gemini-3.7-flash"
+      "note": "gemini-3.7-flash, gemini-3.8-flash"
     },
     {
       "k": "Instagram login",
@@ -388,13 +394,13 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-15 16:10",
+      "v": "last ok 2026-12-15 16:20",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-15 16:10",
+      "v": "last ok 2026-12-15 16:14",
       "level": "ok",
       "note": ""
     },
