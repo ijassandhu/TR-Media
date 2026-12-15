@@ -480,10 +480,10 @@
     ],
     "today": 0,
     "yesterday": 0,
-    "needed": 309,
+    "needed": 330,
     "rate": 2.4,
-    "projected": 88,
-    "hoursOfData": 171.9
+    "projected": 86,
+    "hoursOfData": 172.2
   },
   "best": {
     "top": [
@@ -527,7 +527,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797359168185,
+    "updatedTs": 1797360039471,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -545,8 +545,8 @@
         "by": "31 Dec"
       }
     ],
-    "daysLeft": 16,
-    "updated": "2026-12-15 23:56",
+    "daysLeft": 15,
+    "updated": "2026-12-16 00:10",
     "stats": [
       {
         "k": "posted",
@@ -567,7 +567,7 @@
       },
       {
         "k": "needed / day",
-        "v": 309
+        "v": 330
       }
     ],
     "activity": [
@@ -1643,7 +1643,7 @@
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "20 calls today · 2 model(s) refused",
+      "v": "0 calls today · 2 model(s) refused",
       "level": "amber",
       "note": "gemini-3.7-flash, gemini-3.8-flash"
     },
@@ -1685,7 +1685,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-15 23:40",
+      "v": "last ok 2026-12-16 00:10",
       "level": "ok",
       "note": ""
     },
@@ -1697,7 +1697,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-15 23:40",
+      "v": "last ok 2026-12-15 23:56",
       "level": "ok",
       "note": ""
     },
@@ -2971,7 +2971,7 @@
       }
     },
     "next10": {
-      "at": "2026-12-15 23:06",
+      "at": "2026-12-16 00:10",
       "objective": "goal follows; per post shares > reach > saved; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "likes",
@@ -3168,8 +3168,8 @@
       "growth_pct_per_day": 7.21,
       "remaining": 4950,
       "progress_pct": 1.0,
-      "days_left": 17,
-      "needed_per_day": 291.2,
+      "days_left": 16,
+      "needed_per_day": 309.4,
       "on_pace": false,
       "attribution": "account-level only: per-post follows need the 'follows' metric (BLOCKED_BY_PERMISSION until the token has instagram_manage_insights); account growth is not split across posts"
     },

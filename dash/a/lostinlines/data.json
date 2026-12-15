@@ -3,7 +3,7 @@
     "series": [],
     "today": 0,
     "yesterday": null,
-    "needed": 47,
+    "needed": 48,
     "rate": null,
     "projected": null,
     "hoursOfData": 0
@@ -66,7 +66,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797359168247,
+    "updatedTs": 1797360039542,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -76,8 +76,8 @@
         "by": "2027-03-31"
       }
     ],
-    "daysLeft": 106,
-    "updated": "2026-12-15 23:56",
+    "daysLeft": 105,
+    "updated": "2026-12-16 00:10",
     "stats": [
       {
         "k": "posted",
@@ -98,7 +98,7 @@
       },
       {
         "k": "needed / day",
-        "v": 47
+        "v": 48
       }
     ],
     "activity": [
@@ -486,7 +486,7 @@
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "20 calls today · 2 model(s) refused",
+      "v": "0 calls today · 2 model(s) refused",
       "level": "amber",
       "note": "gemini-3.7-flash, gemini-3.8-flash"
     },
@@ -498,7 +498,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-15 23:40",
+      "v": "last ok 2026-12-15 23:56",
       "level": "ok",
       "note": ""
     },
@@ -647,7 +647,7 @@
       }
     },
     "next10": {
-      "at": "2026-12-15 23:06",
+      "at": "2026-12-16 00:10",
       "objective": "goal follows; per post views > shares > saved; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "likes",
