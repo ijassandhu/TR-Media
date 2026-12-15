@@ -58,8 +58,8 @@
     "yesterday": null,
     "needed": 47,
     "rate": 2.5,
-    "projected": 266,
-    "hoursOfData": 19.3
+    "projected": 264,
+    "hoursOfData": 19.4
   },
   "best": {
     "top": [
@@ -90,7 +90,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797356864148,
+    "updatedTs": 1797357335742,
     "followers": 2,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -101,7 +101,7 @@
       }
     ],
     "daysLeft": 106,
-    "updated": "2026-12-15 23:17",
+    "updated": "2026-12-15 23:25",
     "stats": [
       {
         "k": "posted",
