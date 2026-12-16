@@ -105,9 +105,9 @@
     "today": 2,
     "yesterday": 2,
     "needed": 48,
-    "rate": 2.4,
-    "projected": 252,
-    "hoursOfData": 40.7
+    "rate": 2.3,
+    "projected": 250,
+    "hoursOfData": 40.9
   },
   "best": {
     "top": [
@@ -146,7 +146,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797433840579,
+    "updatedTs": 1797434738764,
     "followers": 4,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -157,7 +157,7 @@
       }
     ],
     "daysLeft": 105,
-    "updated": "2026-12-16 20:40",
+    "updated": "2026-12-16 20:55",
     "stats": [
       {
         "k": "posted",
@@ -550,7 +550,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-16 20:26",
+      "v": "last ok 2026-12-16 20:40",
       "level": "ok",
       "note": ""
     },
@@ -988,7 +988,7 @@
       }
     },
     "next10": {
-      "at": "2026-12-16 19:49",
+      "at": "2026-12-16 20:55",
       "objective": "goal follows; per post not set; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": false,
       "metric": "likes",
