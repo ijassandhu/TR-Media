@@ -495,7 +495,7 @@
     "needed": 330,
     "rate": 2.3,
     "projected": 84,
-    "hoursOfData": 180.2
+    "hoursOfData": 180.4
   },
   "best": {
     "top": [
@@ -537,9 +537,15 @@
       }
     }
   },
-  "health": [],
+  "health": [
+    {
+      "level": "amber",
+      "id": "newsdraft-20261216-082457",
+      "msg": "News reel waiting for your OK: Livingstone bhi CSK ka deal chhodne wala hai. Open Posts > Drafts and tap approve before 11:25."
+    }
+  ],
   "summary": {
-    "updatedTs": 1797388835166,
+    "updatedTs": 1797389737954,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -558,7 +564,7 @@
       }
     ],
     "daysLeft": 15,
-    "updated": "2026-12-16 08:10",
+    "updated": "2026-12-16 08:25",
     "stats": [
       {
         "k": "posted",
@@ -1473,6 +1479,32 @@
       "note": "",
       "verdict": "",
       "error": ""
+    },
+    {
+      "id": "20261216-082457",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "liam livingstone csk ka 6 crore wala deal chhodkar psl jaane ki taiyari mein hai 🏏\nitne paise saamne ho to kya aap bhi league badal lete?\n\n#ipl #iplauction #csk #cricket #thodarelatable",
+      "title": "Livingstone bhi CSK ka deal chhodne wala hai",
+      "media": {
+        "video": "media/20261216-082457.mp4"
+      },
+      "thumb": "thumbs/20261216-082457.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
     }
   ],
   "asks": [
@@ -1643,7 +1675,7 @@
     },
     {
       "k": "Rights",
-      "v": "10 no permission · 4 licensed · 3 unclear rights · 3 original content",
+      "v": "10 no permission · 5 licensed · 3 unclear rights · 3 original content",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -1651,7 +1683,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "115 queue items, 11612 metric rows checked"
+      "note": "116 queue items, 11612 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -1709,7 +1741,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-16 08:06",
+      "v": "last ok 2026-12-16 08:10",
       "level": "ok",
       "note": ""
     },
@@ -3152,13 +3184,13 @@
     "rights": {
       "by_risk": {
         "high": 13,
-        "low": 7
+        "low": 8
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
         "NO_PERMISSION": 10,
-        "LICENSED": 4
+        "LICENSED": 5
       },
       "missing_provenance": [],
       "expired": [],
