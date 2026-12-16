@@ -557,7 +557,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797414917528,
+    "updatedTs": 1797414934542,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -1727,9 +1727,9 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-16 10:11",
-      "level": "amber",
-      "note": "no success for 5 h (expected every 1 h)"
+      "v": "last ok 2026-12-16 15:25",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Job trend_watch",
