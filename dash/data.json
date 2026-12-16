@@ -504,38 +504,42 @@
       {
         "t": "2026-12-16 16:00",
         "f": 50
+      },
+      {
+        "t": "2026-12-16 17:00",
+        "f": 52
       }
     ],
-    "today": 0,
+    "today": 2,
     "yesterday": 0,
     "needed": 330,
-    "rate": 2.2,
-    "projected": 82,
-    "hoursOfData": 189.2
+    "rate": 2.4,
+    "projected": 88,
+    "hoursOfData": 189.4
   },
   "best": {
     "top": [
       {
         "id": "20261212-034515",
         "title": "marvel made an india anthem for avengers doomsday",
-        "score": 9.0,
-        "likes": 9,
+        "score": 10.0,
+        "likes": 10,
         "views": null,
         "permalink": "https://www.instagram.com/reel/Dg3PAj1BD8G/"
       },
       {
         "id": "20261208-202244",
         "title": "Spam call (Hera Pheri)",
-        "score": 4.0,
-        "likes": 4,
+        "score": 5.0,
+        "likes": 5,
         "views": null,
         "permalink": "https://www.instagram.com/reel/DgsQrt4OFjr/"
       },
       {
         "id": "20261211-190913",
         "title": "K3G is back in theatres from today",
-        "score": 3.0,
-        "likes": 3,
+        "score": 4.0,
+        "likes": 4,
         "views": null,
         "permalink": "https://www.instagram.com/reel/Dgz5Bb_uwVX/"
       }
@@ -548,15 +552,15 @@
       },
       "reels": {
         "n": 16,
-        "likes": 1.4,
+        "likes": 2.5,
         "views": null
       }
     }
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797421235288,
-    "followers": 50,
+    "updatedTs": 1797422171478,
+    "followers": 52,
     "goal": 5000,
     "goalBy": "2026-12-31",
     "checkpoints": [
@@ -574,7 +578,7 @@
       }
     ],
     "daysLeft": 15,
-    "updated": "2026-12-16 17:10",
+    "updated": "2026-12-16 17:26",
     "stats": [
       {
         "k": "posted",
@@ -803,7 +807,7 @@
       "media": {},
       "thumb": "thumbs/20261208-202244.jpg",
       "perf": {
-        "likes": 4,
+        "likes": 5,
         "comments": 0
       },
       "perf_note": "no insights permission",
@@ -837,7 +841,7 @@
       "media": {},
       "thumb": "thumbs/20261208-202702.jpg",
       "perf": {
-        "likes": 1,
+        "likes": 2,
         "comments": 0
       },
       "perf_note": "no insights permission",
@@ -895,7 +899,7 @@
       "media": {},
       "thumb": "thumbs/20261209-080448.jpg",
       "perf": {
-        "likes": 0,
+        "likes": 1,
         "comments": 0
       },
       "perf_note": "no insights permission",
@@ -922,7 +926,7 @@
       "media": {},
       "thumb": "thumbs/20261209-150322.jpg",
       "perf": {
-        "likes": 1,
+        "likes": 2,
         "comments": 0
       },
       "perf_note": "no insights permission",
@@ -949,7 +953,7 @@
       "media": {},
       "thumb": "thumbs/20261209-150453.jpg",
       "perf": {
-        "likes": 0,
+        "likes": 1,
         "comments": 0
       },
       "perf_note": "no insights permission",
@@ -976,7 +980,7 @@
       "media": {},
       "thumb": "thumbs/20261209-165355.jpg",
       "perf": {
-        "likes": 2,
+        "likes": 3,
         "comments": 0
       },
       "perf_note": "no insights permission",
@@ -1003,7 +1007,7 @@
       "media": {},
       "thumb": "thumbs/20261210-155852.jpg",
       "perf": {
-        "likes": 1,
+        "likes": 2,
         "comments": 0
       },
       "perf_note": "no insights permission",
@@ -1030,7 +1034,7 @@
       "media": {},
       "thumb": "thumbs/20261211-184529.jpg",
       "perf": {
-        "likes": 0,
+        "likes": 1,
         "comments": 0
       },
       "perf_note": "no insights permission",
@@ -1066,7 +1070,7 @@
       "media": {},
       "thumb": "thumbs/20261211-190913.jpg",
       "perf": {
-        "likes": 3,
+        "likes": 4,
         "comments": 0
       },
       "perf_note": "no insights permission",
@@ -1102,7 +1106,7 @@
       "media": {},
       "thumb": "thumbs/20261211-192856.jpg",
       "perf": {
-        "likes": 1,
+        "likes": 2,
         "comments": 0
       },
       "perf_note": "no insights permission",
@@ -1138,7 +1142,7 @@
       "media": {},
       "thumb": "thumbs/20261212-034515.jpg",
       "perf": {
-        "likes": 9,
+        "likes": 10,
         "comments": 0
       },
       "perf_note": "no insights permission",
@@ -1175,7 +1179,7 @@
       "media": {},
       "thumb": "thumbs/20261212-201524.jpg",
       "perf": {
-        "likes": 0,
+        "likes": 1,
         "comments": 0
       },
       "perf_note": "no insights permission",
@@ -1300,7 +1304,7 @@
       "media": {},
       "thumb": "thumbs/20261213-230321.jpg",
       "perf": {
-        "likes": 0,
+        "likes": 1,
         "comments": 0
       },
       "perf_note": "no insights permission",
@@ -1345,7 +1349,7 @@
       "media": {},
       "thumb": "thumbs/20261214-165246.jpg",
       "perf": {
-        "likes": 0,
+        "likes": 1,
         "comments": 0
       },
       "perf_note": "no insights permission",
@@ -1420,7 +1424,7 @@
       "media": {},
       "thumb": "thumbs/20261215-122506.jpg",
       "perf": {
-        "likes": 0,
+        "likes": 2,
         "comments": 0
       },
       "perf_note": "no insights permission",
@@ -1458,7 +1462,7 @@
       "media": {},
       "thumb": "thumbs/20261215-141317.jpg",
       "perf": {
-        "likes": 1,
+        "likes": 2,
         "comments": 0
       },
       "perf_note": "no insights permission",
@@ -1667,7 +1671,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "118 queue items, 12288 metric rows checked"
+      "note": "118 queue items, 12457 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -1701,15 +1705,15 @@
     },
     {
       "k": "Job insights",
-      "v": "last ok 2026-12-16 16:25",
+      "v": "last ok 2026-12-16 17:25",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job news",
       "v": "last ok 2026-12-15 15:21",
-      "level": "ok",
-      "note": ""
+      "level": "amber",
+      "note": "no success for 26 h (expected every 26 h)"
     },
     {
       "k": "Job post_due",
@@ -1725,7 +1729,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-16 16:55",
+      "v": "last ok 2026-12-16 17:10",
       "level": "ok",
       "note": ""
     },
@@ -2841,98 +2845,98 @@
       "followers_count": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-16 16:25",
-        "last_ok": "2026-12-16 16:25",
+        "checked": "2026-12-16 17:25",
+        "last_ok": "2026-12-16 17:25",
         "needs": "instagram_basic"
       },
       "views": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-16 16:25",
+        "checked": "2026-12-16 17:25",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reach": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-16 16:25",
+        "checked": "2026-12-16 17:25",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "shares": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-16 16:25",
+        "checked": "2026-12-16 17:25",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "saved": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-16 16:25",
+        "checked": "2026-12-16 17:25",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "total_interactions": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-16 16:25",
+        "checked": "2026-12-16 17:25",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "follows": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-16 16:25",
+        "checked": "2026-12-16 17:25",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "profile_visits": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-16 16:25",
+        "checked": "2026-12-16 17:25",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "likes": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-16 16:25",
-        "last_ok": "2026-12-16 16:25",
+        "checked": "2026-12-16 17:25",
+        "last_ok": "2026-12-16 17:25",
         "needs": "instagram_manage_insights"
       },
       "comments": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-16 16:25",
-        "last_ok": "2026-12-16 16:25",
+        "checked": "2026-12-16 17:25",
+        "last_ok": "2026-12-16 17:25",
         "needs": "instagram_manage_insights"
       },
       "ig_reels_avg_watch_time": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-16 16:25",
+        "checked": "2026-12-16 17:25",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "ig_reels_video_view_total_time": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-16 16:25",
+        "checked": "2026-12-16 17:25",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reels_skip_rate": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-16 16:25",
+        "checked": "2026-12-16 17:25",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reach_by_follow_type": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-16 16:25",
+        "checked": "2026-12-16 17:25",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       }
@@ -3019,7 +3023,7 @@
       }
     },
     "next10": {
-      "at": "2026-12-16 16:25",
+      "at": "2026-12-16 17:26",
       "objective": "goal follows; per post shares > reach > saved; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "likes",
@@ -3204,20 +3208,20 @@
       "unlicensed_pending": 2
     },
     "followers": {
-      "current": 50,
-      "at": "2026-12-16 16:25",
+      "current": 52,
+      "at": "2026-12-16 17:25",
       "goal": 5000,
       "goal_by": "2026-12-31",
-      "history_days": 7.8,
-      "net_1d": 0,
-      "net_7d": 17,
+      "history_days": 7.9,
+      "net_1d": 2,
+      "net_7d": 15,
       "net_30d": null,
-      "avg_per_day": 2.2,
-      "growth_pct_per_day": 6.57,
-      "remaining": 4950,
+      "avg_per_day": 2.4,
+      "growth_pct_per_day": 7.31,
+      "remaining": 4948,
       "progress_pct": 1.0,
       "days_left": 16,
-      "needed_per_day": 309.4,
+      "needed_per_day": 309.2,
       "on_pace": false,
       "attribution": "account-level only: per-post follows need the 'follows' metric (BLOCKED_BY_PERMISSION until the token has instagram_manage_insights); account growth is not split across posts"
     },
