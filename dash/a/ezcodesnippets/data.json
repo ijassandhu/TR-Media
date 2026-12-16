@@ -122,8 +122,8 @@
     "yesterday": 2,
     "needed": 48,
     "rate": 2.1,
-    "projected": 224,
-    "hoursOfData": 45.4
+    "projected": 223,
+    "hoursOfData": 45.7
   },
   "best": {
     "top": [
@@ -162,7 +162,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797450935796,
+    "updatedTs": 1797451857690,
     "followers": 4,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -173,7 +173,7 @@
       }
     ],
     "daysLeft": 104,
-    "updated": "2026-12-17 01:25",
+    "updated": "2026-12-17 01:40",
     "stats": [
       {
         "k": "posted",
@@ -500,6 +500,14 @@
       "button": "Send score",
       "input": "score 1-10 + why",
       "done": false
+    },
+    {
+      "id": "rate-20261216-010240",
+      "title": "Rate it 1-10: Skydive v5 (OpenAI launch footage, Bunty voice, 60 fps)",
+      "body": "Posted 2026-12-16 01:29. https://www.instagram.com/reel/Dg-1RR4s2pw/ Your honest score teaches the page what you like (the judge agents are often wrong about humour). One number, plus one word why if you want.",
+      "button": "Send score",
+      "input": "score 1-10 + why",
+      "done": false
     }
   ],
   "decisions": {},
@@ -566,7 +574,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-17 01:10",
+      "v": "last ok 2026-12-17 01:25",
       "level": "ok",
       "note": ""
     },
@@ -1004,7 +1012,7 @@
       }
     },
     "next10": {
-      "at": "2026-12-17 00:25",
+      "at": "2026-12-17 01:40",
       "objective": "goal follows; per post not set; measuring views as a stand-in (the others are not available yet)",
       "objective_configured": false,
       "metric": "views",
