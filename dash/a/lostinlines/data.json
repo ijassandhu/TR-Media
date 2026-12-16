@@ -63,10 +63,15 @@
       "level": "amber",
       "id": "lostinlines-norev-20261215-163757",
       "msg": "No stored review score: Laare - Mankirt Aulakh, Avvy Sra, Saabi Bhinder & Hashmat Sultana (postmeta.py review)"
+    },
+    {
+      "level": "amber",
+      "id": "lostinlines-norev-20261216-083056",
+      "msg": "No stored review score: Charmer - Diljit Dosanjh, Avvy Sra & Raj Ranjodh (postmeta.py review)"
     }
   ],
   "summary": {
-    "updatedTs": 1797389778075,
+    "updatedTs": 1797390640317,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -77,7 +82,7 @@
       }
     ],
     "daysLeft": 105,
-    "updated": "2026-12-16 08:26",
+    "updated": "2026-12-16 08:40",
     "stats": [
       {
         "k": "posted",
@@ -85,7 +90,7 @@
       },
       {
         "k": "scheduled",
-        "v": 4
+        "v": 5
       },
       {
         "k": "deleted",
@@ -333,6 +338,32 @@
       "note": "",
       "verdict": "",
       "error": ""
+    },
+    {
+      "id": "20261216-083056",
+      "kind": "reel",
+      "status": "approved",
+      "n": 0,
+      "not_before": "2026-12-22 19:30",
+      "posted": "",
+      "permalink": "",
+      "caption": "charmer 🫶🏻\n\n🎧 charmer - diljit dosanjh\n\n#diljitdosanjh #punjabi #lyrics #punjabisongs #lostinlines",
+      "title": "Charmer - Diljit Dosanjh, Avvy Sra & Raj Ranjodh",
+      "media": {
+        "video": "media/20261216-083056.mp4"
+      },
+      "thumb": "thumbs/20261216-083056.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
     }
   ],
   "asks": [
@@ -405,8 +436,8 @@
     },
     {
       "id": "batch-bloop.burp-12151616",
-      "title": "Schedule 4 lyric reel(s) in Instagram (about 8 min)",
-      "body": "In the Instagram app, for each reel: new reel, pick the video, Audio, search the song, set the start, music 100 %, paste the caption, Advanced settings, Schedule, set the date and time. 1. Fri 18 Dec 19:30: Chain Gawacha - Varinder Brar, Jyotica Tangri & Deep Jandu, Use audio from 1:33. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-160000/reel.mp4 Caption: chain gawacha 🫶🏻 /  / 🎧 chain gawacha - varinder brar & jyotica tangri /  / #varinderbrar #punjabi #lyrics #punjabisongs #lostinlines || 2. Sat 19 Dec 19:30: LAAVAN - Jasmine Sandlas & Mofusion, Use audio from 0:15 [check its lines on its own card first]. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-162005/reel.mp4 Caption: laavan 🫶🏻 /  / 🎧 laavan - jasmine sandlas & mofusion /  / #jasminesandlas #punjabi #lyrics #punjabisongs #lostinlines || 3. Sun 20 Dec 19:30: Banere Te - Amrinder Gill & Raj Ranjodh, Use audio from 0:33. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-163154/reel.mp4 Caption: banere te 🫶🏻 /  / 🎧 banere te - amrinder gill & raj ranjodh /  / #amrindergill #punjabi #lyrics #punjabisongs #lostinlines || 4. Mon 21 Dec 19:30: Laare - Mankirt Aulakh, Avvy Sra, Saabi Bhinder & Hashmat Sultana, Use audio from 0:52. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-163757/reel.mp4 Caption: laare 🫶🏻 /  / 🎧 laare - mankirt aulakh ft. hashmat sultana /  / #mankirtaulakh #punjabi #lyrics #punjabisongs #lostinlines || Reply: scheduled (all done) | skip N (drop reel N).",
+      "title": "Schedule 5 lyric reel(s) in Instagram (about 10 min)",
+      "body": "In the Instagram app, for each reel: new reel, pick the video, Audio, search the song, set the start, music 100 %, paste the caption, Advanced settings, Schedule, set the date and time. 1. Fri 18 Dec 19:30: Chain Gawacha - Varinder Brar, Jyotica Tangri & Deep Jandu, Use audio from 1:33. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-160000/reel.mp4 Caption: chain gawacha 🫶🏻 /  / 🎧 chain gawacha - varinder brar & jyotica tangri /  / #varinderbrar #punjabi #lyrics #punjabisongs #lostinlines || 2. Sat 19 Dec 19:30: LAAVAN - Jasmine Sandlas & Mofusion, Use audio from 0:15 [check its lines on its own card first]. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-162005/reel.mp4 Caption: laavan 🫶🏻 /  / 🎧 laavan - jasmine sandlas & mofusion /  / #jasminesandlas #punjabi #lyrics #punjabisongs #lostinlines || 3. Sun 20 Dec 19:30: Banere Te - Amrinder Gill & Raj Ranjodh, Use audio from 0:33. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-163154/reel.mp4 Caption: banere te 🫶🏻 /  / 🎧 banere te - amrinder gill & raj ranjodh /  / #amrindergill #punjabi #lyrics #punjabisongs #lostinlines || 4. Mon 21 Dec 19:30: Laare - Mankirt Aulakh, Avvy Sra, Saabi Bhinder & Hashmat Sultana, Use audio from 0:52. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-163757/reel.mp4 Caption: laare 🫶🏻 /  / 🎧 laare - mankirt aulakh ft. hashmat sultana /  / #mankirtaulakh #punjabi #lyrics #punjabisongs #lostinlines || 5. Tue 22 Dec 19:30: Charmer - Diljit Dosanjh, Avvy Sra & Raj Ranjodh, Use audio from 0:21. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261216-083056/reel.mp4 Caption: charmer 🫶🏻 /  / 🎧 charmer - diljit dosanjh /  / #diljitdosanjh #punjabi #lyrics #punjabisongs #lostinlines || Reply: scheduled (all done) | skip N (drop reel N).",
       "button": "Answer",
       "input": "scheduled / skip N",
       "done": false,
@@ -454,6 +485,17 @@
           "check": false,
           "caption": "laare 🫶🏻\n\n🎧 laare - mankirt aulakh ft. hashmat sultana\n\n#mankirtaulakh #punjabi #lyrics #punjabisongs #lostinlines",
           "url": "https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-163757/reel.mp4"
+        },
+        {
+          "n": 5,
+          "when": "Tue 22 Dec",
+          "time": "19:30",
+          "song": "Charmer",
+          "artist": "Diljit Dosanjh, Avvy Sra & Raj Ranjodh",
+          "start": "0:21",
+          "check": false,
+          "caption": "charmer 🫶🏻\n\n🎧 charmer - diljit dosanjh\n\n#diljitdosanjh #punjabi #lyrics #punjabisongs #lostinlines",
+          "url": "https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261216-083056/reel.mp4"
         }
       ]
     }
@@ -462,31 +504,31 @@
   "system": [
     {
       "k": "Publishing",
-      "v": "4 scheduled · 3 posted",
+      "v": "5 scheduled · 3 posted",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Review scores stored",
-      "v": "0 of 7",
+      "v": "0 of 8",
       "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
     {
       "k": "Rights",
-      "v": "7 unclear rights",
+      "v": "8 unclear rights",
       "level": "amber",
-      "note": "4 scheduled post(s) wait for your rights tap (card in Needs you). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
+      "note": "5 scheduled post(s) wait for your rights tap (card in Needs you). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
     {
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "8 queue items, 0 metric rows checked"
+      "note": "9 queue items, 0 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "0 calls today · 2 model(s) refused",
+      "v": "3 calls today · 2 model(s) refused",
       "level": "amber",
       "note": "gemini-3.7-flash, gemini-3.8-flash"
     },
@@ -815,10 +857,10 @@
     },
     "rights": {
       "by_risk": {
-        "medium": 7
+        "medium": 8
       },
       "by_permission": {
-        "UNCLEAR_RIGHTS": 7
+        "UNCLEAR_RIGHTS": 8
       },
       "missing_provenance": [],
       "expired": [],
@@ -826,7 +868,8 @@
         "20261215-160000",
         "20261215-162005",
         "20261215-163154",
-        "20261215-163757"
+        "20261215-163757",
+        "20261216-083056"
       ],
       "acked": 3,
       "policy": "ack",
