@@ -551,18 +551,13 @@
   },
   "health": [
     {
-      "level": "amber",
-      "id": "newsdraft-20261216-153454",
-      "msg": "News reel waiting for your OK: KKR ne Pathirana chhoda tha. Open Posts > Drafts and tap approve before 18:35."
-    },
-    {
       "level": "red",
       "id": "sys-job-react",
       "msg": "Job react: last run error: TimeoutExpired: Command '['C:\\\\Users\\\\91623\\\\.local\\\\bin\\\\claude.EXE', '-p', 'You are the "
     }
   ],
   "summary": {
-    "updatedTs": 1797415838245,
+    "updatedTs": 1797415927359,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -581,7 +576,7 @@
       }
     ],
     "daysLeft": 15,
-    "updated": "2026-12-16 15:40",
+    "updated": "2026-12-16 15:42",
     "stats": [
       {
         "k": "posted",
@@ -1496,32 +1491,6 @@
       "note": "",
       "verdict": "",
       "error": ""
-    },
-    {
-      "id": "20261216-153454",
-      "kind": "reel",
-      "status": "draft",
-      "n": 0,
-      "not_before": "",
-      "posted": "",
-      "permalink": "",
-      "caption": "matheesha pathirana ipl ka sabse mehenga player ban gaya, mumbai indians ne 28 crore diye 💰\naapko ye paisa sahi laga ya thoda zyada?\n\n#iplauction #ipl2027 #pathirana #mumbaiindians #thodarelatable",
-      "title": "KKR ne Pathirana chhoda tha",
-      "media": {
-        "video": "media/20261216-153454.mp4"
-      },
-      "thumb": "thumbs/20261216-153454.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": null,
-      "trial": false,
-      "bank": "",
-      "film": false,
-      "hold_reason": "",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
     }
   ],
   "asks": [
@@ -1692,7 +1661,7 @@
     },
     {
       "k": "Rights",
-      "v": "10 no permission · 5 licensed · 3 unclear rights · 3 original content",
+      "v": "10 no permission · 4 licensed · 3 unclear rights · 3 original content",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -1758,7 +1727,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-16 15:25",
+      "v": "last ok 2026-12-16 15:40",
       "level": "ok",
       "note": ""
     },
@@ -3221,13 +3190,13 @@
     "rights": {
       "by_risk": {
         "high": 13,
-        "low": 8
+        "low": 7
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
         "NO_PERMISSION": 10,
-        "LICENSED": 5
+        "LICENSED": 4
       },
       "missing_provenance": [],
       "expired": [],
