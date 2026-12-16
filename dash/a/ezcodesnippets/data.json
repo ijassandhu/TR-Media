@@ -76,23 +76,27 @@
       {
         "t": "2026-12-16 10:00",
         "f": 2
+      },
+      {
+        "t": "2026-12-16 15:00",
+        "f": 2
       }
     ],
     "today": 0,
     "yesterday": 2,
     "needed": 48,
-    "rate": 1.6,
-    "projected": 169,
-    "hoursOfData": 30.2
+    "rate": 1.4,
+    "projected": 144,
+    "hoursOfData": 35.4
   },
   "best": {
     "top": [
       {
         "id": "20261214-235530",
         "title": "6 AI agents map v6 (approved preview, Bunty voice, 60 fps)",
-        "score": 45.8,
+        "score": 45.9,
         "likes": 5,
-        "views": 184,
+        "views": 185,
         "permalink": "https://www.instagram.com/reel/Dg9Y2G6wnE2/"
       },
       {
@@ -100,7 +104,7 @@
         "title": "Skydive v5 (OpenAI launch footage, Bunty voice, 60 fps)",
         "score": 8.2,
         "likes": 3,
-        "views": 118,
+        "views": 119,
         "permalink": "https://www.instagram.com/reel/Dg-1RR4s2pw/"
       },
       {
@@ -116,13 +120,13 @@
       "reels": {
         "n": 3,
         "likes": 3.0,
-        "views": 143
+        "views": 144
       }
     }
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797396057060,
+    "updatedTs": 1797414918569,
     "followers": 2,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -133,7 +137,7 @@
       }
     ],
     "daysLeft": 105,
-    "updated": "2026-12-16 10:10",
+    "updated": "2026-12-16 15:25",
     "stats": [
       {
         "k": "posted",
@@ -295,7 +299,7 @@
       "media": {},
       "thumb": "thumbs/20261214-235530.jpg",
       "perf": {
-        "views": 184,
+        "views": 185,
         "reach": 138,
         "likes": 5,
         "comments": 6,
@@ -363,8 +367,8 @@
       "media": {},
       "thumb": "thumbs/20261216-010240.jpg",
       "perf": {
-        "views": 118,
-        "reach": 109,
+        "views": 119,
+        "reach": 110,
         "likes": 3,
         "comments": 0,
         "shares": 0,
@@ -444,6 +448,14 @@
       "button": "Answer",
       "input": "e.g. shares reach saves",
       "done": false
+    },
+    {
+      "id": "rate-20261214-235530",
+      "title": "Rate it 1-10: 6 AI agents map v6 (approved preview, Bunty voice, 60 fps)",
+      "body": "Posted 2026-12-15 12:02. https://www.instagram.com/reel/Dg9Y2G6wnE2/ Your honest score teaches the page what you like (the judge agents are often wrong about humour). One number, plus one word why if you want.",
+      "button": "Send score",
+      "input": "score 1-10 + why",
+      "done": false
     }
   ],
   "decisions": {},
@@ -476,7 +488,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "8 queue items, 370 metric rows checked"
+      "note": "8 queue items, 400 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -498,21 +510,21 @@
     },
     {
       "k": "Job insights",
-      "v": "last ok 2026-12-16 10:10",
+      "v": "last ok 2026-12-16 15:25",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-16 10:00",
+      "v": "last ok 2026-12-16 15:18",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-16 09:55",
-      "level": "ok",
-      "note": ""
+      "v": "last ok 2026-12-16 10:11",
+      "level": "amber",
+      "note": "no success for 5 h (expected every 1 h)"
     },
     {
       "k": "Backup",
@@ -540,111 +552,343 @@
     }
   ],
   "intel": {
-    "at": "2026-12-16 08:06",
+    "at": "2026-12-16 15:25",
     "metric": "likes",
-    "baseline": null,
+    "baseline": 3.0,
     "posted": 3,
-    "comparable": 0,
+    "comparable": 2,
     "strategy": [
-      "Not enough comparable posts for strategy claims (0 of 10 needed). Keep the format mix steady and make sure every post gets numbers (insights permission or logs).",
+      "Not enough comparable posts for strategy claims (2 of 10 needed). Keep the format mix steady and make sure every post gets numbers (insights permission or logs).",
       "Comparing on likes only: views/reach/shares are not available yet, so reach-based conclusions are not possible."
     ],
     "disagreements": [],
-    "groups": {},
+    "groups": {
+      "category": {
+        "how-we-make": {
+          "n": 2,
+          "median_ratio": 1.0,
+          "mean_ratio": 1.0,
+          "iqr": 0.67,
+          "cv": 0.67,
+          "noisy": false,
+          "within_family": false,
+          "label": "too few"
+        }
+      },
+      "hook_type": {
+        "?": {
+          "n": 2,
+          "median_ratio": 1.0,
+          "mean_ratio": 1.0,
+          "iqr": 0.67,
+          "cv": 0.67,
+          "noisy": false,
+          "within_family": false,
+          "label": "too few"
+        }
+      },
+      "humour_type": {
+        "?": {
+          "n": 2,
+          "median_ratio": 1.0,
+          "mean_ratio": 1.0,
+          "iqr": 0.67,
+          "cv": 0.67,
+          "noisy": false,
+          "within_family": false,
+          "label": "too few"
+        }
+      },
+      "format_kind": {
+        "explainer-map": {
+          "n": 1,
+          "median_ratio": 1.67,
+          "mean_ratio": 1.67,
+          "iqr": 0.0,
+          "cv": 0.0,
+          "noisy": false,
+          "within_family": false,
+          "label": "too few"
+        },
+        "explainer-steps": {
+          "n": 1,
+          "median_ratio": 0.33,
+          "mean_ratio": 0.33,
+          "iqr": 0.0,
+          "cv": 0.0,
+          "noisy": false,
+          "within_family": false,
+          "label": "too few"
+        }
+      },
+      "slot": {
+        "12h": {
+          "n": 1,
+          "median_ratio": 1.67,
+          "mean_ratio": 1.67,
+          "iqr": 0.0,
+          "cv": 0.0,
+          "noisy": false,
+          "within_family": false,
+          "label": "too few"
+        },
+        "16h": {
+          "n": 1,
+          "median_ratio": 0.33,
+          "mean_ratio": 0.33,
+          "iqr": 0.0,
+          "cv": 0.0,
+          "noisy": false,
+          "within_family": false,
+          "label": "too few"
+        }
+      },
+      "length": {
+        "?": {
+          "n": 2,
+          "median_ratio": 1.0,
+          "mean_ratio": 1.0,
+          "iqr": 0.67,
+          "cv": 0.67,
+          "noisy": false,
+          "within_family": false,
+          "label": "too few"
+        }
+      },
+      "timing": {
+        "evergreen": {
+          "n": 2,
+          "median_ratio": 1.0,
+          "mean_ratio": 1.0,
+          "iqr": 0.67,
+          "cv": 0.67,
+          "noisy": false,
+          "within_family": false,
+          "label": "too few"
+        }
+      },
+      "trial": {
+        "regular": {
+          "n": 2,
+          "median_ratio": 1.0,
+          "mean_ratio": 1.0,
+          "iqr": 0.67,
+          "cv": 0.67,
+          "noisy": false,
+          "within_family": false,
+          "label": "too few"
+        }
+      },
+      "emotion": {
+        "?": {
+          "n": 2,
+          "median_ratio": 1.0,
+          "mean_ratio": 1.0,
+          "iqr": 0.67,
+          "cv": 0.67,
+          "noisy": false,
+          "within_family": false,
+          "label": "too few"
+        }
+      },
+      "segment": {
+        "?": {
+          "n": 2,
+          "median_ratio": 1.0,
+          "mean_ratio": 1.0,
+          "iqr": 0.67,
+          "cv": 0.67,
+          "noisy": false,
+          "within_family": false,
+          "label": "too few"
+        }
+      },
+      "audio": {
+        "?": {
+          "n": 2,
+          "median_ratio": 1.0,
+          "mean_ratio": 1.0,
+          "iqr": 0.67,
+          "cv": 0.67,
+          "noisy": false,
+          "within_family": false,
+          "label": "too few"
+        }
+      },
+      "source": {
+        "original_content": {
+          "n": 2,
+          "median_ratio": 1.0,
+          "mean_ratio": 1.0,
+          "iqr": 0.67,
+          "cv": 0.67,
+          "noisy": false,
+          "within_family": false,
+          "label": "too few"
+        }
+      },
+      "weekday": {
+        "Tue": {
+          "n": 2,
+          "median_ratio": 1.0,
+          "mean_ratio": 1.0,
+          "iqr": 0.67,
+          "cv": 0.67,
+          "noisy": false,
+          "within_family": false,
+          "label": "too few"
+        }
+      },
+      "joke_structure": {
+        "?": {
+          "n": 2,
+          "median_ratio": 1.0,
+          "mean_ratio": 1.0,
+          "iqr": 0.67,
+          "cv": 0.67,
+          "noisy": false,
+          "within_family": false,
+          "label": "too few"
+        }
+      },
+      "caption_structure": {
+        "statement+none": {
+          "n": 2,
+          "median_ratio": 1.0,
+          "mean_ratio": 1.0,
+          "iqr": 0.67,
+          "cv": 0.67,
+          "noisy": false,
+          "within_family": false,
+          "label": "too few"
+        }
+      }
+    },
     "experiments": [],
     "recs": [],
     "fatigue": {
       "account": "ezcodesnippets",
       "repetition": [],
       "performance": [],
-      "measured": 0
+      "measured": 2
     },
     "objective": "goal follows; per post not set; measuring likes as a stand-in (the others are not available yet)",
-    "baselines": {},
+    "baselines": {
+      "explainer-map|regular": {
+        "n": 1,
+        "median": 5.0,
+        "mean": 5.0,
+        "q1": 5.0,
+        "q3": 5.0,
+        "iqr": 0.0,
+        "cv": 0.0,
+        "own": false
+      },
+      "explainer-steps|regular": {
+        "n": 1,
+        "median": 1.0,
+        "mean": 1.0,
+        "q1": 1.0,
+        "q3": 1.0,
+        "iqr": 0.0,
+        "cv": 0.0,
+        "own": false
+      },
+      "account|regular": {
+        "n": 2,
+        "median": 3.0,
+        "mean": 3.0,
+        "q1": 2.0,
+        "q3": 4.0,
+        "iqr": 2.0,
+        "cv": 0.67,
+        "own": true
+      }
+    },
     "declining": [],
     "metric_sources": {
       "followers_count": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-16 10:10",
-        "last_ok": "2026-12-16 10:10",
+        "checked": "2026-12-16 15:25",
+        "last_ok": "2026-12-16 15:25",
         "needs": "instagram_basic"
       },
       "reach_by_follow_type": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-16 10:10",
-        "last_ok": "2026-12-16 10:10",
+        "checked": "2026-12-16 15:25",
+        "last_ok": "2026-12-16 15:25",
         "needs": "instagram_manage_insights"
       },
       "views": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-16 10:10",
-        "last_ok": "2026-12-16 10:10",
+        "checked": "2026-12-16 15:25",
+        "last_ok": "2026-12-16 15:25",
         "needs": "instagram_manage_insights"
       },
       "reach": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-16 10:10",
-        "last_ok": "2026-12-16 10:10",
+        "checked": "2026-12-16 15:25",
+        "last_ok": "2026-12-16 15:25",
         "needs": "instagram_manage_insights"
       },
       "likes": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-16 10:10",
-        "last_ok": "2026-12-16 10:10",
+        "checked": "2026-12-16 15:25",
+        "last_ok": "2026-12-16 15:25",
         "needs": "instagram_manage_insights"
       },
       "comments": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-16 10:10",
-        "last_ok": "2026-12-16 10:10",
+        "checked": "2026-12-16 15:25",
+        "last_ok": "2026-12-16 15:25",
         "needs": "instagram_manage_insights"
       },
       "shares": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-16 10:10",
-        "last_ok": "2026-12-16 10:10",
+        "checked": "2026-12-16 15:25",
+        "last_ok": "2026-12-16 15:25",
         "needs": "instagram_manage_insights"
       },
       "saved": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-16 10:10",
-        "last_ok": "2026-12-16 10:10",
+        "checked": "2026-12-16 15:25",
+        "last_ok": "2026-12-16 15:25",
         "needs": "instagram_manage_insights"
       },
       "total_interactions": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-16 10:10",
-        "last_ok": "2026-12-16 10:10",
+        "checked": "2026-12-16 15:25",
+        "last_ok": "2026-12-16 15:25",
         "needs": "instagram_manage_insights"
       },
       "ig_reels_avg_watch_time": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-16 10:10",
-        "last_ok": "2026-12-16 10:10",
+        "checked": "2026-12-16 15:25",
+        "last_ok": "2026-12-16 15:25",
         "needs": "instagram_manage_insights"
       },
       "ig_reels_video_view_total_time": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-16 10:10",
-        "last_ok": "2026-12-16 10:10",
+        "checked": "2026-12-16 15:25",
+        "last_ok": "2026-12-16 15:25",
         "needs": "instagram_manage_insights"
       },
       "reels_skip_rate": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-16 10:10",
-        "last_ok": "2026-12-16 10:10",
+        "checked": "2026-12-16 15:25",
+        "last_ok": "2026-12-16 15:25",
         "needs": "instagram_manage_insights"
       }
     },
@@ -655,14 +899,14 @@
         "judge": {
           "n": 2,
           "n_with_human": 0,
-          "n_with_audience": 0,
+          "n_with_audience": 1,
           "spread": {
             "min": 5.0,
             "median": 5.25,
             "max": 5.5
           },
           "human_note": "needs 5 posts with both a judge score and your score (has 0)",
-          "audience_note": "needs 5 measured posts with a judge score (has 0)"
+          "audience_note": "needs 5 measured posts with a judge score (has 1)"
         },
         "hook": {
           "n": 0,
@@ -716,11 +960,11 @@
       }
     },
     "next10": {
-      "at": "2026-12-16 09:10",
+      "at": "2026-12-16 15:25",
       "objective": "goal follows; per post not set; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": false,
       "metric": "likes",
-      "measured": 1,
+      "measured": 2,
       "mix": {
         "scheduled": 0,
         "trend": 0,
@@ -732,7 +976,7 @@
       "slots": [
         {
           "n": 1,
-          "slot": "2026-12-16 13:00",
+          "slot": "2026-12-16 19:30",
           "kind": "explore",
           "category": "bollywood",
           "topic": null,
@@ -747,7 +991,7 @@
         },
         {
           "n": 2,
-          "slot": "2026-12-16 19:30",
+          "slot": "2026-12-16 22:30",
           "kind": "explore",
           "category": "college",
           "topic": null,
@@ -762,7 +1006,7 @@
         },
         {
           "n": 3,
-          "slot": "2026-12-16 22:30",
+          "slot": "2026-12-17 13:00",
           "kind": "explore",
           "category": "cricket",
           "topic": null,
@@ -777,7 +1021,7 @@
         },
         {
           "n": 4,
-          "slot": "2026-12-17 13:00",
+          "slot": "2026-12-17 19:30",
           "kind": "explore",
           "category": "everyday",
           "topic": null,
@@ -792,7 +1036,7 @@
         },
         {
           "n": 5,
-          "slot": "2026-12-17 19:30",
+          "slot": "2026-12-17 22:30",
           "kind": "explore",
           "category": "family",
           "topic": null,
@@ -807,7 +1051,7 @@
         },
         {
           "n": 6,
-          "slot": "2026-12-17 22:30",
+          "slot": "2026-12-18 13:00",
           "kind": "explore",
           "category": "festival",
           "topic": null,
@@ -822,7 +1066,7 @@
         },
         {
           "n": 7,
-          "slot": "2026-12-18 13:00",
+          "slot": "2026-12-18 19:30",
           "kind": "explore",
           "category": "food",
           "topic": null,
@@ -837,7 +1081,7 @@
         },
         {
           "n": 8,
-          "slot": "2026-12-18 19:30",
+          "slot": "2026-12-18 22:30",
           "kind": "explore",
           "category": "friends",
           "topic": null,
@@ -852,7 +1096,7 @@
         },
         {
           "n": 9,
-          "slot": "2026-12-18 22:30",
+          "slot": "2026-12-19 13:00",
           "kind": "explore",
           "category": "money",
           "topic": null,
@@ -867,7 +1111,7 @@
         },
         {
           "n": 10,
-          "slot": "2026-12-19 13:00",
+          "slot": "2026-12-19 19:30",
           "kind": "explore",
           "category": "motivation",
           "topic": null,
@@ -900,14 +1144,14 @@
     },
     "followers": {
       "current": 2,
-      "at": "2026-12-16 10:10",
+      "at": "2026-12-16 15:25",
       "goal": 5000,
       "goal_by": "2027-03-31",
-      "history_days": 1.2,
-      "net_1d": 2,
+      "history_days": 1.4,
+      "net_1d": 0,
       "net_7d": null,
       "net_30d": null,
-      "avg_per_day": 1.6,
+      "avg_per_day": 1.4,
       "growth_pct_per_day": null,
       "remaining": 4998,
       "progress_pct": 0.0,

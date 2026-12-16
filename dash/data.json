@@ -496,14 +496,18 @@
       {
         "t": "2026-12-16 10:00",
         "f": 50
+      },
+      {
+        "t": "2026-12-16 15:00",
+        "f": 50
       }
     ],
     "today": 0,
     "yesterday": 0,
     "needed": 330,
     "rate": 2.2,
-    "projected": 84,
-    "hoursOfData": 182.2
+    "projected": 83,
+    "hoursOfData": 187.4
   },
   "best": {
     "top": [
@@ -545,9 +549,15 @@
       }
     }
   },
-  "health": [],
+  "health": [
+    {
+      "level": "red",
+      "id": "sys-job-react",
+      "msg": "Job react: last run error: TimeoutExpired: Command '['C:\\\\Users\\\\91623\\\\.local\\\\bin\\\\claude.EXE', '-p', 'You are the "
+    }
+  ],
   "summary": {
-    "updatedTs": 1797396056926,
+    "updatedTs": 1797414917528,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -566,7 +576,7 @@
       }
     ],
     "daysLeft": 15,
-    "updated": "2026-12-16 10:10",
+    "updated": "2026-12-16 15:25",
     "stats": [
       {
         "k": "posted",
@@ -1659,7 +1669,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "116 queue items, 11950 metric rows checked"
+      "note": "116 queue items, 12119 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -1693,7 +1703,7 @@
     },
     {
       "k": "Job insights",
-      "v": "last ok 2026-12-16 10:10",
+      "v": "last ok 2026-12-16 15:25",
       "level": "ok",
       "note": ""
     },
@@ -1705,25 +1715,25 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-16 10:00",
+      "v": "last ok 2026-12-16 15:18",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job react",
       "v": "last ok 2026-12-15 23:06",
-      "level": "ok",
-      "note": ""
+      "level": "red",
+      "note": "last run error: TimeoutExpired: Command '['C:\\\\Users\\\\91623\\\\.local\\\\bin\\\\claude.EXE', '-p', 'You are the "
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-16 09:55",
-      "level": "ok",
-      "note": ""
+      "v": "last ok 2026-12-16 10:11",
+      "level": "amber",
+      "note": "no success for 5 h (expected every 1 h)"
     },
     {
       "k": "Job trend_watch",
-      "v": "last ok 2026-12-16 10:00",
+      "v": "last ok 2026-12-16 15:18",
       "level": "ok",
       "note": ""
     },
@@ -1777,9 +1787,9 @@
     },
     {
       "k": "Task TR-react",
-      "v": "last result 0",
-      "level": "ok",
-      "note": ""
+      "v": "last result -2147020576",
+      "level": "amber",
+      "note": "last run 16-12-2026 15:24:39"
     },
     {
       "k": "Task TR-trend-watch",
@@ -1802,16 +1812,16 @@
     {
       "k": "AI review calibration",
       "level": "info",
-      "v": "2 of your scores · 47 judge scores",
+      "v": "2 of your scores · 48 judge scores",
       "note": "needs 5 posts with both a judge score and your score (has 0)"
     }
   ],
   "intel": {
-    "at": "2026-12-16 08:06",
+    "at": "2026-12-16 15:25",
     "metric": "likes",
     "baseline": 1.0,
     "posted": 17,
-    "comparable": 15,
+    "comparable": 17,
     "strategy": [
       "Comparing on likes only: views/reach/shares are not available yet, so reach-based conclusions are not possible."
     ],
@@ -1826,11 +1836,11 @@
     "groups": {
       "category": {
         "news": {
-          "n": 5,
+          "n": 7,
           "median_ratio": 0.0,
-          "mean_ratio": 1.8,
+          "mean_ratio": 1.43,
           "iqr": 1.0,
-          "cv": 1.74,
+          "cv": 1.9,
           "noisy": true,
           "within_family": true,
           "label": "early"
@@ -1918,11 +1928,11 @@
       },
       "hook_type": {
         "news_twist": {
-          "n": 8,
+          "n": 9,
           "median_ratio": 0.0,
-          "mean_ratio": 1.5,
-          "iqr": 1.5,
-          "cv": 1.76,
+          "mean_ratio": 1.44,
+          "iqr": 1.0,
+          "cv": 1.73,
           "noisy": true,
           "within_family": true,
           "label": "early"
@@ -1966,6 +1976,16 @@
           "noisy": false,
           "within_family": true,
           "label": "too few"
+        },
+        "news_number": {
+          "n": 1,
+          "median_ratio": 0.0,
+          "mean_ratio": 0.0,
+          "iqr": 0.0,
+          "cv": null,
+          "noisy": false,
+          "within_family": true,
+          "label": "too few"
         }
       },
       "humour_type": {
@@ -1976,6 +1996,16 @@
           "iqr": 0.0,
           "cv": null,
           "noisy": false,
+          "within_family": true,
+          "label": "too few"
+        },
+        "observational": {
+          "n": 3,
+          "median_ratio": 0.0,
+          "mean_ratio": 0.33,
+          "iqr": 0.5,
+          "cv": 1.41,
+          "noisy": true,
           "within_family": true,
           "label": "too few"
         },
@@ -2005,16 +2035,6 @@
           "mean_ratio": 0.5,
           "iqr": 0.5,
           "cv": 1.0,
-          "noisy": false,
-          "within_family": true,
-          "label": "too few"
-        },
-        "observational": {
-          "n": 2,
-          "median_ratio": 0.0,
-          "mean_ratio": 0.0,
-          "iqr": 0.0,
-          "cv": null,
           "noisy": false,
           "within_family": true,
           "label": "too few"
@@ -2058,18 +2078,28 @@
           "noisy": false,
           "within_family": true,
           "label": "too few"
+        },
+        "?": {
+          "n": 1,
+          "median_ratio": 0.0,
+          "mean_ratio": 0.0,
+          "iqr": 0.0,
+          "cv": null,
+          "noisy": false,
+          "within_family": true,
+          "label": "too few"
         }
       },
       "format_kind": {
         "film": {
-          "n": 9,
+          "n": 11,
           "median_ratio": 1.0,
-          "mean_ratio": 1.89,
-          "iqr": 2.0,
-          "cv": 1.31,
+          "mean_ratio": 1.64,
+          "iqr": 1.5,
+          "cv": 1.41,
           "noisy": true,
           "within_family": false,
-          "label": "early"
+          "label": "usable"
         },
         "newscard": {
           "n": 3,
@@ -2123,6 +2153,16 @@
           "within_family": true,
           "label": "too few"
         },
+        "15h": {
+          "n": 3,
+          "median_ratio": 1.0,
+          "mean_ratio": 0.67,
+          "iqr": 0.5,
+          "cv": 0.71,
+          "noisy": false,
+          "within_family": true,
+          "label": "too few"
+        },
         "20h": {
           "n": 1,
           "median_ratio": 4.0,
@@ -2167,16 +2207,6 @@
           "n": 1,
           "median_ratio": 2.0,
           "mean_ratio": 2.0,
-          "iqr": 0.0,
-          "cv": 0.0,
-          "noisy": false,
-          "within_family": true,
-          "label": "too few"
-        },
-        "15h": {
-          "n": 1,
-          "median_ratio": 1.0,
-          "mean_ratio": 1.0,
           "iqr": 0.0,
           "cv": 0.0,
           "noisy": false,
@@ -2246,11 +2276,11 @@
       },
       "length": {
         "?": {
-          "n": 7,
+          "n": 9,
           "median_ratio": 0.0,
-          "mean_ratio": 0.71,
+          "mean_ratio": 0.67,
           "iqr": 1.0,
-          "cv": 1.44,
+          "cv": 1.41,
           "noisy": true,
           "within_family": true,
           "label": "early"
@@ -2287,6 +2317,16 @@
         }
       },
       "timing": {
+        "event": {
+          "n": 9,
+          "median_ratio": 0.0,
+          "mean_ratio": 1.11,
+          "iqr": 1.0,
+          "cv": 2.22,
+          "noisy": true,
+          "within_family": true,
+          "label": "early"
+        },
         "evergreen": {
           "n": 8,
           "median_ratio": 1.0,
@@ -2296,25 +2336,15 @@
           "noisy": false,
           "within_family": true,
           "label": "early"
-        },
-        "event": {
-          "n": 7,
-          "median_ratio": 0.0,
-          "mean_ratio": 1.29,
-          "iqr": 0.5,
-          "cv": 2.15,
-          "noisy": true,
-          "within_family": true,
-          "label": "early"
         }
       },
       "trial": {
         "regular": {
-          "n": 15,
+          "n": 17,
           "median_ratio": 1.0,
-          "mean_ratio": 1.47,
-          "iqr": 1.5,
-          "cv": 1.43,
+          "mean_ratio": 1.35,
+          "iqr": 1.0,
+          "cv": 1.48,
           "noisy": true,
           "within_family": false,
           "label": "usable"
@@ -2322,11 +2352,11 @@
       },
       "emotion": {
         "?": {
-          "n": 14,
+          "n": 16,
           "median_ratio": 1.0,
-          "mean_ratio": 1.57,
-          "iqr": 1.75,
-          "cv": 1.35,
+          "mean_ratio": 1.44,
+          "iqr": 1.25,
+          "cv": 1.41,
           "noisy": true,
           "within_family": true,
           "label": "usable"
@@ -2344,11 +2374,11 @@
       },
       "segment": {
         "?": {
-          "n": 13,
+          "n": 15,
           "median_ratio": 1.0,
-          "mean_ratio": 1.08,
+          "mean_ratio": 1.0,
           "iqr": 1.0,
-          "cv": 1.12,
+          "cv": 1.15,
           "noisy": true,
           "within_family": true,
           "label": "usable"
@@ -2376,14 +2406,14 @@
       },
       "audio": {
         "original film audio": {
-          "n": 9,
+          "n": 11,
           "median_ratio": 1.0,
-          "mean_ratio": 1.89,
-          "iqr": 2.0,
-          "cv": 1.31,
+          "mean_ratio": 1.64,
+          "iqr": 1.5,
+          "cv": 1.41,
           "noisy": true,
           "within_family": true,
-          "label": "early"
+          "label": "usable"
         },
         "?": {
           "n": 6,
@@ -2398,11 +2428,11 @@
       },
       "source": {
         "no_permission": {
-          "n": 6,
+          "n": 8,
           "median_ratio": 0.5,
-          "mean_ratio": 1.83,
-          "iqr": 1.75,
-          "cv": 1.56,
+          "mean_ratio": 1.5,
+          "iqr": 1.25,
+          "cv": 1.7,
           "noisy": true,
           "within_family": true,
           "label": "early"
@@ -2440,14 +2470,14 @@
       },
       "weekday": {
         "Tue": {
-          "n": 3,
+          "n": 5,
           "median_ratio": 1.0,
-          "mean_ratio": 2.0,
-          "iqr": 1.5,
-          "cv": 0.71,
-          "noisy": false,
+          "mean_ratio": 1.4,
+          "iqr": 0.0,
+          "cv": 0.97,
+          "noisy": true,
           "within_family": true,
-          "label": "too few"
+          "label": "early"
         },
         "Thu": {
           "n": 3,
@@ -2512,11 +2542,11 @@
       },
       "joke_structure": {
         "?": {
-          "n": 15,
+          "n": 17,
           "median_ratio": 1.0,
-          "mean_ratio": 1.47,
-          "iqr": 1.5,
-          "cv": 1.43,
+          "mean_ratio": 1.35,
+          "iqr": 1.0,
+          "cv": 1.48,
           "noisy": true,
           "within_family": true,
           "label": "usable"
@@ -2524,11 +2554,11 @@
       },
       "caption_structure": {
         "statement+question": {
-          "n": 10,
+          "n": 12,
           "median_ratio": 0.5,
-          "mean_ratio": 1.8,
-          "iqr": 2.75,
-          "cv": 1.38,
+          "mean_ratio": 1.58,
+          "iqr": 2.25,
+          "cv": 1.47,
           "noisy": true,
           "within_family": true,
           "label": "usable"
@@ -2697,33 +2727,33 @@
           "kind": "UNCLEAR",
           "dimension": "category",
           "value": "news",
-          "msg": "category = news fell (4.50x -> 0.00x) but too few other posts in the same period to tell fatigue from a general dip"
+          "msg": "category = news fell (0.50x -> 0.00x) but too few other posts in the same period to tell fatigue from a general dip"
         },
         {
           "kind": "UNCLEAR",
           "dimension": "hook_type",
           "value": "news_twist",
-          "msg": "hook_type = news_twist fell (1.00x -> 0.00x) but too few other posts in the same period to tell fatigue from a general dip"
+          "msg": "hook_type = news_twist fell (0.50x -> 0.00x) but too few other posts in the same period to tell fatigue from a general dip"
         },
         {
           "kind": "UNCLEAR",
           "dimension": "format_kind",
           "value": "film",
-          "msg": "format_kind = film fell (1.50x -> 0.00x) but too few other posts in the same period to tell fatigue from a general dip"
+          "msg": "format_kind = film fell (1.00x -> 0.00x) but too few other posts in the same period to tell fatigue from a general dip"
         }
       ],
-      "measured": 15
+      "measured": 17
     },
     "objective": "goal follows; per post shares > reach > saved; measuring likes as a stand-in (the others are not available yet)",
     "baselines": {
       "film|regular": {
-        "n": 9,
+        "n": 11,
         "median": 1.0,
-        "mean": 1.89,
+        "mean": 1.64,
         "q1": 0.0,
-        "q3": 2.0,
-        "iqr": 2.0,
-        "cv": 1.31,
+        "q3": 1.5,
+        "iqr": 1.5,
+        "cv": 1.41,
         "own": true
       },
       "anim_reel|regular": {
@@ -2767,13 +2797,13 @@
         "own": true
       },
       "account|regular": {
-        "n": 15,
+        "n": 17,
         "median": 1.0,
-        "mean": 1.47,
+        "mean": 1.35,
         "q1": 0.0,
-        "q3": 1.5,
-        "iqr": 1.5,
-        "cv": 1.43,
+        "q3": 1.0,
+        "iqr": 1.0,
+        "cv": 1.48,
         "own": true
       }
     },
@@ -2782,135 +2812,135 @@
         "dimension": "category",
         "value": "news",
         "median_ratio": 0.0,
-        "n": 5
+        "n": 7
       },
       {
         "dimension": "hook_type",
         "value": "news_twist",
         "median_ratio": 0.0,
-        "n": 8
+        "n": 9
       },
       {
         "dimension": "timing",
         "value": "event",
         "median_ratio": 0.0,
-        "n": 7
+        "n": 9
       },
       {
         "dimension": "source",
         "value": "no_permission",
         "median_ratio": 0.5,
-        "n": 6
+        "n": 8
       },
       {
         "dimension": "caption_structure",
         "value": "statement+question",
         "median_ratio": 0.5,
-        "n": 10
+        "n": 12
       }
     ],
     "metric_sources": {
       "followers_count": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-16 10:10",
-        "last_ok": "2026-12-16 10:10",
+        "checked": "2026-12-16 15:25",
+        "last_ok": "2026-12-16 15:25",
         "needs": "instagram_basic"
       },
       "views": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-16 10:10",
+        "checked": "2026-12-16 15:25",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reach": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-16 10:10",
+        "checked": "2026-12-16 15:25",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "shares": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-16 10:10",
+        "checked": "2026-12-16 15:25",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "saved": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-16 10:10",
+        "checked": "2026-12-16 15:25",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "total_interactions": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-16 10:10",
+        "checked": "2026-12-16 15:25",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "follows": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-16 10:10",
+        "checked": "2026-12-16 15:25",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "profile_visits": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-16 10:10",
+        "checked": "2026-12-16 15:25",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "likes": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-16 10:10",
-        "last_ok": "2026-12-16 10:10",
+        "checked": "2026-12-16 15:25",
+        "last_ok": "2026-12-16 15:25",
         "needs": "instagram_manage_insights"
       },
       "comments": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-16 10:10",
-        "last_ok": "2026-12-16 10:10",
+        "checked": "2026-12-16 15:25",
+        "last_ok": "2026-12-16 15:25",
         "needs": "instagram_manage_insights"
       },
       "ig_reels_avg_watch_time": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-16 10:10",
+        "checked": "2026-12-16 15:25",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "ig_reels_video_view_total_time": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-16 10:10",
+        "checked": "2026-12-16 15:25",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reels_skip_rate": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-16 10:10",
+        "checked": "2026-12-16 15:25",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reach_by_follow_type": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-16 10:10",
+        "checked": "2026-12-16 15:25",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       }
     },
     "calibration": {
-      "reviewed": 47,
+      "reviewed": 48,
       "human_scored": 2,
       "reviewers": {
         "judge": {
@@ -2954,7 +2984,7 @@
       "judge_verdicts": {
         "SHIP": 10,
         "REVISE": 2,
-        "n": 47
+        "n": 48
       },
       "shipped_underperform": "needs 5 measured SHIP posts (has 3)",
       "rejected_note": "Posts you rejected are never published, so whether they would have done well cannot be measured.",
@@ -2991,11 +3021,11 @@
       }
     },
     "next10": {
-      "at": "2026-12-16 09:10",
+      "at": "2026-12-16 15:25",
       "objective": "goal follows; per post shares > reach > saved; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "likes",
-      "measured": 15,
+      "measured": 17,
       "mix": {
         "scheduled": 0,
         "trend": 2,
@@ -3007,14 +3037,14 @@
       "slots": [
         {
           "n": 1,
-          "slot": "2026-12-16 13:00",
+          "slot": "2026-12-16 19:30",
           "kind": "trend",
-          "category": "bollywood",
-          "topic": "oneplus turbo 7 battery capacity",
+          "category": "cricket",
+          "topic": "dilshan madushanka",
           "title": null,
           "hook_type": "news_twist",
           "joke_structure": "situation_to_line",
-          "reason": "performance: no evidence yet (1 measured of 5 needed); trend: trend: oneplus turbo 7 battery capacity; novelty: 1 of the last/next 10 posts",
+          "reason": "performance: no evidence yet (1 measured of 5 needed); trend: trend: dilshan madushanka; novelty: 1 of the last/next 10 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -3022,14 +3052,14 @@
         },
         {
           "n": 2,
-          "slot": "2026-12-16 19:30",
+          "slot": "2026-12-16 22:30",
           "kind": "trend",
-          "category": "cricket",
-          "topic": "मिशेल मार्श",
+          "category": "money",
+          "topic": "hdfc bank",
           "title": null,
           "hook_type": "news_twist",
           "joke_structure": "expectation_vs_reality",
-          "reason": "performance: no evidence yet (1 measured of 5 needed); trend: trend: मिशेल मार्श; novelty: 1 of the last/next 10 posts",
+          "reason": "performance: no evidence yet (3 measured of 5 needed); trend: trend: hdfc bank; novelty: 1 of the last/next 10 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -3037,7 +3067,7 @@
         },
         {
           "n": 3,
-          "slot": "2026-12-16 22:30",
+          "slot": "2026-12-17 13:00",
           "kind": "experiment",
           "category": "college",
           "topic": null,
@@ -3052,7 +3082,7 @@
         },
         {
           "n": 4,
-          "slot": "2026-12-17 13:00",
+          "slot": "2026-12-17 19:30",
           "kind": "explore",
           "category": "everyday",
           "topic": null,
@@ -3067,7 +3097,7 @@
         },
         {
           "n": 5,
-          "slot": "2026-12-17 19:30",
+          "slot": "2026-12-17 22:30",
           "kind": "explore",
           "category": "festival",
           "topic": null,
@@ -3082,7 +3112,7 @@
         },
         {
           "n": 6,
-          "slot": "2026-12-17 22:30",
+          "slot": "2026-12-18 13:00",
           "kind": "explore",
           "category": "food",
           "topic": null,
@@ -3097,7 +3127,7 @@
         },
         {
           "n": 7,
-          "slot": "2026-12-18 13:00",
+          "slot": "2026-12-18 19:30",
           "kind": "explore",
           "category": "friends",
           "topic": null,
@@ -3112,7 +3142,7 @@
         },
         {
           "n": 8,
-          "slot": "2026-12-18 19:30",
+          "slot": "2026-12-18 22:30",
           "kind": "explore",
           "category": "motivation",
           "topic": null,
@@ -3127,7 +3157,7 @@
         },
         {
           "n": 9,
-          "slot": "2026-12-18 22:30",
+          "slot": "2026-12-19 13:00",
           "kind": "explore",
           "category": "movies",
           "topic": null,
@@ -3142,7 +3172,7 @@
         },
         {
           "n": 10,
-          "slot": "2026-12-19 13:00",
+          "slot": "2026-12-19 19:30",
           "kind": "explore",
           "category": "office",
           "topic": null,
@@ -3177,15 +3207,15 @@
     },
     "followers": {
       "current": 50,
-      "at": "2026-12-16 10:10",
+      "at": "2026-12-16 15:25",
       "goal": 5000,
       "goal_by": "2026-12-31",
-      "history_days": 7.6,
+      "history_days": 7.8,
       "net_1d": 0,
       "net_7d": 17,
       "net_30d": null,
       "avg_per_day": 2.2,
-      "growth_pct_per_day": 6.8,
+      "growth_pct_per_day": 6.61,
       "remaining": 4950,
       "progress_pct": 1.0,
       "days_left": 16,
