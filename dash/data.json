@@ -534,12 +534,12 @@
         "f": 52
       }
     ],
-    "today": 2,
-    "yesterday": 0,
-    "needed": 330,
+    "today": 0,
+    "yesterday": 2,
+    "needed": 353,
     "rate": 2.3,
-    "projected": 87,
-    "hoursOfData": 195.9
+    "projected": 85,
+    "hoursOfData": 196.2
   },
   "best": {
     "top": [
@@ -583,7 +583,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797445535415,
+    "updatedTs": 1797446435718,
     "followers": 52,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -601,8 +601,8 @@
         "by": "31 Dec"
       }
     ],
-    "daysLeft": 15,
-    "updated": "2026-12-16 23:55",
+    "daysLeft": 14,
+    "updated": "2026-12-17 00:10",
     "stats": [
       {
         "k": "posted",
@@ -623,7 +623,7 @@
       },
       {
         "k": "needed / day",
-        "v": 330
+        "v": 353
       }
     ],
     "activity": [
@@ -1725,7 +1725,7 @@
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "4 calls today · 1 model(s) refused",
+      "v": "0 calls today · 1 model(s) refused",
       "level": "amber",
       "note": "gemini-3.7-flash"
     },
@@ -1767,7 +1767,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-16 23:30",
+      "v": "last ok 2026-12-17 00:00",
       "level": "ok",
       "note": ""
     },
@@ -1779,13 +1779,13 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-16 23:41",
+      "v": "last ok 2026-12-16 23:55",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job trend_watch",
-      "v": "last ok 2026-12-16 22:00",
+      "v": "last ok 2026-12-17 00:00",
       "level": "ok",
       "note": ""
     },
@@ -3270,8 +3270,8 @@
       "growth_pct_per_day": 7.07,
       "remaining": 4948,
       "progress_pct": 1.0,
-      "days_left": 16,
-      "needed_per_day": 309.2,
+      "days_left": 15,
+      "needed_per_day": 329.9,
       "on_pace": false,
       "attribution": "account-level only: per-post follows need the 'follows' metric (BLOCKED_BY_PERMISSION until the token has instagram_manage_insights); account growth is not split across posts"
     },
