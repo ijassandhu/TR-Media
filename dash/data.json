@@ -575,7 +575,7 @@
     "needed": 353,
     "rate": 2.1,
     "projected": 82,
-    "hoursOfData": 215.9
+    "hoursOfData": 216.2
   },
   "best": {
     "top": [
@@ -624,13 +624,18 @@
       "msg": "News reel waiting for your OK: Europe ki gaadiyan India mein sasti hongi. Open Posts > Drafts and tap approve before 21:11."
     },
     {
+      "level": "amber",
+      "id": "newsdraft-20261217-200834",
+      "msg": "News reel waiting for your OK: Infosys mein ab 10 din office kaafi nahi. Open Posts > Drafts and tap approve before 23:08."
+    },
+    {
       "level": "red",
       "id": "sys-backup",
       "msg": "Backup: no backup in the last 30 h · only one copy, on this PC's disk (set [backup] mirror_dir)"
     }
   ],
   "summary": {
-    "updatedTs": 1797517557278,
+    "updatedTs": 1797518448956,
     "followers": 52,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -649,7 +654,7 @@
       }
     ],
     "daysLeft": 14,
-    "updated": "2026-12-17 19:55",
+    "updated": "2026-12-17 20:10",
     "stats": [
       {
         "k": "posted",
@@ -1441,32 +1446,6 @@
       "error": ""
     },
     {
-      "id": "20261217-160814",
-      "kind": "reel",
-      "status": "draft",
-      "n": 0,
-      "not_before": "",
-      "posted": "",
-      "permalink": "",
-      "caption": "hyderabad mein ek activa par 211 challan pending nikle, 2.13 lakh ka fine 🛵\naapki gaadi par abhi kitne challan pending padhe hain?\n\n#hyderabad #traffic #challan #desiproblems #thodarelatable",
-      "title": "Hyderabad ki ek Activa par 211 challan",
-      "media": {
-        "video": "media/20261217-160814.mp4"
-      },
-      "thumb": "thumbs/20261217-160814.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": null,
-      "trial": false,
-      "bank": "",
-      "film": false,
-      "hold_reason": "",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
-    },
-    {
       "id": "20261217-181111",
       "kind": "reel",
       "status": "draft",
@@ -1505,6 +1484,32 @@
       "bank": "",
       "film": false,
       "hold_reason": "scored 6.2/10 (auto-post needs above 7)",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261217-200834",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "infosys ke naye rule mein office ka ek din tabhi ginega jab 6 ghante campus mein bite 💻\naapke office mein mahine ke kitne din jaana zaroori hai?\n\n#infosys #itjobs #officelife #workfromoffice #thodarelatable",
+      "title": "Infosys mein ab 10 din office kaafi nahi",
+      "media": {
+        "video": "media/20261217-200834.mp4"
+      },
+      "thumb": "thumbs/20261217-200834.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -1687,11 +1692,11 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "122 queue items, 15161 metric rows checked"
+      "note": "123 queue items, 15161 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "4 calls today · 1 model(s) refused",
+      "v": "5 calls today · 1 model(s) refused",
       "level": "amber",
       "note": "gemini-3.7-flash"
     },
@@ -1711,7 +1716,7 @@
       "k": "Job backup",
       "v": "last ok 2026-12-16 02:33",
       "level": "amber",
-      "note": "no success for 41 h (expected every 26 h)"
+      "note": "no success for 42 h (expected every 26 h)"
     },
     {
       "k": "Job daily",
@@ -1733,7 +1738,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-17 19:36",
+      "v": "last ok 2026-12-17 20:06",
       "level": "ok",
       "note": ""
     },
@@ -1745,7 +1750,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-17 19:40",
+      "v": "last ok 2026-12-17 19:56",
       "level": "ok",
       "note": ""
     },
@@ -1805,7 +1810,7 @@
     },
     {
       "k": "Task TR-react",
-      "v": "last result 0",
+      "v": "last result 267009",
       "level": "ok",
       "note": ""
     },
@@ -3039,7 +3044,7 @@
       }
     },
     "next10": {
-      "at": "2026-12-17 18:56",
+      "at": "2026-12-17 20:10",
       "objective": "goal follows; per post shares > reach > saved; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "likes",
