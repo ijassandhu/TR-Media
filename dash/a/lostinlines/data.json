@@ -73,15 +73,10 @@
       "level": "amber",
       "id": "lostinlines-norev-20261217-144448",
       "msg": "No stored review score: Chann Sitare (From \"Oye Makhna\") - Ammy Virk, Avvy Sra & Harmanjeet Singh (postmeta.py review)"
-    },
-    {
-      "level": "red",
-      "id": "sys-backup",
-      "msg": "Backup: no backup in the last 30 h · only one copy, on this PC's disk (set [backup] mirror_dir)"
     }
   ],
   "summary": {
-    "updatedTs": 1797540938724,
+    "updatedTs": 1797541835647,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -92,7 +87,7 @@
       }
     ],
     "daysLeft": 103,
-    "updated": "2026-12-18 02:25",
+    "updated": "2026-12-18 02:40",
     "stats": [
       {
         "k": "posted",
@@ -601,21 +596,21 @@
     },
     {
       "k": "Job backup",
-      "v": "last ok 2026-12-16 02:33",
-      "level": "amber",
-      "note": "no success for 48 h (expected every 26 h)"
+      "v": "last ok 2026-12-18 02:32",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-18 02:10",
+      "v": "last ok 2026-12-18 02:25",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Backup",
-      "v": "last 2026-12-16 02:33 · restore test 2026-12-13 02:31",
-      "level": "red",
-      "note": "no backup in the last 30 h · only one copy, on this PC's disk (set [backup] mirror_dir)"
+      "v": "last 2026-12-18 02:32 · restore test 2026-12-13 02:31",
+      "level": "amber",
+      "note": "only one copy, on this PC's disk (set [backup] mirror_dir)"
     },
     {
       "k": "Strategy",
