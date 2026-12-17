@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17 18:10",
-  "updatedTs": 1797511236906,
+  "updated": "2026-12-17 18:16",
+  "updatedTs": 1797511583098,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -38,12 +38,12 @@
       ],
       "paused": false,
       "red": 1,
-      "amber": 1,
+      "amber": 2,
       "needs": 6,
       "login": true,
       "last": {
-        "t": "2026-12-16 16:00",
-        "m": "Trend: jammu and kashmir vs mumbai (20,000+ searches) fits bank reel 'chakde-sattar': reaction job started"
+        "t": "2026-12-17 18:16",
+        "m": "News reel ready for your OK (6.2/10): Europe ki gaadiyan India mein sasti hongi (expires 21:11)"
       }
     },
     {
