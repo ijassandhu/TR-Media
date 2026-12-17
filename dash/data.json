@@ -583,7 +583,7 @@
     "needed": 353,
     "rate": 2.1,
     "projected": 81,
-    "hoursOfData": 217.9
+    "hoursOfData": 218.2
   },
   "best": {
     "top": [
@@ -633,7 +633,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797524756518,
+    "updatedTs": 1797525638973,
     "followers": 52,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -652,7 +652,7 @@
       }
     ],
     "daysLeft": 14,
-    "updated": "2026-12-17 21:55",
+    "updated": "2026-12-17 22:10",
     "stats": [
       {
         "k": "posted",
@@ -1442,50 +1442,6 @@
       "note": "",
       "verdict": "",
       "error": ""
-    },
-    {
-      "id": "20261217-181111",
-      "kind": "reel",
-      "status": "draft",
-      "n": 0,
-      "not_before": "",
-      "posted": "",
-      "permalink": "",
-      "caption": "india aur eu ka trade deal sign ho gaya, europe se aane wali gaadiyon par import duty kam hogi 🚗\naapki pehli imported gaadi kaunsi hogi?\n\n#indiaeutradedeal #indianews #cars #importduty #thodarelatable",
-      "title": "Europe ki gaadiyan India mein sasti hongi",
-      "media": {
-        "video": "media/20261217-181111.mp4"
-      },
-      "thumb": "thumbs/20261217-181111.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": {
-        "parts": {
-          "hook": 1.3,
-          "joke": 1.5,
-          "footage": 0.8,
-          "card": 0.9,
-          "send": 1.7
-        },
-        "why": "Headline names the story and the 110%-to-10% number is a real payoff, but the reel is generic stock: shot 1 is a hazy distant autobahn held ~3.6 s where the European cars are specks, shot 2 is an empty POV highway the video model flagged as dead, and none of it is the story's own moment.",
-        "fix": "Replace the opening 3.6 s with a close, moving shot of an actual European car (badge/front end/showroom or an Audi-BMW on an Indian road) so the first second shows the thing getting cheaper instead of empty sky and a dead grass verge.",
-        "eyes": {
-          "watch_score": 5,
-          "sound_ok": true,
-          "sound_problem": "",
-          "ending": "clean: 10.0s",
-          "one_line": "Strong, shareable headline backed by readable graphics, but let down by generic B-roll.",
-          "_model": "gemini-3.8-flash"
-        }
-      },
-      "trial": false,
-      "bank": "",
-      "film": false,
-      "hold_reason": "scored 6.2/10 (auto-post needs above 7)",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
     }
   ],
   "asks": [
@@ -1656,7 +1612,7 @@
     },
     {
       "k": "Rights",
-      "v": "8 no permission · 4 licensed · 3 unclear rights · 3 original content",
+      "v": "8 no permission · 3 unclear rights · 3 original content · 3 licensed",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -1688,7 +1644,7 @@
       "k": "Job backup",
       "v": "last ok 2026-12-16 02:33",
       "level": "amber",
-      "note": "no success for 43 h (expected every 26 h)"
+      "note": "no success for 44 h (expected every 26 h)"
     },
     {
       "k": "Job daily",
@@ -1710,7 +1666,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-17 21:36",
+      "v": "last ok 2026-12-17 22:06",
       "level": "ok",
       "note": ""
     },
@@ -1722,7 +1678,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-17 21:40",
+      "v": "last ok 2026-12-17 21:56",
       "level": "ok",
       "note": ""
     },
@@ -3185,13 +3141,13 @@
     "rights": {
       "by_risk": {
         "high": 11,
-        "low": 7
+        "low": 6
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
         "NO_PERMISSION": 8,
-        "LICENSED": 4
+        "LICENSED": 3
       },
       "missing_provenance": [],
       "expired": [],
