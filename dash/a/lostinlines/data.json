@@ -81,7 +81,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797510363061,
+    "updatedTs": 1797511236809,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -92,7 +92,7 @@
       }
     ],
     "daysLeft": 104,
-    "updated": "2026-12-17 17:56",
+    "updated": "2026-12-17 18:10",
     "stats": [
       {
         "k": "posted",
@@ -595,11 +595,11 @@
       "k": "Job backup",
       "v": "last ok 2026-12-16 02:33",
       "level": "amber",
-      "note": "no success for 39 h (expected every 26 h)"
+      "note": "no success for 40 h (expected every 26 h)"
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-17 17:40",
+      "v": "last ok 2026-12-17 17:56",
       "level": "ok",
       "note": ""
     },
