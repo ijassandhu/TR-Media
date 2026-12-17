@@ -579,7 +579,7 @@
     "needed": 353,
     "rate": 2.1,
     "projected": 81,
-    "hoursOfData": 217.4
+    "hoursOfData": 217.7
   },
   "best": {
     "top": [
@@ -624,12 +624,17 @@
   "health": [
     {
       "level": "red",
+      "id": "sys-job-sync",
+      "msg": "Job sync: last run error: RuntimeError: git commit failed (1): On branch main\nYour branch is ahead of 'origin/main' "
+    },
+    {
+      "level": "red",
       "id": "sys-backup",
       "msg": "Backup: no backup in the last 30 h · only one copy, on this PC's disk (set [backup] mirror_dir)"
     }
   ],
   "summary": {
-    "updatedTs": 1797522938995,
+    "updatedTs": 1797523835526,
     "followers": 52,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -648,7 +653,7 @@
       }
     ],
     "daysLeft": 14,
-    "updated": "2026-12-17 21:25",
+    "updated": "2026-12-17 21:40",
     "stats": [
       {
         "k": "posted",
@@ -1706,7 +1711,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-17 21:06",
+      "v": "last ok 2026-12-17 21:36",
       "level": "ok",
       "note": ""
     },
@@ -1719,8 +1724,8 @@
     {
       "k": "Job sync",
       "v": "last ok 2026-12-17 21:10",
-      "level": "ok",
-      "note": ""
+      "level": "red",
+      "note": "last run error: RuntimeError: git commit failed (1): On branch main\nYour branch is ahead of 'origin/main' "
     },
     {
       "k": "Job trend_watch",
