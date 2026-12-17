@@ -557,9 +557,9 @@
     "today": 0,
     "yesterday": 2,
     "needed": 353,
-    "rate": 2.2,
+    "rate": 2.1,
     "projected": 82,
-    "hoursOfData": 211.9
+    "hoursOfData": 212.2
   },
   "best": {
     "top": [
@@ -603,13 +603,18 @@
   },
   "health": [
     {
+      "level": "amber",
+      "id": "newsdraft-20261217-160814",
+      "msg": "News reel waiting for your OK: Hyderabad ki ek Activa par 211 challan. Open Posts > Drafts and tap approve before 19:08."
+    },
+    {
       "level": "red",
       "id": "sys-backup",
       "msg": "Backup: no backup in the last 30 h · only one copy, on this PC's disk (set [backup] mirror_dir)"
     }
   ],
   "summary": {
-    "updatedTs": 1797503135588,
+    "updatedTs": 1797504037429,
     "followers": 52,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -628,7 +633,7 @@
       }
     ],
     "daysLeft": 14,
-    "updated": "2026-12-17 15:55",
+    "updated": "2026-12-17 16:10",
     "stats": [
       {
         "k": "posted",
@@ -1418,6 +1423,32 @@
       "note": "",
       "verdict": "",
       "error": ""
+    },
+    {
+      "id": "20261217-160814",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "hyderabad mein ek activa par 211 challan pending nikle, 2.13 lakh ka fine 🛵\naapki gaadi par abhi kitne challan pending padhe hain?\n\n#hyderabad #traffic #challan #desiproblems #thodarelatable",
+      "title": "Hyderabad ki ek Activa par 211 challan",
+      "media": {
+        "video": "media/20261217-160814.mp4"
+      },
+      "thumb": "thumbs/20261217-160814.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
     }
   ],
   "asks": [
@@ -1588,7 +1619,7 @@
     },
     {
       "k": "Rights",
-      "v": "8 no permission · 3 unclear rights · 3 original content · 3 licensed",
+      "v": "8 no permission · 4 licensed · 3 unclear rights · 3 original content",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -1596,7 +1627,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "120 queue items, 14485 metric rows checked"
+      "note": "121 queue items, 14485 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -1620,7 +1651,7 @@
       "k": "Job backup",
       "v": "last ok 2026-12-16 02:33",
       "level": "amber",
-      "note": "no success for 37 h (expected every 26 h)"
+      "note": "no success for 38 h (expected every 26 h)"
     },
     {
       "k": "Job daily",
@@ -1642,7 +1673,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-17 15:36",
+      "v": "last ok 2026-12-17 16:06",
       "level": "ok",
       "note": ""
     },
@@ -1654,7 +1685,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-17 15:41",
+      "v": "last ok 2026-12-17 15:55",
       "level": "ok",
       "note": ""
     },
@@ -3117,13 +3148,13 @@
     "rights": {
       "by_risk": {
         "high": 11,
-        "low": 6
+        "low": 7
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
         "NO_PERMISSION": 8,
-        "LICENSED": 3
+        "LICENSED": 4
       },
       "missing_provenance": [],
       "expired": [],
