@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17 14:40",
-  "updatedTs": 1797498635269,
+  "updated": "2026-12-17 14:52",
+  "updatedTs": 1797499322355,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -64,7 +64,7 @@
         },
         {
           "k": "scheduled",
-          "v": 5
+          "v": 6
         },
         {
           "k": "deleted",
@@ -82,12 +82,12 @@
       ],
       "paused": false,
       "red": 1,
-      "amber": 5,
+      "amber": 6,
       "needs": 4,
       "login": false,
       "last": {
-        "t": "2026-12-15 16:42",
-        "m": "Today's lyric reel is ready: LAAVAN (Use audio from 0:15); 2 line(s) need your check"
+        "t": "2026-12-17 14:45",
+        "m": "Song list low (6 left): Claude runs song-scout to refill it"
       }
     },
     {
