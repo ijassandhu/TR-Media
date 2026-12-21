@@ -623,7 +623,7 @@
     "needed": 495,
     "rate": 1.4,
     "projected": 65,
-    "hoursOfData": 310.7
+    "hoursOfData": 310.9
   },
   "best": {
     "top": [
@@ -673,7 +673,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797858658238,
+    "updatedTs": 1797859541276,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -692,7 +692,7 @@
       }
     ],
     "daysLeft": 10,
-    "updated": "2026-12-21 18:40",
+    "updated": "2026-12-21 18:55",
     "stats": [
       {
         "k": "posted",
@@ -1702,7 +1702,7 @@
       "k": "Job news",
       "v": "last ok 2026-12-15 15:21",
       "level": "amber",
-      "note": "no success for 147 h (expected every 26 h)"
+      "note": "no success for 148 h (expected every 26 h)"
     },
     {
       "k": "Job post_due",
@@ -1718,7 +1718,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-21 18:25",
+      "v": "last ok 2026-12-21 18:41",
       "level": "ok",
       "note": ""
     },
@@ -3012,7 +3012,7 @@
       }
     },
     "next10": {
-      "at": "2026-12-21 17:55",
+      "at": "2026-12-21 18:55",
       "objective": "goal follows; per post shares > reach > saved; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "likes",
@@ -3028,7 +3028,7 @@
       "slots": [
         {
           "n": 1,
-          "slot": "2026-12-21 19:30",
+          "slot": "2026-12-21 22:30",
           "kind": "trend",
           "category": "cricket",
           "topic": "fraud",
@@ -3043,7 +3043,7 @@
         },
         {
           "n": 2,
-          "slot": "2026-12-21 22:30",
+          "slot": "2026-12-22 13:00",
           "kind": "trend",
           "category": "money",
           "topic": "iifl finance tax notice",
@@ -3058,7 +3058,7 @@
         },
         {
           "n": 3,
-          "slot": "2026-12-22 13:00",
+          "slot": "2026-12-22 19:30",
           "kind": "experiment",
           "category": "college",
           "topic": null,
@@ -3073,7 +3073,7 @@
         },
         {
           "n": 4,
-          "slot": "2026-12-22 19:30",
+          "slot": "2026-12-22 22:30",
           "kind": "explore",
           "category": "everyday",
           "topic": null,
@@ -3088,7 +3088,7 @@
         },
         {
           "n": 5,
-          "slot": "2026-12-22 22:30",
+          "slot": "2026-12-23 13:00",
           "kind": "explore",
           "category": "festival",
           "topic": null,
@@ -3103,7 +3103,7 @@
         },
         {
           "n": 6,
-          "slot": "2026-12-23 13:00",
+          "slot": "2026-12-23 19:30",
           "kind": "explore",
           "category": "food",
           "topic": null,
@@ -3118,7 +3118,7 @@
         },
         {
           "n": 7,
-          "slot": "2026-12-23 19:30",
+          "slot": "2026-12-23 22:30",
           "kind": "explore",
           "category": "friends",
           "topic": null,
@@ -3133,7 +3133,7 @@
         },
         {
           "n": 8,
-          "slot": "2026-12-23 22:30",
+          "slot": "2026-12-24 13:00",
           "kind": "explore",
           "category": "motivation",
           "topic": null,
@@ -3148,7 +3148,7 @@
         },
         {
           "n": 9,
-          "slot": "2026-12-24 13:00",
+          "slot": "2026-12-24 19:30",
           "kind": "explore",
           "category": "movies",
           "topic": null,
@@ -3163,7 +3163,7 @@
         },
         {
           "n": 10,
-          "slot": "2026-12-24 19:30",
+          "slot": "2026-12-24 22:30",
           "kind": "explore",
           "category": "office",
           "topic": null,
