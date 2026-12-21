@@ -647,7 +647,7 @@
     "needed": 550,
     "rate": 1.4,
     "projected": 63,
-    "hoursOfData": 316.9
+    "hoursOfData": 317.2
   },
   "best": {
     "top": [
@@ -692,12 +692,17 @@
   "health": [
     {
       "level": "red",
+      "id": "sys-job-git_sync",
+      "msg": "Job git_sync: last run error: RuntimeError: git add -A failed (3221225786): "
+    },
+    {
+      "level": "red",
       "id": "sys-backup",
       "msg": "Backup: verify: hash mismatch pages/thoda.relatable/queue/queue.json; hash mismatch pages/ezcodesnippets/post_metrics.csv · only one copy, on this PC's disk (set [backup] mirror_dir)"
     }
   ],
   "summary": {
-    "updatedTs": 1797881159342,
+    "updatedTs": 1797882039496,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -716,7 +721,7 @@
       }
     ],
     "daysLeft": 9,
-    "updated": "2026-12-22 00:55",
+    "updated": "2026-12-22 01:10",
     "stats": [
       {
         "k": "posted",
@@ -1719,8 +1724,8 @@
     {
       "k": "Job git_sync",
       "v": "last ok 2026-12-22 00:05",
-      "level": "ok",
-      "note": ""
+      "level": "red",
+      "note": "last run error: RuntimeError: git add -A failed (3221225786): "
     },
     {
       "k": "Job insights",
@@ -1736,7 +1741,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-22 00:32",
+      "v": "last ok 2026-12-22 01:02",
       "level": "ok",
       "note": ""
     },
@@ -1748,7 +1753,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-22 00:40",
+      "v": "last ok 2026-12-22 00:56",
       "level": "ok",
       "note": ""
     },
@@ -1790,9 +1795,9 @@
     },
     {
       "k": "Task TR-git-sync",
-      "v": "last result 0",
-      "level": "ok",
-      "note": ""
+      "v": "last result 1",
+      "level": "amber",
+      "note": "last run 22-12-2026 01:05:01"
     },
     {
       "k": "Task TR-insights",
@@ -3048,7 +3053,7 @@
       }
     },
     "next10": {
-      "at": "2026-12-21 23:56",
+      "at": "2026-12-22 01:10",
       "objective": "goal follows; per post shares > reach > saved; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "likes",
