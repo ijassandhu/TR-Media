@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18 04:10",
-  "updatedTs": 1797547240725,
+  "updated": "2026-12-21 15:33",
+  "updatedTs": 1797847436316,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -9,10 +9,10 @@
       "mode": "news",
       "setup": false,
       "url": "./",
-      "followers": 52,
+      "followers": 51,
       "goal": 5000,
       "goalBy": "2026-12-31",
-      "today": 0,
+      "today": -1,
       "stats": [
         {
           "k": "posted",
@@ -33,11 +33,11 @@
         },
         {
           "k": "needed / day",
-          "v": 381
+          "v": 495
         }
       ],
       "paused": false,
-      "red": 0,
+      "red": 1,
       "amber": 0,
       "needs": 6,
       "login": true,
@@ -77,13 +77,13 @@
         },
         {
           "k": "needed / day",
-          "v": 49
+          "v": 50
         }
       ],
       "paused": false,
-      "red": 0,
+      "red": 1,
       "amber": 6,
-      "needs": 5,
+      "needs": 6,
       "login": false,
       "last": {
         "t": "2026-12-17 14:45",
@@ -97,10 +97,10 @@
       "mode": "tech",
       "setup": false,
       "url": "a/ezcodesnippets/",
-      "followers": 4,
+      "followers": 3,
       "goal": 5000,
       "goalBy": "2027-03-31",
-      "today": 0,
+      "today": -1,
       "stats": [
         {
           "k": "posted",
@@ -121,11 +121,11 @@
         },
         {
           "k": "needed / day",
-          "v": 49
+          "v": 50
         }
       ],
       "paused": false,
-      "red": 0,
+      "red": 1,
       "amber": 0,
       "needs": 7,
       "login": true,

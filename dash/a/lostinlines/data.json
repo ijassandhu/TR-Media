@@ -3,7 +3,7 @@
     "series": [],
     "today": 0,
     "yesterday": null,
-    "needed": 49,
+    "needed": 50,
     "rate": null,
     "projected": null,
     "hoursOfData": 0
@@ -73,10 +73,15 @@
       "level": "amber",
       "id": "lostinlines-norev-20261217-144448",
       "msg": "No stored review score: Chann Sitare (From \"Oye Makhna\") - Ammy Virk, Avvy Sra & Harmanjeet Singh (postmeta.py review)"
+    },
+    {
+      "level": "red",
+      "id": "sys-backup",
+      "msg": "Backup: no backup in the last 30 h · only one copy, on this PC's disk (set [backup] mirror_dir)"
     }
   ],
   "summary": {
-    "updatedTs": 1797547240633,
+    "updatedTs": 1797847429359,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -86,8 +91,8 @@
         "by": "2027-03-31"
       }
     ],
-    "daysLeft": 103,
-    "updated": "2026-12-18 04:10",
+    "daysLeft": 100,
+    "updated": "2026-12-21 15:33",
     "stats": [
       {
         "k": "posted",
@@ -108,7 +113,7 @@
       },
       {
         "k": "needed / day",
-        "v": 49
+        "v": 50
       }
     ],
     "activity": [
@@ -560,6 +565,14 @@
       "button": "Send score",
       "input": "score 1-10 + why",
       "done": false
+    },
+    {
+      "id": "rate-20261212-155229",
+      "title": "Rate it 1-10: Pakhiaan - Himmat Sandhu",
+      "body": "Posted 2026-12-17 19:30.  Your honest score teaches the page what you like (the judge agents are often wrong about humour). One number, plus one word why if you want.",
+      "button": "Send score",
+      "input": "score 1-10 + why",
+      "done": false
     }
   ],
   "decisions": {},
@@ -597,20 +610,20 @@
     {
       "k": "Job backup",
       "v": "last ok 2026-12-18 02:32",
-      "level": "ok",
-      "note": ""
+      "level": "amber",
+      "note": "no success for 85 h (expected every 26 h)"
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-18 03:56",
-      "level": "ok",
-      "note": ""
+      "v": "last ok 2026-12-18 04:10",
+      "level": "amber",
+      "note": "no success for 83 h (expected every 1 h)"
     },
     {
       "k": "Backup",
       "v": "last 2026-12-18 02:32 · restore test 2026-12-13 02:31",
-      "level": "amber",
-      "note": "only one copy, on this PC's disk (set [backup] mirror_dir)"
+      "level": "red",
+      "note": "no backup in the last 30 h · only one copy, on this PC's disk (set [backup] mirror_dir)"
     },
     {
       "k": "Strategy",
@@ -632,7 +645,7 @@
     }
   ],
   "intel": {
-    "at": "2026-12-18 02:55",
+    "at": "2026-12-21 15:33",
     "metric": "likes",
     "baseline": null,
     "posted": 3,
@@ -751,127 +764,22 @@
       }
     },
     "next10": {
-      "at": "2026-12-18 03:25",
+      "at": "2026-12-21 15:33",
       "objective": "goal follows; per post views > shares > saved; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "likes",
       "measured": 0,
       "mix": {
-        "scheduled": 6,
+        "scheduled": 3,
         "trend": 0,
         "exploit": 0,
-        "explore": 4,
+        "explore": 7,
         "experiment": 0
       },
       "note": "Mostly exploring: too few measured posts for evidence-led choices.",
       "slots": [
         {
           "n": 1,
-          "slot": "2026-12-18 13:00",
-          "kind": "explore",
-          "category": "bollywood",
-          "topic": null,
-          "title": null,
-          "hook_type": "relatable_situation",
-          "joke_structure": "situation_to_line",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 8 posts",
-          "confidence": "low",
-          "warn": null,
-          "ready_draft": null,
-          "experiment": null
-        },
-        {
-          "n": 2,
-          "slot": "2026-12-18 19:30",
-          "kind": "scheduled",
-          "category": "music",
-          "topic": null,
-          "title": "Chain Gawacha - Varinder Brar, Jyotica Tangri & Deep Jandu",
-          "hook_type": null,
-          "joke_structure": null,
-          "reason": "already approved for this slot",
-          "confidence": "-",
-          "warn": "waits for your rights tap",
-          "ready_draft": null,
-          "experiment": null
-        },
-        {
-          "n": 3,
-          "slot": "2026-12-18 22:30",
-          "kind": "explore",
-          "category": "college",
-          "topic": null,
-          "title": null,
-          "hook_type": "expectation_vs_reality",
-          "joke_structure": "expectation_vs_reality",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 8 posts",
-          "confidence": "low",
-          "warn": null,
-          "ready_draft": null,
-          "experiment": null
-        },
-        {
-          "n": 4,
-          "slot": "2026-12-19 13:00",
-          "kind": "explore",
-          "category": "cricket",
-          "topic": null,
-          "title": null,
-          "hook_type": "question",
-          "joke_structure": "role_swap",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 8 posts",
-          "confidence": "low",
-          "warn": null,
-          "ready_draft": null,
-          "experiment": null
-        },
-        {
-          "n": 5,
-          "slot": "2026-12-19 19:30",
-          "kind": "scheduled",
-          "category": "music",
-          "topic": null,
-          "title": "LAAVAN - Jasmine Sandlas & Mofusion",
-          "hook_type": null,
-          "joke_structure": null,
-          "reason": "already approved for this slot",
-          "confidence": "-",
-          "warn": "waits for your rights tap",
-          "ready_draft": null,
-          "experiment": null
-        },
-        {
-          "n": 6,
-          "slot": "2026-12-19 22:30",
-          "kind": "explore",
-          "category": "everyday",
-          "topic": null,
-          "title": null,
-          "hook_type": "pov",
-          "joke_structure": "callback",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 8 posts",
-          "confidence": "low",
-          "warn": null,
-          "ready_draft": null,
-          "experiment": null
-        },
-        {
-          "n": 7,
-          "slot": "2026-12-20 19:30",
-          "kind": "scheduled",
-          "category": "music",
-          "topic": null,
-          "title": "Banere Te - Amrinder Gill & Raj Ranjodh",
-          "hook_type": null,
-          "joke_structure": null,
-          "reason": "already approved for this slot",
-          "confidence": "-",
-          "warn": "waits for your rights tap",
-          "ready_draft": null,
-          "experiment": null
-        },
-        {
-          "n": 8,
           "slot": "2026-12-21 19:30",
           "kind": "scheduled",
           "category": "music",
@@ -886,7 +794,37 @@
           "experiment": null
         },
         {
-          "n": 9,
+          "n": 2,
+          "slot": "2026-12-21 22:30",
+          "kind": "explore",
+          "category": "bollywood",
+          "topic": null,
+          "title": null,
+          "hook_type": "relatable_situation",
+          "joke_structure": "situation_to_line",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 8 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 3,
+          "slot": "2026-12-22 13:00",
+          "kind": "explore",
+          "category": "college",
+          "topic": null,
+          "title": null,
+          "hook_type": "expectation_vs_reality",
+          "joke_structure": "expectation_vs_reality",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 8 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 4,
           "slot": "2026-12-22 19:30",
           "kind": "scheduled",
           "category": "music",
@@ -901,7 +839,37 @@
           "experiment": null
         },
         {
-          "n": 10,
+          "n": 5,
+          "slot": "2026-12-22 22:30",
+          "kind": "explore",
+          "category": "cricket",
+          "topic": null,
+          "title": null,
+          "hook_type": "question",
+          "joke_structure": "role_swap",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 8 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 6,
+          "slot": "2026-12-23 13:00",
+          "kind": "explore",
+          "category": "everyday",
+          "topic": null,
+          "title": null,
+          "hook_type": "pov",
+          "joke_structure": "callback",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 8 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 7,
           "slot": "2026-12-23 19:30",
           "kind": "scheduled",
           "category": "music",
@@ -912,6 +880,51 @@
           "reason": "already approved for this slot",
           "confidence": "-",
           "warn": "waits for your rights tap",
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 8,
+          "slot": "2026-12-23 22:30",
+          "kind": "explore",
+          "category": "family",
+          "topic": null,
+          "title": null,
+          "hook_type": "callout",
+          "joke_structure": "exaggeration",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 8 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 9,
+          "slot": "2026-12-24 13:00",
+          "kind": "explore",
+          "category": "festival",
+          "topic": null,
+          "title": null,
+          "hook_type": "news_twist",
+          "joke_structure": "literal_reading",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 8 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 10,
+          "slot": "2026-12-24 19:30",
+          "kind": "explore",
+          "category": "food",
+          "topic": null,
+          "title": null,
+          "hook_type": "comparison",
+          "joke_structure": "confession",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 8 posts",
+          "confidence": "low",
+          "warn": null,
           "ready_draft": null,
           "experiment": null
         }
