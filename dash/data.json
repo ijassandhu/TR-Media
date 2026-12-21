@@ -655,7 +655,7 @@
     "needed": 550,
     "rate": 1.4,
     "projected": 63,
-    "hoursOfData": 318.9
+    "hoursOfData": 319.2
   },
   "best": {
     "top": [
@@ -699,13 +699,13 @@
   },
   "health": [
     {
-      "level": "red",
-      "id": "sys-job-git_sync",
-      "msg": "Job git_sync: last run error: RuntimeError: git commit -q failed (3221225786): "
+      "level": "amber",
+      "id": "newsdraft-20261222-030418",
+      "msg": "News reel waiting for your OK: Dhoni ne BGMI mein Jonathan ko bachaya. Open Posts > Drafts and tap approve before 06:04. It uses the official clip (clip: NODWIN Gaming): your approve tap is also your rights OK."
     }
   ],
   "summary": {
-    "updatedTs": 1797888358717,
+    "updatedTs": 1797889238286,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -724,7 +724,7 @@
       }
     ],
     "daysLeft": 9,
-    "updated": "2026-12-22 02:55",
+    "updated": "2026-12-22 03:10",
     "stats": [
       {
         "k": "posted",
@@ -1514,6 +1514,32 @@
       "note": "",
       "verdict": "",
       "error": ""
+    },
+    {
+      "id": "20261222-030418",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "dhoni ne bgmi showmatch mein jonathan ko knock se bachaya aur revive kiya 🎮\naapke squad mein mahi jaisa revive karne wala kaun hai?\n\n#msdhoni #bgmi #jonathangaming #googleplayarena #thodarelatable",
+      "title": "Dhoni ne BGMI mein Jonathan ko bachaya",
+      "media": {
+        "video": "media/20261222-030418.mp4"
+      },
+      "thumb": "thumbs/20261222-030418.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
     }
   ],
   "asks": [
@@ -1684,7 +1710,7 @@
     },
     {
       "k": "Rights",
-      "v": "8 no permission · 3 unclear rights · 3 original content · 3 licensed",
+      "v": "9 no permission · 3 unclear rights · 3 original content · 3 licensed",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -1692,7 +1718,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "126 queue items, 18879 metric rows checked"
+      "note": "127 queue items, 18879 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -1726,9 +1752,9 @@
     },
     {
       "k": "Job git_sync",
-      "v": "last ok 2026-12-22 00:05",
-      "level": "red",
-      "note": "last run error: RuntimeError: git commit -q failed (3221225786): "
+      "v": "last ok 2026-12-22 03:05",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Job insights",
@@ -1744,7 +1770,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-22 02:32",
+      "v": "last ok 2026-12-22 03:02",
       "level": "ok",
       "note": ""
     },
@@ -1756,7 +1782,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-22 02:40",
+      "v": "last ok 2026-12-22 02:56",
       "level": "ok",
       "note": ""
     },
@@ -3224,13 +3250,13 @@
     },
     "rights": {
       "by_risk": {
-        "high": 11,
+        "high": 12,
         "low": 6
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 8,
+        "NO_PERMISSION": 9,
         "LICENSED": 3
       },
       "missing_provenance": [],
@@ -3238,7 +3264,7 @@
       "waiting_ack": [],
       "acked": 4,
       "policy": "ack",
-      "unlicensed_pending": 0
+      "unlicensed_pending": 1
     },
     "followers": {
       "current": 51,
