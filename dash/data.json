@@ -627,7 +627,7 @@
     "needed": 495,
     "rate": 1.4,
     "projected": 65,
-    "hoursOfData": 311.9
+    "hoursOfData": 312.2
   },
   "best": {
     "top": [
@@ -677,7 +677,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797863139166,
+    "updatedTs": 1797864036128,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -696,7 +696,7 @@
       }
     ],
     "daysLeft": 10,
-    "updated": "2026-12-21 19:55",
+    "updated": "2026-12-21 20:10",
     "stats": [
       {
         "k": "posted",
@@ -1710,7 +1710,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-21 19:32",
+      "v": "last ok 2026-12-21 20:02",
       "level": "ok",
       "note": ""
     },
@@ -1722,7 +1722,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-21 19:44",
+      "v": "last ok 2026-12-21 19:55",
       "level": "ok",
       "note": ""
     },
@@ -3016,16 +3016,16 @@
       }
     },
     "next10": {
-      "at": "2026-12-21 18:55",
+      "at": "2026-12-21 20:10",
       "objective": "goal follows; per post shares > reach > saved; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "likes",
       "measured": 17,
       "mix": {
         "scheduled": 0,
-        "trend": 2,
+        "trend": 1,
         "exploit": 0,
-        "explore": 7,
+        "explore": 8,
         "experiment": 1
       },
       "note": "Mostly exploring: too few measured posts for evidence-led choices.",
@@ -3035,11 +3035,11 @@
           "slot": "2026-12-21 22:30",
           "kind": "trend",
           "category": "cricket",
-          "topic": "fraud",
+          "topic": "fc bengaluru united vs chanmari fc standings",
           "title": null,
           "hook_type": "news_twist",
           "joke_structure": "situation_to_line",
-          "reason": "performance: no evidence yet (1 measured of 5 needed); trend: trend: fraud; novelty: 1 of the last/next 10 posts",
+          "reason": "performance: no evidence yet (1 measured of 5 needed); trend: trend: fc bengaluru united vs chanmari fc standings; novelty: 1 of the last/next 10 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -3048,27 +3048,12 @@
         {
           "n": 2,
           "slot": "2026-12-22 13:00",
-          "kind": "trend",
-          "category": "money",
-          "topic": "iifl finance tax notice",
-          "title": null,
-          "hook_type": "news_twist",
-          "joke_structure": "expectation_vs_reality",
-          "reason": "performance: no evidence yet (3 measured of 5 needed); trend: trend: iifl finance tax notice; novelty: 1 of the last/next 10 posts",
-          "confidence": "low",
-          "warn": null,
-          "ready_draft": null,
-          "experiment": null
-        },
-        {
-          "n": 3,
-          "slot": "2026-12-22 19:30",
           "kind": "experiment",
           "category": "college",
           "topic": null,
           "title": null,
           "hook_type": "news_twist",
-          "joke_structure": "role_swap",
+          "joke_structure": "expectation_vs_reality",
           "reason": "experiment length_v1: make this post with length = >12s (Reels longer than 12 s get fewer views than 7-12 s reels); performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
           "confidence": "low",
           "warn": null,
@@ -3076,10 +3061,25 @@
           "experiment": "length_v1"
         },
         {
+          "n": 3,
+          "slot": "2026-12-22 19:30",
+          "kind": "explore",
+          "category": "everyday",
+          "topic": null,
+          "title": null,
+          "hook_type": "news_twist",
+          "joke_structure": "role_swap",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
           "n": 4,
           "slot": "2026-12-22 22:30",
           "kind": "explore",
-          "category": "everyday",
+          "category": "festival",
           "topic": null,
           "title": null,
           "hook_type": "news_twist",
@@ -3094,7 +3094,7 @@
           "n": 5,
           "slot": "2026-12-23 13:00",
           "kind": "explore",
-          "category": "festival",
+          "category": "food",
           "topic": null,
           "title": null,
           "hook_type": "news_twist",
@@ -3109,7 +3109,7 @@
           "n": 6,
           "slot": "2026-12-23 19:30",
           "kind": "explore",
-          "category": "food",
+          "category": "friends",
           "topic": null,
           "title": null,
           "hook_type": "news_twist",
@@ -3124,7 +3124,7 @@
           "n": 7,
           "slot": "2026-12-23 22:30",
           "kind": "explore",
-          "category": "friends",
+          "category": "motivation",
           "topic": null,
           "title": null,
           "hook_type": "news_twist",
@@ -3139,12 +3139,12 @@
           "n": 8,
           "slot": "2026-12-24 13:00",
           "kind": "explore",
-          "category": "motivation",
+          "category": "movies",
           "topic": null,
           "title": null,
           "hook_type": "news_twist",
           "joke_structure": "comparison",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
+          "reason": "performance: no evidence yet (1 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -3154,7 +3154,7 @@
           "n": 9,
           "slot": "2026-12-24 19:30",
           "kind": "explore",
-          "category": "movies",
+          "category": "office",
           "topic": null,
           "title": null,
           "hook_type": "news_twist",
@@ -3169,7 +3169,7 @@
           "n": 10,
           "slot": "2026-12-24 22:30",
           "kind": "explore",
-          "category": "office",
+          "category": "relationships",
           "topic": null,
           "title": null,
           "hook_type": "news_twist",
