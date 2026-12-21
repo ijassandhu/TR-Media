@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22 03:27",
-  "updatedTs": 1797890279008,
+  "updated": "2026-12-22 03:31",
+  "updatedTs": 1797890503093,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -16,7 +16,7 @@
       "stats": [
         {
           "k": "posted",
-          "v": 17
+          "v": 18
         },
         {
           "k": "scheduled",
@@ -38,12 +38,12 @@
       ],
       "paused": false,
       "red": 0,
-      "amber": 1,
+      "amber": 0,
       "needs": 6,
       "login": true,
       "last": {
-        "t": "2026-12-21 21:32",
-        "m": "Trend idea: कल का मौसम (general, 200,000+ searches) | दिल्ली-NCR में बढ़ेगी ठंड! कोहरे और बारिश का अलर्ट, जानें अगले 5 दिन का मौसम | no bank reel fits yet"
+        "t": "2026-12-22 03:31",
+        "m": "Posted: Dhoni BGMI showmatch reel (your pick + approve; official NODWIN Gaming clip, one-off exception to the clip pause)"
       }
     },
     {

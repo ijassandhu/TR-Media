@@ -691,21 +691,15 @@
         "views": null
       },
       "reels": {
-        "n": 16,
-        "likes": 2.6,
+        "n": 17,
+        "likes": 2.5,
         "views": null
       }
     }
   },
-  "health": [
-    {
-      "level": "amber",
-      "id": "newsdraft-20261222-030418",
-      "msg": "News reel waiting for your OK: Dhoni ne BGMI mein Jonathan ko bachaya. Open Posts > Drafts and tap approve before 06:04. It uses the official clip (clip: NODWIN Gaming): your approve tap is also your rights OK."
-    }
-  ],
+  "health": [],
   "summary": {
-    "updatedTs": 1797890278874,
+    "updatedTs": 1797890501378,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -724,11 +718,11 @@
       }
     ],
     "daysLeft": 9,
-    "updated": "2026-12-22 03:27",
+    "updated": "2026-12-22 03:31",
     "stats": [
       {
         "k": "posted",
-        "v": 17
+        "v": 18
       },
       {
         "k": "scheduled",
@@ -749,6 +743,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-22 03:31",
+        "m": "Posted: Dhoni BGMI showmatch reel (your pick + approve; official NODWIN Gaming clip, one-off exception to the clip pause)"
+      },
       {
         "t": "2026-12-21 21:32",
         "m": "Trend idea: कल का मौसम (general, 200,000+ searches) | दिल्ली-NCR में बढ़ेगी ठंड! कोहरे और बारिश का अलर्ट, जानें अगले 5 दिन का मौसम | no bank reel fits yet"
@@ -904,10 +902,6 @@
       {
         "t": "2026-12-11 18:47",
         "m": "4 news posts queued: K3G 19:30, H-1B reel 22:30, Harmanpreet 09:30, Gukesh 13:00 tomorrow"
-      },
-      {
-        "t": "2026-12-11 17:56",
-        "m": "Bank: re-checked and scheduled 20261209-192134 for 2026-12-14 13:00"
       }
     ],
     "paused": false
@@ -1518,16 +1512,14 @@
     {
       "id": "20261222-030418",
       "kind": "reel",
-      "status": "draft",
+      "status": "posted",
       "n": 0,
       "not_before": "",
-      "posted": "",
-      "permalink": "",
+      "posted": "2026-12-22 03:31",
+      "permalink": "https://www.instagram.com/reel/DhOf7gxzliC/",
       "caption": "dhoni ne bgmi showmatch mein jonathan ko knock se bachaya aur revive kiya 🎮\naapke squad mein mahi jaisa revive karne wala kaun hai?\n\n#msdhoni #bgmi #jonathangaming #googleplayarena #thodarelatable",
       "title": "Dhoni ne BGMI mein Jonathan ko bachaya",
-      "media": {
-        "video": "media/20261222-030418.mp4"
-      },
+      "media": {},
       "thumb": "thumbs/20261222-030418.jpg",
       "perf": {},
       "perf_note": "",
@@ -1709,13 +1701,13 @@
     },
     {
       "k": "Publishing",
-      "v": "0 scheduled · 17 posted",
+      "v": "0 scheduled · 18 posted",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Review scores stored",
-      "v": "11 of 16",
+      "v": "12 of 17",
       "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
@@ -1781,7 +1773,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-22 03:02",
+      "v": "last ok 2026-12-22 03:31",
       "level": "ok",
       "note": ""
     },
@@ -1793,7 +1785,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-22 03:25",
+      "v": "last ok 2026-12-22 03:28",
       "level": "ok",
       "note": ""
     },
@@ -3273,9 +3265,9 @@
       "missing_provenance": [],
       "expired": [],
       "waiting_ack": [],
-      "acked": 4,
+      "acked": 5,
       "policy": "ack",
-      "unlicensed_pending": 1
+      "unlicensed_pending": 0
     },
     "followers": {
       "current": 51,
