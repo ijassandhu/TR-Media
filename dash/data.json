@@ -611,7 +611,7 @@
     "needed": 495,
     "rate": 1.4,
     "projected": 65,
-    "hoursOfData": 307.7
+    "hoursOfData": 307.9
   },
   "best": {
     "top": [
@@ -657,11 +657,11 @@
     {
       "level": "red",
       "id": "sys-backup",
-      "msg": "Backup: no backup in the last 30 h · only one copy, on this PC's disk (set [backup] mirror_dir)"
+      "msg": "Backup: verify: hash mismatch pages/thoda.relatable/queue/queue.json; hash mismatch pages/ezcodesnippets/post_metrics.csv · only one copy, on this PC's disk (set [backup] mirror_dir)"
     }
   ],
   "summary": {
-    "updatedTs": 1797847840784,
+    "updatedTs": 1797848735776,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -680,7 +680,7 @@
       }
     ],
     "daysLeft": 10,
-    "updated": "2026-12-21 15:40",
+    "updated": "2026-12-21 15:55",
     "stats": [
       {
         "k": "posted",
@@ -1652,7 +1652,7 @@
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "0 calls today · 1 model(s) refused",
+      "v": "1 calls today · 1 model(s) refused",
       "level": "amber",
       "note": "gemini-3.7-flash"
     },
@@ -1670,9 +1670,9 @@
     },
     {
       "k": "Job backup",
-      "v": "last ok 2026-12-18 02:32",
-      "level": "amber",
-      "note": "no success for 85 h (expected every 26 h)"
+      "v": "last ok 2026-12-21 15:42",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Job daily",
@@ -1690,7 +1690,7 @@
       "k": "Job news",
       "v": "last ok 2026-12-15 15:21",
       "level": "amber",
-      "note": "no success for 144 h (expected every 26 h)"
+      "note": "no success for 145 h (expected every 26 h)"
     },
     {
       "k": "Job post_due",
@@ -1706,7 +1706,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-21 15:34",
+      "v": "last ok 2026-12-21 15:40",
       "level": "ok",
       "note": ""
     },
@@ -1718,9 +1718,9 @@
     },
     {
       "k": "Backup",
-      "v": "last 2026-12-18 02:32 · restore test 2026-12-13 02:31",
+      "v": "last 2026-12-21 15:42 · restore test 2026-12-13 02:31",
       "level": "red",
-      "note": "no backup in the last 30 h · only one copy, on this PC's disk (set [backup] mirror_dir)"
+      "note": "verify: hash mismatch pages/thoda.relatable/queue/queue.json; hash mismatch pages/ezcodesnippets/post_metrics.csv · only one copy, on this PC's disk (set [backup] mirror_dir)"
     },
     {
       "k": "Task TR-backup",
