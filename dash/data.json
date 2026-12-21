@@ -638,12 +638,12 @@
         "f": 51
       }
     ],
-    "today": -1,
-    "yesterday": null,
-    "needed": 495,
+    "today": 0,
+    "yesterday": -1,
+    "needed": 550,
     "rate": 1.4,
-    "projected": 65,
-    "hoursOfData": 315.9
+    "projected": 63,
+    "hoursOfData": 316.2
   },
   "best": {
     "top": [
@@ -693,7 +693,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1797877565578,
+    "updatedTs": 1797878435335,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -711,8 +711,8 @@
         "by": "31 Dec"
       }
     ],
-    "daysLeft": 10,
-    "updated": "2026-12-21 23:56",
+    "daysLeft": 9,
+    "updated": "2026-12-22 00:10",
     "stats": [
       {
         "k": "posted",
@@ -733,7 +733,7 @@
       },
       {
         "k": "needed / day",
-        "v": 495
+        "v": 550
       }
     ],
     "activity": [
@@ -1684,7 +1684,7 @@
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "3 calls today · 2 model(s) refused",
+      "v": "0 calls today · 2 model(s) refused",
       "level": "amber",
       "note": "gemini-3.7-flash, gemini-3.8-flash"
     },
@@ -1714,7 +1714,7 @@
     },
     {
       "k": "Job git_sync",
-      "v": "last ok 2026-12-21 23:05",
+      "v": "last ok 2026-12-22 00:05",
       "level": "ok",
       "note": ""
     },
@@ -1732,7 +1732,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-21 23:32",
+      "v": "last ok 2026-12-22 00:02",
       "level": "ok",
       "note": ""
     },
@@ -1744,7 +1744,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-21 23:40",
+      "v": "last ok 2026-12-21 23:56",
       "level": "ok",
       "note": ""
     },
@@ -3241,8 +3241,8 @@
       "growth_pct_per_day": 4.15,
       "remaining": 4949,
       "progress_pct": 1.0,
-      "days_left": 11,
-      "needed_per_day": 449.9,
+      "days_left": 10,
+      "needed_per_day": 494.9,
       "on_pace": false,
       "attribution": "account-level only: per-post follows need the 'follows' metric (BLOCKED_BY_PERMISSION until the token has instagram_manage_insights); account growth is not split across posts"
     },
