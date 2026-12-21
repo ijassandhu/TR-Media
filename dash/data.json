@@ -639,7 +639,7 @@
     "needed": 495,
     "rate": 1.4,
     "projected": 65,
-    "hoursOfData": 314.9
+    "hoursOfData": 315.2
   },
   "best": {
     "top": [
@@ -683,13 +683,18 @@
   },
   "health": [
     {
+      "level": "amber",
+      "id": "newsdraft-20261221-230924",
+      "msg": "News reel waiting for your OK: Hyderabad ka fresher job dilane wale ko paise dega. Open Posts > Drafts and tap approve before 02:09."
+    },
+    {
       "level": "red",
       "id": "sys-backup",
       "msg": "Backup: verify: hash mismatch pages/thoda.relatable/queue/queue.json; hash mismatch pages/ezcodesnippets/post_metrics.csv · only one copy, on this PC's disk (set [backup] mirror_dir)"
     }
   ],
   "summary": {
-    "updatedTs": 1797873943351,
+    "updatedTs": 1797874839279,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -708,7 +713,7 @@
       }
     ],
     "daysLeft": 10,
-    "updated": "2026-12-21 22:55",
+    "updated": "2026-12-21 23:10",
     "stats": [
       {
         "k": "posted",
@@ -1498,6 +1503,32 @@
       "note": "",
       "verdict": "",
       "error": ""
+    },
+    {
+      "id": "20261221-230924",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "hyderabad ke ek fresher ne reddit par likha, job dila do to pehli 2 mahine ki poori salary tumhari 💼\nfresher ke liye job market itna tough ho gaya hai kya?\n\n#jobs #freshers #hyderabad #techjobs #thodarelatable",
+      "title": "Hyderabad ka fresher job dilane wale ko paise dega",
+      "media": {
+        "video": "media/20261221-230924.mp4"
+      },
+      "thumb": "thumbs/20261221-230924.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
     }
   ],
   "asks": [
@@ -1668,7 +1699,7 @@
     },
     {
       "k": "Rights",
-      "v": "8 no permission · 3 unclear rights · 3 original content · 3 licensed",
+      "v": "8 no permission · 4 licensed · 3 unclear rights · 3 original content",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -1676,13 +1707,13 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "125 queue items, 18034 metric rows checked"
+      "note": "126 queue items, 18034 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "2 calls today · 1 model(s) refused",
+      "v": "2 calls today · 2 model(s) refused",
       "level": "amber",
-      "note": "gemini-3.7-flash"
+      "note": "gemini-3.7-flash, gemini-3.8-flash"
     },
     {
       "k": "Experiment length_v1",
@@ -1710,7 +1741,7 @@
     },
     {
       "k": "Job git_sync",
-      "v": "last ok 2026-12-21 22:05",
+      "v": "last ok 2026-12-21 23:05",
       "level": "ok",
       "note": ""
     },
@@ -1728,7 +1759,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-21 22:32",
+      "v": "last ok 2026-12-21 23:02",
       "level": "ok",
       "note": ""
     },
@@ -1740,7 +1771,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-21 22:41",
+      "v": "last ok 2026-12-21 22:55",
       "level": "ok",
       "note": ""
     },
@@ -3209,13 +3240,13 @@
     "rights": {
       "by_risk": {
         "high": 11,
-        "low": 6
+        "low": 7
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
         "NO_PERMISSION": 8,
-        "LICENSED": 3
+        "LICENSED": 4
       },
       "missing_provenance": [],
       "expired": [],
