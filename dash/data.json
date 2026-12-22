@@ -679,7 +679,7 @@
     "needed": 550,
     "rate": 1.4,
     "projected": 64,
-    "hoursOfData": 336.9
+    "hoursOfData": 337.0
   },
   "best": {
     "top": [
@@ -721,15 +721,9 @@
       }
     }
   },
-  "health": [
-    {
-      "level": "amber",
-      "id": "newsdraft-20261222-205149",
-      "msg": "News reel waiting for your OK: ₹2 lakh salary, Bengaluru mein ghar kab?. Open Posts > Drafts and tap approve before 23:51."
-    }
-  ],
+  "health": [],
   "summary": {
-    "updatedTs": 1797953149069,
+    "updatedTs": 1797953314717,
     "followers": 52,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -748,7 +742,7 @@
       }
     ],
     "daysLeft": 9,
-    "updated": "2026-12-22 20:55",
+    "updated": "2026-12-22 20:58",
     "stats": [
       {
         "k": "posted",
@@ -756,7 +750,7 @@
       },
       {
         "k": "scheduled",
-        "v": 0
+        "v": 1
       },
       {
         "k": "deleted",
@@ -764,7 +758,7 @@
       },
       {
         "k": "next post",
-        "v": "-",
+        "v": "2026-12-22 21:16",
         "time": true
       },
       {
@@ -773,6 +767,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-22 20:56",
+        "m": "News reel: ₹2 lakh salary, Bengaluru mein ghar kab? (posts 21:16)"
+      },
       {
         "t": "2026-12-22 17:36",
         "m": "thoda.relatable: new reel format from today - story beats (3-5 facts one at a time, 12-18 s) and countdowns (#4 to #1); sample made, not posted"
@@ -928,10 +926,6 @@
       {
         "t": "2026-12-12 01:09",
         "m": "Trend idea: chris hemsworth (general, 100+ searches) | Chris Hemsworth Interview | no bank reel fits yet"
-      },
-      {
-        "t": "2026-12-11 19:29",
-        "m": "Harmanpreet + Gukesh are now reels with music (tomorrow 09:30, 13:00); all 4 news posts are reels"
       }
     ],
     "paused": false
@@ -1625,9 +1619,9 @@
     {
       "id": "20261222-205149",
       "kind": "reel",
-      "status": "draft",
+      "status": "approved",
       "n": 0,
-      "not_before": "",
+      "not_before": "2026-12-22 21:16",
       "posted": "",
       "permalink": "",
       "caption": "₹2 lakh salary mein bhi bengaluru ka ghar ek sapna 🏠\ntumhare sheher mein ghar lene mein kitne saal lagenge?\n\n#bengaluru #salary #middleclass #homeloan #thodarelatable",
@@ -1638,7 +1632,25 @@
       "thumb": "thumbs/20261222-205149.jpg",
       "perf": {},
       "perf_note": "",
-      "review": null,
+      "review": {
+        "parts": {
+          "hook": 1.5,
+          "joke": 1.5,
+          "footage": 0.5,
+          "card": 1.0,
+          "send": 2.0
+        },
+        "why": "Headline names the story and the 5 beats build properly (13 saal -> EMI -> kharche -> 8 lakh bachat -> 20 saal, strongest last) on a money story spreading in India today, but the picture is interchangeable Commons aerials that show none of the story and a stray English stock voiceover talks over the first 3 s.",
+        "fix": "Mute the clip audio (that 'this is the place where I can...' voiceover kills the hook) and give each beat a shot of the thing it names - a 1BHK/flat, a rent or EMI moment, the woman's own viral reel frame - instead of six near-identical road-from-above aerials.",
+        "eyes": {
+          "watch_score": 8,
+          "sound_ok": true,
+          "sound_problem": null,
+          "ending": "clean",
+          "one_line": "A punchy, highly relatable financial reality check for corporate professionals in Bengaluru backed by crisp visual pacing.",
+          "_model": "gemini-3.6-flash"
+        }
+      },
       "trial": false,
       "bank": "",
       "film": false,
@@ -1805,13 +1817,13 @@
     },
     {
       "k": "Publishing",
-      "v": "0 scheduled · 19 posted",
+      "v": "1 scheduled · 19 posted",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Review scores stored",
-      "v": "13 of 18",
+      "v": "14 of 19",
       "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
@@ -1829,7 +1841,7 @@
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "8 calls today · 2 model(s) refused",
+      "v": "9 calls today · 2 model(s) refused",
       "level": "amber",
       "note": "gemini-3.7-flash, gemini-3.8-flash"
     },
@@ -1889,7 +1901,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-22 20:51",
+      "v": "last ok 2026-12-22 20:56",
       "level": "ok",
       "note": ""
     },

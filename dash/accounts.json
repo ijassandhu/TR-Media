@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22 20:55",
-  "updatedTs": 1797953150104,
+  "updated": "2026-12-22 20:58",
+  "updatedTs": 1797953314844,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -20,7 +20,7 @@
         },
         {
           "k": "scheduled",
-          "v": 0
+          "v": 1
         },
         {
           "k": "deleted",
@@ -28,7 +28,7 @@
         },
         {
           "k": "next post",
-          "v": "-",
+          "v": "2026-12-22 21:16",
           "time": true
         },
         {
@@ -38,12 +38,12 @@
       ],
       "paused": false,
       "red": 0,
-      "amber": 1,
+      "amber": 0,
       "needs": 6,
       "login": true,
       "last": {
-        "t": "2026-12-22 17:36",
-        "m": "thoda.relatable: new reel format from today - story beats (3-5 facts one at a time, 12-18 s) and countdowns (#4 to #1); sample made, not posted"
+        "t": "2026-12-22 20:56",
+        "m": "News reel: ₹2 lakh salary, Bengaluru mein ghar kab? (posts 21:16)"
       }
     },
     {
