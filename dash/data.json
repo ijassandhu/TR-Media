@@ -679,7 +679,7 @@
     "needed": 550,
     "rate": 1.4,
     "projected": 64,
-    "hoursOfData": 337.4
+    "hoursOfData": 337.5
   },
   "best": {
     "top": [
@@ -715,15 +715,15 @@
         "views": null
       },
       "reels": {
-        "n": 18,
-        "likes": 2.6,
+        "n": 19,
+        "likes": 2.4,
         "views": null
       }
     }
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797954934936,
+    "updatedTs": 1797955288501,
     "followers": 52,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -742,15 +742,15 @@
       }
     ],
     "daysLeft": 9,
-    "updated": "2026-12-22 21:25",
+    "updated": "2026-12-22 21:31",
     "stats": [
       {
         "k": "posted",
-        "v": 19
+        "v": 20
       },
       {
         "k": "scheduled",
-        "v": 1
+        "v": 0
       },
       {
         "k": "deleted",
@@ -758,7 +758,7 @@
       },
       {
         "k": "next post",
-        "v": "2026-12-22 21:16",
+        "v": "-",
         "time": true
       },
       {
@@ -767,6 +767,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-22 21:31",
+        "m": "Posted: ₹2 lakh salary, Bengaluru mein ghar kab? (first 5-beat reel, 18 s)"
+      },
       {
         "t": "2026-12-22 20:56",
         "m": "News reel: ₹2 lakh salary, Bengaluru mein ghar kab? (posts 21:16)"
@@ -922,10 +926,6 @@
       {
         "t": "2026-12-12 01:22",
         "m": "News reel ready for your OK: Lakshya Sen beats the world champion (expires 09:21)"
-      },
-      {
-        "t": "2026-12-12 01:09",
-        "m": "Trend idea: chris hemsworth (general, 100+ searches) | Chris Hemsworth Interview | no bank reel fits yet"
       }
     ],
     "paused": false
@@ -1619,16 +1619,14 @@
     {
       "id": "20261222-205149",
       "kind": "reel",
-      "status": "approved",
+      "status": "posted",
       "n": 0,
       "not_before": "2026-12-22 21:16",
-      "posted": "",
-      "permalink": "",
+      "posted": "2026-12-22 21:31",
+      "permalink": "https://www.instagram.com/reel/DhQbh5Ngyrl/",
       "caption": "₹2 lakh salary mein bhi bengaluru ka ghar ek sapna 🏠\ntumhare sheher mein ghar lene mein kitne saal lagenge?\n\n#bengaluru #salary #middleclass #homeloan #thodarelatable",
       "title": "₹2 lakh salary, Bengaluru mein ghar kab?",
-      "media": {
-        "video": "media/20261222-205149.mp4"
-      },
+      "media": {},
       "thumb": "thumbs/20261222-205149.jpg",
       "perf": {},
       "perf_note": "",
@@ -1817,7 +1815,7 @@
     },
     {
       "k": "Publishing",
-      "v": "1 scheduled · 19 posted",
+      "v": "0 scheduled · 20 posted",
       "level": "ok",
       "note": ""
     },
@@ -1889,7 +1887,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-22 21:00",
+      "v": "last ok 2026-12-22 21:31",
       "level": "ok",
       "note": ""
     },
@@ -1901,7 +1899,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-22 21:10",
+      "v": "last ok 2026-12-22 21:29",
       "level": "ok",
       "note": ""
     },
@@ -1985,22 +1983,22 @@
     },
     {
       "k": "Repetition / fatigue",
-      "v": "4 warning(s)",
+      "v": "3 warning(s)",
       "level": "amber",
-      "note": "7 of the last/next 10 posts are category = news (cap 50%); 8 of the last/next 10 posts are hook_type = news_twist (cap 60%)"
+      "note": "9 of the last/next 10 posts are category = news (cap 50%); 10 of the last/next 10 posts are format = newscard (cap 80%)"
     },
     {
       "k": "AI review calibration",
       "level": "info",
-      "v": "2 of your scores · 57 judge scores",
+      "v": "2 of your scores · 59 judge scores",
       "note": "needs 5 posts with both a judge score and your score (has 0)"
     }
   ],
   "intel": {
-    "at": "2026-12-22 15:26",
+    "at": "2026-12-22 21:31",
     "metric": "likes",
     "baseline": 1.0,
-    "posted": 18,
+    "posted": 20,
     "comparable": 17,
     "strategy": [
       "Comparing on likes only: views/reach/shares are not available yet, so reach-based conclusions are not possible."
@@ -2873,17 +2871,9 @@
           "kind": "REPETITION",
           "dimension": "category",
           "value": "news",
-          "share": 0.7,
+          "share": 0.9,
           "n": 10,
-          "msg": "7 of the last/next 10 posts are category = news (cap 50%)"
-        },
-        {
-          "kind": "REPETITION",
-          "dimension": "hook_type",
-          "value": "news_twist",
-          "share": 0.8,
-          "n": 10,
-          "msg": "8 of the last/next 10 posts are hook_type = news_twist (cap 60%)"
+          "msg": "9 of the last/next 10 posts are category = news (cap 50%)"
         },
         {
           "kind": "REPETITION",
@@ -3120,7 +3110,7 @@
       }
     },
     "calibration": {
-      "reviewed": 57,
+      "reviewed": 59,
       "human_scored": 2,
       "reviewers": {
         "judge": {
@@ -3164,7 +3154,7 @@
       "judge_verdicts": {
         "SHIP": 10,
         "REVISE": 2,
-        "n": 57
+        "n": 59
       },
       "shipped_underperform": "needs 5 measured SHIP posts (has 3)",
       "rejected_note": "Posts you rejected are never published, so whether they would have done well cannot be measured.",
@@ -3187,8 +3177,8 @@
         "note": "rates from 5 decisions (has 0)"
       },
       "judge_rates": {
-        "ship": 0.18,
-        "revise": 0.04
+        "ship": 0.17,
+        "revise": 0.03
       },
       "ai_vs_you": {
         "n": 0,

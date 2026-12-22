@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22 21:25",
-  "updatedTs": 1797954935057,
+  "updated": "2026-12-22 21:31",
+  "updatedTs": 1797955289497,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -16,11 +16,11 @@
       "stats": [
         {
           "k": "posted",
-          "v": 19
+          "v": 20
         },
         {
           "k": "scheduled",
-          "v": 1
+          "v": 0
         },
         {
           "k": "deleted",
@@ -28,7 +28,7 @@
         },
         {
           "k": "next post",
-          "v": "2026-12-22 21:16",
+          "v": "-",
           "time": true
         },
         {
@@ -42,8 +42,8 @@
       "needs": 6,
       "login": true,
       "last": {
-        "t": "2026-12-22 20:56",
-        "m": "News reel: ₹2 lakh salary, Bengaluru mein ghar kab? (posts 21:16)"
+        "t": "2026-12-22 21:31",
+        "m": "Posted: ₹2 lakh salary, Bengaluru mein ghar kab? (first 5-beat reel, 18 s)"
       }
     },
     {
