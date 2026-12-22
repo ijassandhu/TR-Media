@@ -247,7 +247,7 @@
     "needed": 50,
     "rate": 0.4,
     "projected": 42,
-    "hoursOfData": 182.2
+    "hoursOfData": 182.4
   },
   "best": {
     "top": [
@@ -284,9 +284,15 @@
       }
     }
   },
-  "health": [],
+  "health": [
+    {
+      "level": "amber",
+      "id": "ezcodesnippets-norev-20261212-181217",
+      "msg": "No stored review score: Style test A: clean flat diagrams (postmeta.py review)"
+    }
+  ],
   "summary": {
-    "updatedTs": 1797943235721,
+    "updatedTs": 1797943922168,
     "followers": 3,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -297,7 +303,7 @@
       }
     ],
     "daysLeft": 99,
-    "updated": "2026-12-22 18:10",
+    "updated": "2026-12-22 18:22",
     "stats": [
       {
         "k": "posted",
@@ -305,7 +311,7 @@
       },
       {
         "k": "scheduled",
-        "v": 0
+        "v": 1
       },
       {
         "k": "deleted",
@@ -313,7 +319,7 @@
       },
       {
         "k": "next post",
-        "v": "-",
+        "v": "9",
         "time": true
       },
       {
@@ -345,7 +351,7 @@
     {
       "id": "20261212-181217",
       "kind": "reel",
-      "status": "draft",
+      "status": "approved",
       "n": 0,
       "not_before": "",
       "posted": "",
@@ -676,13 +682,13 @@
     },
     {
       "k": "Publishing",
-      "v": "0 scheduled · 3 posted",
+      "v": "1 scheduled · 3 posted",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Review scores stored",
-      "v": "2 of 3",
+      "v": "2 of 4",
       "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
@@ -736,7 +742,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-22 17:55",
+      "v": "last ok 2026-12-22 18:10",
       "level": "ok",
       "note": ""
     },
