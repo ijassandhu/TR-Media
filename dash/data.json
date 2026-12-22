@@ -659,7 +659,7 @@
     "needed": 550,
     "rate": 1.4,
     "projected": 64,
-    "hoursOfData": 331.4
+    "hoursOfData": 331.7
   },
   "best": {
     "top": [
@@ -703,7 +703,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797933378201,
+    "updatedTs": 1797934235893,
     "followers": 52,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -722,7 +722,7 @@
       }
     ],
     "daysLeft": 9,
-    "updated": "2026-12-22 15:26",
+    "updated": "2026-12-22 15:40",
     "stats": [
       {
         "k": "posted",
@@ -1762,9 +1762,9 @@
     },
     {
       "k": "Job git_sync",
-      "v": "last ok 2026-12-22 03:05",
-      "level": "amber",
-      "note": "no success for 12 h (expected every 2 h)"
+      "v": "last ok 2026-12-22 15:30",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Job insights",
@@ -1780,9 +1780,9 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-22 03:32",
-      "level": "amber",
-      "note": "no success for 12 h (expected every 1.5 h)"
+      "v": "last ok 2026-12-22 15:30",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Job react",
@@ -1792,15 +1792,15 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-22 03:40",
-      "level": "amber",
-      "note": "no success for 12 h (expected every 1 h)"
+      "v": "last ok 2026-12-22 15:26",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Job trend_watch",
-      "v": "last ok 2026-12-22 03:32",
-      "level": "amber",
-      "note": "no success for 12 h (expected every 4 h)"
+      "v": "last ok 2026-12-22 15:29",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Backup",

@@ -239,7 +239,7 @@
     "needed": 50,
     "rate": 0.4,
     "projected": 43,
-    "hoursOfData": 179.4
+    "hoursOfData": 179.7
   },
   "best": {
     "top": [
@@ -278,7 +278,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797933378457,
+    "updatedTs": 1797934236206,
     "followers": 3,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -289,7 +289,7 @@
       }
     ],
     "daysLeft": 99,
-    "updated": "2026-12-22 15:26",
+    "updated": "2026-12-22 15:40",
     "stats": [
       {
         "k": "posted",
@@ -678,9 +678,9 @@
     },
     {
       "k": "Job git_sync",
-      "v": "last ok 2026-12-22 03:05",
-      "level": "amber",
-      "note": "no success for 12 h (expected every 2 h)"
+      "v": "last ok 2026-12-22 15:30",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Job insights",
@@ -690,15 +690,15 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-22 03:32",
-      "level": "amber",
-      "note": "no success for 12 h (expected every 1.5 h)"
+      "v": "last ok 2026-12-22 15:30",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-22 03:40",
-      "level": "amber",
-      "note": "no success for 12 h (expected every 1 h)"
+      "v": "last ok 2026-12-22 15:26",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Backup",
