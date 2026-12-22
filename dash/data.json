@@ -699,7 +699,7 @@
     "needed": 618,
     "rate": 1.3,
     "projected": 63,
-    "hoursOfData": 342.4
+    "hoursOfData": 342.7
   },
   "best": {
     "top": [
@@ -735,15 +735,21 @@
         "views": null
       },
       "reels": {
-        "n": 19,
-        "likes": 2.5,
+        "n": 20,
+        "likes": 2.4,
         "views": null
       }
     }
   },
-  "health": [],
+  "health": [
+    {
+      "level": "red",
+      "id": "sys-backup",
+      "msg": "Backup: verify: hash mismatch pages/thoda.relatable/queue/queue.json · only one copy, on this PC's disk (set [backup] mirror_dir)"
+    }
+  ],
   "summary": {
-    "updatedTs": 1797972963155,
+    "updatedTs": 1797973764743,
     "followers": 52,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -762,11 +768,11 @@
       }
     ],
     "daysLeft": 8,
-    "updated": "2026-12-23 02:26",
+    "updated": "2026-12-23 02:39",
     "stats": [
       {
         "k": "posted",
-        "v": 20
+        "v": 21
       },
       {
         "k": "scheduled",
@@ -787,6 +793,14 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-23 02:39",
+        "m": "thoda: posted abhishek-32-over (Abhishek 32 in one over, only Yuvraj higher) https://www.instagram.com/reel/DhQ-wVXiQBI/"
+      },
+      {
+        "t": "2026-12-23 02:32",
+        "m": "News reel: Abhishek ne ek over mein 32 run thoke (posts 02:52)"
+      },
       {
         "t": "2026-12-22 22:14",
         "m": "News reel ready for your OK (6.3/10): Mandhana aur Shafali, dono ne century maari (expires 01:12)"
@@ -938,14 +952,6 @@
       {
         "t": "2026-12-12 03:05",
         "m": "News drafts Lakshya + Eetha archived: no funny real reaction found (real reactions only)"
-      },
-      {
-        "t": "2026-12-12 02:26",
-        "m": "Dashboard check: 1 mismatch(es), Claude will fix: @bloop.burp: 20261212-022609 (approved) missing on the dashboard"
-      },
-      {
-        "t": "2026-12-12 01:22",
-        "m": "News reel ready for your OK: Eetha's day 8 beats its opening day (expires 09:22)"
       }
     ],
     "paused": false
@@ -1717,6 +1723,43 @@
       "note": "",
       "verdict": "",
       "error": ""
+    },
+    {
+      "id": "20261223-022927",
+      "kind": "reel",
+      "status": "posted",
+      "n": 0,
+      "not_before": "2026-12-23 02:38",
+      "posted": "2026-12-23 02:39",
+      "permalink": "https://www.instagram.com/reel/DhQ-wVXiQBI/",
+      "caption": "abhishek sharma ne theekshana ke ek over mein 32 run thoke 🏏\ngully cricket mein ek over mein tumhara best kitna hai?\n\n#abhisheksharma #indvssl #yuvrajsingh #teamindia #thodarelatable",
+      "title": "Abhishek ne ek over mein 32 run thoke",
+      "media": {},
+      "thumb": "thumbs/20261223-022927.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": {
+        "parts": {
+          "hook": 1.2,
+          "joke": 1.6,
+          "footage": 0.5,
+          "card": 0.9,
+          "send": 1.8
+        },
+        "why": "Beats are the best this page has built (6,6,6,6,4,4 -> only Yuvraj's 36 -> Yuvraj is his guru -> 2 fours short of guru barabar: every beat a new fact, strongest last, and it adds what the BCCI clip lacks, lesson 1), and the card/caption follow the format, but the picture is the weak part exactly where belief 4 already scored 0.5 on blr-ghar: none of it shows Abhishek or the over, frame 1 is a murky green-cast blur with no subject, that same green shot returns at 9.4 s, and the last ~2.7 s sit on two near-identical empty foggy village wides; sound unverified, so not scored.",
+        "fix": "Replace the footage: kill the green-cast stadium shot (used twice) and the empty village wides, and put one different, close, licensed shot of a batter actually hitting a six behind each beat, so the picture shows the over the card is talking about.",
+        "eyes": null,
+        "predicted": "<200",
+        "sha1": "2e5104737b9ef2147e71307dc8edf136427e1efd"
+      },
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
     }
   ],
   "asks": [
@@ -1875,19 +1918,19 @@
     },
     {
       "k": "Publishing",
-      "v": "0 scheduled · 20 posted",
+      "v": "0 scheduled · 21 posted",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Review scores stored",
-      "v": "14 of 19",
+      "v": "15 of 20",
       "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
     {
       "k": "Rights",
-      "v": "9 no permission · 6 licensed · 3 unclear rights · 3 original content",
+      "v": "9 no permission · 7 licensed · 3 unclear rights · 3 original content",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -1895,7 +1938,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "130 queue items, 21209 metric rows checked"
+      "note": "131 queue items, 21209 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -1917,7 +1960,7 @@
     },
     {
       "k": "Job backup",
-      "v": "last ok 2026-12-22 02:33",
+      "v": "last ok 2026-12-23 02:34",
       "level": "ok",
       "note": ""
     },
@@ -1947,7 +1990,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-23 00:00",
+      "v": "last ok 2026-12-23 02:39",
       "level": "ok",
       "note": ""
     },
@@ -1959,7 +2002,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-23 02:10",
+      "v": "last ok 2026-12-23 02:26",
       "level": "ok",
       "note": ""
     },
@@ -1971,9 +2014,9 @@
     },
     {
       "k": "Backup",
-      "v": "last 2026-12-22 02:33 · restore test 2026-12-13 02:31",
-      "level": "amber",
-      "note": "only one copy, on this PC's disk (set [backup] mirror_dir)"
+      "v": "last 2026-12-23 02:34 · restore test 2026-12-13 02:31",
+      "level": "red",
+      "note": "verify: hash mismatch pages/thoda.relatable/queue/queue.json · only one copy, on this PC's disk (set [backup] mirror_dir)"
     },
     {
       "k": "Task TR-backup",
@@ -3420,13 +3463,13 @@
     "rights": {
       "by_risk": {
         "high": 12,
-        "low": 9
+        "low": 10
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
         "NO_PERMISSION": 9,
-        "LICENSED": 6
+        "LICENSED": 7
       },
       "missing_provenance": [],
       "expired": [],

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23 02:26",
-  "updatedTs": 1797972963352,
+  "updated": "2026-12-23 02:39",
+  "updatedTs": 1797973765809,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -16,7 +16,7 @@
       "stats": [
         {
           "k": "posted",
-          "v": 20
+          "v": 21
         },
         {
           "k": "scheduled",
@@ -37,13 +37,13 @@
         }
       ],
       "paused": false,
-      "red": 0,
+      "red": 1,
       "amber": 0,
       "needs": 6,
       "login": true,
       "last": {
-        "t": "2026-12-22 22:14",
-        "m": "News reel ready for your OK (6.3/10): Mandhana aur Shafali, dono ne century maari (expires 01:12)"
+        "t": "2026-12-23 02:39",
+        "m": "thoda: posted abhishek-32-over (Abhishek 32 in one over, only Yuvraj higher) https://www.instagram.com/reel/DhQ-wVXiQBI/"
       }
     },
     {
@@ -81,7 +81,7 @@
         }
       ],
       "paused": false,
-      "red": 0,
+      "red": 1,
       "amber": 6,
       "needs": 6,
       "login": false,
@@ -125,7 +125,7 @@
         }
       ],
       "paused": false,
-      "red": 0,
+      "red": 1,
       "amber": 0,
       "needs": 7,
       "login": true,
