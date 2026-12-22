@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22 16:25",
-  "updatedTs": 1797936938435,
+  "updated": "2026-12-22 16:32",
+  "updatedTs": 1797937369639,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -16,7 +16,7 @@
       "stats": [
         {
           "k": "posted",
-          "v": 18
+          "v": 19
         },
         {
           "k": "scheduled",
@@ -38,12 +38,12 @@
       ],
       "paused": false,
       "red": 0,
-      "amber": 1,
+      "amber": 0,
       "needs": 6,
       "login": true,
       "last": {
-        "t": "2026-12-22 03:31",
-        "m": "Posted: Dhoni BGMI showmatch reel (your pick + approve; official NODWIN Gaming clip, one-off exception to the clip pause)"
+        "t": "2026-12-22 16:32",
+        "m": "Posted: Swiggy ka 2026 ka sabse mehenga order biryani nahi tha (Rs 45,756 ki mithai), stock reel 6.7/10, owner asked 'post one reel now'"
       }
     },
     {

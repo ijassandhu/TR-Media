@@ -652,6 +652,10 @@
       {
         "t": "2026-12-22 15:00",
         "f": 52
+      },
+      {
+        "t": "2026-12-22 16:00",
+        "f": 52
       }
     ],
     "today": 1,
@@ -659,7 +663,7 @@
     "needed": 550,
     "rate": 1.4,
     "projected": 64,
-    "hoursOfData": 332.4
+    "hoursOfData": 332.5
   },
   "best": {
     "top": [
@@ -695,21 +699,15 @@
         "views": null
       },
       "reels": {
-        "n": 17,
-        "likes": 2.6,
+        "n": 18,
+        "likes": 2.5,
         "views": null
       }
     }
   },
-  "health": [
-    {
-      "level": "amber",
-      "id": "newsdraft-20261222-160309",
-      "msg": "News reel waiting for your OK: Swiggy pe 2026 ka sabse mehenga order biryani nahi tha. Open Posts > Drafts and tap approve before 19:03."
-    }
-  ],
+  "health": [],
   "summary": {
-    "updatedTs": 1797936938141,
+    "updatedTs": 1797937368641,
     "followers": 52,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -728,11 +726,11 @@
       }
     ],
     "daysLeft": 9,
-    "updated": "2026-12-22 16:25",
+    "updated": "2026-12-22 16:32",
     "stats": [
       {
         "k": "posted",
-        "v": 18
+        "v": 19
       },
       {
         "k": "scheduled",
@@ -753,6 +751,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-22 16:32",
+        "m": "Posted: Swiggy ka 2026 ka sabse mehenga order biryani nahi tha (Rs 45,756 ki mithai), stock reel 6.7/10, owner asked 'post one reel now'"
+      },
       {
         "t": "2026-12-22 03:31",
         "m": "Posted: Dhoni BGMI showmatch reel (your pick + approve; official NODWIN Gaming clip, one-off exception to the clip pause)"
@@ -908,10 +910,6 @@
       {
         "t": "2026-12-11 19:09",
         "m": "K3G is now a reel with music (cinema footage + SRK/Kajol photo), 19:30"
-      },
-      {
-        "t": "2026-12-11 18:47",
-        "m": "4 news posts queued: K3G 19:30, H-1B reel 22:30, Harmanpreet 09:30, Gukesh 13:00 tomorrow"
       }
     ],
     "paused": false
@@ -1560,20 +1558,39 @@
     {
       "id": "20261222-160309",
       "kind": "reel",
-      "status": "draft",
+      "status": "posted",
       "n": 0,
-      "not_before": "",
-      "posted": "",
-      "permalink": "",
+      "not_before": "2026-12-22 16:51",
+      "posted": "2026-12-22 16:32",
+      "permalink": "https://www.instagram.com/reel/DhP5RVPoxXX/",
       "caption": "swiggy ka saal ka sabse mehenga order biryani nahi, ₹45,756 ki mithai thi 🍬\ntumhare ghar diwali pe kitne ki mithai aati hai?\n\n#swiggy #mithai #diwali #delhincr #thodarelatable",
       "title": "Swiggy pe 2026 ka sabse mehenga order biryani nahi tha",
-      "media": {
-        "video": "media/20261222-160309.mp4"
-      },
+      "media": {},
       "thumb": "thumbs/20261222-160309.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": null,
+      "perf": {
+        "likes": 0,
+        "comments": 0
+      },
+      "perf_note": "no insights permission",
+      "review": {
+        "parts": {
+          "hook": 1.5,
+          "joke": 1.3,
+          "footage": 1.2,
+          "card": 0.9,
+          "send": 1.8
+        },
+        "why": "Clean send-first card (headline names Swiggy, the ₹45,756 reveal really answers it, caption to rule, song sits fine and the 9.0 s ending is clean), but it is a corporate year-report number carried entirely by unrelated Commons stock — frying jalebi under toy balls, then a kite-and-decoration market stall held to the end — so nothing on screen is the story and the forward-pull stays mild.",
+        "fix": "Replace the 6.5-9.0 s kite/decoration stall with a real mithai shot (sweet-shop counter or a packed mithai box being handed over) so the picture stays on the ₹45,756-of-sweets story right to the end.",
+        "eyes": {
+          "watch_score": 8,
+          "sound_ok": true,
+          "sound_problem": null,
+          "ending": "clean: 9.0s visual and audio finish seamlessly.",
+          "one_line": "Visually appealing food footage and clear text storytelling make this a quick, engaging, and shareable reel.",
+          "_model": "gemini-3.6-flash"
+        }
+      },
       "trial": false,
       "bank": "",
       "film": false,
@@ -1740,13 +1757,13 @@
     },
     {
       "k": "Publishing",
-      "v": "0 scheduled · 18 posted",
+      "v": "0 scheduled · 19 posted",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Review scores stored",
-      "v": "12 of 17",
+      "v": "13 of 18",
       "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
@@ -1760,13 +1777,13 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "128 queue items, 19058 metric rows checked"
+      "note": "128 queue items, 19247 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "3 calls today · 3 model(s) refused",
+      "v": "7 calls today · 2 model(s) refused",
       "level": "amber",
-      "note": "gemini-3.7-flash, gemini-3.5-flash, gemini-3.8-flash"
+      "note": "gemini-3.7-flash, gemini-3.8-flash"
     },
     {
       "k": "Experiment length_v1",
@@ -1800,7 +1817,7 @@
     },
     {
       "k": "Job insights",
-      "v": "last ok 2026-12-22 15:26",
+      "v": "last ok 2026-12-22 16:32",
       "level": "ok",
       "note": ""
     },
@@ -1812,7 +1829,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-22 16:00",
+      "v": "last ok 2026-12-22 16:32",
       "level": "ok",
       "note": ""
     },
@@ -1824,7 +1841,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-22 16:11",
+      "v": "last ok 2026-12-22 16:25",
       "level": "ok",
       "note": ""
     },
@@ -1856,11 +1873,11 @@
       "k": "Task TR-daily-content",
       "v": "last result -1073741510",
       "level": "amber",
-      "note": "last run 21-12-2026 15:32:36"
+      "note": "last run 22-12-2026 15:29:21"
     },
     {
       "k": "Task TR-dash-sync",
-      "v": "last result 267009",
+      "v": "last result 0",
       "level": "ok",
       "note": ""
     },
@@ -1884,7 +1901,7 @@
     },
     {
       "k": "Task TR-post-due",
-      "v": "last result 267014",
+      "v": "last result 0",
       "level": "ok",
       "note": ""
     },
@@ -1896,7 +1913,7 @@
     },
     {
       "k": "Task TR-trend-watch",
-      "v": "last result 267014",
+      "v": "last result 0",
       "level": "ok",
       "note": ""
     },
@@ -2946,98 +2963,98 @@
       "followers_count": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-22 15:26",
-        "last_ok": "2026-12-22 15:26",
+        "checked": "2026-12-22 16:32",
+        "last_ok": "2026-12-22 16:32",
         "needs": "instagram_basic"
       },
       "views": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-22 15:26",
+        "checked": "2026-12-22 16:32",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reach": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-22 15:26",
+        "checked": "2026-12-22 16:32",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "shares": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-22 15:26",
+        "checked": "2026-12-22 16:32",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "saved": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-22 15:26",
+        "checked": "2026-12-22 16:32",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "total_interactions": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-22 15:26",
+        "checked": "2026-12-22 16:32",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "follows": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-22 15:26",
+        "checked": "2026-12-22 16:32",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "profile_visits": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-22 15:26",
+        "checked": "2026-12-22 16:32",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "likes": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-22 15:26",
-        "last_ok": "2026-12-22 15:26",
+        "checked": "2026-12-22 16:32",
+        "last_ok": "2026-12-22 16:32",
         "needs": "instagram_manage_insights"
       },
       "comments": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-22 15:26",
-        "last_ok": "2026-12-22 15:26",
+        "checked": "2026-12-22 16:32",
+        "last_ok": "2026-12-22 16:32",
         "needs": "instagram_manage_insights"
       },
       "ig_reels_avg_watch_time": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-22 15:26",
+        "checked": "2026-12-22 16:32",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "ig_reels_video_view_total_time": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-22 15:26",
+        "checked": "2026-12-22 16:32",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reels_skip_rate": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-22 15:26",
+        "checked": "2026-12-22 16:32",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reach_by_follow_type": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-22 15:26",
+        "checked": "2026-12-22 16:32",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       }
@@ -3124,16 +3141,16 @@
       }
     },
     "next10": {
-      "at": "2026-12-22 15:26",
+      "at": "2026-12-22 16:32",
       "objective": "goal follows; per post shares > reach > saved; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "likes",
       "measured": 17,
       "mix": {
         "scheduled": 0,
-        "trend": 0,
+        "trend": 1,
         "exploit": 0,
-        "explore": 9,
+        "explore": 8,
         "experiment": 1
       },
       "note": "Mostly exploring: too few measured posts for evidence-led choices.",
@@ -3141,32 +3158,32 @@
         {
           "n": 1,
           "slot": "2026-12-22 19:30",
-          "kind": "experiment",
-          "category": "bollywood",
-          "topic": "pyaar ka pressure cooker",
+          "kind": "trend",
+          "category": "cricket",
+          "topic": "कुशाल मेंडिस",
           "title": null,
           "hook_type": "news_twist",
           "joke_structure": "situation_to_line",
-          "reason": "experiment length_v1: make this post with length = >12s (Reels longer than 12 s get fewer views than 7-12 s reels); performance: no evidence yet (1 measured of 5 needed); trend: trend: pyaar ka pressure cooker; novelty: 1 of the last/next 10 posts",
-          "confidence": "low",
-          "warn": null,
-          "ready_draft": null,
-          "experiment": "length_v1"
-        },
-        {
-          "n": 2,
-          "slot": "2026-12-22 22:30",
-          "kind": "explore",
-          "category": "cricket",
-          "topic": "shahbaz ahmed",
-          "title": null,
-          "hook_type": "news_twist",
-          "joke_structure": "expectation_vs_reality",
-          "reason": "performance: no evidence yet (1 measured of 5 needed); trend: trend: shahbaz ahmed; novelty: 1 of the last/next 10 posts",
+          "reason": "performance: no evidence yet (1 measured of 5 needed); trend: trend: कुशाल मेंडिस; novelty: 1 of the last/next 10 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
           "experiment": null
+        },
+        {
+          "n": 2,
+          "slot": "2026-12-22 22:30",
+          "kind": "experiment",
+          "category": "bollywood",
+          "topic": null,
+          "title": null,
+          "hook_type": "news_twist",
+          "joke_structure": "expectation_vs_reality",
+          "reason": "experiment length_v1: make this post with length = >12s (Reels longer than 12 s get fewer views than 7-12 s reels); performance: no evidence yet (1 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": "length_v1"
         },
         {
           "n": 3,
@@ -3310,15 +3327,15 @@
     },
     "followers": {
       "current": 52,
-      "at": "2026-12-22 15:26",
+      "at": "2026-12-22 16:32",
       "goal": 5000,
       "goal_by": "2026-12-31",
       "history_days": 13.8,
-      "net_1d": 0,
+      "net_1d": 1,
       "net_7d": 2,
       "net_30d": null,
       "avg_per_day": 1.4,
-      "growth_pct_per_day": 4.17,
+      "growth_pct_per_day": 4.16,
       "remaining": 4948,
       "progress_pct": 1.0,
       "days_left": 10,
