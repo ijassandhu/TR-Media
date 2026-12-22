@@ -247,7 +247,7 @@
     "needed": 50,
     "rate": 0.4,
     "projected": 42,
-    "hoursOfData": 182.4
+    "hoursOfData": 182.5
   },
   "best": {
     "top": [
@@ -278,15 +278,15 @@
     ],
     "avg": {
       "reels": {
-        "n": 3,
-        "likes": 4.7,
-        "views": 154
+        "n": 4,
+        "likes": 3.5,
+        "views": 115
       }
     }
   },
   "health": [],
   "summary": {
-    "updatedTs": 1797944134572,
+    "updatedTs": 1797944519906,
     "followers": 3,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -297,15 +297,15 @@
       }
     ],
     "daysLeft": 99,
-    "updated": "2026-12-22 18:25",
+    "updated": "2026-12-22 18:31",
     "stats": [
       {
         "k": "posted",
-        "v": 3
+        "v": 4
       },
       {
         "k": "scheduled",
-        "v": 1
+        "v": 0
       },
       {
         "k": "deleted",
@@ -313,7 +313,7 @@
       },
       {
         "k": "next post",
-        "v": "9",
+        "v": "-",
         "time": true
       },
       {
@@ -450,16 +450,14 @@
     {
       "id": "20261222-174813",
       "kind": "reel",
-      "status": "approved",
+      "status": "posted",
       "n": 0,
       "not_before": "",
-      "posted": "",
-      "permalink": "",
+      "posted": "2026-12-22 18:31",
+      "permalink": "https://www.instagram.com/reel/DhQG788BGoO/",
       "caption": "sab bol rahe hain whatsapp ka naya ai band karo. pehle ye dekh lo 👀\nmuse tumhari baaki chats nahi padhta, sirf wahi dekhta hai jo tum use bhejo\n\n1. kahan: chats → muse icon → get started (18+, sabko abhi nahi mila)\n2. chat ko meta ai se lock: chat ka naam → advanced chat privacy (ya restricted chat) → on\n3. phir bhi nahi chahiye? muse chat → uski photo → disconnect (icon hat nahi sakta)\n\ntumhare family group mein bhi \"band karo\" wala message aaya?\n\nwhatsapp faq + meta (india launch, 16 dec)\nvideo: meta (muse launch video), whatsapp (privacy video)\nai voice (elevenlabs)\n\n#whatsapp #metaai #aito",
       "title": "",
-      "media": {
-        "video": "media/20261222-174813.mp4"
-      },
+      "media": {},
       "thumb": "thumbs/20261222-174813.jpg",
       "perf": {},
       "perf_note": "",
@@ -572,7 +570,7 @@
     },
     {
       "k": "Publishing",
-      "v": "1 scheduled · 3 posted",
+      "v": "0 scheduled · 4 posted",
       "level": "ok",
       "note": ""
     },
@@ -626,13 +624,13 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-22 18:00",
+      "v": "last ok 2026-12-22 18:31",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-22 18:24",
+      "v": "last ok 2026-12-22 18:25",
       "level": "ok",
       "note": ""
     },
@@ -1319,7 +1317,7 @@
       "waiting_ack": [],
       "acked": 1,
       "policy": "ack",
-      "unlicensed_pending": 1
+      "unlicensed_pending": 0
     },
     "followers": {
       "current": 3,
