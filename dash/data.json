@@ -723,7 +723,7 @@
     "needed": 618,
     "rate": 1.3,
     "projected": 62,
-    "hoursOfData": 359.9
+    "hoursOfData": 360.2
   },
   "best": {
     "top": [
@@ -768,17 +768,12 @@
   "health": [
     {
       "level": "red",
-      "id": "sys-job-git_sync",
-      "msg": "Job git_sync: last run error: RuntimeError: git add -A failed (3221225786): "
-    },
-    {
-      "level": "red",
       "id": "sys-backup",
       "msg": "Backup: verify: hash mismatch pages/thoda.relatable/queue/queue.json · only one copy, on this PC's disk (set [backup] mirror_dir)"
     }
   ],
   "summary": {
-    "updatedTs": 1798035940267,
+    "updatedTs": 1798036835706,
     "followers": 52,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -797,7 +792,7 @@
       }
     ],
     "daysLeft": 8,
-    "updated": "2026-12-23 19:55",
+    "updated": "2026-12-23 20:10",
     "stats": [
       {
         "k": "posted",
@@ -1967,9 +1962,9 @@
     },
     {
       "k": "Job git_sync",
-      "v": "last ok 2026-12-23 18:05",
-      "level": "red",
-      "note": "last run error: RuntimeError: git add -A failed (3221225786): "
+      "v": "last ok 2026-12-23 20:05",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Job insights",
@@ -1979,9 +1974,9 @@
     },
     {
       "k": "Job news",
-      "v": "last ok 2026-12-15 15:21",
-      "level": "amber",
-      "note": "no success for 197 h (expected every 26 h)"
+      "v": "last ok 2026-12-23 20:03",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Job post_due",
@@ -1997,7 +1992,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-23 19:40",
+      "v": "last ok 2026-12-23 19:55",
       "level": "ok",
       "note": ""
     },
