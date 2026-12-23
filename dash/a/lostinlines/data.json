@@ -80,13 +80,18 @@
       "msg": "No stored review score: Khushiyan - Amar Sehmbi, Kaptaan & Black Virus (postmeta.py review)"
     },
     {
+      "level": "amber",
+      "id": "lostinlines-norev-20261223-152631",
+      "msg": "No stored review score: Boyfriend - Karan Aujla & Ikky (postmeta.py review)"
+    },
+    {
       "level": "red",
       "id": "sys-backup",
       "msg": "Backup: verify: hash mismatch pages/thoda.relatable/queue/queue.json · only one copy, on this PC's disk (set [backup] mirror_dir)"
     }
   ],
   "summary": {
-    "updatedTs": 1798019739065,
+    "updatedTs": 1798020639755,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -97,7 +102,7 @@
       }
     ],
     "daysLeft": 98,
-    "updated": "2026-12-23 15:25",
+    "updated": "2026-12-23 15:40",
     "stats": [
       {
         "k": "posted",
@@ -105,7 +110,7 @@
       },
       {
         "k": "scheduled",
-        "v": 7
+        "v": 8
       },
       {
         "k": "deleted",
@@ -122,6 +127,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-23 15:37",
+        "m": "Song list low (5 left): Claude runs song-scout to refill it"
+      },
       {
         "t": "2026-12-17 14:45",
         "m": "Song list low (6 left): Claude runs song-scout to refill it"
@@ -435,6 +444,32 @@
       "note": "",
       "verdict": "",
       "error": ""
+    },
+    {
+      "id": "20261223-152631",
+      "kind": "reel",
+      "status": "approved",
+      "n": 0,
+      "not_before": "2026-12-25 19:30",
+      "posted": "",
+      "permalink": "",
+      "caption": "boyfriend 🫶🏻\n\n🎧 boyfriend - karan aujla & ikky\n\n#karanaujla #punjabi #lyrics #punjabisongs #lostinlines",
+      "title": "Boyfriend - Karan Aujla & Ikky",
+      "media": {
+        "video": "media/20261223-152631.mp4"
+      },
+      "thumb": "thumbs/20261223-152631.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
     }
   ],
   "asks": [
@@ -531,8 +566,8 @@
     },
     {
       "id": "batch-bloop.burp-12151616",
-      "title": "Schedule 6 lyric reel(s) in Instagram (about 12 min)",
-      "body": "In the Instagram app, for each reel: new reel, pick the video, Audio, search the song, set the start, music 100 %, paste the caption, Advanced settings, Schedule, set the date and time. 1. Fri 18 Dec 19:30: Chain Gawacha - Varinder Brar, Jyotica Tangri & Deep Jandu, Use audio from 1:33. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-160000/reel.mp4 Caption: chain gawacha 🫶🏻 /  / 🎧 chain gawacha - varinder brar & jyotica tangri /  / #varinderbrar #punjabi #lyrics #punjabisongs #lostinlines || 2. Sat 19 Dec 19:30: LAAVAN - Jasmine Sandlas & Mofusion, Use audio from 0:15 [check its lines on its own card first]. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-162005/reel.mp4 Caption: laavan 🫶🏻 /  / 🎧 laavan - jasmine sandlas & mofusion /  / #jasminesandlas #punjabi #lyrics #punjabisongs #lostinlines || 3. Sun 20 Dec 19:30: Banere Te - Amrinder Gill & Raj Ranjodh, Use audio from 0:33. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-163154/reel.mp4 Caption: banere te 🫶🏻 /  / 🎧 banere te - amrinder gill & raj ranjodh /  / #amrindergill #punjabi #lyrics #punjabisongs #lostinlines || 4. Mon 21 Dec 19:30: Laare - Mankirt Aulakh, Avvy Sra, Saabi Bhinder & Hashmat Sultana, Use audio from 0:52. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-163757/reel.mp4 Caption: laare 🫶🏻 /  / 🎧 laare - mankirt aulakh ft. hashmat sultana /  / #mankirtaulakh #punjabi #lyrics #punjabisongs #lostinlines || 5. Tue 22 Dec 19:30: Charmer - Diljit Dosanjh, Avvy Sra & Raj Ranjodh, Use audio from 0:21. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261216-083056/reel.mp4 Caption: charmer 🫶🏻 /  / 🎧 charmer - diljit dosanjh /  / #diljitdosanjh #punjabi #lyrics #punjabisongs #lostinlines || 6. Wed 23 Dec 19:30: Chann Sitare (From \"Oye Makhna\") - Ammy Virk, Avvy Sra & Harmanjeet Singh, Use audio from 0:33. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261217-144448/reel.mp4 Caption: chann sitare 🫶🏻 /  / 🎧 chann sitare - ammy virk /  / #ammyvirk #punjabi #lyrics #punjabisongs #lostinlines || Reply: scheduled (all done) | skip N (drop reel N).",
+      "title": "Schedule 8 lyric reel(s) in Instagram (about 16 min)",
+      "body": "In the Instagram app, for each reel: new reel, pick the video, Audio, search the song, set the start, music 100 %, paste the caption, Advanced settings, Schedule, set the date and time. 1. Fri 18 Dec 19:30: Chain Gawacha - Varinder Brar, Jyotica Tangri & Deep Jandu, Use audio from 1:33. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-160000/reel.mp4 Caption: chain gawacha 🫶🏻 /  / 🎧 chain gawacha - varinder brar & jyotica tangri /  / #varinderbrar #punjabi #lyrics #punjabisongs #lostinlines || 2. Sat 19 Dec 19:30: LAAVAN - Jasmine Sandlas & Mofusion, Use audio from 0:15 [check its lines on its own card first]. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-162005/reel.mp4 Caption: laavan 🫶🏻 /  / 🎧 laavan - jasmine sandlas & mofusion /  / #jasminesandlas #punjabi #lyrics #punjabisongs #lostinlines || 3. Sun 20 Dec 19:30: Banere Te - Amrinder Gill & Raj Ranjodh, Use audio from 0:33. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-163154/reel.mp4 Caption: banere te 🫶🏻 /  / 🎧 banere te - amrinder gill & raj ranjodh /  / #amrindergill #punjabi #lyrics #punjabisongs #lostinlines || 4. Mon 21 Dec 19:30: Laare - Mankirt Aulakh, Avvy Sra, Saabi Bhinder & Hashmat Sultana, Use audio from 0:52. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-163757/reel.mp4 Caption: laare 🫶🏻 /  / 🎧 laare - mankirt aulakh ft. hashmat sultana /  / #mankirtaulakh #punjabi #lyrics #punjabisongs #lostinlines || 5. Tue 22 Dec 19:30: Charmer - Diljit Dosanjh, Avvy Sra & Raj Ranjodh, Use audio from 0:21. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261216-083056/reel.mp4 Caption: charmer 🫶🏻 /  / 🎧 charmer - diljit dosanjh /  / #diljitdosanjh #punjabi #lyrics #punjabisongs #lostinlines || 6. Wed 23 Dec 19:30: Chann Sitare (From \"Oye Makhna\") - Ammy Virk, Avvy Sra & Harmanjeet Singh, Use audio from 0:33. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261217-144448/reel.mp4 Caption: chann sitare 🫶🏻 /  / 🎧 chann sitare - ammy virk /  / #ammyvirk #punjabi #lyrics #punjabisongs #lostinlines || 7. Thu 24 Dec 19:30: Khushiyan - Amar Sehmbi, Kaptaan & Black Virus, Use audio from 0:59. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261223-151538/reel.mp4 Caption: khushiyan ✨ /  / 🎧 khushiyan - amar sehmbi /  / #amarsehmbi #punjabi #lyrics #punjabisongs #lostinlines || 8. Fri 25 Dec 19:30: Boyfriend - Karan Aujla & Ikky, Use audio from 1:25. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261223-152631/reel.mp4 Caption: boyfriend 🫶🏻 /  / 🎧 boyfriend - karan aujla & ikky /  / #karanaujla #punjabi #lyrics #punjabisongs #lostinlines || Reply: scheduled (all done) | skip N (drop reel N).",
       "button": "Answer",
       "input": "scheduled / skip N",
       "done": false,
@@ -602,6 +637,28 @@
           "check": false,
           "caption": "chann sitare 🫶🏻\n\n🎧 chann sitare - ammy virk\n\n#ammyvirk #punjabi #lyrics #punjabisongs #lostinlines",
           "url": "https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261217-144448/reel.mp4"
+        },
+        {
+          "n": 7,
+          "when": "Thu 24 Dec",
+          "time": "19:30",
+          "song": "Khushiyan",
+          "artist": "Amar Sehmbi, Kaptaan & Black Virus",
+          "start": "0:59",
+          "check": false,
+          "caption": "khushiyan ✨\n\n🎧 khushiyan - amar sehmbi\n\n#amarsehmbi #punjabi #lyrics #punjabisongs #lostinlines",
+          "url": "https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261223-151538/reel.mp4"
+        },
+        {
+          "n": 8,
+          "when": "Fri 25 Dec",
+          "time": "19:30",
+          "song": "Boyfriend",
+          "artist": "Karan Aujla & Ikky",
+          "start": "1:25",
+          "check": false,
+          "caption": "boyfriend 🫶🏻\n\n🎧 boyfriend - karan aujla & ikky\n\n#karanaujla #punjabi #lyrics #punjabisongs #lostinlines",
+          "url": "https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261223-152631/reel.mp4"
         }
       ]
     }
@@ -610,31 +667,31 @@
   "system": [
     {
       "k": "Publishing",
-      "v": "7 scheduled · 3 posted",
+      "v": "8 scheduled · 3 posted",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Review scores stored",
-      "v": "0 of 10",
+      "v": "0 of 11",
       "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
     {
       "k": "Rights",
-      "v": "10 unclear rights",
+      "v": "11 unclear rights",
       "level": "amber",
-      "note": "7 scheduled post(s) wait for your rights tap (card in Needs you). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
+      "note": "8 scheduled post(s) wait for your rights tap (card in Needs you). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
     {
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "11 queue items, 0 metric rows checked"
+      "note": "12 queue items, 0 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "5 calls today · 3 model(s) refused",
+      "v": "6 calls today · 3 model(s) refused",
       "level": "amber",
       "note": "gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash"
     },
@@ -652,7 +709,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-23 15:10",
+      "v": "last ok 2026-12-23 15:25",
       "level": "ok",
       "note": ""
     },
@@ -969,10 +1026,10 @@
     },
     "rights": {
       "by_risk": {
-        "medium": 10
+        "medium": 11
       },
       "by_permission": {
-        "UNCLEAR_RIGHTS": 10
+        "UNCLEAR_RIGHTS": 11
       },
       "missing_provenance": [],
       "expired": [],
@@ -983,7 +1040,8 @@
         "20261215-163757",
         "20261216-083056",
         "20261217-144448",
-        "20261223-151538"
+        "20261223-151538",
+        "20261223-152631"
       ],
       "acked": 3,
       "policy": "ack",
