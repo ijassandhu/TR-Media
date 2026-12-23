@@ -711,7 +711,7 @@
     "needed": 618,
     "rate": 1.3,
     "projected": 62,
-    "hoursOfData": 356.7
+    "hoursOfData": 356.9
   },
   "best": {
     "top": [
@@ -756,12 +756,17 @@
   "health": [
     {
       "level": "red",
+      "id": "sys-job-sync",
+      "msg": "Job sync: last run error: RuntimeError: git commit failed (1): On branch main\nYour branch is ahead of 'origin/main' "
+    },
+    {
+      "level": "red",
       "id": "sys-backup",
       "msg": "Backup: verify: hash mismatch pages/thoda.relatable/queue/queue.json · only one copy, on this PC's disk (set [backup] mirror_dir)"
     }
   ],
   "summary": {
-    "updatedTs": 1798024235457,
+    "updatedTs": 1798025138513,
     "followers": 52,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -780,7 +785,7 @@
       }
     ],
     "daysLeft": 8,
-    "updated": "2026-12-23 16:40",
+    "updated": "2026-12-23 16:55",
     "stats": [
       {
         "k": "posted",
@@ -1964,11 +1969,11 @@
       "k": "Job news",
       "v": "last ok 2026-12-15 15:21",
       "level": "amber",
-      "note": "no success for 193 h (expected every 26 h)"
+      "note": "no success for 194 h (expected every 26 h)"
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-23 16:16",
+      "v": "last ok 2026-12-23 16:46",
       "level": "ok",
       "note": ""
     },
@@ -1981,12 +1986,12 @@
     {
       "k": "Job sync",
       "v": "last ok 2026-12-23 16:25",
-      "level": "ok",
-      "note": ""
+      "level": "red",
+      "note": "last run error: RuntimeError: git commit failed (1): On branch main\nYour branch is ahead of 'origin/main' "
     },
     {
       "k": "Job trend_watch",
-      "v": "last ok 2026-12-23 15:01",
+      "v": "last ok 2026-12-23 16:46",
       "level": "ok",
       "note": ""
     },
@@ -2076,7 +2081,7 @@
     }
   ],
   "intel": {
-    "at": "2026-12-23 10:46",
+    "at": "2026-12-23 16:55",
     "metric": "views",
     "baseline": 118.0,
     "posted": 21,

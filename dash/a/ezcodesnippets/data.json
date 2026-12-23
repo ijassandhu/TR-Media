@@ -291,7 +291,7 @@
     "needed": 51,
     "rate": 0.4,
     "projected": 37,
-    "hoursOfData": 204.7
+    "hoursOfData": 204.9
   },
   "best": {
     "top": [
@@ -331,12 +331,17 @@
   "health": [
     {
       "level": "red",
+      "id": "sys-job-sync",
+      "msg": "Job sync: last run error: RuntimeError: git commit failed (1): On branch main\nYour branch is ahead of 'origin/main' "
+    },
+    {
+      "level": "red",
       "id": "sys-backup",
       "msg": "Backup: verify: hash mismatch pages/thoda.relatable/queue/queue.json · only one copy, on this PC's disk (set [backup] mirror_dir)"
     }
   ],
   "summary": {
-    "updatedTs": 1798024235641,
+    "updatedTs": 1798025138716,
     "followers": 3,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -347,7 +352,7 @@
       }
     ],
     "daysLeft": 98,
-    "updated": "2026-12-23 16:40",
+    "updated": "2026-12-23 16:55",
     "stats": [
       {
         "k": "posted",
@@ -681,15 +686,15 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-23 16:16",
+      "v": "last ok 2026-12-23 16:46",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job sync",
       "v": "last ok 2026-12-23 16:25",
-      "level": "ok",
-      "note": ""
+      "level": "red",
+      "note": "last run error: RuntimeError: git commit failed (1): On branch main\nYour branch is ahead of 'origin/main' "
     },
     {
       "k": "Backup",
@@ -717,33 +722,33 @@
     }
   ],
   "intel": {
-    "at": "2026-12-23 10:47",
+    "at": "2026-12-23 16:55",
     "metric": "views",
-    "baseline": 127.0,
+    "baseline": 125.5,
     "posted": 4,
-    "comparable": 3,
+    "comparable": 4,
     "strategy": [
-      "Not enough comparable posts for strategy claims (3 of 10 needed). Keep the format mix steady and make sure every post gets numbers (insights permission or logs)."
+      "Not enough comparable posts for strategy claims (4 of 10 needed). Keep the format mix steady and make sure every post gets numbers (insights permission or logs)."
     ],
     "disagreements": [],
     "groups": {
       "category": {
         "how-we-make": {
           "n": 2,
-          "median_ratio": 1.23,
-          "mean_ratio": 1.23,
-          "iqr": 0.22,
-          "cv": 0.18,
+          "median_ratio": 1.24,
+          "mean_ratio": 1.24,
+          "iqr": 0.23,
+          "cv": 0.19,
           "noisy": false,
           "within_family": false,
           "label": "too few"
         },
         "news-hype": {
-          "n": 1,
+          "n": 2,
           "median_ratio": 0.98,
           "mean_ratio": 0.98,
-          "iqr": 0.0,
-          "cv": 0.0,
+          "iqr": 0.01,
+          "cv": 0.01,
           "noisy": false,
           "within_family": false,
           "label": "too few"
@@ -752,18 +757,28 @@
       "hook_type": {
         "?": {
           "n": 2,
-          "median_ratio": 1.23,
-          "mean_ratio": 1.23,
-          "iqr": 0.22,
-          "cv": 0.18,
+          "median_ratio": 1.24,
+          "mean_ratio": 1.24,
+          "iqr": 0.23,
+          "cv": 0.19,
           "noisy": false,
           "within_family": false,
           "label": "too few"
         },
         "question": {
           "n": 1,
-          "median_ratio": 0.98,
-          "mean_ratio": 0.98,
+          "median_ratio": 0.99,
+          "mean_ratio": 0.99,
+          "iqr": 0.0,
+          "cv": 0.0,
+          "noisy": false,
+          "within_family": false,
+          "label": "too few"
+        },
+        "contrarian": {
+          "n": 1,
+          "median_ratio": 0.97,
+          "mean_ratio": 0.97,
           "iqr": 0.0,
           "cv": 0.0,
           "noisy": false,
@@ -773,10 +788,10 @@
       },
       "humour_type": {
         "?": {
-          "n": 3,
+          "n": 4,
           "median_ratio": 1.0,
-          "mean_ratio": 1.14,
-          "iqr": 0.24,
+          "mean_ratio": 1.11,
+          "iqr": 0.14,
           "cv": 0.19,
           "noisy": false,
           "within_family": false,
@@ -784,10 +799,20 @@
         }
       },
       "format_kind": {
+        "explainer-clip": {
+          "n": 2,
+          "median_ratio": 0.98,
+          "mean_ratio": 0.98,
+          "iqr": 0.01,
+          "cv": 0.01,
+          "noisy": false,
+          "within_family": false,
+          "label": "too few"
+        },
         "explainer-map": {
           "n": 1,
-          "median_ratio": 1.45,
-          "mean_ratio": 1.45,
+          "median_ratio": 1.47,
+          "mean_ratio": 1.47,
           "iqr": 0.0,
           "cv": 0.0,
           "noisy": false,
@@ -796,18 +821,8 @@
         },
         "explainer-steps": {
           "n": 1,
-          "median_ratio": 1.0,
-          "mean_ratio": 1.0,
-          "iqr": 0.0,
-          "cv": 0.0,
-          "noisy": false,
-          "within_family": false,
-          "label": "too few"
-        },
-        "explainer-clip": {
-          "n": 1,
-          "median_ratio": 0.98,
-          "mean_ratio": 0.98,
+          "median_ratio": 1.01,
+          "mean_ratio": 1.01,
           "iqr": 0.0,
           "cv": 0.0,
           "noisy": false,
@@ -818,8 +833,8 @@
       "slot": {
         "12h": {
           "n": 1,
-          "median_ratio": 1.45,
-          "mean_ratio": 1.45,
+          "median_ratio": 1.47,
+          "mean_ratio": 1.47,
           "iqr": 0.0,
           "cv": 0.0,
           "noisy": false,
@@ -828,8 +843,8 @@
         },
         "16h": {
           "n": 1,
-          "median_ratio": 1.0,
-          "mean_ratio": 1.0,
+          "median_ratio": 1.01,
+          "mean_ratio": 1.01,
           "iqr": 0.0,
           "cv": 0.0,
           "noisy": false,
@@ -838,8 +853,18 @@
         },
         "01h": {
           "n": 1,
-          "median_ratio": 0.98,
-          "mean_ratio": 0.98,
+          "median_ratio": 0.99,
+          "mean_ratio": 0.99,
+          "iqr": 0.0,
+          "cv": 0.0,
+          "noisy": false,
+          "within_family": false,
+          "label": "too few"
+        },
+        "18h": {
+          "n": 1,
+          "median_ratio": 0.97,
+          "mean_ratio": 0.97,
           "iqr": 0.0,
           "cv": 0.0,
           "noisy": false,
@@ -849,10 +874,10 @@
       },
       "length": {
         "?": {
-          "n": 3,
+          "n": 4,
           "median_ratio": 1.0,
-          "mean_ratio": 1.14,
-          "iqr": 0.24,
+          "mean_ratio": 1.11,
+          "iqr": 0.14,
           "cv": 0.19,
           "noisy": false,
           "within_family": false,
@@ -861,10 +886,10 @@
       },
       "timing": {
         "evergreen": {
-          "n": 3,
+          "n": 4,
           "median_ratio": 1.0,
-          "mean_ratio": 1.14,
-          "iqr": 0.24,
+          "mean_ratio": 1.11,
+          "iqr": 0.14,
           "cv": 0.19,
           "noisy": false,
           "within_family": false,
@@ -873,10 +898,10 @@
       },
       "trial": {
         "regular": {
-          "n": 3,
+          "n": 4,
           "median_ratio": 1.0,
-          "mean_ratio": 1.14,
-          "iqr": 0.24,
+          "mean_ratio": 1.11,
+          "iqr": 0.14,
           "cv": 0.19,
           "noisy": false,
           "within_family": false,
@@ -885,10 +910,10 @@
       },
       "emotion": {
         "?": {
-          "n": 3,
+          "n": 4,
           "median_ratio": 1.0,
-          "mean_ratio": 1.14,
-          "iqr": 0.24,
+          "mean_ratio": 1.11,
+          "iqr": 0.14,
           "cv": 0.19,
           "noisy": false,
           "within_family": false,
@@ -897,10 +922,10 @@
       },
       "segment": {
         "?": {
-          "n": 3,
+          "n": 4,
           "median_ratio": 1.0,
-          "mean_ratio": 1.14,
-          "iqr": 0.24,
+          "mean_ratio": 1.11,
+          "iqr": 0.14,
           "cv": 0.19,
           "noisy": false,
           "within_family": false,
@@ -909,10 +934,10 @@
       },
       "audio": {
         "?": {
-          "n": 3,
+          "n": 4,
           "median_ratio": 1.0,
-          "mean_ratio": 1.14,
-          "iqr": 0.24,
+          "mean_ratio": 1.11,
+          "iqr": 0.14,
           "cv": 0.19,
           "noisy": false,
           "within_family": false,
@@ -922,20 +947,20 @@
       "source": {
         "original_content": {
           "n": 2,
-          "median_ratio": 1.23,
-          "mean_ratio": 1.23,
-          "iqr": 0.22,
-          "cv": 0.18,
+          "median_ratio": 1.24,
+          "mean_ratio": 1.24,
+          "iqr": 0.23,
+          "cv": 0.19,
           "noisy": false,
           "within_family": false,
           "label": "too few"
         },
         "no_permission": {
-          "n": 1,
+          "n": 2,
           "median_ratio": 0.98,
           "mean_ratio": 0.98,
-          "iqr": 0.0,
-          "cv": 0.0,
+          "iqr": 0.01,
+          "cv": 0.01,
           "noisy": false,
           "within_family": false,
           "label": "too few"
@@ -943,19 +968,19 @@
       },
       "weekday": {
         "Tue": {
-          "n": 2,
-          "median_ratio": 1.23,
-          "mean_ratio": 1.23,
-          "iqr": 0.22,
-          "cv": 0.18,
+          "n": 3,
+          "median_ratio": 1.01,
+          "mean_ratio": 1.15,
+          "iqr": 0.25,
+          "cv": 0.2,
           "noisy": false,
           "within_family": false,
           "label": "too few"
         },
         "Wed": {
           "n": 1,
-          "median_ratio": 0.98,
-          "mean_ratio": 0.98,
+          "median_ratio": 0.99,
+          "mean_ratio": 0.99,
           "iqr": 0.0,
           "cv": 0.0,
           "noisy": false,
@@ -965,10 +990,10 @@
       },
       "joke_structure": {
         "?": {
-          "n": 3,
+          "n": 4,
           "median_ratio": 1.0,
-          "mean_ratio": 1.14,
-          "iqr": 0.24,
+          "mean_ratio": 1.11,
+          "iqr": 0.14,
           "cv": 0.19,
           "noisy": false,
           "within_family": false,
@@ -978,10 +1003,20 @@
       "caption_structure": {
         "statement+none": {
           "n": 3,
-          "median_ratio": 1.0,
-          "mean_ratio": 1.14,
+          "median_ratio": 1.01,
+          "mean_ratio": 1.16,
           "iqr": 0.24,
           "cv": 0.19,
+          "noisy": false,
+          "within_family": false,
+          "label": "too few"
+        },
+        "statement+send": {
+          "n": 1,
+          "median_ratio": 0.97,
+          "mean_ratio": 0.97,
+          "iqr": 0.0,
+          "cv": 0.0,
           "noisy": false,
           "within_family": false,
           "label": "too few"
@@ -994,7 +1029,7 @@
       "account": "ezcodesnippets",
       "repetition": [],
       "performance": [],
-      "measured": 3
+      "measured": 4
     },
     "objective": "goal follows; per post not set; measuring views as a stand-in (the others are not available yet)",
     "baselines": {
@@ -1019,22 +1054,22 @@
         "own": false
       },
       "explainer-clip|regular": {
-        "n": 1,
-        "median": 124.0,
-        "mean": 124.0,
-        "q1": 124.0,
-        "q3": 124.0,
-        "iqr": 0.0,
-        "cv": 0.0,
+        "n": 2,
+        "median": 123.0,
+        "mean": 123.0,
+        "q1": 122.5,
+        "q3": 123.5,
+        "iqr": 1.0,
+        "cv": 0.01,
         "own": false
       },
       "account|regular": {
-        "n": 3,
-        "median": 127.0,
-        "mean": 145.0,
-        "q1": 125.5,
-        "q3": 155.5,
-        "iqr": 30.0,
+        "n": 4,
+        "median": 125.5,
+        "mean": 139.25,
+        "q1": 123.5,
+        "q3": 141.25,
+        "iqr": 17.75,
         "cv": 0.19,
         "own": true
       }
@@ -1133,14 +1168,14 @@
         "judge": {
           "n": 3,
           "n_with_human": 0,
-          "n_with_audience": 2,
+          "n_with_audience": 3,
           "spread": {
             "min": 5.0,
             "median": 5.5,
             "max": 5.5
           },
           "human_note": "needs 5 posts with both a judge score and your score (has 0)",
-          "audience_note": "needs 5 measured posts with a judge score (has 2)"
+          "audience_note": "needs 5 measured posts with a judge score (has 3)"
         },
         "hook": {
           "n": 0,
