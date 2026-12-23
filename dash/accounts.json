@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23 23:55",
-  "updatedTs": 1798050337281,
+  "updated": "2026-12-24 00:10",
+  "updatedTs": 1798051237152,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -33,7 +33,7 @@
         },
         {
           "k": "needed / day",
-          "v": 618
+          "v": 707
         }
       ],
       "paused": false,
@@ -77,7 +77,7 @@
         },
         {
           "k": "needed / day",
-          "v": 51
+          "v": 52
         }
       ],
       "paused": false,
@@ -121,7 +121,7 @@
         },
         {
           "k": "needed / day",
-          "v": 51
+          "v": 52
         }
       ],
       "paused": false,
