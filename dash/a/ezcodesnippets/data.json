@@ -287,7 +287,7 @@
     "needed": 51,
     "rate": 0.4,
     "projected": 38,
-    "hoursOfData": 203.2
+    "hoursOfData": 203.4
   },
   "best": {
     "top": [
@@ -332,7 +332,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1798018834920,
+    "updatedTs": 1798019739972,
     "followers": 3,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -343,7 +343,7 @@
       }
     ],
     "daysLeft": 98,
-    "updated": "2026-12-23 15:10",
+    "updated": "2026-12-23 15:25",
     "stats": [
       {
         "k": "posted",
@@ -647,9 +647,9 @@
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "0 calls today · 4 model(s) refused",
+      "v": "5 calls today · 3 model(s) refused",
       "level": "amber",
-      "note": "gemini-3.7-flash, gemini-3.8-flash, gemini-3.6-flash, gemini-3.5-flash"
+      "note": "gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash"
     },
     {
       "k": "Instagram login",
@@ -677,13 +677,13 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-23 15:01",
+      "v": "last ok 2026-12-23 15:16",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-23 15:07",
+      "v": "last ok 2026-12-23 15:10",
       "level": "ok",
       "note": ""
     },
