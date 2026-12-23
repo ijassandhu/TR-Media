@@ -779,18 +779,13 @@
   },
   "health": [
     {
-      "level": "amber",
-      "id": "newsdraft-20261223-230829",
-      "msg": "News reel waiting for your OK: Rajasthan Royals bik gayi, Aditya Mittal naye malik. Open Posts > Drafts and tap approve before 02:08."
-    },
-    {
       "level": "red",
       "id": "sys-backup",
       "msg": "Backup: verify: hash mismatch pages/thoda.relatable/queue/queue.json · only one copy, on this PC's disk (set [backup] mirror_dir)"
     }
   ],
   "summary": {
-    "updatedTs": 1798047647165,
+    "updatedTs": 1798047660038,
     "followers": 52,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -809,7 +804,7 @@
       }
     ],
     "daysLeft": 8,
-    "updated": "2026-12-23 23:10",
+    "updated": "2026-12-23 23:11",
     "stats": [
       {
         "k": "posted",
@@ -1767,32 +1762,6 @@
       "note": "",
       "verdict": "",
       "error": ""
-    },
-    {
-      "id": "20261223-230829",
-      "kind": "reel",
-      "status": "draft",
-      "n": 0,
-      "not_before": "",
-      "posted": "",
-      "permalink": "",
-      "caption": "rajasthan royals ab aditya mittal ki, poora sauda 15,660 crore ka 🏏\n2008 mein yahi team sabse sasti thi, ab sahi daam laga?\n\n#rajasthanroyals #ipl #ipl2027 #cricketindia #thodarelatable",
-      "title": "Rajasthan Royals bik gayi, Aditya Mittal naye malik",
-      "media": {
-        "video": "media/20261223-230829.mp4"
-      },
-      "thumb": "thumbs/20261223-230829.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": null,
-      "trial": false,
-      "bank": "",
-      "film": false,
-      "hold_reason": "",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
     }
   ],
   "asks": [
@@ -1963,7 +1932,7 @@
     },
     {
       "k": "Rights",
-      "v": "9 no permission · 7 licensed · 3 unclear rights · 3 original content",
+      "v": "9 no permission · 6 licensed · 3 unclear rights · 3 original content",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -2035,7 +2004,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-23 22:55",
+      "v": "last ok 2026-12-23 23:10",
       "level": "ok",
       "note": ""
     },
@@ -2988,13 +2957,13 @@
     "rights": {
       "by_risk": {
         "high": 12,
-        "low": 10
+        "low": 9
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
         "NO_PERMISSION": 9,
-        "LICENSED": 7
+        "LICENSED": 6
       },
       "missing_provenance": [],
       "expired": [],
