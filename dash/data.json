@@ -703,7 +703,7 @@
     "needed": 618,
     "rate": 1.3,
     "projected": 62,
-    "hoursOfData": 350.9
+    "hoursOfData": 351.0
   },
   "best": {
     "top": [
@@ -748,17 +748,12 @@
   "health": [
     {
       "level": "red",
-      "id": "sys-job-sync",
-      "msg": "Job sync: last run error: RuntimeError: git commit failed (1): On branch main\nYour branch is ahead of 'origin/main' "
-    },
-    {
-      "level": "red",
       "id": "sys-backup",
       "msg": "Backup: verify: hash mismatch pages/thoda.relatable/queue/queue.json · only one copy, on this PC's disk (set [backup] mirror_dir)"
     }
   ],
   "summary": {
-    "updatedTs": 1798003535309,
+    "updatedTs": 1798003756647,
     "followers": 52,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -777,7 +772,7 @@
       }
     ],
     "daysLeft": 8,
-    "updated": "2026-12-23 10:55",
+    "updated": "2026-12-23 10:59",
     "stats": [
       {
         "k": "posted",
@@ -1977,9 +1972,9 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-23 02:55",
-      "level": "red",
-      "note": "last run error: RuntimeError: git commit failed (1): On branch main\nYour branch is ahead of 'origin/main' "
+      "v": "last ok 2026-12-23 10:55",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Job trend_watch",
