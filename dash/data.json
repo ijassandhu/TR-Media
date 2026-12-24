@@ -763,7 +763,7 @@
     "needed": 707,
     "rate": 1.2,
     "projected": 60,
-    "hoursOfData": 382.7
+    "hoursOfData": 382.9
   },
   "best": {
     "top": [
@@ -807,7 +807,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1798117857996,
+    "updatedTs": 1798118745394,
     "followers": 52,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -826,7 +826,7 @@
       }
     ],
     "daysLeft": 7,
-    "updated": "2026-12-24 18:40",
+    "updated": "2026-12-24 18:55",
     "stats": [
       {
         "k": "posted",
@@ -2026,7 +2026,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-24 18:25",
+      "v": "last ok 2026-12-24 18:41",
       "level": "ok",
       "note": ""
     },
@@ -2068,9 +2068,9 @@
     },
     {
       "k": "Task TR-git-sync",
-      "v": "last result 1",
-      "level": "amber",
-      "note": "last run 24-12-2026 17:05:01"
+      "v": "last result 0",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Task TR-insights",
@@ -2810,7 +2810,7 @@
       }
     },
     "next10": {
-      "at": "2026-12-24 17:41",
+      "at": "2026-12-24 18:55",
       "objective": "goal follows; per post shares > reach > saved; measuring views as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "views",
@@ -2826,14 +2826,14 @@
       "slots": [
         {
           "n": 1,
-          "slot": "2026-12-24 19:30",
+          "slot": "2026-12-24 22:30",
           "kind": "trend",
-          "category": "cricket",
-          "topic": "sarfaraz khan",
+          "category": "money",
+          "topic": "rvnl dividend eligibility date 2026",
           "title": null,
           "hook_type": "relatable_situation",
           "joke_structure": "situation_to_line",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: trend: sarfaraz khan; novelty: 0 of the last/next 10 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: trend: rvnl dividend eligibility date 2026; novelty: 0 of the last/next 10 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -2841,14 +2841,14 @@
         },
         {
           "n": 2,
-          "slot": "2026-12-24 22:30",
+          "slot": "2026-12-25 13:00",
           "kind": "trend",
-          "category": "money",
-          "topic": "sensex moneycontrol",
+          "category": "weather",
+          "topic": "imd",
           "title": null,
           "hook_type": "expectation_vs_reality",
           "joke_structure": "expectation_vs_reality",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: trend: sensex moneycontrol; novelty: 0 of the last/next 10 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: trend: imd; novelty: 0 of the last/next 10 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -2856,7 +2856,7 @@
         },
         {
           "n": 3,
-          "slot": "2026-12-25 13:00",
+          "slot": "2026-12-25 19:30",
           "kind": "experiment",
           "category": "bollywood",
           "topic": null,
@@ -2871,7 +2871,7 @@
         },
         {
           "n": 4,
-          "slot": "2026-12-25 19:30",
+          "slot": "2026-12-25 22:30",
           "kind": "explore",
           "category": "college",
           "topic": null,
@@ -2886,9 +2886,9 @@
         },
         {
           "n": 5,
-          "slot": "2026-12-25 22:30",
+          "slot": "2026-12-26 13:00",
           "kind": "explore",
-          "category": "everyday",
+          "category": "cricket",
           "topic": null,
           "title": null,
           "hook_type": "callout",
@@ -2901,9 +2901,9 @@
         },
         {
           "n": 6,
-          "slot": "2026-12-26 13:00",
+          "slot": "2026-12-26 19:30",
           "kind": "explore",
-          "category": "family",
+          "category": "everyday",
           "topic": null,
           "title": null,
           "hook_type": "comparison",
@@ -2916,9 +2916,9 @@
         },
         {
           "n": 7,
-          "slot": "2026-12-26 19:30",
+          "slot": "2026-12-26 22:30",
           "kind": "explore",
-          "category": "festival",
+          "category": "family",
           "topic": null,
           "title": null,
           "hook_type": "dialogue",
@@ -2931,9 +2931,9 @@
         },
         {
           "n": 8,
-          "slot": "2026-12-26 22:30",
+          "slot": "2026-12-27 13:00",
           "kind": "explore",
-          "category": "food",
+          "category": "festival",
           "topic": null,
           "title": null,
           "hook_type": "news_twist",
@@ -2946,9 +2946,9 @@
         },
         {
           "n": 9,
-          "slot": "2026-12-27 13:00",
+          "slot": "2026-12-27 19:30",
           "kind": "explore",
-          "category": "friends",
+          "category": "food",
           "topic": null,
           "title": null,
           "hook_type": "news_number",
@@ -2961,9 +2961,9 @@
         },
         {
           "n": 10,
-          "slot": "2026-12-27 19:30",
+          "slot": "2026-12-27 22:30",
           "kind": "explore",
-          "category": "motivation",
+          "category": "friends",
           "topic": null,
           "title": null,
           "hook_type": "relatable_situation",
