@@ -755,7 +755,7 @@
     "needed": 707,
     "rate": 1.2,
     "projected": 60,
-    "hoursOfData": 380.6
+    "hoursOfData": 380.7
   },
   "best": {
     "top": [
@@ -799,7 +799,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1798110232089,
+    "updatedTs": 1798110636223,
     "followers": 52,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -818,7 +818,7 @@
       }
     ],
     "daysLeft": 7,
-    "updated": "2026-12-24 16:33",
+    "updated": "2026-12-24 16:40",
     "stats": [
       {
         "k": "posted",
@@ -1958,9 +1958,9 @@
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "0 calls today · 3 model(s) refused",
+      "v": "1 calls today · 2 model(s) refused",
       "level": "amber",
-      "note": "gemini-3.7-flash, gemini-3.5-flash, gemini-3.8-flash"
+      "note": "gemini-3.7-flash, gemini-3.5-flash"
     },
     {
       "k": "Experiment length_v1",
@@ -2012,15 +2012,15 @@
     },
     {
       "k": "Job react",
-      "v": "last ok 2026-12-23 23:11",
+      "v": "last ok 2026-12-24 16:34",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-24 03:26",
-      "level": "amber",
-      "note": "no success for 13 h (expected every 1 h)"
+      "v": "last ok 2026-12-24 16:33",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Job trend_watch",
