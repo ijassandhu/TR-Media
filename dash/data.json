@@ -779,7 +779,7 @@
     "needed": 707,
     "rate": 1.2,
     "projected": 60,
-    "hoursOfData": 386.9
+    "hoursOfData": 387.2
   },
   "best": {
     "top": [
@@ -815,8 +815,8 @@
         "views": null
       },
       "reels": {
-        "n": 20,
-        "likes": 2.5,
+        "n": 21,
+        "likes": 2.3,
         "views": null
       }
     }
@@ -825,11 +825,11 @@
     {
       "level": "red",
       "id": "sys-job-git_sync",
-      "msg": "Job git_sync: last run error: RuntimeError: git add -A failed (3221225786): "
+      "msg": "Job git_sync: last run failed: 1"
     }
   ],
   "summary": {
-    "updatedTs": 1798133141011,
+    "updatedTs": 1798134034959,
     "followers": 52,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -848,15 +848,15 @@
       }
     ],
     "daysLeft": 7,
-    "updated": "2026-12-24 22:55",
+    "updated": "2026-12-24 23:10",
     "stats": [
       {
         "k": "posted",
-        "v": 21
+        "v": 22
       },
       {
         "k": "scheduled",
-        "v": 1
+        "v": 0
       },
       {
         "k": "deleted",
@@ -864,7 +864,7 @@
       },
       {
         "k": "next post",
-        "v": "2026-12-24 22:45",
+        "v": "-",
         "time": true
       },
       {
@@ -1810,16 +1810,14 @@
     {
       "id": "20261224-221341",
       "kind": "reel",
-      "status": "approved",
+      "status": "posted",
       "n": 0,
       "not_before": "2026-12-24 22:45",
-      "posted": "",
-      "permalink": "",
+      "posted": "2026-12-24 23:04",
+      "permalink": "https://www.instagram.com/reel/DhVvwVdTFZu/",
       "caption": "zepto ki 2026 report aa gayi, har 3 mein 2 order chai ka aur petrol 44,000 baar search hua 🫖\naapka sabse ajeeb zepto order kaunsa tha?\n\n#zepto #quickcommerce #zeptounpacked #indianinternet #thodarelatable",
       "title": "Zepto 2026: India ne kya kya mangaya",
-      "media": {
-        "video": "media/20261224-221341.mp4"
-      },
+      "media": {},
       "thumb": "thumbs/20261224-221341.jpg",
       "perf": {},
       "perf_note": "",
@@ -2011,7 +2009,7 @@
     },
     {
       "k": "Publishing",
-      "v": "1 scheduled · 21 posted",
+      "v": "0 scheduled · 22 posted",
       "level": "ok",
       "note": ""
     },
@@ -2067,7 +2065,7 @@
       "k": "Job git_sync",
       "v": "last ok 2026-12-24 19:05",
       "level": "red",
-      "note": "last run error: RuntimeError: git add -A failed (3221225786): "
+      "note": "last run failed: 1"
     },
     {
       "k": "Job insights",
@@ -2083,19 +2081,19 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-24 22:33",
+      "v": "last ok 2026-12-24 23:04",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job react",
-      "v": "last ok 2026-12-24 22:38",
+      "v": "last ok 2026-12-24 22:57",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-24 22:41",
+      "v": "last ok 2026-12-24 22:55",
       "level": "ok",
       "note": ""
     },

@@ -359,7 +359,7 @@
     "needed": 52,
     "rate": 0.3,
     "projected": 33,
-    "hoursOfData": 234.9
+    "hoursOfData": 235.2
   },
   "best": {
     "top": [
@@ -400,11 +400,11 @@
     {
       "level": "red",
       "id": "sys-job-git_sync",
-      "msg": "Job git_sync: last run error: RuntimeError: git add -A failed (3221225786): "
+      "msg": "Job git_sync: last run failed: 1"
     }
   ],
   "summary": {
-    "updatedTs": 1798133141158,
+    "updatedTs": 1798134035878,
     "followers": 3,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -415,7 +415,7 @@
       }
     ],
     "daysLeft": 97,
-    "updated": "2026-12-24 22:55",
+    "updated": "2026-12-24 23:10",
     "stats": [
       {
         "k": "posted",
@@ -739,7 +739,7 @@
       "k": "Job git_sync",
       "v": "last ok 2026-12-24 19:05",
       "level": "red",
-      "note": "last run error: RuntimeError: git add -A failed (3221225786): "
+      "note": "last run failed: 1"
     },
     {
       "k": "Job insights",
@@ -749,13 +749,13 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-24 22:33",
+      "v": "last ok 2026-12-24 23:04",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-24 22:41",
+      "v": "last ok 2026-12-24 22:55",
       "level": "ok",
       "note": ""
     },
