@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-24 22:25",
-  "updatedTs": 1798131340486,
+  "updatedTs": 1798131355954,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -20,7 +20,7 @@
         },
         {
           "k": "scheduled",
-          "v": 0
+          "v": 1
         },
         {
           "k": "deleted",
@@ -28,7 +28,7 @@
         },
         {
           "k": "next post",
-          "v": "-",
+          "v": "2026-12-24 22:45",
           "time": true
         },
         {
@@ -38,12 +38,12 @@
       ],
       "paused": false,
       "red": 1,
-      "amber": 1,
+      "amber": 0,
       "needs": 6,
       "login": true,
       "last": {
-        "t": "2026-12-24 16:55",
-        "m": "Dashboard check: 1 mismatch(es), Claude will fix: @thoda.relatable: 20261224-165536 (draft) missing on the dashboard"
+        "t": "2026-12-24 22:25",
+        "m": "News reel: Zepto 2026: India ne kya kya mangaya (posts 22:45)"
       }
     },
     {

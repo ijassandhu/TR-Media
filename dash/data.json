@@ -819,18 +819,13 @@
   },
   "health": [
     {
-      "level": "amber",
-      "id": "newsdraft-20261224-221341",
-      "msg": "News reel waiting for your OK: Zepto 2026: India ne kya kya mangaya. Open Posts > Drafts and tap approve before 01:13."
-    },
-    {
       "level": "red",
       "id": "sys-job-git_sync",
       "msg": "Job git_sync: last run error: RuntimeError: git add -A failed (3221225786): "
     }
   ],
   "summary": {
-    "updatedTs": 1798131339465,
+    "updatedTs": 1798131355670,
     "followers": 52,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -857,7 +852,7 @@
       },
       {
         "k": "scheduled",
-        "v": 0
+        "v": 1
       },
       {
         "k": "deleted",
@@ -865,7 +860,7 @@
       },
       {
         "k": "next post",
-        "v": "-",
+        "v": "2026-12-24 22:45",
         "time": true
       },
       {
@@ -874,6 +869,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-24 22:25",
+        "m": "News reel: Zepto 2026: India ne kya kya mangaya (posts 22:45)"
+      },
       {
         "t": "2026-12-24 16:55",
         "m": "Dashboard check: 1 mismatch(es), Claude will fix: @thoda.relatable: 20261224-165536 (draft) missing on the dashboard"
@@ -1029,10 +1028,6 @@
       {
         "t": "2026-12-12 03:45",
         "m": "News reel ready for your OK: marvel made an india anthem for avengers doomsday (expires 11:45)"
-      },
-      {
-        "t": "2026-12-12 03:21",
-        "m": "News reel ready for your OK: openai ka gpt-6.3 astra aa gaya (expires 11:21)"
       }
     ],
     "paused": false
@@ -1811,9 +1806,9 @@
     {
       "id": "20261224-221341",
       "kind": "reel",
-      "status": "draft",
+      "status": "approved",
       "n": 0,
-      "not_before": "",
+      "not_before": "2026-12-24 22:45",
       "posted": "",
       "permalink": "",
       "caption": "zepto ki 2026 report aa gayi, har 3 mein 2 order chai ka aur petrol 44,000 baar search hua 🫖\naapka sabse ajeeb zepto order kaunsa tha?\n\n#zepto #quickcommerce #zeptounpacked #indianinternet #thodarelatable",
@@ -1824,7 +1819,28 @@
       "thumb": "thumbs/20261224-221341.jpg",
       "perf": {},
       "perf_note": "",
-      "review": null,
+      "review": {
+        "parts": {
+          "hook": 1.5,
+          "joke": 1.5,
+          "footage": 0.5,
+          "card": 0.8,
+          "send": 1.9
+        },
+        "why": "Strong today's-story pick and four clean beats that each add a new fact and end on the quotable 'sorry' card, but the footage is generic Commons street food that never shows Zepto or the line it sits under (frying batter under the chai line at 3.7 s, a rural cooking pot under 'Delhi-NCR 68% kulche' at 6.6 s, the same jalebi kadhai held ~9.6-13.5 s under both the petrol and the sorry-card beats) - ledger belief 4 / lesson on footage-first picking, and the slice HT and News18 actually made viral (Noida, 21 phones, Rs 3.46 lakh) is not in the reel.",
+        "fix": "Give each beat its own shot of its own subject - a cutting-chai glass for the chai line, a tandoor/kulcha for Delhi-NCR, a phone screen or delivery rider for the 'petrol' search and the 'sorry' card - instead of two jalebi shots carrying the last 6 s.",
+        "eyes": {
+          "watch_score": 7,
+          "sound_ok": true,
+          "sound_problem": "",
+          "ending": "clean: 00:15",
+          "one_line": "A breezy, engaging recap of Zepto's year-end stats paired with appetizing Indian street-food visuals.",
+          "_model": "gemini-3.8-flash"
+        },
+        "send_on_screen": "11.8-15.3 s: \"Sabse zyada bika 'sorry' wala card\" - the quotable last beat, on screen for the final 3.5 s (the 68% kulche city-pride line at 5.8-8.8 s is the second forwardable moment)",
+        "predicted": "<200",
+        "sha1": "5f8cdf34d872d93c238209ea7e0cdecafc41c12c"
+      },
       "trial": false,
       "bank": "",
       "film": false,
@@ -1991,13 +2007,13 @@
     },
     {
       "k": "Publishing",
-      "v": "0 scheduled · 21 posted",
+      "v": "1 scheduled · 21 posted",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Review scores stored",
-      "v": "15 of 20",
+      "v": "16 of 21",
       "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
@@ -2075,7 +2091,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-24 22:10",
+      "v": "last ok 2026-12-24 22:25",
       "level": "ok",
       "note": ""
     },
@@ -2111,7 +2127,7 @@
     },
     {
       "k": "Task TR-dash-sync",
-      "v": "last result 267009",
+      "v": "last result 0",
       "level": "ok",
       "note": ""
     },
@@ -2119,7 +2135,7 @@
       "k": "Task TR-git-sync",
       "v": "last result 1",
       "level": "amber",
-      "note": "last run 24-12-2026 21:05:02"
+      "note": "last run 24-12-2026 22:05:02"
     },
     {
       "k": "Task TR-insights",
@@ -2141,7 +2157,7 @@
     },
     {
       "k": "Task TR-react",
-      "v": "last result 0",
+      "v": "last result 267009",
       "level": "ok",
       "note": ""
     },
@@ -2859,31 +2875,31 @@
       }
     },
     "next10": {
-      "at": "2026-12-24 21:25",
+      "at": "2026-12-24 22:25",
       "objective": "goal follows; per post shares > reach > saved; measuring views as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "views",
       "measured": 3,
       "mix": {
-        "scheduled": 0,
+        "scheduled": 1,
         "trend": 1,
         "exploit": 0,
-        "explore": 8,
+        "explore": 7,
         "experiment": 1
       },
       "note": "Mostly exploring: too few measured posts for evidence-led choices.",
       "slots": [
         {
           "n": 1,
-          "slot": "2026-12-24 22:30",
-          "kind": "trend",
-          "category": "money",
-          "topic": "toyota ebella discount",
-          "title": null,
-          "hook_type": "relatable_situation",
-          "joke_structure": "situation_to_line",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: trend: toyota ebella discount; novelty: 0 of the last/next 10 posts",
-          "confidence": "low",
+          "slot": "2026-12-24 22:45",
+          "kind": "scheduled",
+          "category": "news",
+          "topic": null,
+          "title": "Zepto 2026: India ne kya kya mangaya",
+          "hook_type": null,
+          "joke_structure": null,
+          "reason": "already approved for this slot",
+          "confidence": "-",
           "warn": null,
           "ready_draft": null,
           "experiment": null
@@ -2891,43 +2907,43 @@
         {
           "n": 2,
           "slot": "2026-12-25 13:00",
-          "kind": "experiment",
-          "category": "bollywood",
-          "topic": null,
+          "kind": "trend",
+          "category": "money",
+          "topic": "toyota ebella discount",
           "title": null,
-          "hook_type": "expectation_vs_reality",
-          "joke_structure": "expectation_vs_reality",
-          "reason": "experiment length_v1: make this post with length = >12s (Reels longer than 12 s get fewer views than 7-12 s reels); performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
-          "confidence": "low",
-          "warn": null,
-          "ready_draft": null,
-          "experiment": "length_v1"
-        },
-        {
-          "n": 3,
-          "slot": "2026-12-25 19:30",
-          "kind": "explore",
-          "category": "college",
-          "topic": null,
-          "title": null,
-          "hook_type": "question",
-          "joke_structure": "role_swap",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
+          "hook_type": "relatable_situation",
+          "joke_structure": "situation_to_line",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: trend: toyota ebella discount; novelty: 0 of the last/next 11 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
           "experiment": null
         },
         {
+          "n": 3,
+          "slot": "2026-12-25 19:30",
+          "kind": "experiment",
+          "category": "bollywood",
+          "topic": null,
+          "title": null,
+          "hook_type": "expectation_vs_reality",
+          "joke_structure": "expectation_vs_reality",
+          "reason": "experiment length_v1: make this post with length = >12s (Reels longer than 12 s get fewer views than 7-12 s reels); performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 11 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": "length_v1"
+        },
+        {
           "n": 4,
           "slot": "2026-12-25 22:30",
           "kind": "explore",
-          "category": "cricket",
+          "category": "college",
           "topic": null,
           "title": null,
-          "hook_type": "pov",
-          "joke_structure": "callback",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
+          "hook_type": "question",
+          "joke_structure": "role_swap",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 11 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -2937,12 +2953,12 @@
           "n": 5,
           "slot": "2026-12-26 13:00",
           "kind": "explore",
-          "category": "everyday",
+          "category": "cricket",
           "topic": null,
           "title": null,
-          "hook_type": "callout",
-          "joke_structure": "exaggeration",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
+          "hook_type": "pov",
+          "joke_structure": "callback",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 11 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -2952,12 +2968,12 @@
           "n": 6,
           "slot": "2026-12-26 19:30",
           "kind": "explore",
-          "category": "family",
+          "category": "everyday",
           "topic": null,
           "title": null,
-          "hook_type": "comparison",
-          "joke_structure": "literal_reading",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
+          "hook_type": "callout",
+          "joke_structure": "exaggeration",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 11 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -2967,12 +2983,12 @@
           "n": 7,
           "slot": "2026-12-26 22:30",
           "kind": "explore",
-          "category": "festival",
+          "category": "family",
           "topic": null,
           "title": null,
-          "hook_type": "dialogue",
-          "joke_structure": "confession",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
+          "hook_type": "comparison",
+          "joke_structure": "literal_reading",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 11 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -2982,12 +2998,12 @@
           "n": 8,
           "slot": "2026-12-27 13:00",
           "kind": "explore",
-          "category": "food",
+          "category": "festival",
           "topic": null,
           "title": null,
-          "hook_type": "news_twist",
-          "joke_structure": "comparison",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
+          "hook_type": "dialogue",
+          "joke_structure": "confession",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 11 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -2997,12 +3013,12 @@
           "n": 9,
           "slot": "2026-12-27 19:30",
           "kind": "explore",
-          "category": "friends",
+          "category": "food",
           "topic": null,
           "title": null,
           "hook_type": "news_number",
-          "joke_structure": "reaction",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
+          "joke_structure": "comparison",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 11 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -3012,12 +3028,12 @@
           "n": 10,
           "slot": "2026-12-27 22:30",
           "kind": "explore",
-          "category": "motivation",
+          "category": "friends",
           "topic": null,
           "title": null,
-          "hook_type": "relatable_situation",
-          "joke_structure": "motivation_line",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
+          "hook_type": "news_twist",
+          "joke_structure": "reaction",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 11 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
