@@ -787,7 +787,7 @@
     "needed": 825,
     "rate": 1.1,
     "projected": 58,
-    "hoursOfData": 388.9
+    "hoursOfData": 389.2
   },
   "best": {
     "top": [
@@ -829,9 +829,15 @@
       }
     }
   },
-  "health": [],
+  "health": [
+    {
+      "level": "red",
+      "id": "sys-job-git_sync",
+      "msg": "Job git_sync: last run error: RuntimeError: git commit -q failed (3221225786): "
+    }
+  ],
   "summary": {
-    "updatedTs": 1798140366993,
+    "updatedTs": 1798141235534,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -850,7 +856,7 @@
       }
     ],
     "daysLeft": 6,
-    "updated": "2026-12-25 00:56",
+    "updated": "2026-12-25 01:10",
     "stats": [
       {
         "k": "posted",
@@ -2069,8 +2075,8 @@
     {
       "k": "Job git_sync",
       "v": "last ok 2026-12-25 00:05",
-      "level": "ok",
-      "note": ""
+      "level": "red",
+      "note": "last run error: RuntimeError: git commit -q failed (3221225786): "
     },
     {
       "k": "Job insights",
@@ -2086,7 +2092,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-25 00:33",
+      "v": "last ok 2026-12-25 01:03",
       "level": "ok",
       "note": ""
     },
@@ -2098,7 +2104,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-25 00:40",
+      "v": "last ok 2026-12-25 00:56",
       "level": "ok",
       "note": ""
     },
