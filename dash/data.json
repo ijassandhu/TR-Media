@@ -768,6 +768,10 @@
       {
         "t": "2026-12-24 21:00",
         "f": 52
+      },
+      {
+        "t": "2026-12-24 22:00",
+        "f": 52
       }
     ],
     "today": 0,
@@ -775,7 +779,7 @@
     "needed": 707,
     "rate": 1.2,
     "projected": 60,
-    "hoursOfData": 386.4
+    "hoursOfData": 386.7
   },
   "best": {
     "top": [
@@ -825,7 +829,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1798131355670,
+    "updatedTs": 1798132258327,
     "followers": 52,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -844,7 +848,7 @@
       }
     ],
     "daysLeft": 7,
-    "updated": "2026-12-24 22:25",
+    "updated": "2026-12-24 22:40",
     "stats": [
       {
         "k": "posted",
@@ -869,6 +873,14 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-24 22:33",
+        "m": "Trend: kamindu mendis (50,000+ searches) fits bank reel 'chakde-sattar': reaction limit reached, logged"
+      },
+      {
+        "t": "2026-12-24 22:33",
+        "m": "Trend: kusal mendis (20,000+ searches) fits bank reel 'chakde-sattar': reaction job started"
+      },
       {
         "t": "2026-12-24 22:25",
         "m": "News reel: Zepto 2026: India ne kya kya mangaya (posts 22:45)"
@@ -1020,14 +1032,6 @@
       {
         "t": "2026-12-12 12:24",
         "m": "News reel ready for your OK: love & war trailer crosses 100 million views (expires 20:24)"
-      },
-      {
-        "t": "2026-12-12 12:12",
-        "m": "GPT-6.3 Astra + Doomsday anthem drafts reopened until 18:00 (user)"
-      },
-      {
-        "t": "2026-12-12 03:45",
-        "m": "News reel ready for your OK: marvel made an india anthem for avengers doomsday (expires 11:45)"
       }
     ],
     "paused": false
@@ -2027,7 +2031,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "140 queue items, 25393 metric rows checked"
+      "note": "140 queue items, 25602 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -2067,7 +2071,7 @@
     },
     {
       "k": "Job insights",
-      "v": "last ok 2026-12-24 21:40",
+      "v": "last ok 2026-12-24 22:40",
       "level": "ok",
       "note": ""
     },
@@ -2079,13 +2083,13 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-24 22:03",
+      "v": "last ok 2026-12-24 22:33",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job react",
-      "v": "last ok 2026-12-24 20:26",
+      "v": "last ok 2026-12-24 22:38",
       "level": "ok",
       "note": ""
     },
@@ -2097,7 +2101,7 @@
     },
     {
       "k": "Job trend_watch",
-      "v": "last ok 2026-12-24 20:33",
+      "v": "last ok 2026-12-24 22:33",
       "level": "ok",
       "note": ""
     },
@@ -2177,17 +2181,17 @@
       "k": "Repetition / fatigue",
       "v": "3 warning(s)",
       "level": "amber",
-      "note": "10 of the last/next 10 posts are category = news (cap 50%); 10 of the last/next 10 posts are format = newscard (cap 80%)"
+      "note": "11 of the last/next 11 posts are category = news (cap 50%); 11 of the last/next 11 posts are format = newscard (cap 80%)"
     },
     {
       "k": "AI review calibration",
       "level": "info",
-      "v": "2 of your scores · 66 judge scores",
+      "v": "2 of your scores · 70 judge scores",
       "note": "needs 5 posts with both a judge score and your score (has 0)"
     }
   ],
   "intel": {
-    "at": "2026-12-24 16:33",
+    "at": "2026-12-24 22:40",
     "metric": "views",
     "baseline": 118.0,
     "posted": 21,
@@ -2627,16 +2631,16 @@
           "dimension": "category",
           "value": "news",
           "share": 1.0,
-          "n": 10,
-          "msg": "10 of the last/next 10 posts are category = news (cap 50%)"
+          "n": 11,
+          "msg": "11 of the last/next 11 posts are category = news (cap 50%)"
         },
         {
           "kind": "REPETITION",
           "dimension": "format",
           "value": "newscard",
           "share": 1.0,
-          "n": 10,
-          "msg": "10 of the last/next 10 posts are format = newscard (cap 80%)"
+          "n": 11,
+          "msg": "11 of the last/next 11 posts are format = newscard (cap 80%)"
         },
         {
           "kind": "REPETITION",
@@ -2698,104 +2702,104 @@
       "followers_count": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-24 21:40",
-        "last_ok": "2026-12-24 21:40",
+        "checked": "2026-12-24 22:40",
+        "last_ok": "2026-12-24 22:40",
         "needs": "instagram_basic"
       },
       "views": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-24 21:40",
+        "checked": "2026-12-24 22:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reach": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-24 21:40",
+        "checked": "2026-12-24 22:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "shares": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-24 21:40",
+        "checked": "2026-12-24 22:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "saved": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-24 21:40",
+        "checked": "2026-12-24 22:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "total_interactions": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-24 21:40",
+        "checked": "2026-12-24 22:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "follows": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-24 21:40",
+        "checked": "2026-12-24 22:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "profile_visits": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-24 21:40",
+        "checked": "2026-12-24 22:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "likes": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-24 21:40",
-        "last_ok": "2026-12-24 21:40",
+        "checked": "2026-12-24 22:40",
+        "last_ok": "2026-12-24 22:40",
         "needs": "instagram_manage_insights"
       },
       "comments": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-24 21:40",
-        "last_ok": "2026-12-24 21:40",
+        "checked": "2026-12-24 22:40",
+        "last_ok": "2026-12-24 22:40",
         "needs": "instagram_manage_insights"
       },
       "ig_reels_avg_watch_time": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-24 21:40",
+        "checked": "2026-12-24 22:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "ig_reels_video_view_total_time": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-24 21:40",
+        "checked": "2026-12-24 22:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reels_skip_rate": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-24 21:40",
+        "checked": "2026-12-24 22:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reach_by_follow_type": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-24 21:40",
+        "checked": "2026-12-24 22:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       }
     },
     "calibration": {
-      "reviewed": 66,
+      "reviewed": 70,
       "human_scored": 2,
       "reviewers": {
         "judge": {
@@ -2838,7 +2842,7 @@
       "judge_verdicts": {
         "SHIP": 10,
         "REVISE": 2,
-        "n": 66
+        "n": 70
       },
       "shipped_underperform": "needs 5 measured SHIP posts (has 0)",
       "rejected_note": "Posts you rejected are never published, so whether they would have done well cannot be measured.",
@@ -2861,7 +2865,7 @@
         "note": "rates from 5 decisions (has 0)"
       },
       "judge_rates": {
-        "ship": 0.15,
+        "ship": 0.14,
         "revise": 0.03
       },
       "ai_vs_you": {
@@ -3061,7 +3065,7 @@
     },
     "followers": {
       "current": 52,
-      "at": "2026-12-24 21:40",
+      "at": "2026-12-24 22:40",
       "goal": 5000,
       "goal_by": "2026-12-31",
       "history_days": 16.1,
@@ -3069,7 +3073,7 @@
       "net_7d": 0,
       "net_30d": null,
       "avg_per_day": 1.2,
-      "growth_pct_per_day": 3.59,
+      "growth_pct_per_day": 3.58,
       "remaining": 4948,
       "progress_pct": 1.0,
       "days_left": 8,
