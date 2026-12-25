@@ -877,15 +877,9 @@
       }
     }
   },
-  "health": [
-    {
-      "level": "amber",
-      "id": "newsdraft-20261225-162054",
-      "msg": "News reel waiting for your OK: Delhi se Haridwar ka naya highway khul gaya. Open Posts > Drafts and tap approve before 19:21."
-    }
-  ],
+  "health": [],
   "summary": {
-    "updatedTs": 1798196137700,
+    "updatedTs": 1798196214062,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -904,7 +898,7 @@
       }
     ],
     "daysLeft": 6,
-    "updated": "2026-12-25 16:25",
+    "updated": "2026-12-25 16:26",
     "stats": [
       {
         "k": "posted",
@@ -1910,32 +1904,6 @@
       "note": "",
       "verdict": "",
       "error": ""
-    },
-    {
-      "id": "20261225-162054",
-      "kind": "reel",
-      "status": "draft",
-      "n": 0,
-      "not_before": "",
-      "posted": "",
-      "permalink": "",
-      "caption": "delhi se haridwar ab dhai ghante, naya 6 lane highway aaj se trial par aur filhaal toll free 🚗\nnew year par haridwar rishikesh ka plan bana rahe ho?\n\n#haridwar #delhi #roadtrip #uttarakhand #thodarelatable",
-      "title": "Delhi se Haridwar ka naya highway khul gaya",
-      "media": {
-        "video": "media/20261225-162054.mp4"
-      },
-      "thumb": "thumbs/20261225-162054.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": null,
-      "trial": false,
-      "bank": "",
-      "film": false,
-      "hold_reason": "",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
     }
   ],
   "asks": [
@@ -2106,7 +2074,7 @@
     },
     {
       "k": "Rights",
-      "v": "9 no permission · 8 licensed · 3 unclear rights · 3 original content",
+      "v": "9 no permission · 7 licensed · 3 unclear rights · 3 original content",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -2178,7 +2146,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-25 16:10",
+      "v": "last ok 2026-12-25 16:25",
       "level": "ok",
       "note": ""
     },
@@ -3131,13 +3099,13 @@
     "rights": {
       "by_risk": {
         "high": 12,
-        "low": 11
+        "low": 10
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
         "NO_PERMISSION": 9,
-        "LICENSED": 8
+        "LICENSED": 7
       },
       "missing_provenance": [],
       "expired": [],
