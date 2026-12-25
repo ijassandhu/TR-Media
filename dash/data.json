@@ -807,7 +807,7 @@
     "needed": 825,
     "rate": 1.1,
     "projected": 58,
-    "hoursOfData": 394.7
+    "hoursOfData": 394.9
   },
   "best": {
     "top": [
@@ -857,7 +857,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1798161073374,
+    "updatedTs": 1798161938783,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -876,7 +876,7 @@
       }
     ],
     "daysLeft": 6,
-    "updated": "2026-12-25 06:41",
+    "updated": "2026-12-25 06:55",
     "stats": [
       {
         "k": "posted",
@@ -2124,7 +2124,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-25 06:25",
+      "v": "last ok 2026-12-25 06:41",
       "level": "ok",
       "note": ""
     },
@@ -2166,9 +2166,9 @@
     },
     {
       "k": "Task TR-git-sync",
-      "v": "last result 0",
-      "level": "ok",
-      "note": ""
+      "v": "last result 1",
+      "level": "amber",
+      "note": "last run 25-12-2026 06:05:01"
     },
     {
       "k": "Task TR-insights",
