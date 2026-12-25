@@ -855,7 +855,7 @@
     "needed": 825,
     "rate": 1.1,
     "projected": 57,
-    "hoursOfData": 410.2
+    "hoursOfData": 410.4
   },
   "best": {
     "top": [
@@ -897,9 +897,15 @@
       }
     }
   },
-  "health": [],
+  "health": [
+    {
+      "level": "amber",
+      "id": "newsdraft-20261225-221536",
+      "msg": "News reel waiting for your OK: Shopping apps ka fake discount ab band. Open Posts > Drafts and tap approve before 01:15. It uses the official clip (clip: PIB India): your approve tap is also your rights OK."
+    }
+  ],
   "summary": {
-    "updatedTs": 1798216838715,
+    "updatedTs": 1798217740313,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -918,7 +924,7 @@
       }
     ],
     "daysLeft": 6,
-    "updated": "2026-12-25 22:10",
+    "updated": "2026-12-25 22:25",
     "stats": [
       {
         "k": "posted",
@@ -1962,6 +1968,32 @@
       "note": "",
       "verdict": "",
       "error": ""
+    },
+    {
+      "id": "20261225-221536",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "1 january se shopping apps ko har discount ke saath pichhle 30 din ka sabse kam price dikhana hoga 🛒\naapka last sale wala order sach mein sasta tha ya sirf dikhta tha?\n\n#onlineshopping #fakediscount #consumerrights #indianews #thodarelatable",
+      "title": "Shopping apps ka fake discount ab band",
+      "media": {
+        "video": "media/20261225-221536.mp4"
+      },
+      "thumb": "thumbs/20261225-221536.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
     }
   ],
   "asks": [
@@ -2132,7 +2164,7 @@
     },
     {
       "k": "Rights",
-      "v": "10 no permission · 7 licensed · 3 unclear rights · 3 original content",
+      "v": "11 no permission · 7 licensed · 3 unclear rights · 3 original content",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -2140,11 +2172,11 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "142 queue items, 29988 metric rows checked"
+      "note": "143 queue items, 29988 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "10 calls today · 2 model(s) refused",
+      "v": "11 calls today · 2 model(s) refused",
       "level": "amber",
       "note": "gemini-3.5-flash, gemini-3.7-flash"
     },
@@ -2204,7 +2236,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-25 21:55",
+      "v": "last ok 2026-12-25 22:10",
       "level": "ok",
       "note": ""
     },
@@ -3156,13 +3188,13 @@
     },
     "rights": {
       "by_risk": {
-        "high": 13,
+        "high": 14,
         "low": 10
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 10,
+        "NO_PERMISSION": 11,
         "LICENSED": 7
       },
       "missing_provenance": [],
@@ -3170,7 +3202,7 @@
       "waiting_ack": [],
       "acked": 6,
       "policy": "ack",
-      "unlicensed_pending": 0
+      "unlicensed_pending": 1
     },
     "followers": {
       "current": 51,
