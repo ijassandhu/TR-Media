@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25 08:25",
-  "updatedTs": 1798167335260,
+  "updated": "2026-12-25 08:40",
+  "updatedTs": 1798168249857,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -64,7 +64,7 @@
         },
         {
           "k": "scheduled",
-          "v": 8
+          "v": 11
         },
         {
           "k": "deleted",
@@ -82,12 +82,12 @@
       ],
       "paused": false,
       "red": 0,
-      "amber": 8,
-      "needs": 6,
+      "amber": 11,
+      "needs": 7,
       "login": false,
       "last": {
-        "t": "2026-12-23 15:37",
-        "m": "Song list low (5 left): Claude runs song-scout to refill it"
+        "t": "2026-12-25 08:37",
+        "m": "Song list low (2 left): Claude runs song-scout to refill it"
       }
     },
     {

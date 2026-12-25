@@ -83,10 +83,25 @@
       "level": "amber",
       "id": "lostinlines-norev-20261223-152631",
       "msg": "No stored review score: Boyfriend - Karan Aujla & Ikky (postmeta.py review)"
+    },
+    {
+      "level": "amber",
+      "id": "lostinlines-norev-20261225-082802",
+      "msg": "No stored review score: Udaarian - Satinder Sartaaj (postmeta.py review)"
+    },
+    {
+      "level": "amber",
+      "id": "lostinlines-norev-20261225-083233",
+      "msg": "No stored review score: With You - AP Dhillon (postmeta.py review)"
+    },
+    {
+      "level": "amber",
+      "id": "lostinlines-norev-20261225-083725",
+      "msg": "No stored review score: Haseen - Talwiinder, NDS & Rippy Grewal (postmeta.py review)"
     }
   ],
   "summary": {
-    "updatedTs": 1798167335150,
+    "updatedTs": 1798168246652,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -97,7 +112,7 @@
       }
     ],
     "daysLeft": 96,
-    "updated": "2026-12-25 08:25",
+    "updated": "2026-12-25 08:40",
     "stats": [
       {
         "k": "posted",
@@ -105,7 +120,7 @@
       },
       {
         "k": "scheduled",
-        "v": 8
+        "v": 11
       },
       {
         "k": "deleted",
@@ -122,6 +137,14 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-25 08:37",
+        "m": "Song list low (2 left): Claude runs song-scout to refill it"
+      },
+      {
+        "t": "2026-12-25 08:33",
+        "m": "Today's lyric reel is ready: With You (Use audio from 0:18); 1 line(s) need your check"
+      },
       {
         "t": "2026-12-23 15:37",
         "m": "Song list low (5 left): Claude runs song-scout to refill it"
@@ -465,6 +488,84 @@
       "note": "",
       "verdict": "",
       "error": ""
+    },
+    {
+      "id": "20261225-082802",
+      "kind": "reel",
+      "status": "approved",
+      "n": 0,
+      "not_before": "2026-12-26 19:30",
+      "posted": "",
+      "permalink": "",
+      "caption": "udaarian 🫶🏻\n\n🎧 udaarian - satinder sartaaj\n\n#satindersartaaj #punjabi #lyrics #punjabisongs #lostinlines",
+      "title": "Udaarian - Satinder Sartaaj",
+      "media": {
+        "video": "media/20261225-082802.mp4"
+      },
+      "thumb": "thumbs/20261225-082802.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261225-083233",
+      "kind": "reel",
+      "status": "approved",
+      "n": 0,
+      "not_before": "2026-12-27 19:30",
+      "posted": "",
+      "permalink": "",
+      "caption": "with you 🫶🏻\n\n🎧 with you - ap dhillon\n\n#apdhillon #punjabi #lyrics #punjabisongs #lostinlines",
+      "title": "With You - AP Dhillon",
+      "media": {
+        "video": "media/20261225-083233.mp4"
+      },
+      "thumb": "thumbs/20261225-083233.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261225-083725",
+      "kind": "reel",
+      "status": "approved",
+      "n": 0,
+      "not_before": "2026-12-28 19:30",
+      "posted": "",
+      "permalink": "",
+      "caption": "haseen 🫶🏻\n\n🎧 haseen - talwiinder\n\n#talwiinder #punjabi #lyrics #punjabisongs #lostinlines",
+      "title": "Haseen - Talwiinder, NDS & Rippy Grewal",
+      "media": {
+        "video": "media/20261225-083725.mp4"
+      },
+      "thumb": "thumbs/20261225-083725.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
     }
   ],
   "asks": [
@@ -560,9 +661,17 @@
       "done": false
     },
     {
+      "id": "manual-20261225-083233",
+      "title": "Post by hand: With You - AP Dhillon (Use audio from 0:18)",
+      "body": "1) Check the lines (word-perfect): 1. teriyan yaadan / 2. teriyaan yaadaan maara munda / 3. maar suteya tu kaada / 4. dil luteya tu / 5. chadya na kakh da / 6. tu meinu chadya na kakh da / 7. pehla si tu pyaar / 8. pehle pyaar di pehli kahani / 9. badlaangi kinjh hunn (CHECK: heard also as badlaa ve kinj hunn | badlaa ve kinjh hunn | badlaangi kinjh hunn chah ke) / 10. chah ke bhi na badli jaani. 2) Download the reel (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261225-083233/reel.mp4 . 3) Instagram: new reel, add this video, Audio, search \"With You AP Dhillon\", start at 0:18, music 100 %, paste the caption: with you 🫶🏻\n\n🎧 with you - ap dhillon\n\n#apdhillon #punjabi #lyrics #punjabisongs #lostinlines . Post around 19:30. Reply: posted | fix 3: <the correct line> | skip.",
+      "button": "Answer",
+      "input": "posted / fix N: line / skip",
+      "done": false
+    },
+    {
       "id": "batch-bloop.burp-12151616",
-      "title": "Schedule 8 lyric reel(s) in Instagram (about 16 min)",
-      "body": "In the Instagram app, for each reel: new reel, pick the video, Audio, search the song, set the start, music 100 %, paste the caption, Advanced settings, Schedule, set the date and time. 1. Fri 18 Dec 19:30: Chain Gawacha - Varinder Brar, Jyotica Tangri & Deep Jandu, Use audio from 1:33. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-160000/reel.mp4 Caption: chain gawacha 🫶🏻 /  / 🎧 chain gawacha - varinder brar & jyotica tangri /  / #varinderbrar #punjabi #lyrics #punjabisongs #lostinlines || 2. Sat 19 Dec 19:30: LAAVAN - Jasmine Sandlas & Mofusion, Use audio from 0:15 [check its lines on its own card first]. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-162005/reel.mp4 Caption: laavan 🫶🏻 /  / 🎧 laavan - jasmine sandlas & mofusion /  / #jasminesandlas #punjabi #lyrics #punjabisongs #lostinlines || 3. Sun 20 Dec 19:30: Banere Te - Amrinder Gill & Raj Ranjodh, Use audio from 0:33. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-163154/reel.mp4 Caption: banere te 🫶🏻 /  / 🎧 banere te - amrinder gill & raj ranjodh /  / #amrindergill #punjabi #lyrics #punjabisongs #lostinlines || 4. Mon 21 Dec 19:30: Laare - Mankirt Aulakh, Avvy Sra, Saabi Bhinder & Hashmat Sultana, Use audio from 0:52. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-163757/reel.mp4 Caption: laare 🫶🏻 /  / 🎧 laare - mankirt aulakh ft. hashmat sultana /  / #mankirtaulakh #punjabi #lyrics #punjabisongs #lostinlines || 5. Tue 22 Dec 19:30: Charmer - Diljit Dosanjh, Avvy Sra & Raj Ranjodh, Use audio from 0:21. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261216-083056/reel.mp4 Caption: charmer 🫶🏻 /  / 🎧 charmer - diljit dosanjh /  / #diljitdosanjh #punjabi #lyrics #punjabisongs #lostinlines || 6. Wed 23 Dec 19:30: Chann Sitare (From \"Oye Makhna\") - Ammy Virk, Avvy Sra & Harmanjeet Singh, Use audio from 0:33. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261217-144448/reel.mp4 Caption: chann sitare 🫶🏻 /  / 🎧 chann sitare - ammy virk /  / #ammyvirk #punjabi #lyrics #punjabisongs #lostinlines || 7. Thu 24 Dec 19:30: Khushiyan - Amar Sehmbi, Kaptaan & Black Virus, Use audio from 0:59. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261223-151538/reel.mp4 Caption: khushiyan ✨ /  / 🎧 khushiyan - amar sehmbi /  / #amarsehmbi #punjabi #lyrics #punjabisongs #lostinlines || 8. Fri 25 Dec 19:30: Boyfriend - Karan Aujla & Ikky, Use audio from 1:25. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261223-152631/reel.mp4 Caption: boyfriend 🫶🏻 /  / 🎧 boyfriend - karan aujla & ikky /  / #karanaujla #punjabi #lyrics #punjabisongs #lostinlines || Reply: scheduled (all done) | skip N (drop reel N).",
+      "title": "Schedule 11 lyric reel(s) in Instagram (about 22 min)",
+      "body": "In the Instagram app, for each reel: new reel, pick the video, Audio, search the song, set the start, music 100 %, paste the caption, Advanced settings, Schedule, set the date and time. 1. Fri 18 Dec 19:30: Chain Gawacha - Varinder Brar, Jyotica Tangri & Deep Jandu, Use audio from 1:33. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-160000/reel.mp4 Caption: chain gawacha 🫶🏻 /  / 🎧 chain gawacha - varinder brar & jyotica tangri /  / #varinderbrar #punjabi #lyrics #punjabisongs #lostinlines || 2. Sat 19 Dec 19:30: LAAVAN - Jasmine Sandlas & Mofusion, Use audio from 0:15 [check its lines on its own card first]. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-162005/reel.mp4 Caption: laavan 🫶🏻 /  / 🎧 laavan - jasmine sandlas & mofusion /  / #jasminesandlas #punjabi #lyrics #punjabisongs #lostinlines || 3. Sun 20 Dec 19:30: Banere Te - Amrinder Gill & Raj Ranjodh, Use audio from 0:33. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-163154/reel.mp4 Caption: banere te 🫶🏻 /  / 🎧 banere te - amrinder gill & raj ranjodh /  / #amrindergill #punjabi #lyrics #punjabisongs #lostinlines || 4. Mon 21 Dec 19:30: Laare - Mankirt Aulakh, Avvy Sra, Saabi Bhinder & Hashmat Sultana, Use audio from 0:52. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261215-163757/reel.mp4 Caption: laare 🫶🏻 /  / 🎧 laare - mankirt aulakh ft. hashmat sultana /  / #mankirtaulakh #punjabi #lyrics #punjabisongs #lostinlines || 5. Tue 22 Dec 19:30: Charmer - Diljit Dosanjh, Avvy Sra & Raj Ranjodh, Use audio from 0:21. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261216-083056/reel.mp4 Caption: charmer 🫶🏻 /  / 🎧 charmer - diljit dosanjh /  / #diljitdosanjh #punjabi #lyrics #punjabisongs #lostinlines || 6. Wed 23 Dec 19:30: Chann Sitare (From \"Oye Makhna\") - Ammy Virk, Avvy Sra & Harmanjeet Singh, Use audio from 0:33. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261217-144448/reel.mp4 Caption: chann sitare 🫶🏻 /  / 🎧 chann sitare - ammy virk /  / #ammyvirk #punjabi #lyrics #punjabisongs #lostinlines || 7. Thu 24 Dec 19:30: Khushiyan - Amar Sehmbi, Kaptaan & Black Virus, Use audio from 0:59. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261223-151538/reel.mp4 Caption: khushiyan ✨ /  / 🎧 khushiyan - amar sehmbi /  / #amarsehmbi #punjabi #lyrics #punjabisongs #lostinlines || 8. Fri 25 Dec 19:30: Boyfriend - Karan Aujla & Ikky, Use audio from 1:25. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261223-152631/reel.mp4 Caption: boyfriend 🫶🏻 /  / 🎧 boyfriend - karan aujla & ikky /  / #karanaujla #punjabi #lyrics #punjabisongs #lostinlines || 9. Sat 26 Dec 19:30: Udaarian - Satinder Sartaaj, Use audio from 1:59. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261225-082802/reel.mp4 Caption: udaarian 🫶🏻 /  / 🎧 udaarian - satinder sartaaj /  / #satindersartaaj #punjabi #lyrics #punjabisongs #lostinlines || 10. Sun 27 Dec 19:30: With You - AP Dhillon, Use audio from 0:18 [check its lines on its own card first]. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261225-083233/reel.mp4 Caption: with you 🫶🏻 /  / 🎧 with you - ap dhillon /  / #apdhillon #punjabi #lyrics #punjabisongs #lostinlines || 11. Mon 28 Dec 19:30: Haseen - Talwiinder, NDS & Rippy Grewal, Use audio from 0:45. Video (no music): https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261225-083725/reel.mp4 Caption: haseen 🫶🏻 /  / 🎧 haseen - talwiinder /  / #talwiinder #punjabi #lyrics #punjabisongs #lostinlines || Reply: scheduled (all done) | skip N (drop reel N).",
       "button": "Answer",
       "input": "scheduled / skip N",
       "done": false,
@@ -654,6 +763,39 @@
           "check": false,
           "caption": "boyfriend 🫶🏻\n\n🎧 boyfriend - karan aujla & ikky\n\n#karanaujla #punjabi #lyrics #punjabisongs #lostinlines",
           "url": "https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261223-152631/reel.mp4"
+        },
+        {
+          "n": 9,
+          "when": "Sat 26 Dec",
+          "time": "19:30",
+          "song": "Udaarian",
+          "artist": "Satinder Sartaaj",
+          "start": "1:59",
+          "check": false,
+          "caption": "udaarian 🫶🏻\n\n🎧 udaarian - satinder sartaaj\n\n#satindersartaaj #punjabi #lyrics #punjabisongs #lostinlines",
+          "url": "https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261225-082802/reel.mp4"
+        },
+        {
+          "n": 10,
+          "when": "Sun 27 Dec",
+          "time": "19:30",
+          "song": "With You",
+          "artist": "AP Dhillon",
+          "start": "0:18",
+          "check": true,
+          "caption": "with you 🫶🏻\n\n🎧 with you - ap dhillon\n\n#apdhillon #punjabi #lyrics #punjabisongs #lostinlines",
+          "url": "https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261225-083233/reel.mp4"
+        },
+        {
+          "n": 11,
+          "when": "Mon 28 Dec",
+          "time": "19:30",
+          "song": "Haseen",
+          "artist": "Talwiinder, NDS & Rippy Grewal",
+          "start": "0:45",
+          "check": false,
+          "caption": "haseen 🫶🏻\n\n🎧 haseen - talwiinder\n\n#talwiinder #punjabi #lyrics #punjabisongs #lostinlines",
+          "url": "https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261225-083725/reel.mp4"
         }
       ]
     }
@@ -662,33 +804,33 @@
   "system": [
     {
       "k": "Publishing",
-      "v": "8 scheduled · 3 posted",
+      "v": "11 scheduled · 3 posted",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Review scores stored",
-      "v": "0 of 11",
+      "v": "0 of 14",
       "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
     {
       "k": "Rights",
-      "v": "11 unclear rights",
+      "v": "14 unclear rights",
       "level": "amber",
-      "note": "8 scheduled post(s) wait for your rights tap (card in Needs you). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
+      "note": "11 scheduled post(s) wait for your rights tap (card in Needs you). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
     {
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "12 queue items, 0 metric rows checked"
+      "note": "15 queue items, 0 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "1 calls today · 2 model(s) refused",
+      "v": "8 calls today · 3 model(s) refused",
       "level": "amber",
-      "note": "gemini-3.5-flash, gemini-3.8-flash"
+      "note": "gemini-3.5-flash, gemini-3.8-flash, gemini-3.7-flash"
     },
     {
       "k": "Job backup",
@@ -704,7 +846,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-25 08:10",
+      "v": "last ok 2026-12-25 08:25",
       "level": "ok",
       "note": ""
     },
@@ -1021,10 +1163,10 @@
     },
     "rights": {
       "by_risk": {
-        "medium": 11
+        "medium": 14
       },
       "by_permission": {
-        "UNCLEAR_RIGHTS": 11
+        "UNCLEAR_RIGHTS": 14
       },
       "missing_provenance": [],
       "expired": [],
@@ -1036,7 +1178,10 @@
         "20261216-083056",
         "20261217-144448",
         "20261223-151538",
-        "20261223-152631"
+        "20261223-152631",
+        "20261225-082802",
+        "20261225-083233",
+        "20261225-083725"
       ],
       "acked": 3,
       "policy": "ack",
