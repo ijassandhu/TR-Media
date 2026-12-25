@@ -852,14 +852,18 @@
       {
         "t": "2026-12-25 22:00",
         "f": 51
+      },
+      {
+        "t": "2026-12-25 23:00",
+        "f": 51
       }
     ],
     "today": 0,
     "yesterday": -1,
     "needed": 825,
-    "rate": 1.1,
+    "rate": 1.0,
     "projected": 57,
-    "hoursOfData": 411.4
+    "hoursOfData": 411.5
   },
   "best": {
     "top": [
@@ -896,7 +900,7 @@
       },
       "reels": {
         "n": 22,
-        "likes": 2.5,
+        "likes": 2.6,
         "views": null
       }
     }
@@ -914,7 +918,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1798221339475,
+    "updatedTs": 1798221650445,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -933,7 +937,7 @@
       }
     ],
     "daysLeft": 6,
-    "updated": "2026-12-25 23:25",
+    "updated": "2026-12-25 23:30",
     "stats": [
       {
         "k": "posted",
@@ -958,6 +962,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-25 23:30",
+        "m": "News reel ready for your OK (6.8/10): Bank of India ka net banking band (expires 02:13)"
+      },
       {
         "t": "2026-12-25 22:26",
         "m": "News reel ready for your OK (7.3/10): Shopping apps ka fake discount ab band (expires 01:15)"
@@ -1113,10 +1121,6 @@
       {
         "t": "2026-12-12 22:59",
         "m": "You dropped Joshua beats Fury (news + song, no viral potential)"
-      },
-      {
-        "t": "2026-12-12 22:00",
-        "m": "Serious news trending: south africa vs bangladesh (100,000+ searches; Cricbuzz, Cricinfo, ESPN India). Want a respectful card? Tell Claude. Never a joke."
       }
     ],
     "paused": false
@@ -1953,7 +1957,7 @@
       "media": {},
       "thumb": "thumbs/20261225-205843.jpg",
       "perf": {
-        "likes": 1,
+        "likes": 2,
         "comments": 0
       },
       "perf_note": "no insights permission",
@@ -2044,11 +2048,25 @@
       "thumb": "thumbs/20261225-231345.jpg",
       "perf": {},
       "perf_note": "",
-      "review": null,
+      "review": {
+        "parts": {
+          "hook": 1.4,
+          "joke": 1.4,
+          "footage": 1.1,
+          "card": 0.8,
+          "send": 2.1
+        },
+        "why": "Real useful-to-someone story and a clean 4-beat build (what is off -> only balance -> logins compromised -> no date), but the reel never puts the action on screen (lesson 4: the forwardable line must be IN the file - the plan's 'abhi transfer mat karna, password change kar lo' is only in share_check), the last beat is weaker than beat 3 and holds 3.5 s to the end, the same grey-phone blue-app shot runs 3.2-5.6 s and returns at 10.4 s (>3 s near-identical = dead air), the 0.2 s frame is a WhatsApp QR screen that does not read as net banking, and beat 3 draws 'Kuch' big instead of 'login compromised'.",
+        "fix": "Make the last beat the action, drawn big: 'Abhi transfer try mat karo, password change kar lo' (~9.6-13 s) - it fixes the weak ending and puts the line a viewer actually forwards on screen; pair it with a different shot so the blue-app frame does not sit for 5 s.",
+        "eyes": null,
+        "send_on_screen": "2.4s 'Transfer, QR, nayi payee: sab band' (plus 8.0s 'Kuch customers ke login compromised') - the facts a BOI family forwards, but no what-to-do line is ever shown",
+        "predicted": "<200",
+        "sha1": "e61d5fb49ffd0a3606ede5132afd6fb848e1d422"
+      },
       "trial": false,
       "bank": "",
       "film": false,
-      "hold_reason": "",
+      "hold_reason": "scored 6.8/10 (auto-post needs above 7)",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -2231,7 +2249,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "144 queue items, 30217 metric rows checked"
+      "note": "144 queue items, 30446 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -2271,7 +2289,7 @@
     },
     {
       "k": "Job insights",
-      "v": "last ok 2026-12-25 22:26",
+      "v": "last ok 2026-12-25 23:30",
       "level": "ok",
       "note": ""
     },
@@ -2283,7 +2301,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-25 23:00",
+      "v": "last ok 2026-12-25 23:30",
       "level": "ok",
       "note": ""
     },
@@ -2295,7 +2313,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-25 23:10",
+      "v": "last ok 2026-12-25 23:25",
       "level": "ok",
       "note": ""
     },
@@ -2379,22 +2397,22 @@
     },
     {
       "k": "Repetition / fatigue",
-      "v": "3 warning(s)",
+      "v": "4 warning(s)",
       "level": "amber",
-      "note": "10 of the last/next 10 posts are category = news (cap 50%); 10 of the last/next 10 posts are format = newscard (cap 80%)"
+      "note": "10 of the last/next 10 posts are category = news (cap 50%); 6 of the last/next 9 posts are humour_type = none (cap 60%)"
     },
     {
       "k": "AI review calibration",
       "level": "info",
-      "v": "2 of your scores · 71 judge scores",
+      "v": "2 of your scores · 74 judge scores",
       "note": "needs 5 posts with both a judge score and your score (has 0)"
     }
   ],
   "intel": {
-    "at": "2026-12-25 17:25",
+    "at": "2026-12-25 23:30",
     "metric": "views",
     "baseline": 118.0,
-    "posted": 22,
+    "posted": 23,
     "comparable": 3,
     "strategy": [
       "Not enough comparable posts for strategy claims (3 of 10 needed). Keep the format mix steady and make sure every post gets numbers (insights permission or logs)."
@@ -2836,6 +2854,14 @@
         },
         {
           "kind": "REPETITION",
+          "dimension": "humour_type",
+          "value": "none",
+          "share": 0.67,
+          "n": 9,
+          "msg": "6 of the last/next 9 posts are humour_type = none (cap 60%)"
+        },
+        {
+          "kind": "REPETITION",
           "dimension": "format",
           "value": "newscard",
           "share": 1.0,
@@ -2902,104 +2928,104 @@
       "followers_count": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-25 22:26",
-        "last_ok": "2026-12-25 22:26",
+        "checked": "2026-12-25 23:30",
+        "last_ok": "2026-12-25 23:30",
         "needs": "instagram_basic"
       },
       "views": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-25 22:26",
+        "checked": "2026-12-25 23:30",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reach": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-25 22:26",
+        "checked": "2026-12-25 23:30",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "shares": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-25 22:26",
+        "checked": "2026-12-25 23:30",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "saved": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-25 22:26",
+        "checked": "2026-12-25 23:30",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "total_interactions": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-25 22:26",
+        "checked": "2026-12-25 23:30",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "follows": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-25 22:26",
+        "checked": "2026-12-25 23:30",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "profile_visits": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-25 22:26",
+        "checked": "2026-12-25 23:30",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "likes": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-25 22:26",
-        "last_ok": "2026-12-25 22:26",
+        "checked": "2026-12-25 23:30",
+        "last_ok": "2026-12-25 23:30",
         "needs": "instagram_manage_insights"
       },
       "comments": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-25 22:26",
-        "last_ok": "2026-12-25 22:26",
+        "checked": "2026-12-25 23:30",
+        "last_ok": "2026-12-25 23:30",
         "needs": "instagram_manage_insights"
       },
       "ig_reels_avg_watch_time": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-25 22:26",
+        "checked": "2026-12-25 23:30",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "ig_reels_video_view_total_time": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-25 22:26",
+        "checked": "2026-12-25 23:30",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reels_skip_rate": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-25 22:26",
+        "checked": "2026-12-25 23:30",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reach_by_follow_type": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-25 22:26",
+        "checked": "2026-12-25 23:30",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       }
     },
     "calibration": {
-      "reviewed": 71,
+      "reviewed": 74,
       "human_scored": 2,
       "reviewers": {
         "judge": {
@@ -3042,7 +3068,7 @@
       "judge_verdicts": {
         "SHIP": 10,
         "REVISE": 2,
-        "n": 71
+        "n": 74
       },
       "shipped_underperform": "needs 5 measured SHIP posts (has 0)",
       "rejected_note": "Posts you rejected are never published, so whether they would have done well cannot be measured.",
@@ -3079,16 +3105,16 @@
       }
     },
     "next10": {
-      "at": "2026-12-25 22:26",
+      "at": "2026-12-25 23:30",
       "objective": "goal follows; per post shares > reach > saved; measuring views as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "views",
       "measured": 3,
       "mix": {
         "scheduled": 0,
-        "trend": 2,
+        "trend": 3,
         "exploit": 0,
-        "explore": 7,
+        "explore": 6,
         "experiment": 1
       },
       "note": "Mostly exploring: too few measured posts for evidence-led choices.",
@@ -3126,12 +3152,27 @@
         {
           "n": 3,
           "slot": "2026-12-26 22:30",
+          "kind": "trend",
+          "category": "money",
+          "topic": "vedanta limited",
+          "title": null,
+          "hook_type": "question",
+          "joke_structure": "role_swap",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: trend: vedanta limited; novelty: 0 of the last/next 10 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 4,
+          "slot": "2026-12-27 13:00",
           "kind": "experiment",
           "category": "college",
           "topic": null,
           "title": null,
-          "hook_type": "question",
-          "joke_structure": "role_swap",
+          "hook_type": "pov",
+          "joke_structure": "callback",
           "reason": "experiment length_v1: make this post with length = >12s (Reels longer than 12 s get fewer views than 7-12 s reels); performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
           "confidence": "low",
           "warn": null,
@@ -3139,25 +3180,10 @@
           "experiment": "length_v1"
         },
         {
-          "n": 4,
-          "slot": "2026-12-27 13:00",
-          "kind": "explore",
-          "category": "everyday",
-          "topic": null,
-          "title": null,
-          "hook_type": "pov",
-          "joke_structure": "callback",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
-          "confidence": "low",
-          "warn": null,
-          "ready_draft": null,
-          "experiment": null
-        },
-        {
           "n": 5,
           "slot": "2026-12-27 19:30",
           "kind": "explore",
-          "category": "family",
+          "category": "everyday",
           "topic": null,
           "title": null,
           "hook_type": "callout",
@@ -3172,7 +3198,7 @@
           "n": 6,
           "slot": "2026-12-27 22:30",
           "kind": "explore",
-          "category": "festival",
+          "category": "family",
           "topic": null,
           "title": null,
           "hook_type": "comparison",
@@ -3187,7 +3213,7 @@
           "n": 7,
           "slot": "2026-12-28 13:00",
           "kind": "explore",
-          "category": "food",
+          "category": "festival",
           "topic": null,
           "title": null,
           "hook_type": "dialogue",
@@ -3202,7 +3228,7 @@
           "n": 8,
           "slot": "2026-12-28 19:30",
           "kind": "explore",
-          "category": "friends",
+          "category": "food",
           "topic": null,
           "title": null,
           "hook_type": "news_twist",
@@ -3217,7 +3243,7 @@
           "n": 9,
           "slot": "2026-12-28 22:30",
           "kind": "explore",
-          "category": "money",
+          "category": "friends",
           "topic": null,
           "title": null,
           "hook_type": "news_number",
@@ -3265,7 +3291,7 @@
     },
     "followers": {
       "current": 51,
-      "at": "2026-12-25 22:26",
+      "at": "2026-12-25 23:30",
       "goal": 5000,
       "goal_by": "2026-12-31",
       "history_days": 17.1,
@@ -3273,7 +3299,7 @@
       "net_7d": -1,
       "net_30d": null,
       "avg_per_day": 1.1,
-      "growth_pct_per_day": 3.19,
+      "growth_pct_per_day": 3.18,
       "remaining": 4949,
       "progress_pct": 1.0,
       "days_left": 7,
