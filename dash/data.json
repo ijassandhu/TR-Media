@@ -855,7 +855,7 @@
     "needed": 825,
     "rate": 1.1,
     "projected": 57,
-    "hoursOfData": 409.4
+    "hoursOfData": 409.7
   },
   "best": {
     "top": [
@@ -891,15 +891,15 @@
         "views": null
       },
       "reels": {
-        "n": 21,
-        "likes": 2.6,
+        "n": 22,
+        "likes": 2.5,
         "views": null
       }
     }
   },
   "health": [],
   "summary": {
-    "updatedTs": 1798214171124,
+    "updatedTs": 1798215042040,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -918,15 +918,15 @@
       }
     ],
     "daysLeft": 6,
-    "updated": "2026-12-25 21:26",
+    "updated": "2026-12-25 21:40",
     "stats": [
       {
         "k": "posted",
-        "v": 22
+        "v": 23
       },
       {
         "k": "scheduled",
-        "v": 1
+        "v": 0
       },
       {
         "k": "deleted",
@@ -934,7 +934,7 @@
       },
       {
         "k": "next post",
-        "v": "9",
+        "v": "-",
         "time": true
       },
       {
@@ -1928,16 +1928,14 @@
     {
       "id": "20261225-205843",
       "kind": "reel",
-      "status": "approved",
+      "status": "posted",
       "n": 0,
       "not_before": "",
-      "posted": "",
-      "permalink": "",
+      "posted": "2026-12-25 21:31",
+      "permalink": "https://www.instagram.com/reel/DhYJ2xTIgZI/",
       "caption": "1 january se online fraud ka paisa wapas, 5 calendar din mein bank aur 1930 par report karna hoga 🏦\nghar mein kisko fake bank call aa chuka hai?\n\n#rbi #onlinefraud #cyberfraud #banking #thodarelatable",
       "title": "Online fraud ka paisa ab wapas milega",
-      "media": {
-        "video": "media/20261225-205843.mp4"
-      },
+      "media": {},
       "thumb": "thumbs/20261225-205843.jpg",
       "perf": {},
       "perf_note": "",
@@ -2122,7 +2120,7 @@
     },
     {
       "k": "Publishing",
-      "v": "1 scheduled · 22 posted",
+      "v": "0 scheduled · 23 posted",
       "level": "ok",
       "note": ""
     },
@@ -2194,7 +2192,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-25 21:00",
+      "v": "last ok 2026-12-25 21:31",
       "level": "ok",
       "note": ""
     },
@@ -2206,7 +2204,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-25 21:10",
+      "v": "last ok 2026-12-25 21:26",
       "level": "ok",
       "note": ""
     },
@@ -3172,7 +3170,7 @@
       "waiting_ack": [],
       "acked": 6,
       "policy": "ack",
-      "unlicensed_pending": 1
+      "unlicensed_pending": 0
     },
     "followers": {
       "current": 51,
