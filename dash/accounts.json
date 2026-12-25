@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25 20:55",
-  "updatedTs": 1798212337159,
+  "updated": "2026-12-25 21:08",
+  "updatedTs": 1798213130232,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -38,12 +38,12 @@
       ],
       "paused": false,
       "red": 0,
-      "amber": 0,
+      "amber": 1,
       "needs": 6,
       "login": true,
       "last": {
-        "t": "2026-12-24 22:33",
-        "m": "Trend: kamindu mendis (50,000+ searches) fits bank reel 'chakde-sattar': reaction limit reached, logged"
+        "t": "2026-12-25 21:08",
+        "m": "News reel ready for your OK (7.6/10): Online fraud ka paisa ab wapas milega (expires 23:58)"
       }
     },
     {
