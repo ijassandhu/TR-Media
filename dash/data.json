@@ -835,7 +835,7 @@
     "needed": 825,
     "rate": 1.1,
     "projected": 57,
-    "hoursOfData": 404.2
+    "hoursOfData": 404.4
   },
   "best": {
     "top": [
@@ -877,9 +877,15 @@
       }
     }
   },
-  "health": [],
+  "health": [
+    {
+      "level": "amber",
+      "id": "newsdraft-20261225-162054",
+      "msg": "News reel waiting for your OK: Delhi se Haridwar ka naya highway khul gaya. Open Posts > Drafts and tap approve before 19:21."
+    }
+  ],
   "summary": {
-    "updatedTs": 1798195235224,
+    "updatedTs": 1798196137700,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -898,7 +904,7 @@
       }
     ],
     "daysLeft": 6,
-    "updated": "2026-12-25 16:10",
+    "updated": "2026-12-25 16:25",
     "stats": [
       {
         "k": "posted",
@@ -1904,6 +1910,32 @@
       "note": "",
       "verdict": "",
       "error": ""
+    },
+    {
+      "id": "20261225-162054",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "delhi se haridwar ab dhai ghante, naya 6 lane highway aaj se trial par aur filhaal toll free 🚗\nnew year par haridwar rishikesh ka plan bana rahe ho?\n\n#haridwar #delhi #roadtrip #uttarakhand #thodarelatable",
+      "title": "Delhi se Haridwar ka naya highway khul gaya",
+      "media": {
+        "video": "media/20261225-162054.mp4"
+      },
+      "thumb": "thumbs/20261225-162054.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
     }
   ],
   "asks": [
@@ -2074,7 +2106,7 @@
     },
     {
       "k": "Rights",
-      "v": "9 no permission · 7 licensed · 3 unclear rights · 3 original content",
+      "v": "9 no permission · 8 licensed · 3 unclear rights · 3 original content",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -2082,13 +2114,13 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "140 queue items, 28893 metric rows checked"
+      "note": "141 queue items, 28893 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "8 calls today · 3 model(s) refused",
+      "v": "10 calls today · 2 model(s) refused",
       "level": "amber",
-      "note": "gemini-3.5-flash, gemini-3.8-flash, gemini-3.7-flash"
+      "note": "gemini-3.5-flash, gemini-3.7-flash"
     },
     {
       "k": "Experiment length_v1",
@@ -2146,7 +2178,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-25 15:55",
+      "v": "last ok 2026-12-25 16:10",
       "level": "ok",
       "note": ""
     },
@@ -3099,13 +3131,13 @@
     "rights": {
       "by_risk": {
         "high": 12,
-        "low": 10
+        "low": 11
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
         "NO_PERMISSION": 9,
-        "LICENSED": 7
+        "LICENSED": 8
       },
       "missing_provenance": [],
       "expired": [],
