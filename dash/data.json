@@ -848,6 +848,10 @@
       {
         "t": "2026-12-25 21:00",
         "f": 51
+      },
+      {
+        "t": "2026-12-25 22:00",
+        "f": 51
       }
     ],
     "today": 0,
@@ -905,7 +909,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1798217740313,
+    "updatedTs": 1798217813013,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -924,7 +928,7 @@
       }
     ],
     "daysLeft": 6,
-    "updated": "2026-12-25 22:25",
+    "updated": "2026-12-25 22:26",
     "stats": [
       {
         "k": "posted",
@@ -949,6 +953,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-25 22:26",
+        "m": "News reel ready for your OK (7.3/10): Shopping apps ka fake discount ab band (expires 01:15)"
+      },
       {
         "t": "2026-12-25 21:10",
         "m": "fraud-paisa-wapas (RBI fraud refund, 7.6) waiting for your approve tap"
@@ -1104,10 +1112,6 @@
       {
         "t": "2026-12-12 22:00",
         "m": "Serious news trending: south africa vs bangladesh (100,000+ searches; Cricbuzz, Cricinfo, ESPN India). Want a respectful card? Tell Claude. Never a joke."
-      },
-      {
-        "t": "2026-12-12 15:54",
-        "m": "Gukesh reel held + archived: queued under the old rules (stock clip, our own joke, not scored)"
       }
     ],
     "paused": false
@@ -1943,8 +1947,11 @@
       "title": "Online fraud ka paisa ab wapas milega",
       "media": {},
       "thumb": "thumbs/20261225-205843.jpg",
-      "perf": {},
-      "perf_note": "",
+      "perf": {
+        "likes": 1,
+        "comments": 0
+      },
+      "perf_note": "no insights permission",
       "review": {
         "parts": {
           "hook": 1.5,
@@ -1985,11 +1992,32 @@
       "thumb": "thumbs/20261225-221536.jpg",
       "perf": {},
       "perf_note": "",
-      "review": null,
+      "review": {
+        "parts": {
+          "hook": 1.5,
+          "joke": 1.4,
+          "footage": 1.4,
+          "card": 0.8,
+          "send": 2.2
+        },
+        "why": "Headline names the subject and the date in the first second and the 5 beats each add a real fact on a rule that hits every shopper in 7 days (lesson 4 satisfied: the forward line is on screen at 3.6 s), but 'dark pattern' is English jargon used twice, beat 2 adds no benefit the viewer can act on, and the clip's sarkari Hindi explainer voice runs under the song for all 18 s, which pushes it towards the 'sounds like news' feel the owner rejected on skydive-privacy-v1.",
+        "fix": "Make the action a card, not footage: replace the jargon beat 'Har app ka dark pattern audit' with the plain line that the last beat only implies - '1915 pe shikayat, paisa wapas' - so the one thing a viewer forwards (the number to call) is drawn big instead of being readable only on the phone screen at 15.7 s.",
+        "eyes": {
+          "watch_score": 8,
+          "sound_ok": true,
+          "sound_problem": "",
+          "ending": "clean",
+          "one_line": "A crisp, highly relevant consumer advisory reel with clear visuals, practical helpline takeaway, and solid pacing.",
+          "_model": "gemini-3.8-flash"
+        },
+        "send_on_screen": "3.6 s: '30 din ka sabse kam price dikhega' over the shopping-app screen (the line someone types to mummy before a sale); backed at 15.7 s by 'Shikayat par 165 crore wapas mile' over the phone dialling 1915 National Consumer Helpline",
+        "predicted": "<200",
+        "sha1": "7a77abfef2a64a35f53e19d36c53b09e39a92c39"
+      },
       "trial": false,
       "bank": "",
       "film": false,
-      "hold_reason": "",
+      "hold_reason": "scored above the bar, not auto-posted",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -2172,7 +2200,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "143 queue items, 29988 metric rows checked"
+      "note": "143 queue items, 30217 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -2212,7 +2240,7 @@
     },
     {
       "k": "Job insights",
-      "v": "last ok 2026-12-25 21:26",
+      "v": "last ok 2026-12-25 22:26",
       "level": "ok",
       "note": ""
     },
@@ -2236,7 +2264,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-25 22:10",
+      "v": "last ok 2026-12-25 22:25",
       "level": "ok",
       "note": ""
     },
@@ -2843,98 +2871,98 @@
       "followers_count": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-25 21:26",
-        "last_ok": "2026-12-25 21:26",
+        "checked": "2026-12-25 22:26",
+        "last_ok": "2026-12-25 22:26",
         "needs": "instagram_basic"
       },
       "views": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-25 21:26",
+        "checked": "2026-12-25 22:26",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reach": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-25 21:26",
+        "checked": "2026-12-25 22:26",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "shares": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-25 21:26",
+        "checked": "2026-12-25 22:26",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "saved": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-25 21:26",
+        "checked": "2026-12-25 22:26",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "total_interactions": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-25 21:26",
+        "checked": "2026-12-25 22:26",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "follows": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-25 21:26",
+        "checked": "2026-12-25 22:26",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "profile_visits": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-25 21:26",
+        "checked": "2026-12-25 22:26",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "likes": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-25 21:26",
-        "last_ok": "2026-12-25 21:26",
+        "checked": "2026-12-25 22:26",
+        "last_ok": "2026-12-25 22:26",
         "needs": "instagram_manage_insights"
       },
       "comments": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-25 21:26",
-        "last_ok": "2026-12-25 21:26",
+        "checked": "2026-12-25 22:26",
+        "last_ok": "2026-12-25 22:26",
         "needs": "instagram_manage_insights"
       },
       "ig_reels_avg_watch_time": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-25 21:26",
+        "checked": "2026-12-25 22:26",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "ig_reels_video_view_total_time": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-25 21:26",
+        "checked": "2026-12-25 22:26",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reels_skip_rate": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-25 21:26",
+        "checked": "2026-12-25 22:26",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reach_by_follow_type": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-25 21:26",
+        "checked": "2026-12-25 22:26",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       }
@@ -3020,45 +3048,45 @@
       }
     },
     "next10": {
-      "at": "2026-12-25 21:26",
+      "at": "2026-12-25 22:26",
       "objective": "goal follows; per post shares > reach > saved; measuring views as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "views",
       "measured": 3,
       "mix": {
         "scheduled": 0,
-        "trend": 0,
+        "trend": 2,
         "exploit": 0,
-        "explore": 9,
+        "explore": 7,
         "experiment": 1
       },
       "note": "Mostly exploring: too few measured posts for evidence-led choices.",
       "slots": [
         {
           "n": 1,
-          "slot": "2026-12-25 22:30",
-          "kind": "experiment",
+          "slot": "2026-12-26 13:00",
+          "kind": "trend",
           "category": "bollywood",
-          "topic": null,
+          "topic": "mahindra beacon 7 seater ev",
           "title": null,
           "hook_type": "relatable_situation",
           "joke_structure": "situation_to_line",
-          "reason": "experiment length_v1: make this post with length = >12s (Reels longer than 12 s get fewer views than 7-12 s reels); performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: trend: mahindra beacon 7 seater ev; novelty: 0 of the last/next 10 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
-          "experiment": "length_v1"
+          "experiment": null
         },
         {
           "n": 2,
-          "slot": "2026-12-26 13:00",
-          "kind": "explore",
-          "category": "college",
-          "topic": null,
+          "slot": "2026-12-26 19:30",
+          "kind": "trend",
+          "category": "cricket",
+          "topic": "shreyanka patil",
           "title": null,
           "hook_type": "expectation_vs_reality",
           "joke_structure": "expectation_vs_reality",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: trend: shreyanka patil; novelty: 0 of the last/next 10 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -3066,22 +3094,22 @@
         },
         {
           "n": 3,
-          "slot": "2026-12-26 19:30",
-          "kind": "explore",
-          "category": "cricket",
+          "slot": "2026-12-26 22:30",
+          "kind": "experiment",
+          "category": "college",
           "topic": null,
           "title": null,
           "hook_type": "question",
           "joke_structure": "role_swap",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
+          "reason": "experiment length_v1: make this post with length = >12s (Reels longer than 12 s get fewer views than 7-12 s reels); performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
-          "experiment": null
+          "experiment": "length_v1"
         },
         {
           "n": 4,
-          "slot": "2026-12-26 22:30",
+          "slot": "2026-12-27 13:00",
           "kind": "explore",
           "category": "everyday",
           "topic": null,
@@ -3096,7 +3124,7 @@
         },
         {
           "n": 5,
-          "slot": "2026-12-27 13:00",
+          "slot": "2026-12-27 19:30",
           "kind": "explore",
           "category": "family",
           "topic": null,
@@ -3111,7 +3139,7 @@
         },
         {
           "n": 6,
-          "slot": "2026-12-27 19:30",
+          "slot": "2026-12-27 22:30",
           "kind": "explore",
           "category": "festival",
           "topic": null,
@@ -3126,7 +3154,7 @@
         },
         {
           "n": 7,
-          "slot": "2026-12-27 22:30",
+          "slot": "2026-12-28 13:00",
           "kind": "explore",
           "category": "food",
           "topic": null,
@@ -3141,7 +3169,7 @@
         },
         {
           "n": 8,
-          "slot": "2026-12-28 13:00",
+          "slot": "2026-12-28 19:30",
           "kind": "explore",
           "category": "friends",
           "topic": null,
@@ -3156,7 +3184,7 @@
         },
         {
           "n": 9,
-          "slot": "2026-12-28 19:30",
+          "slot": "2026-12-28 22:30",
           "kind": "explore",
           "category": "money",
           "topic": null,
@@ -3171,7 +3199,7 @@
         },
         {
           "n": 10,
-          "slot": "2026-12-28 22:30",
+          "slot": "2026-12-29 13:00",
           "kind": "explore",
           "category": "motivation",
           "topic": null,
@@ -3206,15 +3234,15 @@
     },
     "followers": {
       "current": 51,
-      "at": "2026-12-25 21:26",
+      "at": "2026-12-25 22:26",
       "goal": 5000,
       "goal_by": "2026-12-31",
-      "history_days": 17.0,
+      "history_days": 17.1,
       "net_1d": -1,
       "net_7d": -1,
       "net_30d": null,
       "avg_per_day": 1.1,
-      "growth_pct_per_day": 3.2,
+      "growth_pct_per_day": 3.19,
       "remaining": 4949,
       "progress_pct": 1.0,
       "days_left": 7,
