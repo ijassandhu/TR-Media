@@ -859,11 +859,11 @@
       }
     ],
     "today": 0,
-    "yesterday": -1,
-    "needed": 825,
+    "yesterday": 0,
+    "needed": 990,
     "rate": 1.0,
-    "projected": 57,
-    "hoursOfData": 411.9
+    "projected": 56,
+    "hoursOfData": 412.2
   },
   "best": {
     "top": [
@@ -918,7 +918,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1798223135915,
+    "updatedTs": 1798224040019,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -936,8 +936,8 @@
         "by": "31 Dec"
       }
     ],
-    "daysLeft": 6,
-    "updated": "2026-12-25 23:55",
+    "daysLeft": 5,
+    "updated": "2026-12-26 00:10",
     "stats": [
       {
         "k": "posted",
@@ -958,7 +958,7 @@
       },
       {
         "k": "needed / day",
-        "v": 825
+        "v": 990
       }
     ],
     "activity": [
@@ -2253,7 +2253,7 @@
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "11 calls today · 2 model(s) refused",
+      "v": "0 calls today · 2 model(s) refused",
       "level": "amber",
       "note": "gemini-3.5-flash, gemini-3.7-flash"
     },
@@ -2283,7 +2283,7 @@
     },
     {
       "k": "Job git_sync",
-      "v": "last ok 2026-12-25 23:05",
+      "v": "last ok 2026-12-26 00:05",
       "level": "ok",
       "note": ""
     },
@@ -2301,7 +2301,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-25 23:30",
+      "v": "last ok 2026-12-26 00:00",
       "level": "ok",
       "note": ""
     },
@@ -2313,7 +2313,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-25 23:40",
+      "v": "last ok 2026-12-25 23:55",
       "level": "ok",
       "note": ""
     },
@@ -2379,7 +2379,7 @@
     },
     {
       "k": "Task TR-react",
-      "v": "last result 267009",
+      "v": "last result 0",
       "level": "ok",
       "note": ""
     },
@@ -3302,8 +3302,8 @@
       "growth_pct_per_day": 3.18,
       "remaining": 4949,
       "progress_pct": 1.0,
-      "days_left": 7,
-      "needed_per_day": 707.0,
+      "days_left": 6,
+      "needed_per_day": 824.8,
       "on_pace": false,
       "attribution": "account-level only: per-post follows need the 'follows' metric (BLOCKED_BY_PERMISSION until the token has instagram_manage_insights); account growth is not split across posts"
     },

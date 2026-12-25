@@ -440,10 +440,10 @@
     ],
     "today": 0,
     "yesterday": 0,
-    "needed": 52,
+    "needed": 53,
     "rate": 0.3,
-    "projected": 30,
-    "hoursOfData": 259.9
+    "projected": 29,
+    "hoursOfData": 260.2
   },
   "best": {
     "top": [
@@ -482,7 +482,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1798223136126,
+    "updatedTs": 1798224040199,
     "followers": 3,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -492,8 +492,8 @@
         "by": "2027-03-31"
       }
     ],
-    "daysLeft": 96,
-    "updated": "2026-12-25 23:55",
+    "daysLeft": 95,
+    "updated": "2026-12-26 00:10",
     "stats": [
       {
         "k": "posted",
@@ -514,7 +514,7 @@
       },
       {
         "k": "needed / day",
-        "v": 52
+        "v": 53
       }
     ],
     "activity": [
@@ -797,7 +797,7 @@
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "11 calls today · 2 model(s) refused",
+      "v": "0 calls today · 2 model(s) refused",
       "level": "amber",
       "note": "gemini-3.5-flash, gemini-3.7-flash"
     },
@@ -815,7 +815,7 @@
     },
     {
       "k": "Job git_sync",
-      "v": "last ok 2026-12-25 23:05",
+      "v": "last ok 2026-12-26 00:05",
       "level": "ok",
       "note": ""
     },
@@ -827,13 +827,13 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-25 23:30",
+      "v": "last ok 2026-12-26 00:00",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-25 23:40",
+      "v": "last ok 2026-12-25 23:55",
       "level": "ok",
       "note": ""
     },
@@ -1565,8 +1565,8 @@
       "growth_pct_per_day": null,
       "remaining": 4997,
       "progress_pct": 0.1,
-      "days_left": 97,
-      "needed_per_day": 51.5,
+      "days_left": 96,
+      "needed_per_day": 52.1,
       "on_pace": false,
       "attribution": "account-level only: per-post follows need the 'follows' metric (BLOCKED_BY_PERMISSION until the token has instagram_manage_insights); account growth is not split across posts"
     },
