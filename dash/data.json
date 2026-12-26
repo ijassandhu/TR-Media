@@ -903,7 +903,7 @@
     "needed": 990,
     "rate": 1.0,
     "projected": 56,
-    "hoursOfData": 434.9
+    "hoursOfData": 435.2
   },
   "best": {
     "top": [
@@ -958,7 +958,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1798305935751,
+    "updatedTs": 1798306835118,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -977,7 +977,7 @@
       }
     ],
     "daysLeft": 5,
-    "updated": "2026-12-26 22:55",
+    "updated": "2026-12-26 23:10",
     "stats": [
       {
         "k": "posted",
@@ -1002,6 +1002,14 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-26 23:09",
+        "m": "Serious news trending: south africa vs india (200,000+ searches; BCCI, Cricinfo, ICC). Want a respectful card? Tell Claude. Never a joke."
+      },
+      {
+        "t": "2026-12-26 23:09",
+        "m": "Trend idea: salman khan (film, 2,000+ searches) | Salman Khan’s Monster to Clash with Akshay Kumar’s Samuk After Maatrubhumi Fail Against Ee | no bank reel fits yet"
+      },
       {
         "t": "2026-12-26 22:13",
         "m": "News reel ready for your OK (7.5/10): Train ki chadar ghar le gaye toh fine (expires 01:08)"
@@ -1153,14 +1161,6 @@
       {
         "t": "2026-12-13 23:20",
         "m": "News reel ready for your OK (7.4/10): Shah Rukh ka King trailer kal, aur kaafi lamba (expires 07:03)"
-      },
-      {
-        "t": "2026-12-13 21:35",
-        "m": "Trend: bangladesh national cricket team vs south africa national cricket team match scorecard (100,000+ searches) fits bank reel 'chakde-sattar': reaction job started"
-      },
-      {
-        "t": "2026-12-13 14:13",
-        "m": "News reel ready for your OK (6.5/10): Mumbai locals ka dhakka ab railway ka kharcha hai (expires 22:08)"
       }
     ],
     "paused": false
@@ -2330,7 +2330,7 @@
     },
     {
       "k": "Job git_sync",
-      "v": "last ok 2026-12-26 22:05",
+      "v": "last ok 2026-12-26 23:05",
       "level": "ok",
       "note": ""
     },
@@ -2343,30 +2343,30 @@
     {
       "k": "Job news",
       "v": "last ok 2026-12-25 21:08",
-      "level": "ok",
-      "note": ""
+      "level": "amber",
+      "note": "no success for 26 h (expected every 26 h)"
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-26 22:39",
+      "v": "last ok 2026-12-26 23:09",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job react",
-      "v": "last ok 2026-12-26 22:13",
+      "v": "last ok 2026-12-26 22:59",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-26 22:40",
+      "v": "last ok 2026-12-26 22:55",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job trend_watch",
-      "v": "last ok 2026-12-26 21:09",
+      "v": "last ok 2026-12-26 23:09",
       "level": "ok",
       "note": ""
     },
