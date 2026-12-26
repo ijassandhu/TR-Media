@@ -899,7 +899,7 @@
     "needed": 990,
     "rate": 1.0,
     "projected": 56,
-    "hoursOfData": 432.9
+    "hoursOfData": 433.2
   },
   "best": {
     "top": [
@@ -944,17 +944,12 @@
   "health": [
     {
       "level": "amber",
-      "id": "newsdraft-20261226-181008",
-      "msg": "News reel waiting for your OK: Aadhaar mein email jodna 31 December tak free. Open Posts > Drafts and tap approve before 21:10. It uses the official clip (clip: Aadhaar UIDAI): your approve tap is also your rights OK."
-    },
-    {
-      "level": "amber",
       "id": "newsdraft-20261226-201141",
       "msg": "News reel waiting for your OK: WhatsApp ab aapki SIM check karega. Open Posts > Drafts and tap approve before 23:11. It uses the official clip (clip: Department of Telecommunications): your approve tap is also your rights OK."
     }
   ],
   "summary": {
-    "updatedTs": 1798298785645,
+    "updatedTs": 1798299635141,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -973,7 +968,7 @@
       }
     ],
     "daysLeft": 5,
-    "updated": "2026-12-26 20:56",
+    "updated": "2026-12-26 21:10",
     "stats": [
       {
         "k": "posted",
@@ -998,6 +993,18 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-26 21:09",
+        "m": "Trend idea: lottery sambad (exam, 50,000+ searches) | Sikkim State Dear X-MAS Bumper Result 2026 LIVE, 26 December; Rs 3 Cr Prize Winner, Full R | no bank reel fits yet"
+      },
+      {
+        "t": "2026-12-26 21:09",
+        "m": "Trend idea: weather tomorrow (weather, 200,000+ searches) | Vaishno Devi Yatra temporarily suspended due to inclement weather | no bank reel fits yet"
+      },
+      {
+        "t": "2026-12-26 21:09",
+        "m": "Trend idea: कल का मौसम (general, 1,000,000+ searches) | IMD Weather Alert: 31 दिसंबर से पहले मौसम लेगा करवट! इन राज्यों में बारिश-बर्फबारी, ओले गि | no bank reel fits yet"
+      },
       {
         "t": "2026-12-26 20:37",
         "m": "News reel ready for your OK (6.9/10): WhatsApp ab aapki SIM check karega (expires 23:11)"
@@ -1145,18 +1152,6 @@
       {
         "t": "2026-12-13 11:59",
         "m": "News reel ready for your OK (6.8/10): Mitchell Marsh ne IPL chhod diya (expires 19:48)"
-      },
-      {
-        "t": "2026-12-13 11:55",
-        "m": "News reel ready for your OK (6.5/10): Mitchell Marsh quits the IPL three days before auction (expires 19:46)"
-      },
-      {
-        "t": "2026-12-13 02:40",
-        "m": "Posted now (your call): Avengers: Doomsday India anthem reel with Vailiyaan De Sardaar"
-      },
-      {
-        "t": "2026-12-13 02:40",
-        "m": "Dashboard check: 1 mismatch(es), Claude will fix: @thoda.relatable: 20261212-034515 dashboard publishing 2026-12-13 13:00 vs queue posted 2026-12-13 13:00"
       }
     ],
     "paused": false
@@ -2326,7 +2321,7 @@
     },
     {
       "k": "Job git_sync",
-      "v": "last ok 2026-12-26 20:05",
+      "v": "last ok 2026-12-26 21:05",
       "level": "ok",
       "note": ""
     },
@@ -2344,7 +2339,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-26 20:39",
+      "v": "last ok 2026-12-26 21:09",
       "level": "ok",
       "note": ""
     },
@@ -2356,13 +2351,13 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-26 20:40",
+      "v": "last ok 2026-12-26 20:56",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job trend_watch",
-      "v": "last ok 2026-12-26 19:38",
+      "v": "last ok 2026-12-26 21:09",
       "level": "ok",
       "note": ""
     },
