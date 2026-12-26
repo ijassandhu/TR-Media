@@ -414,7 +414,7 @@ function renderAsks(){
   const em=id=>({token:"🔑",twofa:"🛡",bio:"✍",comments:"💬",newfilms:"🎬",supabase:"☁"}[id]||"!");
   $("asks").innerHTML=op.length?op.map(a=>`<details class="row plus"><summary class="rh"><span class="sq" aria-hidden="true" style="border-radius:50%">${em(a.id)}</span>
     <div><div class="rt"><span class="t">${esc(a.title)}</span></div><div class="rs">${mine["done "+a.id]?"opened · submit the issue":"waiting on you"}</div></div><span class="cv" aria-hidden="true">+</span></summary>
-    ${a.reels?reelCard(a):`<div class="rb"><p>${esc(a.body)}</p><a class="btn" target="_blank" rel="noopener" data-k="${esc("done "+a.id)}" href="${issue("done "+a.id,(a.input?a.input+": \n\n":"")+"(write anything here, then tap Submit)")}">${esc(a.button||"Done")} ›</a></div>`}</details>`).join(""):'<p class="empty">Nothing waiting on you. 🎉</p>';
+    ${a.reels?reelCard(a):`<div class="rb"><p>${esc(a.body)}</p><a class="btn" target="_blank" rel="noopener" data-k="${esc("done "+a.id)}" href="${issue("done "+a.id,a.prefill?a.prefill:(a.input?a.input+": \n\n":"")+"(write anything here, then tap Submit)")}">${esc(a.button||"Done")} ›</a></div>`}</details>`).join(""):'<p class="empty">Nothing waiting on you. 🎉</p>';
 }
 /* weekly lyric batch (2026-12-15, "lighter tap"): one block per reel with save / copy buttons and the song start in big type */
 const REELS={};

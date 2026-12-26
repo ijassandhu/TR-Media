@@ -480,6 +480,10 @@
       {
         "t": "2026-12-26 23:00",
         "f": 3
+      },
+      {
+        "t": "2026-12-27 00:00",
+        "f": 3
       }
     ],
     "today": 0,
@@ -487,7 +491,7 @@
     "needed": 53,
     "rate": 0.3,
     "projected": 27,
-    "hoursOfData": 284.4
+    "hoursOfData": 284.6
   },
   "best": {
     "top": [
@@ -526,7 +530,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1798311336808,
+    "updatedTs": 1798311833606,
     "followers": 3,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -537,7 +541,7 @@
       }
     ],
     "daysLeft": 94,
-    "updated": "2026-12-27 00:25",
+    "updated": "2026-12-27 00:33",
     "stats": [
       {
         "k": "posted",
@@ -732,6 +736,7 @@
       "body": "Login is done (2026-12-15: Professional account, Page, token; posting works). Left: Instagram app -> Edit profile: bio = tech jo roz use karte ho, ab samjho bhi / ai, phones, apps: 60 sec mein explained / new reel daily. Name field: ezcodesnippets | tech explained. Link: https://ijassandhu.github.io/ezcodesnippets/ . Accounts Center -> Sharing across profiles: auto-share to Facebook OFF. Reply done.",
       "button": "Answer",
       "input": "done / question",
+      "prefill": null,
       "done": false
     },
     {
@@ -740,6 +745,7 @@
       "body": "Same UPI explainer in 3 looks (Drafts tab): A = clean flat diagrams, B = tech UI / glass screens, C = neon kinetic. Reply A, B, C or a mix (e.g. 'A + B phone screens'), and say if the voice is OK (free Kokoro voice; better: free Indic Parler-TTS after a Hugging Face login, or Sarvam ~Rs 2 a reel). These 3 never post; the first real reels use the look you pick.",
       "button": "Answer",
       "input": "A / B / C / mix + voice ok?",
+      "prefill": null,
       "done": true
     },
     {
@@ -748,6 +754,7 @@
       "body": "Your key works, but the free plan can't use library voices through the API. Free test: on elevenlabs.io open Text to Speech, pick 'Viraj Quick-Fix', paste the text from pages/ezcodesnippets/reels/2026-12-14_ai-agents/voiceover_script_viraj.txt, Generate, Download (MP3). Reply 'downloaded'; Claude puts it in the 6-agents reel. Posting with this voice needs Starter (~$6/month), which also makes it fully automatic (no website step).",
       "button": "Answer",
       "input": "downloaded / question",
+      "prefill": null,
       "done": true
     },
     {
@@ -756,6 +763,7 @@
       "body": "Repo done and the UPI notes are pushed to it (branch main). GitHub Pages is still off: open github.com/ijassandhu/ezcodesnippets -> Settings -> Pages -> Build and deployment: Source 'Deploy from a branch', Branch 'main', folder '/ (root)' -> Save. Reply done; Claude checks that https://ijassandhu.github.io/ezcodesnippets/ opens (GitHub takes 1-2 min to publish).",
       "button": "Answer",
       "input": "done / question",
+      "prefill": null,
       "done": true
     },
     {
@@ -764,6 +772,7 @@
       "body": "Do this after the setup card (ManyChat needs the Professional account). 1) manychat.com -> sign up free with the Facebook login that owns the Page -> Settings -> Instagram -> Connect -> pick @ezcodesnippets (allow messages: Instagram app -> Settings -> Messages -> Connected tools -> Allow access). 2) Automation -> New -> trigger 'User comments on your Post or Reel' -> All posts and Reels -> keywords: NOTES, LIST, PROMPT, SETUP, LINK. 3) Turn on the public reply ('DM bhej diya, check karo') and set the DM text to: yeh lo, sab yahan hai: https://ijassandhu.github.io/ezcodesnippets/ (the site is live, the link opens). Free plan = 25 people a month; a paid plan only with your OK. Reply done; Claude then puts the keyword card in every explainer.",
       "button": "Answer",
       "input": "done / question",
+      "prefill": null,
       "done": false
     },
     {
@@ -772,6 +781,7 @@
       "body": "1) In the Instagram app open each post from this week > View insights, screenshot the page (reach, views, shares, saves, follows). Send the screenshots to Claude on the PC (not in a GitHub issue: issues are public). 2) Settings > Account status: screenshot it too, so a reach limit or originality warning is caught early.",
       "button": "Sent them",
       "input": "anything to add (optional)",
+      "prefill": null,
       "done": false
     },
     {
@@ -780,6 +790,7 @@
       "body": "This account has no growth objective yet, so the planner measures on likes and leans on nothing. Reply with the order to lean on per post, e.g. 'shares reach saves' (follows stay the main goal), plus categories to prefer or avoid if any.",
       "button": "Answer",
       "input": "e.g. shares reach saves",
+      "prefill": null,
       "done": false
     },
     {
@@ -788,6 +799,7 @@
       "body": "Posted 2026-12-15 12:02. https://www.instagram.com/reel/Dg9Y2G6wnE2/ Your honest score teaches the page what you like (the judge agents are often wrong about humour). One number, plus one word why if you want.",
       "button": "Send score",
       "input": "score 1-10 + why",
+      "prefill": null,
       "done": false
     },
     {
@@ -796,6 +808,7 @@
       "body": "Posted 2026-12-15 16:20. https://www.instagram.com/reel/Dg92Yf7tnyi/ Your honest score teaches the page what you like (the judge agents are often wrong about humour). One number, plus one word why if you want.",
       "button": "Send score",
       "input": "score 1-10 + why",
+      "prefill": null,
       "done": false
     },
     {
@@ -804,6 +817,7 @@
       "body": "Posted 2026-12-16 01:29. https://www.instagram.com/reel/Dg-1RR4s2pw/ Your honest score teaches the page what you like (the judge agents are often wrong about humour). One number, plus one word why if you want.",
       "button": "Send score",
       "input": "score 1-10 + why",
+      "prefill": null,
       "done": false
     },
     {
@@ -812,6 +826,7 @@
       "body": "1) In the Instagram app open each post from this week > View insights, screenshot the page (reach, views, shares, saves, follows). Send the screenshots to Claude on the PC (not in a GitHub issue: issues are public). 2) Settings > Account status: screenshot it too, so a reach limit or originality warning is caught early.",
       "button": "Sent them",
       "input": "anything to add (optional)",
+      "prefill": null,
       "done": false
     }
   ],
@@ -845,7 +860,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "9 queue items, 4430 metric rows checked"
+      "note": "9 queue items, 4470 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -873,7 +888,7 @@
     },
     {
       "k": "Job insights",
-      "v": "last ok 2026-12-26 23:45",
+      "v": "last ok 2026-12-27 00:33",
       "level": "ok",
       "note": ""
     },
@@ -885,7 +900,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-27 00:10",
+      "v": "last ok 2026-12-27 00:25",
       "level": "ok",
       "note": ""
     },
@@ -1272,85 +1287,85 @@
       "followers_count": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-26 23:45",
-        "last_ok": "2026-12-26 23:45",
+        "checked": "2026-12-27 00:33",
+        "last_ok": "2026-12-27 00:33",
         "needs": "instagram_basic"
       },
       "reach_by_follow_type": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-26 23:45",
-        "last_ok": "2026-12-26 23:45",
+        "checked": "2026-12-27 00:33",
+        "last_ok": "2026-12-27 00:33",
         "needs": "instagram_manage_insights"
       },
       "views": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-26 23:45",
-        "last_ok": "2026-12-26 23:45",
+        "checked": "2026-12-27 00:33",
+        "last_ok": "2026-12-27 00:33",
         "needs": "instagram_manage_insights"
       },
       "reach": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-26 23:45",
-        "last_ok": "2026-12-26 23:45",
+        "checked": "2026-12-27 00:33",
+        "last_ok": "2026-12-27 00:33",
         "needs": "instagram_manage_insights"
       },
       "likes": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-26 23:45",
-        "last_ok": "2026-12-26 23:45",
+        "checked": "2026-12-27 00:33",
+        "last_ok": "2026-12-27 00:33",
         "needs": "instagram_manage_insights"
       },
       "comments": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-26 23:45",
-        "last_ok": "2026-12-26 23:45",
+        "checked": "2026-12-27 00:33",
+        "last_ok": "2026-12-27 00:33",
         "needs": "instagram_manage_insights"
       },
       "shares": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-26 23:45",
-        "last_ok": "2026-12-26 23:45",
+        "checked": "2026-12-27 00:33",
+        "last_ok": "2026-12-27 00:33",
         "needs": "instagram_manage_insights"
       },
       "saved": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-26 23:45",
-        "last_ok": "2026-12-26 23:45",
+        "checked": "2026-12-27 00:33",
+        "last_ok": "2026-12-27 00:33",
         "needs": "instagram_manage_insights"
       },
       "total_interactions": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-26 23:45",
-        "last_ok": "2026-12-26 23:45",
+        "checked": "2026-12-27 00:33",
+        "last_ok": "2026-12-27 00:33",
         "needs": "instagram_manage_insights"
       },
       "ig_reels_avg_watch_time": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-26 23:45",
-        "last_ok": "2026-12-26 23:45",
+        "checked": "2026-12-27 00:33",
+        "last_ok": "2026-12-27 00:33",
         "needs": "instagram_manage_insights"
       },
       "ig_reels_video_view_total_time": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-26 23:45",
-        "last_ok": "2026-12-26 23:45",
+        "checked": "2026-12-27 00:33",
+        "last_ok": "2026-12-27 00:33",
         "needs": "instagram_manage_insights"
       },
       "reels_skip_rate": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-26 23:45",
-        "last_ok": "2026-12-26 23:45",
+        "checked": "2026-12-27 00:33",
+        "last_ok": "2026-12-27 00:33",
         "needs": "instagram_manage_insights"
       }
     },
@@ -1422,7 +1437,7 @@
       }
     },
     "next10": {
-      "at": "2026-12-26 23:26",
+      "at": "2026-12-27 00:33",
       "objective": "goal follows; per post not set; measuring views as a stand-in (the others are not available yet)",
       "objective_configured": false,
       "metric": "views",
@@ -1606,7 +1621,7 @@
     },
     "followers": {
       "current": 3,
-      "at": "2026-12-26 23:45",
+      "at": "2026-12-27 00:33",
       "goal": 5000,
       "goal_by": "2027-03-31",
       "history_days": 11.8,

@@ -900,6 +900,10 @@
       {
         "t": "2026-12-26 23:00",
         "f": 51
+      },
+      {
+        "t": "2026-12-27 00:00",
+        "f": 51
       }
     ],
     "today": 0,
@@ -907,7 +911,7 @@
     "needed": 1237,
     "rate": 1.0,
     "projected": 55,
-    "hoursOfData": 436.4
+    "hoursOfData": 436.6
   },
   "best": {
     "top": [
@@ -957,7 +961,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1798311336538,
+    "updatedTs": 1798311832578,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -976,7 +980,7 @@
       }
     ],
     "daysLeft": 4,
-    "updated": "2026-12-27 00:25",
+    "updated": "2026-12-27 00:33",
     "stats": [
       {
         "k": "posted",
@@ -2126,6 +2130,7 @@
       "body": "The current token can't read views, reach or shares. On the PC run: python -I pages/_tools/ig_post.py setup thoda.relatable and pick a token that includes instagram_manage_insights. Never write a token in the GitHub issue: issues are public.",
       "button": "Done",
       "input": null,
+      "prefill": null,
       "done": true
     },
     {
@@ -2134,6 +2139,7 @@
       "body": "Instagram > Settings > Accounts Centre > Password and security > Two-factor. This protects the account from being locked while it posts automatically.",
       "button": "Done",
       "input": null,
+      "prefill": null,
       "done": true
     },
     {
@@ -2142,6 +2148,7 @@
       "body": "Suggested for the news format: 'india ki news, thoda relatable twist ke saath 📰 | roz ki khabar, apni zindagi wala angle'. Tell me below if you want a different one.",
       "button": "Done",
       "input": "different bio (optional)",
+      "prefill": null,
       "done": false
     },
     {
@@ -2150,6 +2157,7 @@
       "body": "Leave 10-15 real, funny comments on the newest reels of big India news and meme pages (thetatvaindia, thesarcasticpage, trolls_official; list in growth/GROWTH_KIT.md). By hand only; no automation.",
       "button": "Did it",
       "input": "how many did you do? (optional)",
+      "prefill": null,
       "done": false
     },
     {
@@ -2158,6 +2166,7 @@
       "body": "YouTube now asks my downloader to prove it isn't a bot, so I can't fetch new film clips (Hungama, Golmaal, Phir Hera Pheri, Dhol). All footage on the PC is Hera Pheri, already 5 reels. Pick one: A) let me use your Chrome/Edge YouTube login for downloads only (official studio uploads), or B) you drop 2-3 film clip files into the _inbox folder on the PC. Reply A or B.",
       "button": "Reply",
       "input": "A or B",
+      "prefill": null,
       "done": true
     },
     {
@@ -2166,6 +2175,7 @@
       "body": "Phase 1 is built and waiting for this. Follow pages/cloud/SETUP.md steps 1-4 on your PC (Supabase Free, Mumbai; type the keys only in your own terminal, never in chat). Then tap Done: I load all posts, numbers and history into the database and start the 7-day trial run.",
       "button": "Done",
       "input": "",
+      "prefill": null,
       "done": true
     },
     {
@@ -2174,6 +2184,7 @@
       "body": "Pexels kept redirecting, so use Pixabay: log in at pixabay.com, open pixabay.com/api/docs/ and copy the key shown in the 'key' row. Then run  python -I pages/_tools/pixabay.py setup  in your own terminal (never paste it in chat). Tap Done after.",
       "button": "Done",
       "input": "",
+      "prefill": null,
       "done": true
     },
     {
@@ -2182,6 +2193,7 @@
       "body": "Posted 2026-12-08 19:01. https://www.instagram.com/p/DgsHXmhDhi3/ Your honest score teaches the page what you like (the judge agents are often wrong about humour). One number, plus one word why if you want.",
       "button": "Send score",
       "input": "score 1-10 + why",
+      "prefill": null,
       "done": true
     },
     {
@@ -2190,6 +2202,7 @@
       "body": "Posted 2026-12-08 20:23. https://www.instagram.com/reel/DgsQrt4OFjr/ Your honest score teaches the page what you like (the judge agents are often wrong about humour). One number, plus one word why if you want.",
       "button": "Send score",
       "input": "score 1-10 + why",
+      "prefill": null,
       "done": true
     },
     {
@@ -2198,6 +2211,7 @@
       "body": "Posted 2026-12-08 23:30. https://www.instagram.com/reel/DgsmH1rBb1W/ Your honest score teaches the page what you like (the judge agents are often wrong about humour). One number, plus one word why if you want.",
       "button": "Send score",
       "input": "score 1-10 + why",
+      "prefill": null,
       "done": true
     },
     {
@@ -2206,6 +2220,7 @@
       "body": "These clips are third-party film scenes with no written permission (official uploads are not a licence). Your rule: each one publishes only after you OK it. Reply approve to OK every post listed (recorded per post), or hold to keep them all back. Posts: 20261209-150323: har season ka same script 😈 (NO_PERMISSION, 2026-12-12 22:30) | 20261209-161300: ipl mein csk vs mi, aaj sab sirf chak de india 🇮🇳 (NO_PERMISSION, 2026-12-13 12:30) | 20261209-182411: dahi shakkar kha li, ab syllabus apne aap ho jayeg (NO_PERMISSION, 2026-12-12 13:00) | 20261209-190634: cart mein 14 cheezein, dimaag mein sirf control ud (NO_PERMISSION, 2026-12-12 19:30) | 20261209-190635: reception desk aur reception party, dono alag hote (NO_PERMISSION, 2026-12-13 19:30) | 20261209-200029: agar tum normal ho toh main sridevi hoon 😭 (NO_PERMISSION, 2026-12-11 22:30) | 20261209-215134: galat time pe call karne wala dost 📵 (UNCLEAR_RIGHTS, 2026-12-13 22:30)",
       "button": "Answer",
       "input": "approve or hold",
+      "prefill": null,
       "done": true
     },
     {
@@ -2214,6 +2229,7 @@
       "body": "Posted 2026-12-10 19:54. https://www.instagram.com/reel/DgxW674QoOE/ Your honest score teaches the page what you like (the judge agents are often wrong about humour). One number, plus one word why if you want.",
       "button": "Send score",
       "input": "score 1-10 + why",
+      "prefill": null,
       "done": true
     },
     {
@@ -2222,6 +2238,7 @@
       "body": "Posted 2026-12-10 15:59. https://www.instagram.com/reel/Dgw8GYnT6Tv/ Your honest score teaches the page what you like (the judge agents are often wrong about humour). One number, plus one word why if you want.",
       "button": "Send score",
       "input": "score 1-10 + why",
+      "prefill": null,
       "done": true
     },
     {
@@ -2230,6 +2247,7 @@
       "body": "Posted 2026-12-10 11:51. https://www.instagram.com/reel/Dgwfq65tdza/ Your honest score teaches the page what you like (the judge agents are often wrong about humour). One number, plus one word why if you want.",
       "button": "Send score",
       "input": "score 1-10 + why",
+      "prefill": null,
       "done": true
     },
     {
@@ -2238,6 +2256,7 @@
       "body": "Posted 2026-12-11 19:30. https://www.instagram.com/reel/Dgz5Bb_uwVX/ Your honest score teaches the page what you like (the judge agents are often wrong about humour). One number, plus one word why if you want.",
       "button": "Send score",
       "input": "score 1-10 + why",
+      "prefill": null,
       "done": false
     },
     {
@@ -2246,6 +2265,7 @@
       "body": "Posted 2026-12-11 22:30. https://www.instagram.com/reel/Dg0NoLNNY9N/ Your honest score teaches the page what you like (the judge agents are often wrong about humour). One number, plus one word why if you want.",
       "button": "Send score",
       "input": "score 1-10 + why",
+      "prefill": null,
       "done": false
     },
     {
@@ -2254,6 +2274,7 @@
       "body": "1) In the Instagram app open each post from this week > View insights, screenshot the page (reach, views, shares, saves, follows). Send the screenshots to Claude on the PC (not in a GitHub issue: issues are public). 2) Settings > Account status: screenshot it too, so a reach limit or originality warning is caught early.",
       "button": "Sent them",
       "input": "anything to add (optional)",
+      "prefill": null,
       "done": false
     },
     {
@@ -2262,6 +2283,7 @@
       "body": "Posted 2026-12-12 12:04. https://www.instagram.com/reel/Dg1qvAsI6t1/ Your honest score teaches the page what you like (the judge agents are often wrong about humour). One number, plus one word why if you want.",
       "button": "Send score",
       "input": "score 1-10 + why",
+      "prefill": null,
       "done": false
     },
     {
@@ -2270,6 +2292,16 @@
       "body": "1) In the Instagram app open each post from this week > View insights, screenshot the page (reach, views, shares, saves, follows). Send the screenshots to Claude on the PC (not in a GitHub issue: issues are public). 2) Settings > Account status: screenshot it too, so a reach limit or originality warning is caught early.",
       "button": "Sent them",
       "input": "anything to add (optional)",
+      "prefill": null,
+      "done": false
+    },
+    {
+      "id": "trustgovt-<id>",
+      "title": "Trust all 12 government channels?",
+      "body": "Government reels (RBI, Aadhaar, Railways...) wait for your tap and expire in 3 h, often before you see them. Your tap adds 11 government channel(s) to your standing OK (1 already on it from your earlier taps): Income Tax India, PIB India, Ministry of Finance, Government of India, MyGov India, Digital India, Ministry of Railways - India, Aadhaar UIDAI, OFFICIAL EPFO, CyberDost I4C, Department of Telecommunications, Telecom Regulatory Authority of India. After that a reel cut from their videos posts by itself when it scores above 7 and the share skeptic would send it (same rule as BWF or Red Chillies); 6-7 still waits for you, re-uploads never count. Take a channel back by deleting its line in pages/official_channels.json. To say no, change the text to: no",
+      "button": "Trust all 12",
+      "input": null,
+      "prefill": "trust all",
       "done": false
     }
   ],
@@ -2303,7 +2335,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "148 queue items, 33423 metric rows checked"
+      "note": "148 queue items, 33652 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -2343,7 +2375,7 @@
     },
     {
       "k": "Job insights",
-      "v": "last ok 2026-12-26 23:45",
+      "v": "last ok 2026-12-27 00:33",
       "level": "ok",
       "note": ""
     },
@@ -2367,7 +2399,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-27 00:10",
+      "v": "last ok 2026-12-27 00:25",
       "level": "ok",
       "note": ""
     },
@@ -2403,7 +2435,7 @@
     },
     {
       "k": "Task TR-dash-sync",
-      "v": "last result 267009",
+      "v": "last result 0",
       "level": "ok",
       "note": ""
     },
@@ -2982,98 +3014,98 @@
       "followers_count": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-26 23:45",
-        "last_ok": "2026-12-26 23:45",
+        "checked": "2026-12-27 00:33",
+        "last_ok": "2026-12-27 00:33",
         "needs": "instagram_basic"
       },
       "views": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-26 23:45",
+        "checked": "2026-12-27 00:33",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reach": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-26 23:45",
+        "checked": "2026-12-27 00:33",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "shares": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-26 23:45",
+        "checked": "2026-12-27 00:33",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "saved": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-26 23:45",
+        "checked": "2026-12-27 00:33",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "total_interactions": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-26 23:45",
+        "checked": "2026-12-27 00:33",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "follows": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-26 23:45",
+        "checked": "2026-12-27 00:33",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "profile_visits": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-26 23:45",
+        "checked": "2026-12-27 00:33",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "likes": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-26 23:45",
-        "last_ok": "2026-12-26 23:45",
+        "checked": "2026-12-27 00:33",
+        "last_ok": "2026-12-27 00:33",
         "needs": "instagram_manage_insights"
       },
       "comments": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-26 23:45",
-        "last_ok": "2026-12-26 23:45",
+        "checked": "2026-12-27 00:33",
+        "last_ok": "2026-12-27 00:33",
         "needs": "instagram_manage_insights"
       },
       "ig_reels_avg_watch_time": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-26 23:45",
+        "checked": "2026-12-27 00:33",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "ig_reels_video_view_total_time": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-26 23:45",
+        "checked": "2026-12-27 00:33",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reels_skip_rate": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-26 23:45",
+        "checked": "2026-12-27 00:33",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reach_by_follow_type": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-26 23:45",
+        "checked": "2026-12-27 00:33",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       }
@@ -3159,7 +3191,7 @@
       }
     },
     "next10": {
-      "at": "2026-12-26 23:26",
+      "at": "2026-12-27 00:33",
       "objective": "goal follows; per post shares > reach > saved; measuring views as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "views",
@@ -3345,15 +3377,15 @@
     },
     "followers": {
       "current": 51,
-      "at": "2026-12-26 23:45",
+      "at": "2026-12-27 00:33",
       "goal": 5000,
       "goal_by": "2026-12-31",
-      "history_days": 18.1,
+      "history_days": 18.2,
       "net_1d": 0,
       "net_7d": -1,
       "net_30d": null,
       "avg_per_day": 1.0,
-      "growth_pct_per_day": 3.01,
+      "growth_pct_per_day": 3.0,
       "remaining": 4949,
       "progress_pct": 1.0,
       "days_left": 5,
