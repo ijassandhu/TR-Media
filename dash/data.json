@@ -899,7 +899,7 @@
     "needed": 990,
     "rate": 1.0,
     "projected": 56,
-    "hoursOfData": 433.2
+    "hoursOfData": 433.4
   },
   "best": {
     "top": [
@@ -949,7 +949,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1798299635141,
+    "updatedTs": 1798300539794,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -968,7 +968,7 @@
       }
     ],
     "daysLeft": 5,
-    "updated": "2026-12-26 21:10",
+    "updated": "2026-12-26 21:25",
     "stats": [
       {
         "k": "posted",
@@ -2351,7 +2351,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-26 20:56",
+      "v": "last ok 2026-12-26 21:10",
       "level": "ok",
       "note": ""
     },
@@ -2442,12 +2442,12 @@
     {
       "k": "AI review calibration",
       "level": "info",
-      "v": "2 of your scores · 74 judge scores",
+      "v": "2 of your scores · 77 judge scores",
       "note": "needs 5 posts with both a judge score and your score (has 0)"
     }
   ],
   "intel": {
-    "at": "2026-12-26 15:10",
+    "at": "2026-12-26 21:25",
     "metric": "views",
     "baseline": 118.0,
     "posted": 23,
@@ -3063,7 +3063,7 @@
       }
     },
     "calibration": {
-      "reviewed": 74,
+      "reviewed": 77,
       "human_scored": 2,
       "reviewers": {
         "judge": {
@@ -3106,7 +3106,7 @@
       "judge_verdicts": {
         "SHIP": 10,
         "REVISE": 2,
-        "n": 74
+        "n": 77
       },
       "shipped_underperform": "needs 5 measured SHIP posts (has 0)",
       "rejected_note": "Posts you rejected are never published, so whether they would have done well cannot be measured.",
@@ -3129,7 +3129,7 @@
         "note": "rates from 5 decisions (has 0)"
       },
       "judge_rates": {
-        "ship": 0.14,
+        "ship": 0.13,
         "revise": 0.03
       },
       "ai_vs_you": {
