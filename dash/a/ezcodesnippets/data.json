@@ -475,7 +475,7 @@
     "needed": 53,
     "rate": 0.3,
     "projected": 27,
-    "hoursOfData": 280.2
+    "hoursOfData": 280.4
   },
   "best": {
     "top": [
@@ -514,7 +514,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1798296036126,
+    "updatedTs": 1798296938897,
     "followers": 3,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -525,7 +525,7 @@
       }
     ],
     "daysLeft": 95,
-    "updated": "2026-12-26 20:10",
+    "updated": "2026-12-26 20:25",
     "stats": [
       {
         "k": "posted",
@@ -829,7 +829,7 @@
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "2 calls today · 2 model(s) refused",
+      "v": "3 calls today · 2 model(s) refused",
       "level": "amber",
       "note": "gemini-3.5-flash, gemini-3.7-flash"
     },
@@ -865,7 +865,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-26 19:55",
+      "v": "last ok 2026-12-26 20:10",
       "level": "ok",
       "note": ""
     },

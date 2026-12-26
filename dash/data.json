@@ -895,7 +895,7 @@
     "needed": 990,
     "rate": 1.0,
     "projected": 56,
-    "hoursOfData": 432.2
+    "hoursOfData": 432.4
   },
   "best": {
     "top": [
@@ -942,10 +942,15 @@
       "level": "amber",
       "id": "newsdraft-20261226-181008",
       "msg": "News reel waiting for your OK: Aadhaar mein email jodna 31 December tak free. Open Posts > Drafts and tap approve before 21:10. It uses the official clip (clip: Aadhaar UIDAI): your approve tap is also your rights OK."
+    },
+    {
+      "level": "amber",
+      "id": "newsdraft-20261226-201141",
+      "msg": "News reel waiting for your OK: WhatsApp ab aapki SIM check karega. Open Posts > Drafts and tap approve before 23:11. It uses the official clip (clip: Department of Telecommunications): your approve tap is also your rights OK."
     }
   ],
   "summary": {
-    "updatedTs": 1798296035764,
+    "updatedTs": 1798296937910,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -964,7 +969,7 @@
       }
     ],
     "daysLeft": 5,
-    "updated": "2026-12-26 20:10",
+    "updated": "2026-12-26 20:25",
     "stats": [
       {
         "k": "posted",
@@ -2058,6 +2063,32 @@
       "note": "",
       "verdict": "",
       "error": ""
+    },
+    {
+      "id": "20261226-201141",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "whatsapp ab har 24 ghante check karega ki registered sim aapke phone mein hai ya nahi 📱\naapke whatsapp wale number ki sim isi phone mein padi hai?\n\n#whatsapp #simbinding #dot #indianews #thodarelatable",
+      "title": "WhatsApp ab aapki SIM check karega",
+      "media": {
+        "video": "media/20261226-201141.mp4"
+      },
+      "thumb": "thumbs/20261226-201141.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
     }
   ],
   "asks": [
@@ -2228,7 +2259,7 @@
     },
     {
       "k": "Rights",
-      "v": "11 no permission · 7 licensed · 3 unclear rights · 3 original content",
+      "v": "12 no permission · 7 licensed · 3 unclear rights · 3 original content",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -2236,11 +2267,11 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "146 queue items, 32507 metric rows checked"
+      "note": "147 queue items, 32507 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "2 calls today · 2 model(s) refused",
+      "v": "3 calls today · 2 model(s) refused",
       "level": "amber",
       "note": "gemini-3.5-flash, gemini-3.7-flash"
     },
@@ -2300,7 +2331,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-26 19:55",
+      "v": "last ok 2026-12-26 20:10",
       "level": "ok",
       "note": ""
     },
@@ -3260,13 +3291,13 @@
     },
     "rights": {
       "by_risk": {
-        "high": 14,
+        "high": 15,
         "low": 10
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 11,
+        "NO_PERMISSION": 12,
         "LICENSED": 7
       },
       "missing_provenance": [],
@@ -3274,7 +3305,7 @@
       "waiting_ack": [],
       "acked": 6,
       "policy": "ack",
-      "unlicensed_pending": 1
+      "unlicensed_pending": 2
     },
     "followers": {
       "current": 51,
