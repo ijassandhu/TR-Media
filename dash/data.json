@@ -868,6 +868,10 @@
       {
         "t": "2026-12-26 03:00",
         "f": 51
+      },
+      {
+        "t": "2026-12-26 15:00",
+        "f": 51
       }
     ],
     "today": 0,
@@ -875,7 +879,7 @@
     "needed": 990,
     "rate": 1.0,
     "projected": 56,
-    "hoursOfData": 415.2
+    "hoursOfData": 427.2
   },
   "best": {
     "top": [
@@ -919,7 +923,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1798234866333,
+    "updatedTs": 1798278118458,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -938,7 +942,7 @@
       }
     ],
     "daysLeft": 5,
-    "updated": "2026-12-26 03:11",
+    "updated": "2026-12-26 15:11",
     "stats": [
       {
         "k": "posted",
@@ -1985,93 +1989,6 @@
       "note": "",
       "verdict": "",
       "error": ""
-    },
-    {
-      "id": "20261225-221536",
-      "kind": "reel",
-      "status": "draft",
-      "n": 0,
-      "not_before": "",
-      "posted": "",
-      "permalink": "",
-      "caption": "1 january se shopping apps ko har discount ke saath pichhle 30 din ka sabse kam price dikhana hoga 🛒\naapka last sale wala order sach mein sasta tha ya sirf dikhta tha?\n\n#onlineshopping #fakediscount #consumerrights #indianews #thodarelatable",
-      "title": "Shopping apps ka fake discount ab band",
-      "media": {
-        "video": "media/20261225-221536.mp4"
-      },
-      "thumb": "thumbs/20261225-221536.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": {
-        "parts": {
-          "hook": 1.5,
-          "joke": 1.4,
-          "footage": 1.4,
-          "card": 0.8,
-          "send": 2.2
-        },
-        "why": "Headline names the subject and the date in the first second and the 5 beats each add a real fact on a rule that hits every shopper in 7 days (lesson 4 satisfied: the forward line is on screen at 3.6 s), but 'dark pattern' is English jargon used twice, beat 2 adds no benefit the viewer can act on, and the clip's sarkari Hindi explainer voice runs under the song for all 18 s, which pushes it towards the 'sounds like news' feel the owner rejected on skydive-privacy-v1.",
-        "fix": "Make the action a card, not footage: replace the jargon beat 'Har app ka dark pattern audit' with the plain line that the last beat only implies - '1915 pe shikayat, paisa wapas' - so the one thing a viewer forwards (the number to call) is drawn big instead of being readable only on the phone screen at 15.7 s.",
-        "eyes": {
-          "watch_score": 8,
-          "sound_ok": true,
-          "sound_problem": "",
-          "ending": "clean",
-          "one_line": "A crisp, highly relevant consumer advisory reel with clear visuals, practical helpline takeaway, and solid pacing.",
-          "_model": "gemini-3.8-flash"
-        },
-        "send_on_screen": "3.6 s: '30 din ka sabse kam price dikhega' over the shopping-app screen (the line someone types to mummy before a sale); backed at 15.7 s by 'Shikayat par 165 crore wapas mile' over the phone dialling 1915 National Consumer Helpline",
-        "predicted": "<200",
-        "sha1": "7a77abfef2a64a35f53e19d36c53b09e39a92c39"
-      },
-      "trial": false,
-      "bank": "",
-      "film": false,
-      "hold_reason": "scored above the bar, not auto-posted",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
-    },
-    {
-      "id": "20261225-231345",
-      "kind": "reel",
-      "status": "draft",
-      "n": 0,
-      "not_before": "",
-      "posted": "",
-      "permalink": "",
-      "caption": "bank of india ne 24 december se net banking transfer, nayi payee aur qr payment band kar diye 🏦\naapke bank ka app aise kab atka tha?\n\n#bankofindia #netbanking #upi #banknews #thodarelatable",
-      "title": "Bank of India ka net banking band",
-      "media": {
-        "video": "media/20261225-231345.mp4"
-      },
-      "thumb": "thumbs/20261225-231345.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": {
-        "parts": {
-          "hook": 1.4,
-          "joke": 1.4,
-          "footage": 1.1,
-          "card": 0.8,
-          "send": 2.1
-        },
-        "why": "Real useful-to-someone story and a clean 4-beat build (what is off -> only balance -> logins compromised -> no date), but the reel never puts the action on screen (lesson 4: the forwardable line must be IN the file - the plan's 'abhi transfer mat karna, password change kar lo' is only in share_check), the last beat is weaker than beat 3 and holds 3.5 s to the end, the same grey-phone blue-app shot runs 3.2-5.6 s and returns at 10.4 s (>3 s near-identical = dead air), the 0.2 s frame is a WhatsApp QR screen that does not read as net banking, and beat 3 draws 'Kuch' big instead of 'login compromised'.",
-        "fix": "Make the last beat the action, drawn big: 'Abhi transfer try mat karo, password change kar lo' (~9.6-13 s) - it fixes the weak ending and puts the line a viewer actually forwards on screen; pair it with a different shot so the blue-app frame does not sit for 5 s.",
-        "eyes": null,
-        "send_on_screen": "2.4s 'Transfer, QR, nayi payee: sab band' (plus 8.0s 'Kuch customers ke login compromised') - the facts a BOI family forwards, but no what-to-do line is ever shown",
-        "predicted": "<200",
-        "sha1": "e61d5fb49ffd0a3606ede5132afd6fb848e1d422"
-      },
-      "trial": false,
-      "bank": "",
-      "film": false,
-      "hold_reason": "scored 6.8/10 (auto-post needs above 7)",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
     }
   ],
   "asks": [
@@ -2242,7 +2159,7 @@
     },
     {
       "k": "Rights",
-      "v": "12 no permission · 7 licensed · 3 unclear rights · 3 original content",
+      "v": "10 no permission · 7 licensed · 3 unclear rights · 3 original content",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -2250,7 +2167,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "144 queue items, 31362 metric rows checked"
+      "note": "144 queue items, 31591 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -2279,18 +2196,18 @@
     {
       "k": "Job daily",
       "v": "last ok 2026-12-25 08:18",
-      "level": "ok",
-      "note": ""
+      "level": "amber",
+      "note": "no success for 31 h (expected every 26 h)"
     },
     {
       "k": "Job git_sync",
-      "v": "last ok 2026-12-26 03:05",
+      "v": "last ok 2026-12-26 15:10",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job insights",
-      "v": "last ok 2026-12-26 03:10",
+      "v": "last ok 2026-12-26 15:10",
       "level": "ok",
       "note": ""
     },
@@ -2302,25 +2219,25 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-26 00:30",
+      "v": "last ok 2026-12-26 15:09",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job react",
-      "v": "last ok 2026-12-25 23:30",
+      "v": "last ok 2026-12-26 15:10",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-26 02:55",
-      "level": "ok",
-      "note": ""
+      "v": "last ok 2026-12-26 03:11",
+      "level": "amber",
+      "note": "no success for 12 h (expected every 1 h)"
     },
     {
       "k": "Job trend_watch",
-      "v": "last ok 2026-12-25 22:00",
+      "v": "last ok 2026-12-26 15:09",
       "level": "ok",
       "note": ""
     },
@@ -2329,66 +2246,6 @@
       "v": "last 2026-12-26 02:35 · restore test 2026-12-13 02:31",
       "level": "amber",
       "note": "only one copy, on this PC's disk (set [backup] mirror_dir)"
-    },
-    {
-      "k": "Task TR-backup",
-      "v": "last result 0",
-      "level": "ok",
-      "note": ""
-    },
-    {
-      "k": "Task TR-cloud-worker",
-      "v": "disabled",
-      "level": "info",
-      "note": "switched off in Task Scheduler"
-    },
-    {
-      "k": "Task TR-daily-content",
-      "v": "last result 0",
-      "level": "ok",
-      "note": ""
-    },
-    {
-      "k": "Task TR-dash-sync",
-      "v": "last result 267009",
-      "level": "ok",
-      "note": ""
-    },
-    {
-      "k": "Task TR-git-sync",
-      "v": "last result 0",
-      "level": "ok",
-      "note": ""
-    },
-    {
-      "k": "Task TR-insights",
-      "v": "last result 0",
-      "level": "ok",
-      "note": ""
-    },
-    {
-      "k": "Task TR-lyric-catchup",
-      "v": "last result 0",
-      "level": "ok",
-      "note": ""
-    },
-    {
-      "k": "Task TR-post-due",
-      "v": "last result 0",
-      "level": "ok",
-      "note": ""
-    },
-    {
-      "k": "Task TR-react",
-      "v": "last result 0",
-      "level": "ok",
-      "note": ""
-    },
-    {
-      "k": "Task TR-trend-watch",
-      "v": "last result 0",
-      "level": "ok",
-      "note": ""
     },
     {
       "k": "Strategy",
@@ -2410,7 +2267,7 @@
     }
   ],
   "intel": {
-    "at": "2026-12-25 23:30",
+    "at": "2026-12-26 15:10",
     "metric": "views",
     "baseline": 118.0,
     "posted": 23,
@@ -2929,98 +2786,98 @@
       "followers_count": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-26 03:10",
-        "last_ok": "2026-12-26 03:10",
+        "checked": "2026-12-26 15:10",
+        "last_ok": "2026-12-26 15:10",
         "needs": "instagram_basic"
       },
       "views": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-26 03:10",
+        "checked": "2026-12-26 15:10",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reach": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-26 03:10",
+        "checked": "2026-12-26 15:10",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "shares": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-26 03:10",
+        "checked": "2026-12-26 15:10",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "saved": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-26 03:10",
+        "checked": "2026-12-26 15:10",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "total_interactions": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-26 03:10",
+        "checked": "2026-12-26 15:10",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "follows": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-26 03:10",
+        "checked": "2026-12-26 15:10",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "profile_visits": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-26 03:10",
+        "checked": "2026-12-26 15:10",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "likes": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-26 03:10",
-        "last_ok": "2026-12-26 03:10",
+        "checked": "2026-12-26 15:10",
+        "last_ok": "2026-12-26 15:10",
         "needs": "instagram_manage_insights"
       },
       "comments": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-26 03:10",
-        "last_ok": "2026-12-26 03:10",
+        "checked": "2026-12-26 15:10",
+        "last_ok": "2026-12-26 15:10",
         "needs": "instagram_manage_insights"
       },
       "ig_reels_avg_watch_time": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-26 03:10",
+        "checked": "2026-12-26 15:10",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "ig_reels_video_view_total_time": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-26 03:10",
+        "checked": "2026-12-26 15:10",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reels_skip_rate": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-26 03:10",
+        "checked": "2026-12-26 15:10",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reach_by_follow_type": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-26 03:10",
+        "checked": "2026-12-26 15:10",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       }
@@ -3106,30 +2963,30 @@
       }
     },
     "next10": {
-      "at": "2026-12-26 03:11",
+      "at": "2026-12-26 15:10",
       "objective": "goal follows; per post shares > reach > saved; measuring views as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "views",
       "measured": 3,
       "mix": {
         "scheduled": 0,
-        "trend": 3,
+        "trend": 2,
         "exploit": 0,
-        "explore": 6,
+        "explore": 7,
         "experiment": 1
       },
       "note": "Mostly exploring: too few measured posts for evidence-led choices.",
       "slots": [
         {
           "n": 1,
-          "slot": "2026-12-26 13:00",
+          "slot": "2026-12-26 19:30",
           "kind": "trend",
           "category": "bollywood",
-          "topic": "mahindra beacon 7 seater ev",
+          "topic": "भूमि पेडनेकर",
           "title": null,
           "hook_type": "relatable_situation",
           "joke_structure": "situation_to_line",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: trend: mahindra beacon 7 seater ev; novelty: 0 of the last/next 10 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: trend: भूमि पेडनेकर; novelty: 0 of the last/next 10 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -3137,14 +2994,14 @@
         },
         {
           "n": 2,
-          "slot": "2026-12-26 19:30",
+          "slot": "2026-12-26 22:30",
           "kind": "trend",
           "category": "cricket",
-          "topic": "shreyanka patil",
+          "topic": "gus atkinson",
           "title": null,
           "hook_type": "expectation_vs_reality",
           "joke_structure": "expectation_vs_reality",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: trend: shreyanka patil; novelty: 0 of the last/next 10 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: trend: gus atkinson; novelty: 0 of the last/next 10 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -3152,28 +3009,13 @@
         },
         {
           "n": 3,
-          "slot": "2026-12-26 22:30",
-          "kind": "trend",
-          "category": "money",
-          "topic": "vedanta limited",
-          "title": null,
-          "hook_type": "question",
-          "joke_structure": "role_swap",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: trend: vedanta limited; novelty: 0 of the last/next 10 posts",
-          "confidence": "low",
-          "warn": null,
-          "ready_draft": null,
-          "experiment": null
-        },
-        {
-          "n": 4,
           "slot": "2026-12-27 13:00",
           "kind": "experiment",
           "category": "college",
           "topic": null,
           "title": null,
-          "hook_type": "pov",
-          "joke_structure": "callback",
+          "hook_type": "question",
+          "joke_structure": "role_swap",
           "reason": "experiment length_v1: make this post with length = >12s (Reels longer than 12 s get fewer views than 7-12 s reels); performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
           "confidence": "low",
           "warn": null,
@@ -3181,10 +3023,25 @@
           "experiment": "length_v1"
         },
         {
-          "n": 5,
+          "n": 4,
           "slot": "2026-12-27 19:30",
           "kind": "explore",
           "category": "everyday",
+          "topic": null,
+          "title": null,
+          "hook_type": "pov",
+          "joke_structure": "callback",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 5,
+          "slot": "2026-12-27 22:30",
+          "kind": "explore",
+          "category": "family",
           "topic": null,
           "title": null,
           "hook_type": "callout",
@@ -3197,9 +3054,9 @@
         },
         {
           "n": 6,
-          "slot": "2026-12-27 22:30",
+          "slot": "2026-12-28 13:00",
           "kind": "explore",
-          "category": "family",
+          "category": "festival",
           "topic": null,
           "title": null,
           "hook_type": "comparison",
@@ -3212,9 +3069,9 @@
         },
         {
           "n": 7,
-          "slot": "2026-12-28 13:00",
+          "slot": "2026-12-28 19:30",
           "kind": "explore",
-          "category": "festival",
+          "category": "food",
           "topic": null,
           "title": null,
           "hook_type": "dialogue",
@@ -3227,9 +3084,9 @@
         },
         {
           "n": 8,
-          "slot": "2026-12-28 19:30",
+          "slot": "2026-12-28 22:30",
           "kind": "explore",
-          "category": "food",
+          "category": "friends",
           "topic": null,
           "title": null,
           "hook_type": "news_twist",
@@ -3242,9 +3099,9 @@
         },
         {
           "n": 9,
-          "slot": "2026-12-28 22:30",
+          "slot": "2026-12-29 13:00",
           "kind": "explore",
-          "category": "friends",
+          "category": "money",
           "topic": null,
           "title": null,
           "hook_type": "news_number",
@@ -3257,7 +3114,7 @@
         },
         {
           "n": 10,
-          "slot": "2026-12-29 13:00",
+          "slot": "2026-12-29 19:30",
           "kind": "explore",
           "category": "motivation",
           "topic": null,
@@ -3274,13 +3131,13 @@
     },
     "rights": {
       "by_risk": {
-        "high": 15,
+        "high": 13,
         "low": 10
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 12,
+        "NO_PERMISSION": 10,
         "LICENSED": 7
       },
       "missing_provenance": [],
@@ -3288,19 +3145,19 @@
       "waiting_ack": [],
       "acked": 6,
       "policy": "ack",
-      "unlicensed_pending": 2
+      "unlicensed_pending": 0
     },
     "followers": {
       "current": 51,
-      "at": "2026-12-26 03:10",
+      "at": "2026-12-26 15:10",
       "goal": 5000,
       "goal_by": "2026-12-31",
-      "history_days": 17.3,
+      "history_days": 17.8,
       "net_1d": 0,
       "net_7d": -1,
       "net_30d": null,
       "avg_per_day": 1.0,
-      "growth_pct_per_day": 3.16,
+      "growth_pct_per_day": 3.07,
       "remaining": 4949,
       "progress_pct": 1.0,
       "days_left": 6,
