@@ -904,10 +904,10 @@
     ],
     "today": 0,
     "yesterday": 0,
-    "needed": 990,
+    "needed": 1237,
     "rate": 1.0,
-    "projected": 56,
-    "hoursOfData": 435.9
+    "projected": 55,
+    "hoursOfData": 436.2
   },
   "best": {
     "top": [
@@ -957,7 +957,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1798309535809,
+    "updatedTs": 1798310435826,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -975,8 +975,8 @@
         "by": "31 Dec"
       }
     ],
-    "daysLeft": 5,
-    "updated": "2026-12-26 23:55",
+    "daysLeft": 4,
+    "updated": "2026-12-27 00:10",
     "stats": [
       {
         "k": "posted",
@@ -997,7 +997,7 @@
       },
       {
         "k": "needed / day",
-        "v": 990
+        "v": 1237
       }
     ],
     "activity": [
@@ -2263,6 +2263,14 @@
       "button": "Send score",
       "input": "score 1-10 + why",
       "done": false
+    },
+    {
+      "id": "shots-20261227",
+      "title": "Sunday: Insights screenshots + Account Status (every account)",
+      "body": "1) In the Instagram app open each post from this week > View insights, screenshot the page (reach, views, shares, saves, follows). Send the screenshots to Claude on the PC (not in a GitHub issue: issues are public). 2) Settings > Account status: screenshot it too, so a reach limit or originality warning is caught early.",
+      "button": "Sent them",
+      "input": "anything to add (optional)",
+      "done": false
     }
   ],
   "decisions": {},
@@ -2299,7 +2307,7 @@
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "4 calls today · 2 model(s) refused",
+      "v": "0 calls today · 2 model(s) refused",
       "level": "amber",
       "note": "gemini-3.5-flash, gemini-3.7-flash"
     },
@@ -2329,7 +2337,7 @@
     },
     {
       "k": "Job git_sync",
-      "v": "last ok 2026-12-26 23:05",
+      "v": "last ok 2026-12-27 00:05",
       "level": "ok",
       "note": ""
     },
@@ -2347,7 +2355,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-26 23:39",
+      "v": "last ok 2026-12-27 00:09",
       "level": "ok",
       "note": ""
     },
@@ -2359,7 +2367,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-26 23:40",
+      "v": "last ok 2026-12-26 23:55",
       "level": "ok",
       "note": ""
     },
@@ -3348,8 +3356,8 @@
       "growth_pct_per_day": 3.01,
       "remaining": 4949,
       "progress_pct": 1.0,
-      "days_left": 6,
-      "needed_per_day": 824.8,
+      "days_left": 5,
+      "needed_per_day": 989.8,
       "on_pace": false,
       "attribution": "account-level only: per-post follows need the 'follows' metric (BLOCKED_BY_PERMISSION until the token has instagram_manage_insights); account growth is not split across posts"
     },

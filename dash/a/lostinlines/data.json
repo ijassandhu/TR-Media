@@ -101,7 +101,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1798309535917,
+    "updatedTs": 1798310436654,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -111,8 +111,8 @@
         "by": "2027-03-31"
       }
     ],
-    "daysLeft": 95,
-    "updated": "2026-12-26 23:55",
+    "daysLeft": 94,
+    "updated": "2026-12-27 00:10",
     "stats": [
       {
         "k": "posted",
@@ -802,6 +802,14 @@
           "url": "https://raw.githubusercontent.com/ijassandhu/TR-Media/main/bloop.burp/20261225-083725/reel.mp4"
         }
       ]
+    },
+    {
+      "id": "shots-20261227",
+      "title": "Sunday: Insights screenshots + Account Status (every account)",
+      "body": "1) In the Instagram app open each post from this week > View insights, screenshot the page (reach, views, shares, saves, follows). Send the screenshots to Claude on the PC (not in a GitHub issue: issues are public). 2) Settings > Account status: screenshot it too, so a reach limit or originality warning is caught early.",
+      "button": "Sent them",
+      "input": "anything to add (optional)",
+      "done": false
     }
   ],
   "decisions": {},
@@ -832,7 +840,7 @@
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "4 calls today · 2 model(s) refused",
+      "v": "0 calls today · 2 model(s) refused",
       "level": "amber",
       "note": "gemini-3.5-flash, gemini-3.7-flash"
     },
@@ -844,13 +852,13 @@
     },
     {
       "k": "Job git_sync",
-      "v": "last ok 2026-12-26 23:05",
+      "v": "last ok 2026-12-27 00:05",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-26 23:40",
+      "v": "last ok 2026-12-26 23:55",
       "level": "ok",
       "note": ""
     },
