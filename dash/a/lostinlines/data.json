@@ -98,15 +98,10 @@
       "level": "amber",
       "id": "lostinlines-norev-20261225-083725",
       "msg": "No stored review score: Haseen - Talwiinder, NDS & Rippy Grewal (postmeta.py review)"
-    },
-    {
-      "level": "red",
-      "id": "sys-job-sync",
-      "msg": "Job sync: last run error: RuntimeError: git push failed (128): fatal: unable to access 'https://github.com/ijassandh"
     }
   ],
   "summary": {
-    "updatedTs": 1798392805087,
+    "updatedTs": 1798393235694,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -117,7 +112,7 @@
       }
     ],
     "daysLeft": 94,
-    "updated": "2026-12-27 23:03",
+    "updated": "2026-12-27 23:10",
     "stats": [
       {
         "k": "posted",
@@ -867,15 +862,15 @@
     },
     {
       "k": "Job git_sync",
-      "v": "last ok 2026-12-27 23:02",
+      "v": "last ok 2026-12-27 23:05",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-27 03:40",
-      "level": "red",
-      "note": "last run error: RuntimeError: git push failed (128): fatal: unable to access 'https://github.com/ijassandh"
+      "v": "last ok 2026-12-27 23:03",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Backup",
