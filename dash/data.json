@@ -935,7 +935,7 @@
     "needed": 1650,
     "rate": 0.9,
     "projected": 54,
-    "hoursOfData": 462.4
+    "hoursOfData": 462.7
   },
   "best": {
     "top": [
@@ -979,7 +979,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1798404971926,
+    "updatedTs": 1798405835803,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -998,7 +998,7 @@
       }
     ],
     "daysLeft": 3,
-    "updated": "2026-12-28 02:26",
+    "updated": "2026-12-28 02:40",
     "stats": [
       {
         "k": "posted",
@@ -1023,6 +1023,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-28 02:35",
+        "m": "Serious news trending: sonamarg weather (20,000+ searches; Deccan Herald, Telegraph India, The New Indian Express). Want a respectful card? Tell Claude. Never a joke."
+      },
       {
         "t": "2026-12-27 23:33",
         "m": "News reel ready for your OK (6.7/10): RRB NTPC UG ka city slip aa gaya (expires 02:16)"
@@ -1178,10 +1182,6 @@
       {
         "t": "2026-12-14 17:10",
         "m": "News reel reworked 7.3 -> 7.9 (opens on the bat-kiss now): Bihar ka captain sirf 15 saal ka hai. Waiting for your OK (Sony LIV clip), expires 19:52"
-      },
-      {
-        "t": "2026-12-14 16:59",
-        "m": "Dashboard check: 1 mismatch(es), Claude will fix: @ezcodesnippets: dashboard genre 'Tech explained: animated how-it-works explainers + daily tech/AI news, Hinglish or Eng"
       }
     ],
     "paused": false
@@ -2045,53 +2045,6 @@
       "note": "",
       "verdict": "",
       "error": ""
-    },
-    {
-      "id": "20261227-231646",
-      "kind": "reel",
-      "status": "draft",
-      "n": 0,
-      "not_before": "",
-      "posted": "",
-      "permalink": "",
-      "caption": "rrb ntpc ug ka city intimation slip aa gaya, cbt 1 do january se 🚆\naapka exam centre kitni door aaya hai?\n\n#rrbntpc #railwayjobs #sarkarinaukri #ntpc #thodarelatable",
-      "title": "RRB NTPC UG ka city slip aa gaya",
-      "media": {
-        "video": "media/20261227-231646.mp4"
-      },
-      "thumb": "thumbs/20261227-231646.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": {
-        "parts": {
-          "hook": 1.3,
-          "joke": 1.5,
-          "footage": 1.0,
-          "card": 0.9,
-          "send": 2.0
-        },
-        "why": "Four beats that each add a real fact and build to the 1,688 posts, clean readable card and a caption that follows the rule, and genuine act-on-it utility for an NTPC UG aspirant (centre, 2 Jan start, admit card 4 din pehle) - but the footage is generic blurry archive that never shows the one thing the story is about (the slip on a screen), and frames 5 and 6 (11.5-14.7 s) are the same out-of-focus schoolboy held ~3.2 s, so the last beat lands on dead air; lesson 4 (send must be on screen) passes, belief 4 (stock that does not show the story) stays unsupported.",
-        "fix": "Replace the repeated blurry schoolboy shot over the last beat with a screen capture of the RRB regional site / the city slip page itself (and a glimpse of it under the headline at 0-1 s) - the viewer then sees where to check, which is the forward trigger the footage currently hides.",
-        "eyes": {
-          "watch_score": 7,
-          "sound_ok": true,
-          "sound_problem": "",
-          "ending": "clean",
-          "one_line": "A clean, functional exam alert reel that delivers high-utility information to NTPC candidates without fluff.",
-          "_model": "gemini-3.8-flash"
-        },
-        "send_on_screen": "0.2-3.4 s: the headline 'RRB NTPC UG ka city slip aa gaya' straight into the pill 'CBT 1 2 January se shuru' - an aspirant forwards that pair to his form-filling friend to go check his centre tonight.",
-        "predicted": "<200",
-        "sha1": "c836157d75fb9e54a701f7bc857b0c625f4fcd43"
-      },
-      "trial": false,
-      "bank": "",
-      "film": false,
-      "hold_reason": "scored 6.7/10 (auto-post needs above 7)",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
     }
   ],
   "asks": [
@@ -2298,7 +2251,7 @@
     },
     {
       "k": "Rights",
-      "v": "11 no permission · 7 licensed · 3 unclear rights · 3 original content",
+      "v": "10 no permission · 7 licensed · 3 unclear rights · 3 original content",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -2354,11 +2307,11 @@
       "k": "Job news",
       "v": "last ok 2026-12-25 21:08",
       "level": "amber",
-      "note": "no success for 53 h (expected every 26 h)"
+      "note": "no success for 54 h (expected every 26 h)"
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-28 02:01",
+      "v": "last ok 2026-12-28 02:31",
       "level": "ok",
       "note": ""
     },
@@ -2370,13 +2323,13 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-28 02:10",
+      "v": "last ok 2026-12-28 02:26",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job trend_watch",
-      "v": "last ok 2026-12-28 01:01",
+      "v": "last ok 2026-12-28 02:35",
       "level": "ok",
       "note": ""
     },
@@ -3330,13 +3283,13 @@
     },
     "rights": {
       "by_risk": {
-        "high": 14,
+        "high": 13,
         "low": 10
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 11,
+        "NO_PERMISSION": 10,
         "LICENSED": 7
       },
       "missing_provenance": [],
@@ -3344,7 +3297,7 @@
       "waiting_ack": [],
       "acked": 6,
       "policy": "ack",
-      "unlicensed_pending": 1
+      "unlicensed_pending": 0
     },
     "followers": {
       "current": 51,
