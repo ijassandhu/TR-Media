@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28 03:20",
-  "updatedTs": 1798408200967,
+  "updated": "2026-12-28 03:22",
+  "updatedTs": 1798408326606,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -16,7 +16,7 @@
       "stats": [
         {
           "k": "posted",
-          "v": 23
+          "v": 24
         },
         {
           "k": "scheduled",
@@ -38,12 +38,12 @@
       ],
       "paused": false,
       "red": 0,
-      "amber": 1,
+      "amber": 0,
       "needs": 8,
       "login": true,
       "last": {
-        "t": "2026-12-28 03:19",
-        "m": "News reel ready for your OK (6.8/10): Recovery agents raat ko call nahi kar sakte (expires 05:55)"
+        "t": "2026-12-28 03:22",
+        "m": "Posted recovery-8se7 (RBI recovery-agent rules from 1 Jan) right after your approve tap"
       }
     },
     {
