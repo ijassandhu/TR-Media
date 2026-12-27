@@ -928,6 +928,10 @@
       {
         "t": "2026-12-28 02:00",
         "f": 51
+      },
+      {
+        "t": "2026-12-28 03:00",
+        "f": 51
       }
     ],
     "today": 0,
@@ -935,7 +939,7 @@
     "needed": 1650,
     "rate": 0.9,
     "projected": 54,
-    "hoursOfData": 463.4
+    "hoursOfData": 463.7
   },
   "best": {
     "top": [
@@ -979,7 +983,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1798408537341,
+    "updatedTs": 1798409470666,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -998,7 +1002,7 @@
       }
     ],
     "daysLeft": 3,
-    "updated": "2026-12-28 03:25",
+    "updated": "2026-12-28 03:41",
     "stats": [
       {
         "k": "posted",
@@ -2058,8 +2062,11 @@
       "title": "Recovery agents raat ko call nahi kar sakte",
       "media": {},
       "thumb": "thumbs/20261228-025537.jpg",
-      "perf": {},
-      "perf_note": "",
+      "perf": {
+        "likes": 0,
+        "comments": 0
+      },
+      "perf_note": "no insights permission",
       "review": {
         "parts": {
           "hook": 1.4,
@@ -2304,7 +2311,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "150 queue items, 35255 metric rows checked"
+      "note": "150 queue items, 35494 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -2344,7 +2351,7 @@
     },
     {
       "k": "Job insights",
-      "v": "last ok 2026-12-28 02:26",
+      "v": "last ok 2026-12-28 03:40",
       "level": "ok",
       "note": ""
     },
@@ -2356,7 +2363,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-28 03:21",
+      "v": "last ok 2026-12-28 03:31",
       "level": "ok",
       "note": ""
     },
@@ -2368,7 +2375,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-28 03:22",
+      "v": "last ok 2026-12-28 03:25",
       "level": "ok",
       "note": ""
     },
@@ -2386,21 +2393,15 @@
     },
     {
       "k": "Task TR-backup",
-      "v": "last result 0",
-      "level": "ok",
-      "note": ""
+      "v": "last result -1073741510",
+      "level": "amber",
+      "note": "last run 28-12-2026 02:30:01"
     },
     {
       "k": "Task TR-cloud-worker",
       "v": "disabled",
       "level": "info",
       "note": "switched off in Task Scheduler"
-    },
-    {
-      "k": "Task TR-daily-content",
-      "v": "last result 1073807364",
-      "level": "amber",
-      "note": "last run 27-12-2026 13:01:06"
     },
     {
       "k": "Task TR-dash-sync",
@@ -2410,36 +2411,6 @@
     },
     {
       "k": "Task TR-git-sync",
-      "v": "last result 0",
-      "level": "ok",
-      "note": ""
-    },
-    {
-      "k": "Task TR-insights",
-      "v": "last result 0",
-      "level": "ok",
-      "note": ""
-    },
-    {
-      "k": "Task TR-lyric-catchup",
-      "v": "last result 0",
-      "level": "ok",
-      "note": ""
-    },
-    {
-      "k": "Task TR-post-due",
-      "v": "last result 0",
-      "level": "ok",
-      "note": ""
-    },
-    {
-      "k": "Task TR-react",
-      "v": "last result 0",
-      "level": "ok",
-      "note": ""
-    },
-    {
-      "k": "Task TR-trend-watch",
       "v": "last result 0",
       "level": "ok",
       "note": ""
@@ -2983,98 +2954,98 @@
       "followers_count": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-28 02:26",
-        "last_ok": "2026-12-28 02:26",
+        "checked": "2026-12-28 03:40",
+        "last_ok": "2026-12-28 03:40",
         "needs": "instagram_basic"
       },
       "views": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-28 02:26",
+        "checked": "2026-12-28 03:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reach": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-28 02:26",
+        "checked": "2026-12-28 03:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "shares": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-28 02:26",
+        "checked": "2026-12-28 03:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "saved": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-28 02:26",
+        "checked": "2026-12-28 03:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "total_interactions": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-28 02:26",
+        "checked": "2026-12-28 03:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "follows": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-28 02:26",
+        "checked": "2026-12-28 03:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "profile_visits": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-28 02:26",
+        "checked": "2026-12-28 03:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "likes": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-28 02:26",
-        "last_ok": "2026-12-28 02:26",
+        "checked": "2026-12-28 03:40",
+        "last_ok": "2026-12-28 03:40",
         "needs": "instagram_manage_insights"
       },
       "comments": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-28 02:26",
-        "last_ok": "2026-12-28 02:26",
+        "checked": "2026-12-28 03:40",
+        "last_ok": "2026-12-28 03:40",
         "needs": "instagram_manage_insights"
       },
       "ig_reels_avg_watch_time": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-28 02:26",
+        "checked": "2026-12-28 03:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "ig_reels_video_view_total_time": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-28 02:26",
+        "checked": "2026-12-28 03:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reels_skip_rate": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-28 02:26",
+        "checked": "2026-12-28 03:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reach_by_follow_type": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-28 02:26",
+        "checked": "2026-12-28 03:40",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       }
@@ -3160,7 +3131,7 @@
       }
     },
     "next10": {
-      "at": "2026-12-28 02:26",
+      "at": "2026-12-28 03:41",
       "objective": "goal follows; per post shares > reach > saved; measuring views as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "views",
@@ -3178,12 +3149,12 @@
           "n": 1,
           "slot": "2026-12-28 13:00",
           "kind": "trend",
-          "category": "cricket",
-          "topic": "varun chakaravarthy",
+          "category": "bollywood",
+          "topic": "harry potter and the philosopher's stone 2026",
           "title": null,
           "hook_type": "relatable_situation",
           "joke_structure": "situation_to_line",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: HOT trend: varun chakaravarthy; novelty: 0 of the last/next 10 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: trend: harry potter and the philosopher's stone 2026; novelty: 0 of the last/next 10 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -3193,12 +3164,12 @@
           "n": 2,
           "slot": "2026-12-28 19:30",
           "kind": "trend",
-          "category": "bollywood",
-          "topic": "rrb ntpc ug city intimation slip 2026",
+          "category": "money",
+          "topic": "japan smfg yes bank",
           "title": null,
           "hook_type": "expectation_vs_reality",
           "joke_structure": "expectation_vs_reality",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: trend: rrb ntpc ug city intimation slip 2026; novelty: 0 of the last/next 10 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: trend: japan smfg yes bank; novelty: 0 of the last/next 10 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -3223,7 +3194,7 @@
           "n": 4,
           "slot": "2026-12-29 13:00",
           "kind": "explore",
-          "category": "everyday",
+          "category": "cricket",
           "topic": null,
           "title": null,
           "hook_type": "pov",
@@ -3238,7 +3209,7 @@
           "n": 5,
           "slot": "2026-12-29 19:30",
           "kind": "explore",
-          "category": "family",
+          "category": "everyday",
           "topic": null,
           "title": null,
           "hook_type": "callout",
@@ -3253,7 +3224,7 @@
           "n": 6,
           "slot": "2026-12-29 22:30",
           "kind": "explore",
-          "category": "festival",
+          "category": "family",
           "topic": null,
           "title": null,
           "hook_type": "comparison",
@@ -3268,7 +3239,7 @@
           "n": 7,
           "slot": "2026-12-30 13:00",
           "kind": "explore",
-          "category": "food",
+          "category": "festival",
           "topic": null,
           "title": null,
           "hook_type": "dialogue",
@@ -3283,7 +3254,7 @@
           "n": 8,
           "slot": "2026-12-30 19:30",
           "kind": "explore",
-          "category": "friends",
+          "category": "food",
           "topic": null,
           "title": null,
           "hook_type": "news_twist",
@@ -3298,7 +3269,7 @@
           "n": 9,
           "slot": "2026-12-30 22:30",
           "kind": "explore",
-          "category": "money",
+          "category": "friends",
           "topic": null,
           "title": null,
           "hook_type": "news_number",
@@ -3346,7 +3317,7 @@
     },
     "followers": {
       "current": 51,
-      "at": "2026-12-28 02:26",
+      "at": "2026-12-28 03:40",
       "goal": 5000,
       "goal_by": "2026-12-31",
       "history_days": 19.3,
