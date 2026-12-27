@@ -912,14 +912,18 @@
       {
         "t": "2026-12-27 02:00",
         "f": 51
+      },
+      {
+        "t": "2026-12-27 23:00",
+        "f": 51
       }
     ],
     "today": 0,
     "yesterday": 0,
     "needed": 1237,
-    "rate": 1.0,
+    "rate": 0.9,
     "projected": 55,
-    "hoursOfData": 449.0
+    "hoursOfData": 459.1
   },
   "best": {
     "top": [
@@ -963,23 +967,13 @@
   },
   "health": [
     {
-      "level": "amber",
-      "id": "insights",
-      "msg": "Couldn't read Instagram numbers on the last try (token or network)."
-    },
-    {
       "level": "red",
-      "id": "sys-job-git_sync",
-      "msg": "Job git_sync: last run error: RuntimeError: git add -A failed (3221225786): "
-    },
-    {
-      "level": "red",
-      "id": "sys-job-insights",
-      "msg": "Job insights: last run error: URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+      "id": "sys-job-sync",
+      "msg": "Job sync: last run error: RuntimeError: git push failed (128): fatal: unable to access 'https://github.com/ijassandh"
     }
   ],
   "summary": {
-    "updatedTs": 1798356703666,
+    "updatedTs": 1798392804873,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -998,7 +992,7 @@
       }
     ],
     "daysLeft": 4,
-    "updated": "2026-12-27 13:01",
+    "updated": "2026-12-27 23:03",
     "stats": [
       {
         "k": "posted",
@@ -1023,6 +1017,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-27 23:01",
+        "m": "Trend: varun chakaravarthy (20,000+ searches) fits bank reel 'chakde-sattar': reaction job started"
+      },
       {
         "t": "2026-12-26 23:09",
         "m": "Serious news trending: south africa vs india (200,000+ searches; BCCI, Cricinfo, ICC). Want a respectful card? Tell Claude. Never a joke."
@@ -1178,10 +1176,6 @@
       {
         "t": "2026-12-14 16:58",
         "m": "News reel ready for your OK (7.3/10): Bihar ka captain sirf 15 saal ka hai (expires 19:52)"
-      },
-      {
-        "t": "2026-12-13 23:20",
-        "m": "News reel ready for your OK (7.4/10): Shah Rukh ka King trailer kal, aur kaafi lamba (expires 07:03)"
       }
     ],
     "paused": false
@@ -2259,7 +2253,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "148 queue items, 34110 metric rows checked"
+      "note": "148 queue items, 34339 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -2288,30 +2282,30 @@
     {
       "k": "Job daily",
       "v": "last ok 2026-12-26 15:38",
+      "level": "amber",
+      "note": "no success for 31 h (expected every 26 h)"
+    },
+    {
+      "k": "Job git_sync",
+      "v": "last ok 2026-12-27 23:02",
       "level": "ok",
       "note": ""
     },
     {
-      "k": "Job git_sync",
-      "v": "last ok 2026-12-27 02:05",
-      "level": "red",
-      "note": "last run error: RuntimeError: git add -A failed (3221225786): "
-    },
-    {
       "k": "Job insights",
-      "v": "last ok 2026-12-27 02:55",
-      "level": "red",
-      "note": "last run error: URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+      "v": "last ok 2026-12-27 23:03",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Job news",
       "v": "last ok 2026-12-25 21:08",
       "level": "amber",
-      "note": "no success for 40 h (expected every 26 h)"
+      "note": "no success for 50 h (expected every 26 h)"
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-27 13:01",
+      "v": "last ok 2026-12-27 23:01",
       "level": "ok",
       "note": ""
     },
@@ -2324,12 +2318,12 @@
     {
       "k": "Job sync",
       "v": "last ok 2026-12-27 03:40",
-      "level": "amber",
-      "note": "no success for 9 h (expected every 1 h)"
+      "level": "red",
+      "note": "last run error: RuntimeError: git push failed (128): fatal: unable to access 'https://github.com/ijassandh"
     },
     {
       "k": "Job trend_watch",
-      "v": "last ok 2026-12-27 13:01",
+      "v": "last ok 2026-12-27 23:01",
       "level": "ok",
       "note": ""
     },
@@ -2353,9 +2347,9 @@
     },
     {
       "k": "Task TR-daily-content",
-      "v": "last result 267009",
-      "level": "ok",
-      "note": ""
+      "v": "last result 1073807364",
+      "level": "amber",
+      "note": "last run 27-12-2026 13:01:06"
     },
     {
       "k": "Task TR-dash-sync",
@@ -2365,7 +2359,7 @@
     },
     {
       "k": "Task TR-git-sync",
-      "v": "last result 267009",
+      "v": "last result 0",
       "level": "ok",
       "note": ""
     },
@@ -2419,7 +2413,7 @@
     }
   ],
   "intel": {
-    "at": "2026-12-27 13:01",
+    "at": "2026-12-27 23:03",
     "metric": "views",
     "baseline": 118.0,
     "posted": 23,
@@ -2938,98 +2932,98 @@
       "followers_count": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-27 02:55",
-        "last_ok": "2026-12-27 02:55",
+        "checked": "2026-12-27 23:03",
+        "last_ok": "2026-12-27 23:03",
         "needs": "instagram_basic"
       },
       "views": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-27 02:55",
+        "checked": "2026-12-27 23:03",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reach": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-27 02:55",
+        "checked": "2026-12-27 23:03",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "shares": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-27 02:55",
+        "checked": "2026-12-27 23:03",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "saved": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-27 02:55",
+        "checked": "2026-12-27 23:03",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "total_interactions": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-27 02:55",
+        "checked": "2026-12-27 23:03",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "follows": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-27 02:55",
+        "checked": "2026-12-27 23:03",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "profile_visits": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-27 02:55",
+        "checked": "2026-12-27 23:03",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "likes": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-27 02:55",
-        "last_ok": "2026-12-27 02:55",
+        "checked": "2026-12-27 23:03",
+        "last_ok": "2026-12-27 23:03",
         "needs": "instagram_manage_insights"
       },
       "comments": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-27 02:55",
-        "last_ok": "2026-12-27 02:55",
+        "checked": "2026-12-27 23:03",
+        "last_ok": "2026-12-27 23:03",
         "needs": "instagram_manage_insights"
       },
       "ig_reels_avg_watch_time": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-27 02:55",
+        "checked": "2026-12-27 23:03",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "ig_reels_video_view_total_time": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-27 02:55",
+        "checked": "2026-12-27 23:03",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reels_skip_rate": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-27 02:55",
+        "checked": "2026-12-27 23:03",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reach_by_follow_type": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-27 02:55",
+        "checked": "2026-12-27 23:03",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       }
@@ -3115,45 +3109,45 @@
       }
     },
     "next10": {
-      "at": "2026-12-27 13:01",
+      "at": "2026-12-27 23:03",
       "objective": "goal follows; per post shares > reach > saved; measuring views as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "views",
       "measured": 3,
       "mix": {
         "scheduled": 0,
-        "trend": 0,
+        "trend": 2,
         "exploit": 0,
-        "explore": 9,
+        "explore": 7,
         "experiment": 1
       },
       "note": "Mostly exploring: too few measured posts for evidence-led choices.",
       "slots": [
         {
           "n": 1,
-          "slot": "2026-12-27 19:30",
-          "kind": "experiment",
-          "category": "bollywood",
-          "topic": null,
+          "slot": "2026-12-28 13:00",
+          "kind": "trend",
+          "category": "cricket",
+          "topic": "varun chakaravarthy",
           "title": null,
           "hook_type": "relatable_situation",
           "joke_structure": "situation_to_line",
-          "reason": "experiment length_v1: make this post with length = >12s (Reels longer than 12 s get fewer views than 7-12 s reels); performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: HOT trend: varun chakaravarthy; novelty: 0 of the last/next 10 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
-          "experiment": "length_v1"
+          "experiment": null
         },
         {
           "n": 2,
-          "slot": "2026-12-27 22:30",
-          "kind": "explore",
-          "category": "college",
-          "topic": null,
+          "slot": "2026-12-28 19:30",
+          "kind": "trend",
+          "category": "bollywood",
+          "topic": "rrb ntpc ug city intimation slip 2026",
           "title": null,
           "hook_type": "expectation_vs_reality",
           "joke_structure": "expectation_vs_reality",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: trend: rrb ntpc ug city intimation slip 2026; novelty: 0 of the last/next 10 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -3161,22 +3155,22 @@
         },
         {
           "n": 3,
-          "slot": "2026-12-28 13:00",
-          "kind": "explore",
-          "category": "cricket",
+          "slot": "2026-12-28 22:30",
+          "kind": "experiment",
+          "category": "college",
           "topic": null,
           "title": null,
           "hook_type": "question",
           "joke_structure": "role_swap",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
+          "reason": "experiment length_v1: make this post with length = >12s (Reels longer than 12 s get fewer views than 7-12 s reels); performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
-          "experiment": null
+          "experiment": "length_v1"
         },
         {
           "n": 4,
-          "slot": "2026-12-28 19:30",
+          "slot": "2026-12-29 13:00",
           "kind": "explore",
           "category": "everyday",
           "topic": null,
@@ -3191,7 +3185,7 @@
         },
         {
           "n": 5,
-          "slot": "2026-12-28 22:30",
+          "slot": "2026-12-29 19:30",
           "kind": "explore",
           "category": "family",
           "topic": null,
@@ -3206,7 +3200,7 @@
         },
         {
           "n": 6,
-          "slot": "2026-12-29 13:00",
+          "slot": "2026-12-29 22:30",
           "kind": "explore",
           "category": "festival",
           "topic": null,
@@ -3221,7 +3215,7 @@
         },
         {
           "n": 7,
-          "slot": "2026-12-29 19:30",
+          "slot": "2026-12-30 13:00",
           "kind": "explore",
           "category": "food",
           "topic": null,
@@ -3236,7 +3230,7 @@
         },
         {
           "n": 8,
-          "slot": "2026-12-29 22:30",
+          "slot": "2026-12-30 19:30",
           "kind": "explore",
           "category": "friends",
           "topic": null,
@@ -3251,7 +3245,7 @@
         },
         {
           "n": 9,
-          "slot": "2026-12-30 13:00",
+          "slot": "2026-12-30 22:30",
           "kind": "explore",
           "category": "money",
           "topic": null,
@@ -3266,7 +3260,7 @@
         },
         {
           "n": 10,
-          "slot": "2026-12-30 19:30",
+          "slot": "2026-12-31 13:00",
           "kind": "explore",
           "category": "motivation",
           "topic": null,
@@ -3301,15 +3295,15 @@
     },
     "followers": {
       "current": 51,
-      "at": "2026-12-27 02:55",
+      "at": "2026-12-27 23:03",
       "goal": 5000,
       "goal_by": "2026-12-31",
-      "history_days": 18.3,
+      "history_days": 19.1,
       "net_1d": 0,
       "net_7d": -1,
       "net_30d": null,
-      "avg_per_day": 1.0,
-      "growth_pct_per_day": 2.99,
+      "avg_per_day": 0.9,
+      "growth_pct_per_day": 2.85,
       "remaining": 4949,
       "progress_pct": 1.0,
       "days_left": 5,

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27 13:01",
-  "updatedTs": 1798356704708,
+  "updated": "2026-12-27 23:03",
+  "updatedTs": 1798392805354,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -37,13 +37,13 @@
         }
       ],
       "paused": false,
-      "red": 2,
-      "amber": 1,
+      "red": 1,
+      "amber": 0,
       "needs": 8,
       "login": true,
       "last": {
-        "t": "2026-12-26 23:09",
-        "m": "Serious news trending: south africa vs india (200,000+ searches; BCCI, Cricinfo, ICC). Want a respectful card? Tell Claude. Never a joke."
+        "t": "2026-12-27 23:01",
+        "m": "Trend: varun chakaravarthy (20,000+ searches) fits bank reel 'chakde-sattar': reaction job started"
       }
     },
     {
@@ -125,8 +125,8 @@
         }
       ],
       "paused": false,
-      "red": 2,
-      "amber": 1,
+      "red": 1,
+      "amber": 0,
       "needs": 8,
       "login": true,
       "last": {
