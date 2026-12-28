@@ -959,7 +959,7 @@
     "needed": 1650,
     "rate": 0.9,
     "projected": 54,
-    "hoursOfData": 479.9
+    "hoursOfData": 480.2
   },
   "best": {
     "top": [
@@ -1014,7 +1014,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1798467936780,
+    "updatedTs": 1798468840781,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -1033,7 +1033,7 @@
       }
     ],
     "daysLeft": 3,
-    "updated": "2026-12-28 19:55",
+    "updated": "2026-12-28 20:10",
     "stats": [
       {
         "k": "posted",
@@ -2130,86 +2130,6 @@
       "error": ""
     },
     {
-      "id": "20261228-152041",
-      "kind": "reel",
-      "status": "draft",
-      "n": 0,
-      "not_before": "",
-      "posted": "",
-      "permalink": "",
-      "caption": "1 january se network 24 ghante se zyada band raha toh prepaid ki validity free mein badhegi 📶\naapke area mein network kitni baar jaata hai?\n\n#trai #jio #airtel #recharge #thodarelatable",
-      "title": "Jio, Airtel, Vi: network gaya toh validity free",
-      "media": {
-        "video": "media/20261228-152041.mp4"
-      },
-      "thumb": "thumbs/20261228-152041.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": {
-        "parts": {
-          "hook": 1.5,
-          "joke": 1.4,
-          "footage": 1.0,
-          "card": 0.9,
-          "send": 2.0
-        },
-        "why": "Headline names Jio/Airtel/Vi with the '1 JANUARY SE' kicker and four beats each add a real fact (24 ghante -> prepaid days back -> postpaid rebate -> 12 ghante counts as a full day), but the pictures are generic stock phone b-roll that never shows the story (three of six frames are the same hand-holding-a-phone shot, and 9.4 s puts a Sanchar Saathi IMEI form under a bill-rebate beat) - lesson 4 / belief 4 in lessons.md, Commons footage that does not show the story; and the last beat sits unchanged from 12.4 s to the 14.7 s end with no action line, so the reel tells papa the rule but never what to do about it.",
-        "fix": "Make the last beat the action instead of a repeat ('agli baar network jaaye toh screenshot rakhna' / how to claim) and cut it over a phone showing no signal bars rather than another hand-with-phone clip - that fixes the dead final 2.7 s, the weak closer and the send reason at once.",
-        "eyes": null,
-        "send_on_screen": "6.4 s: 'prepaid ko utne din ki validity' over the 1 JANUARY SE headline - the number a kid forwards to papa, who recharges the house",
-        "predicted": "<200",
-        "sha1": "64b31c0f64b0d4370ef08f8e186cda85015ee76e"
-      },
-      "trial": false,
-      "bank": "",
-      "film": false,
-      "hold_reason": "scored 6.8/10 (auto-post needs above 7)",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
-    },
-    {
-      "id": "20261228-161135",
-      "kind": "reel",
-      "status": "draft",
-      "n": 0,
-      "not_before": "",
-      "posted": "",
-      "permalink": "",
-      "caption": "hdfc ke soundbox aur merchant app down hain, par qr se paisa normal ja raha hai 🔊\naaj aapke mohalle ki dukaan pe soundbox bola ya chup tha?\n\n#hdfcbank #upi #soundbox #digitalpayments #thodarelatable",
-      "title": "HDFC ka soundbox chup ho gaya",
-      "media": {
-        "video": "media/20261228-161135.mp4"
-      },
-      "thumb": "thumbs/20261228-161135.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": {
-        "parts": {
-          "hook": 1.3,
-          "joke": 1.5,
-          "footage": 0.8,
-          "card": 0.9,
-          "send": 1.7
-        },
-        "why": "Headline names HDFC and the four beats each add a new fact ending on the action line, and the caption follows the rule exactly, but the footage is generic CyberDost/stock phone b-roll that never shows a soundbox or a shop counter (belief 4 in lessons.md, the part a Commons-footage reel keeps losing) with the same blue POS shot back at 10.9 s and 13.2 s as dead air, and the one forwardable line only arrives at 10.1 s.",
-        "fix": "Open on and keep a real shot of an HDFC soundbox on a dukaan counter (and cut the repeated POS shot at the end) so the picture shows the thing the headline and the send line are about.",
-        "eyes": null,
-        "send_on_screen": "10.1s: 'Soundbox chup? dobara payment mat bhejna' - the big line a shop kid forwards to papa so he does not ask a customer to pay twice",
-        "predicted": "<200",
-        "sha1": "1a726e1b23d3e2dbde4c0132196f32dd07d4571d"
-      },
-      "trial": false,
-      "bank": "",
-      "film": false,
-      "hold_reason": "scored 6.2/10 (auto-post needs above 7)",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
-    },
-    {
       "id": "20261228-181241",
       "kind": "reel",
       "status": "draft",
@@ -2454,7 +2374,7 @@
     },
     {
       "k": "Rights",
-      "v": "14 no permission · 7 licensed · 3 unclear rights · 3 original content",
+      "v": "12 no permission · 7 licensed · 3 unclear rights · 3 original content",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -2486,7 +2406,7 @@
       "k": "Job backup",
       "v": "last ok 2026-12-27 02:35",
       "level": "amber",
-      "note": "no success for 41 h (expected every 26 h)"
+      "note": "no success for 42 h (expected every 26 h)"
     },
     {
       "k": "Job daily",
@@ -2496,7 +2416,7 @@
     },
     {
       "k": "Job git_sync",
-      "v": "last ok 2026-12-28 19:05",
+      "v": "last ok 2026-12-28 20:05",
       "level": "ok",
       "note": ""
     },
@@ -2514,7 +2434,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-28 19:32",
+      "v": "last ok 2026-12-28 20:02",
       "level": "ok",
       "note": ""
     },
@@ -2526,7 +2446,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-28 19:40",
+      "v": "last ok 2026-12-28 19:55",
       "level": "ok",
       "note": ""
     },
@@ -3494,13 +3414,13 @@
     },
     "rights": {
       "by_risk": {
-        "high": 17,
+        "high": 15,
         "low": 10
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 14,
+        "NO_PERMISSION": 12,
         "LICENSED": 7
       },
       "missing_provenance": [],
@@ -3508,7 +3428,7 @@
       "waiting_ack": [],
       "acked": 6,
       "policy": "ack",
-      "unlicensed_pending": 3
+      "unlicensed_pending": 1
     },
     "followers": {
       "current": 51,
