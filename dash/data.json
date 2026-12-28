@@ -947,7 +947,7 @@
     "needed": 1650,
     "rate": 0.9,
     "projected": 54,
-    "hoursOfData": 476.4
+    "hoursOfData": 476.6
   },
   "best": {
     "top": [
@@ -1007,7 +1007,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1798455340225,
+    "updatedTs": 1798455942447,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -1026,7 +1026,7 @@
       }
     ],
     "daysLeft": 3,
-    "updated": "2026-12-28 16:25",
+    "updated": "2026-12-28 16:35",
     "stats": [
       {
         "k": "posted",
@@ -1051,6 +1051,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-28 16:35",
+        "m": "News reel ready for your OK (6.2/10): HDFC ka soundbox chup ho gaya (expires 19:11)"
+      },
       {
         "t": "2026-12-28 16:11",
         "m": "Dashboard check: 1 mismatch(es), Claude will fix: @thoda.relatable: 20261228-161135 (draft) missing on the dashboard"
@@ -1206,10 +1210,6 @@
       {
         "t": "2026-12-15 14:21",
         "m": "News reel: King trailer mein SRK ka villain kaun (posts 14:41)"
-      },
-      {
-        "t": "2026-12-15 12:41",
-        "m": "News reel ready for your OK (7.5/10): Assam cab driver ne ₹300 udhaar leke ticket liya (expires 15:25)"
       }
     ],
     "paused": false
@@ -2178,11 +2178,25 @@
       "thumb": "thumbs/20261228-161135.jpg",
       "perf": {},
       "perf_note": "",
-      "review": null,
+      "review": {
+        "parts": {
+          "hook": 1.3,
+          "joke": 1.5,
+          "footage": 0.8,
+          "card": 0.9,
+          "send": 1.7
+        },
+        "why": "Headline names HDFC and the four beats each add a new fact ending on the action line, and the caption follows the rule exactly, but the footage is generic CyberDost/stock phone b-roll that never shows a soundbox or a shop counter (belief 4 in lessons.md, the part a Commons-footage reel keeps losing) with the same blue POS shot back at 10.9 s and 13.2 s as dead air, and the one forwardable line only arrives at 10.1 s.",
+        "fix": "Open on and keep a real shot of an HDFC soundbox on a dukaan counter (and cut the repeated POS shot at the end) so the picture shows the thing the headline and the send line are about.",
+        "eyes": null,
+        "send_on_screen": "10.1s: 'Soundbox chup? dobara payment mat bhejna' - the big line a shop kid forwards to papa so he does not ask a customer to pay twice",
+        "predicted": "<200",
+        "sha1": "1a726e1b23d3e2dbde4c0132196f32dd07d4571d"
+      },
       "trial": false,
       "bank": "",
       "film": false,
-      "hold_reason": "",
+      "hold_reason": "scored 6.2/10 (auto-post needs above 7)",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -2453,7 +2467,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-28 16:02",
+      "v": "last ok 2026-12-28 16:32",
       "level": "ok",
       "note": ""
     },
@@ -2465,7 +2479,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-28 16:11",
+      "v": "last ok 2026-12-28 16:25",
       "level": "ok",
       "note": ""
     },
