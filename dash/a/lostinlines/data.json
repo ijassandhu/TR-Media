@@ -101,12 +101,17 @@
     },
     {
       "level": "red",
+      "id": "sys-job-git_sync",
+      "msg": "Job git_sync: last run error: RuntimeError: git commit -q failed (3221225786): "
+    },
+    {
+      "level": "red",
       "id": "sys-backup",
       "msg": "Backup: no backup in the last 30 h · only one copy, on this PC's disk (set [backup] mirror_dir)"
     }
   ],
   "summary": {
-    "updatedTs": 1798482339701,
+    "updatedTs": 1798483237393,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -116,8 +121,8 @@
         "by": "2027-03-31"
       }
     ],
-    "daysLeft": 93,
-    "updated": "2026-12-28 23:55",
+    "daysLeft": 92,
+    "updated": "2026-12-29 00:10",
     "stats": [
       {
         "k": "posted",
@@ -855,7 +860,7 @@
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "7 calls today · 2 model(s) refused",
+      "v": "0 calls today · 2 model(s) refused",
       "level": "amber",
       "note": "gemini-3.7-flash, gemini-3.8-flash"
     },
@@ -863,17 +868,17 @@
       "k": "Job backup",
       "v": "last ok 2026-12-27 02:35",
       "level": "amber",
-      "note": "no success for 45 h (expected every 26 h)"
+      "note": "no success for 46 h (expected every 26 h)"
     },
     {
       "k": "Job git_sync",
       "v": "last ok 2026-12-28 23:05",
-      "level": "ok",
-      "note": ""
+      "level": "red",
+      "note": "last run error: RuntimeError: git commit -q failed (3221225786): "
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-28 23:40",
+      "v": "last ok 2026-12-28 23:55",
       "level": "ok",
       "note": ""
     },

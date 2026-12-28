@@ -968,10 +968,10 @@
     ],
     "today": 0,
     "yesterday": 0,
-    "needed": 1650,
+    "needed": 2474,
     "rate": 0.9,
-    "projected": 54,
-    "hoursOfData": 483.9
+    "projected": 53,
+    "hoursOfData": 484.2
   },
   "best": {
     "top": [
@@ -1021,12 +1021,17 @@
     },
     {
       "level": "red",
+      "id": "sys-job-git_sync",
+      "msg": "Job git_sync: last run error: RuntimeError: git commit -q failed (3221225786): "
+    },
+    {
+      "level": "red",
       "id": "sys-backup",
       "msg": "Backup: no backup in the last 30 h · only one copy, on this PC's disk (set [backup] mirror_dir)"
     }
   ],
   "summary": {
-    "updatedTs": 1798482339585,
+    "updatedTs": 1798483237197,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -1044,8 +1049,8 @@
         "by": "31 Dec"
       }
     ],
-    "daysLeft": 3,
-    "updated": "2026-12-28 23:55",
+    "daysLeft": 2,
+    "updated": "2026-12-29 00:10",
     "stats": [
       {
         "k": "posted",
@@ -1066,7 +1071,7 @@
       },
       {
         "k": "needed / day",
-        "v": 1650
+        "v": 2474
       }
     ],
     "activity": [
@@ -2405,7 +2410,7 @@
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "7 calls today · 2 model(s) refused",
+      "v": "0 calls today · 2 model(s) refused",
       "level": "amber",
       "note": "gemini-3.7-flash, gemini-3.8-flash"
     },
@@ -2425,7 +2430,7 @@
       "k": "Job backup",
       "v": "last ok 2026-12-27 02:35",
       "level": "amber",
-      "note": "no success for 45 h (expected every 26 h)"
+      "note": "no success for 46 h (expected every 26 h)"
     },
     {
       "k": "Job daily",
@@ -2436,8 +2441,8 @@
     {
       "k": "Job git_sync",
       "v": "last ok 2026-12-28 23:05",
-      "level": "ok",
-      "note": ""
+      "level": "red",
+      "note": "last run error: RuntimeError: git commit -q failed (3221225786): "
     },
     {
       "k": "Job insights",
@@ -2453,7 +2458,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-28 23:32",
+      "v": "last ok 2026-12-29 00:02",
       "level": "ok",
       "note": ""
     },
@@ -2465,7 +2470,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-28 23:40",
+      "v": "last ok 2026-12-28 23:55",
       "level": "ok",
       "note": ""
     },
@@ -3462,8 +3467,8 @@
       "growth_pct_per_day": 2.71,
       "remaining": 4949,
       "progress_pct": 1.0,
-      "days_left": 4,
-      "needed_per_day": 1237.2,
+      "days_left": 3,
+      "needed_per_day": 1649.7,
       "on_pace": false,
       "attribution": "account-level only: per-post follows need the 'follows' metric (BLOCKED_BY_PERMISSION until the token has instagram_manage_insights); account growth is not split across posts"
     },
