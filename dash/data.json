@@ -963,7 +963,7 @@
     "needed": 1650,
     "rate": 0.9,
     "projected": 54,
-    "hoursOfData": 481.2
+    "hoursOfData": 481.4
   },
   "best": {
     "top": [
@@ -1007,11 +1007,6 @@
   },
   "health": [
     {
-      "level": "amber",
-      "id": "newsdraft-20261228-181241",
-      "msg": "News reel waiting for your OK: Motor Vehicles bill pesh: challan ab licence par. Open Posts > Drafts and tap approve before 21:12. It uses the official clip (clip: PIB India): your approve tap is also your rights OK."
-    },
-    {
       "level": "red",
       "id": "sys-job-git_sync",
       "msg": "Job git_sync: last run error: RuntimeError: git add -A failed (3221225786): "
@@ -1023,7 +1018,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1798472442347,
+    "updatedTs": 1798473336585,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -1042,7 +1037,7 @@
       }
     ],
     "daysLeft": 3,
-    "updated": "2026-12-28 21:10",
+    "updated": "2026-12-28 21:25",
     "stats": [
       {
         "k": "posted",
@@ -2455,7 +2450,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-28 20:55",
+      "v": "last ok 2026-12-28 21:10",
       "level": "ok",
       "note": ""
     },
