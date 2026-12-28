@@ -101,17 +101,12 @@
     },
     {
       "level": "red",
-      "id": "sys-job-git_sync",
-      "msg": "Job git_sync: last run error: RuntimeError: git commit -q failed (3221225786): "
-    },
-    {
-      "level": "red",
       "id": "sys-backup",
       "msg": "Backup: no backup in the last 30 h · only one copy, on this PC's disk (set [backup] mirror_dir)"
     }
   ],
   "summary": {
-    "updatedTs": 1798464337672,
+    "updatedTs": 1798465236392,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -122,7 +117,7 @@
       }
     ],
     "daysLeft": 93,
-    "updated": "2026-12-28 18:55",
+    "updated": "2026-12-28 19:10",
     "stats": [
       {
         "k": "posted",
@@ -868,17 +863,17 @@
       "k": "Job backup",
       "v": "last ok 2026-12-27 02:35",
       "level": "amber",
-      "note": "no success for 40 h (expected every 26 h)"
+      "note": "no success for 41 h (expected every 26 h)"
     },
     {
       "k": "Job git_sync",
-      "v": "last ok 2026-12-28 17:05",
-      "level": "red",
-      "note": "last run error: RuntimeError: git commit -q failed (3221225786): "
+      "v": "last ok 2026-12-28 19:05",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-28 18:40",
+      "v": "last ok 2026-12-28 18:55",
       "level": "ok",
       "note": ""
     },
