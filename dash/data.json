@@ -967,7 +967,7 @@
     "needed": 1650,
     "rate": 0.9,
     "projected": 54,
-    "hoursOfData": 482.4
+    "hoursOfData": 482.5
   },
   "best": {
     "top": [
@@ -1027,7 +1027,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1798476939916,
+    "updatedTs": 1798477160138,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -1046,7 +1046,7 @@
       }
     ],
     "daysLeft": 3,
-    "updated": "2026-12-28 22:25",
+    "updated": "2026-12-28 22:29",
     "stats": [
       {
         "k": "posted",
@@ -1071,6 +1071,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-28 22:29",
+        "m": "News reel ready for your OK (6.2/10): Reliance Foundation scholarship ka result aa gaya (expires 01:14)"
+      },
       {
         "t": "2026-12-28 18:37",
         "m": "News reel ready for your OK (6.2/10): Motor Vehicles bill pesh: challan ab licence par (expires 21:12)"
@@ -1226,10 +1230,6 @@
       {
         "t": "2026-12-15 16:20",
         "m": "posted: Claude setup part 2 https://www.instagram.com/reel/Dg92Yf7tnyi/ (reply to SETUP comments with the PDF link until ManyChat is on) @ezcodesnippets"
-      },
-      {
-        "t": "2026-12-15 16:14",
-        "m": "made: Claude setup part 2 (4 steps, real version check), v3 waiting for your OK @ezcodesnippets"
       }
     ],
     "paused": false
@@ -2158,11 +2158,32 @@
       "thumb": "thumbs/20261228-221451.jpg",
       "perf": {},
       "perf_note": "",
-      "review": null,
+      "review": {
+        "parts": {
+          "hook": 1.2,
+          "joke": 1.3,
+          "footage": 1.0,
+          "card": 0.9,
+          "send": 1.8
+        },
+        "why": "Clean 5-beat result card with a real applicant use, but the first second is a static stock classroom with the headline only in the lower third (no big number until 2.6 s); the footage never shows the story (generic PIB recruitment-film students, lessons belief #4) and carries another video's burnt-in Hindi line 'सरकार का क्रांतिकारी / अलग-अलग एजेंसियों' readable under our card at 0.2, 6.4 and 17.7 s; the last beat 'PG walon ko 6 lakh tak' is a restatement of beat 4's shape and applies to only 100 of the 5,100, so the reel ends on its narrowest fact instead of the action; and the on-screen 'how to check' never names the portal, so the one thing lesson #4 says must be on screen is only half there.",
+        "fix": "Make the last beat the action, not the smallest number: replace 'PG walon ko 6 lakh tak' at 14.6 s with the portal line 'scholarships.reliancefoundation.org pe 17-digit number daalo' (keep 2 lakh / 6 lakh merged into one beat at 11.6 s) so the reel ends on the thing an applicant forwards, and crop or cover the PIB subtitle strip at the bottom.",
+        "eyes": {
+          "watch_score": 7.5,
+          "sound_ok": true,
+          "sound_problem": null,
+          "ending": "clean",
+          "one_line": "A clean, highly actionable news update reel with well-timed text callouts, though using generic student stock footage.",
+          "_model": "gemini-3.6-flash"
+        },
+        "send_on_screen": "8.6 s: 'Result email ya application number se' (with 11.6 s 'UG walon ko 2 lakh tak') - the check-it-tonight line one applicant forwards to the roommate who filled the same form; incomplete, the portal is never on screen",
+        "predicted": "<200",
+        "sha1": "5c3db7282a39d7702c6044e962242ada7828dd1b"
+      },
       "trial": false,
       "bank": "",
       "film": false,
-      "hold_reason": "",
+      "hold_reason": "scored 6.2/10 (auto-post needs above 7)",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -2385,7 +2406,7 @@
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "6 calls today · 2 model(s) refused",
+      "v": "7 calls today · 2 model(s) refused",
       "level": "amber",
       "note": "gemini-3.7-flash, gemini-3.8-flash"
     },
@@ -2445,7 +2466,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-28 22:11",
+      "v": "last ok 2026-12-28 22:25",
       "level": "ok",
       "note": ""
     },
