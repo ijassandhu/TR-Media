@@ -967,7 +967,7 @@
     "needed": 1650,
     "rate": 0.9,
     "projected": 54,
-    "hoursOfData": 481.9
+    "hoursOfData": 482.2
   },
   "best": {
     "top": [
@@ -1022,7 +1022,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1798475184798,
+    "updatedTs": 1798476037622,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -1041,7 +1041,7 @@
       }
     ],
     "daysLeft": 3,
-    "updated": "2026-12-28 21:56",
+    "updated": "2026-12-28 22:10",
     "stats": [
       {
         "k": "posted",
@@ -2136,46 +2136,6 @@
       "note": "",
       "verdict": "",
       "error": ""
-    },
-    {
-      "id": "20261228-181241",
-      "kind": "reel",
-      "status": "draft",
-      "n": 0,
-      "not_before": "",
-      "posted": "",
-      "permalink": "",
-      "caption": "motor vehicles bill aaj lok sabha mein pesh: challan par licence pe points, abhi committee ke paas 🛵\naapke naam pe kitne challan pending hain?\n\n#motorvehiclesbill #trafficrules #drivinglicence #gadkari #thodarelatable",
-      "title": "Motor Vehicles bill pesh: challan ab licence par",
-      "media": {
-        "video": "media/20261228-181241.mp4"
-      },
-      "thumb": "thumbs/20261228-181241.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": {
-        "parts": {
-          "hook": 1.4,
-          "joke": 1.2,
-          "footage": 1.0,
-          "card": 0.8,
-          "send": 1.8
-        },
-        "why": "Headline names the story and its turn in the first words ('Motor Vehicles bill pesh: challan ab licence par') and the four beats each add a real fact, but the build deflates: the strongest beat (6.4 s 'limit paar toh licence suspend ya cancel') comes second and the reel ends on the side detail '16 saal wale e-bike', held from 11.6 s to the 15.1 s end over a near-repeat of the 9.4 s shot - a weak last beat, which the beats rule scores down; two of the six frames (3.4 s, 12.4 s) are an out-of-focus helmet blur that shows nothing of the story, so the picture is only ~half real shots (lessons.md belief 4, footage that does not show the story); and the story is tonight's biggest Hindi headline everywhere (lesson 1 / belief 2 BROKEN x1), so our only edge is the honest 'kanoon nahi bana' beat, which is real but is a rule-not-yet-law, thin on anything to do today.",
-        "fix": "Reorder the beats so it ends on the line a rider forwards: ... points judenge -> 16 saal e-bike -> abhi committee ke paas, kanoon nahi bana -> close on 'limit paar toh licence suspend ya cancel' (and replace the two out-of-focus helmet shots at 3.4 s and 12.4 s with real traffic/challan moments from the PIB clip).",
-        "eyes": null,
-        "send_on_screen": "6.4 s - 'limit paar toh licence suspend ya cancel' over the girl on the scooter: the rule a rider sends to his college bike group; backed at 9.4 s by 'abhi committee ke paas, kanoon nahi bana', the line that settles the panic forward",
-        "predicted": "<200",
-        "sha1": "03663170036a8b3513232f2585e816c7231097ce"
-      },
-      "trial": false,
-      "bank": "",
-      "film": false,
-      "hold_reason": "scored 6.2/10 (auto-post needs above 7)",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
     }
   ],
   "asks": [
@@ -2382,7 +2342,7 @@
     },
     {
       "k": "Rights",
-      "v": "12 no permission · 7 licensed · 3 unclear rights · 3 original content",
+      "v": "11 no permission · 7 licensed · 3 unclear rights · 3 original content",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -2414,7 +2374,7 @@
       "k": "Job backup",
       "v": "last ok 2026-12-27 02:35",
       "level": "amber",
-      "note": "no success for 43 h (expected every 26 h)"
+      "note": "no success for 44 h (expected every 26 h)"
     },
     {
       "k": "Job daily",
@@ -2442,7 +2402,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-28 21:32",
+      "v": "last ok 2026-12-28 22:02",
       "level": "ok",
       "note": ""
     },
@@ -2454,7 +2414,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-28 21:40",
+      "v": "last ok 2026-12-28 21:56",
       "level": "ok",
       "note": ""
     },
@@ -3422,13 +3382,13 @@
     },
     "rights": {
       "by_risk": {
-        "high": 15,
+        "high": 14,
         "low": 10
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 12,
+        "NO_PERMISSION": 11,
         "LICENSED": 7
       },
       "missing_provenance": [],
@@ -3436,7 +3396,7 @@
       "waiting_ack": [],
       "acked": 6,
       "policy": "ack",
-      "unlicensed_pending": 1
+      "unlicensed_pending": 0
     },
     "followers": {
       "current": 51,
