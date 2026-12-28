@@ -947,7 +947,7 @@
     "needed": 1650,
     "rate": 0.9,
     "projected": 54,
-    "hoursOfData": 476.2
+    "hoursOfData": 476.4
   },
   "best": {
     "top": [
@@ -996,13 +996,18 @@
       "msg": "News reel waiting for your OK: Jio, Airtel, Vi: network gaya toh validity free. Open Posts > Drafts and tap approve before 18:20. It uses the official clip (clip: Department of Telecommunications): your approve tap is also your rights OK."
     },
     {
+      "level": "amber",
+      "id": "newsdraft-20261228-161135",
+      "msg": "News reel waiting for your OK: HDFC ka soundbox chup ho gaya. Open Posts > Drafts and tap approve before 19:11. It uses the official clip (clip: CyberDost I4C, Digital India, Reserve Bank of India): your approve tap is also your rights OK."
+    },
+    {
       "level": "red",
       "id": "sys-backup",
       "msg": "Backup: no backup in the last 30 h · only one copy, on this PC's disk (set [backup] mirror_dir)"
     }
   ],
   "summary": {
-    "updatedTs": 1798454487499,
+    "updatedTs": 1798455340225,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -1021,7 +1026,7 @@
       }
     ],
     "daysLeft": 3,
-    "updated": "2026-12-28 16:11",
+    "updated": "2026-12-28 16:25",
     "stats": [
       {
         "k": "posted",
@@ -1046,6 +1051,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-28 16:11",
+        "m": "Dashboard check: 1 mismatch(es), Claude will fix: @thoda.relatable: 20261228-161135 (draft) missing on the dashboard"
+      },
       {
         "t": "2026-12-28 15:39",
         "m": "News reel ready for your OK (6.8/10): Jio, Airtel, Vi: network gaya toh validity free (expires 18:20)"
@@ -1201,10 +1210,6 @@
       {
         "t": "2026-12-15 12:41",
         "m": "News reel ready for your OK (7.5/10): Assam cab driver ne ₹300 udhaar leke ticket liya (expires 15:25)"
-      },
-      {
-        "t": "2026-12-14 22:34",
-        "m": "News reel ready for your OK (6.4/10): Salman Khan ki Monster Eid se hat gayi (expires 01:12)"
       }
     ],
     "paused": false
@@ -2156,6 +2161,32 @@
       "note": "",
       "verdict": "",
       "error": ""
+    },
+    {
+      "id": "20261228-161135",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "hdfc ke soundbox aur merchant app down hain, par qr se paisa normal ja raha hai 🔊\naaj aapke mohalle ki dukaan pe soundbox bola ya chup tha?\n\n#hdfcbank #upi #soundbox #digitalpayments #thodarelatable",
+      "title": "HDFC ka soundbox chup ho gaya",
+      "media": {
+        "video": "media/20261228-161135.mp4"
+      },
+      "thumb": "thumbs/20261228-161135.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
     }
   ],
   "asks": [
@@ -2362,7 +2393,7 @@
     },
     {
       "k": "Rights",
-      "v": "12 no permission · 7 licensed · 3 unclear rights · 3 original content",
+      "v": "13 no permission · 7 licensed · 3 unclear rights · 3 original content",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -2370,7 +2401,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "151 queue items, 35972 metric rows checked"
+      "note": "152 queue items, 35972 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -2434,7 +2465,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-28 15:55",
+      "v": "last ok 2026-12-28 16:11",
       "level": "ok",
       "note": ""
     },
@@ -3402,13 +3433,13 @@
     },
     "rights": {
       "by_risk": {
-        "high": 15,
+        "high": 16,
         "low": 10
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 12,
+        "NO_PERMISSION": 13,
         "LICENSED": 7
       },
       "missing_provenance": [],
@@ -3416,7 +3447,7 @@
       "waiting_ack": [],
       "acked": 6,
       "policy": "ack",
-      "unlicensed_pending": 1
+      "unlicensed_pending": 2
     },
     "followers": {
       "current": 51,
