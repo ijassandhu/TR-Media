@@ -576,6 +576,10 @@
       {
         "t": "2026-12-29 19:00",
         "f": 3
+      },
+      {
+        "t": "2026-12-29 20:00",
+        "f": 3
       }
     ],
     "today": 0,
@@ -583,7 +587,7 @@
     "needed": 54,
     "rate": 0.2,
     "projected": 22,
-    "hoursOfData": 352.7
+    "hoursOfData": 352.9
   },
   "best": {
     "top": [
@@ -620,15 +624,9 @@
       }
     }
   },
-  "health": [
-    {
-      "level": "red",
-      "id": "sys-job-sync",
-      "msg": "Job sync: last run error: RuntimeError: git push failed (128): fatal: unable to access 'https://github.com/ijassandh"
-    }
-  ],
+  "health": [],
   "summary": {
-    "updatedTs": 1798557063174,
+    "updatedTs": 1798557941686,
     "followers": 3,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -639,7 +637,7 @@
       }
     ],
     "daysLeft": 92,
-    "updated": "2026-12-29 20:41",
+    "updated": "2026-12-29 20:55",
     "stats": [
       {
         "k": "posted",
@@ -958,7 +956,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "9 queue items, 5470 metric rows checked"
+      "note": "9 queue items, 5510 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -986,7 +984,7 @@
     },
     {
       "k": "Job insights",
-      "v": "last ok 2026-12-29 19:55",
+      "v": "last ok 2026-12-29 20:55",
       "level": "ok",
       "note": ""
     },
@@ -998,9 +996,9 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-29 20:10",
-      "level": "red",
-      "note": "last run error: RuntimeError: git push failed (128): fatal: unable to access 'https://github.com/ijassandh"
+      "v": "last ok 2026-12-29 20:41",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Backup",
@@ -1385,85 +1383,85 @@
       "followers_count": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-29 19:55",
-        "last_ok": "2026-12-29 19:55",
+        "checked": "2026-12-29 20:55",
+        "last_ok": "2026-12-29 20:55",
         "needs": "instagram_basic"
       },
       "reach_by_follow_type": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-29 19:55",
-        "last_ok": "2026-12-29 19:55",
+        "checked": "2026-12-29 20:55",
+        "last_ok": "2026-12-29 20:55",
         "needs": "instagram_manage_insights"
       },
       "views": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-29 19:55",
-        "last_ok": "2026-12-29 19:55",
+        "checked": "2026-12-29 20:55",
+        "last_ok": "2026-12-29 20:55",
         "needs": "instagram_manage_insights"
       },
       "reach": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-29 19:55",
-        "last_ok": "2026-12-29 19:55",
+        "checked": "2026-12-29 20:55",
+        "last_ok": "2026-12-29 20:55",
         "needs": "instagram_manage_insights"
       },
       "likes": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-29 19:55",
-        "last_ok": "2026-12-29 19:55",
+        "checked": "2026-12-29 20:55",
+        "last_ok": "2026-12-29 20:55",
         "needs": "instagram_manage_insights"
       },
       "comments": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-29 19:55",
-        "last_ok": "2026-12-29 19:55",
+        "checked": "2026-12-29 20:55",
+        "last_ok": "2026-12-29 20:55",
         "needs": "instagram_manage_insights"
       },
       "shares": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-29 19:55",
-        "last_ok": "2026-12-29 19:55",
+        "checked": "2026-12-29 20:55",
+        "last_ok": "2026-12-29 20:55",
         "needs": "instagram_manage_insights"
       },
       "saved": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-29 19:55",
-        "last_ok": "2026-12-29 19:55",
+        "checked": "2026-12-29 20:55",
+        "last_ok": "2026-12-29 20:55",
         "needs": "instagram_manage_insights"
       },
       "total_interactions": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-29 19:55",
-        "last_ok": "2026-12-29 19:55",
+        "checked": "2026-12-29 20:55",
+        "last_ok": "2026-12-29 20:55",
         "needs": "instagram_manage_insights"
       },
       "ig_reels_avg_watch_time": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-29 19:55",
-        "last_ok": "2026-12-29 19:55",
+        "checked": "2026-12-29 20:55",
+        "last_ok": "2026-12-29 20:55",
         "needs": "instagram_manage_insights"
       },
       "ig_reels_video_view_total_time": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-29 19:55",
-        "last_ok": "2026-12-29 19:55",
+        "checked": "2026-12-29 20:55",
+        "last_ok": "2026-12-29 20:55",
         "needs": "instagram_manage_insights"
       },
       "reels_skip_rate": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-29 19:55",
-        "last_ok": "2026-12-29 19:55",
+        "checked": "2026-12-29 20:55",
+        "last_ok": "2026-12-29 20:55",
         "needs": "instagram_manage_insights"
       }
     },
@@ -1719,10 +1717,10 @@
     },
     "followers": {
       "current": 3,
-      "at": "2026-12-29 19:55",
+      "at": "2026-12-29 20:55",
       "goal": 5000,
       "goal_by": "2027-03-31",
-      "history_days": 14.6,
+      "history_days": 14.7,
       "net_1d": 0,
       "net_7d": 0,
       "net_30d": null,
