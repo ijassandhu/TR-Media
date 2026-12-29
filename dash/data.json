@@ -999,7 +999,7 @@
     "needed": 2474,
     "rate": 0.9,
     "projected": 53,
-    "hoursOfData": 502.2
+    "hoursOfData": 502.4
   },
   "best": {
     "top": [
@@ -1046,10 +1046,15 @@
       "level": "amber",
       "id": "newsdraft-20261229-153305",
       "msg": "News reel waiting for your OK: JEE Main ka exam centre kab pata chalega. Open Posts > Drafts and tap approve before 18:33. It uses the official clip (clip: PIB India): your approve tap is also your rights OK."
+    },
+    {
+      "level": "amber",
+      "id": "newsdraft-20261229-181529",
+      "msg": "News reel waiting for your OK: scholarship form bharne ki date badh gayi. Open Posts > Drafts and tap approve before 21:15. It uses the official clip (clip: MyGov India, Digital India, Digital India): your approve tap is also your rights OK."
     }
   ],
   "summary": {
-    "updatedTs": 1798548036735,
+    "updatedTs": 1798548944696,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -1068,7 +1073,7 @@
       }
     ],
     "daysLeft": 2,
-    "updated": "2026-12-29 18:10",
+    "updated": "2026-12-29 18:25",
     "stats": [
       {
         "k": "posted",
@@ -2210,6 +2215,32 @@
       "note": "",
       "verdict": "",
       "error": ""
+    },
+    {
+      "id": "20261229-181529",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "nsp ke central scholarship ka form bharne ki last date 31 december hai 🎓\naapka form bhar gaya ya abhi tak pending hai?\n\n#scholarship #nsp #students #collegelife #thodarelatable",
+      "title": "scholarship form bharne ki date badh gayi",
+      "media": {
+        "video": "media/20261229-181529.mp4"
+      },
+      "thumb": "thumbs/20261229-181529.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
     }
   ],
   "asks": [
@@ -2416,7 +2447,7 @@
     },
     {
       "k": "Rights",
-      "v": "12 no permission · 7 licensed · 3 unclear rights · 3 original content",
+      "v": "13 no permission · 7 licensed · 3 unclear rights · 3 original content",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -2424,11 +2455,11 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "155 queue items, 39318 metric rows checked"
+      "note": "156 queue items, 39318 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "8 calls today · 2 model(s) refused",
+      "v": "9 calls today · 2 model(s) refused",
       "level": "amber",
       "note": "gemini-3.8-flash, gemini-3.7-flash"
     },
@@ -2488,7 +2519,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-29 17:55",
+      "v": "last ok 2026-12-29 18:10",
       "level": "ok",
       "note": ""
     },
@@ -3456,13 +3487,13 @@
     },
     "rights": {
       "by_risk": {
-        "high": 15,
+        "high": 16,
         "low": 10
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 12,
+        "NO_PERMISSION": 13,
         "LICENSED": 7
       },
       "missing_provenance": [],
@@ -3470,7 +3501,7 @@
       "waiting_ack": [],
       "acked": 6,
       "policy": "ack",
-      "unlicensed_pending": 1
+      "unlicensed_pending": 2
     },
     "followers": {
       "current": 51,
