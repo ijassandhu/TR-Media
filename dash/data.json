@@ -1027,7 +1027,7 @@
     "needed": 4949,
     "rate": 0.8,
     "projected": 52,
-    "hoursOfData": 510.9
+    "hoursOfData": 511.1
   },
   "best": {
     "top": [
@@ -1071,7 +1071,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1798579535261,
+    "updatedTs": 1798580022159,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -1090,7 +1090,7 @@
       }
     ],
     "daysLeft": 1,
-    "updated": "2026-12-30 02:55",
+    "updated": "2026-12-30 03:03",
     "stats": [
       {
         "k": "posted",
@@ -1098,7 +1098,7 @@
       },
       {
         "k": "scheduled",
-        "v": 0
+        "v": 7
       },
       {
         "k": "deleted",
@@ -1106,7 +1106,7 @@
       },
       {
         "k": "next post",
-        "v": "-",
+        "v": "2026-12-30 13:00",
         "time": true
       },
       {
@@ -1453,6 +1453,32 @@
       "error": ""
     },
     {
+      "id": "20261209-150324",
+      "kind": "reel",
+      "status": "approved",
+      "n": 0,
+      "not_before": "2026-12-31 22:30",
+      "posted": "",
+      "permalink": "",
+      "caption": "avengers doomsday aa rahi hai, picture abhi baaki hai 🍿\ntag that marvel friend who cried in endgame\n\n#avengersdoomsday #marvelindia #bollywoodmemes #desimemes #thodarelatable",
+      "title": "Om Shanti Om",
+      "media": {
+        "video": "media/20261209-150324.mp4"
+      },
+      "thumb": "thumbs/20261209-150324.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": true,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
       "id": "20261209-150453",
       "kind": "reel",
       "status": "posted",
@@ -1480,6 +1506,56 @@
       "error": ""
     },
     {
+      "id": "20261209-161259",
+      "kind": "reel",
+      "status": "approved",
+      "n": 0,
+      "not_before": "2027-01-01 11:00",
+      "posted": "",
+      "permalink": "",
+      "caption": "sardi ki subah razai kheenchi toh andar ka singham jaag gaya 🥶\nus dost ko bhejo jo 7 baje uthne pe bhi yahi look deta hai\n\n#singham #bollywoodmemes #wintermemes #hindimemes #thodarelatable",
+      "title": "Singham",
+      "media": {
+        "video": "media/20261209-161259.mp4"
+      },
+      "thumb": "thumbs/20261209-161259.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": true,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-161301",
+      "kind": "reel",
+      "status": "approved",
+      "n": 0,
+      "not_before": "2026-12-31 13:00",
+      "posted": "",
+      "permalink": "",
+      "caption": "ipl auction ke baad har fan ka baazigar mode 😌\ngroup mein yeh line sabse pehle kaun bolega?\n\n#iplauction #baazigar #cricketmemes #desimemes #thodarelatable",
+      "title": "Baazigar",
+      "media": {},
+      "thumb": "thumbs/20261209-161301.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": true,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
       "id": "20261209-165355",
       "kind": "reel",
       "status": "posted",
@@ -1497,6 +1573,114 @@
       },
       "perf_note": "no insights permission",
       "review": null,
+      "trial": false,
+      "bank": "",
+      "film": true,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-165357",
+      "kind": "reel",
+      "status": "approved",
+      "n": 0,
+      "not_before": "2027-01-01 22:30",
+      "posted": "",
+      "permalink": "",
+      "caption": "na date, na plan, phir bhi main apni favourite hoon ✨\nus dost ko bhejo jo khud ki favourite hai\n\n#jabwemet #newyearmemes #singlememes #bollywoodmemes #thodarelatable",
+      "title": "Jab We Met",
+      "media": {},
+      "thumb": "thumbs/20261209-165357.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": true,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-180454",
+      "kind": "reel",
+      "status": "approved",
+      "n": 0,
+      "not_before": "2026-12-30 13:00",
+      "posted": "",
+      "permalink": "",
+      "caption": "boss ke saamne confidence ka yahi haal hota hai 😭\nking ke liye leave mili ya abhi bhi \"personal reason\" likh rahe ho?\n\n#chennaiexpress #srk #officememes #desimemes #thodarelatable",
+      "title": "Chennai Express",
+      "media": {},
+      "thumb": "thumbs/20261209-180454.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": true,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-182208",
+      "kind": "reel",
+      "status": "approved",
+      "n": 0,
+      "not_before": "2026-12-30 22:30",
+      "posted": "",
+      "permalink": "",
+      "caption": "dil chahta hai wala goa pact, aur hamara goa abhi bhi group chat mein hai 🥲\ntumhare group ka goa plan kis saal se pending hai?\n\n#dilchahtahai #goaplan #collegefriends #desimemes #thodarelatable",
+      "title": "Dil Chahta Hai",
+      "media": {},
+      "thumb": "thumbs/20261209-182208.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": true,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
+    },
+    {
+      "id": "20261209-182209",
+      "kind": "reel",
+      "status": "approved",
+      "n": 0,
+      "not_before": "2026-12-31 19:30",
+      "posted": "",
+      "permalink": "",
+      "caption": "6 baje ke baad boss ki awaaz bhi stree jaisi lagti hai, palat ke mat dekhna 🏃\nye us dost ko bhejo jo 5:59 pe laptop band kar deta hai\n\n#stree #officememes #corporatememes #desimemes #thodarelatable",
+      "title": "Stree",
+      "media": {
+        "video": "media/20261209-182209.mp4"
+      },
+      "thumb": "thumbs/20261209-182209.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": {
+        "parts": {
+          "hook": 1.3,
+          "joke": 1.5,
+          "footage": 1.7,
+          "card": 0.8,
+          "send": 0.4
+        },
+        "why": "the stree 'peeche se pukare / palat ke mat dekhna' line fits the bar mechanically and the scene is clean, but boss-leaving-office-at-6 is the most reused pairing for this exact dialogue and is the same office/boss lane the owner rejected twice today, and the caption's second line is a 'ye us dost ko bhejo' send-ask instead of the required plain question line",
+        "fix": "keep the scene and swap the bar to a specific, less-worn caller with the same called-from-behind mechanic (e.g. 'mummy ne pura naam leke bulaya toh:'), and replace the caption's send-ask with one plain lowercase question"
+      },
       "trial": false,
       "bank": "",
       "film": true,
@@ -2424,6 +2608,15 @@
       "input": null,
       "prefill": "trust all",
       "done": false
+    },
+    {
+      "id": "rights-20261230-0303",
+      "title": "Rights OK for 4 third-party post(s)?",
+      "body": "These clips are third-party film scenes with no written permission (official uploads are not a licence). Your rule: each one publishes only after you OK it. Reply approve to OK every post listed (recorded per post), or hold to keep them all back. Posts: 20261209-161259: aaj sirf soyenge, resolution kal se 😴 (NO_PERMISSION, 2027-01-01 11:00) | 20261209-161301: 2026 ne servicing kar di, par hum abhi bhi yahin h (NO_PERMISSION, 2026-12-31 13:00) | 20261209-165357: no glow up, no gym, same me ✨ (NO_PERMISSION, 2027-01-01 22:30) | 20261209-182208: is saal bhi goa sirf group chat tak gaya 🥲 (NO_PERMISSION, 2026-12-30 22:30)",
+      "button": "Answer",
+      "input": "approve or hold",
+      "prefill": null,
+      "done": false
     }
   ],
   "decisions": {},
@@ -2436,21 +2629,21 @@
     },
     {
       "k": "Publishing",
-      "v": "0 scheduled · 25 posted",
+      "v": "7 scheduled · 25 posted",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Review scores stored",
-      "v": "19 of 24",
+      "v": "20 of 31",
       "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
     {
       "k": "Rights",
-      "v": "11 no permission · 8 licensed · 3 unclear rights · 3 original content",
-      "level": "info",
-      "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
+      "v": "18 no permission · 8 licensed · 3 unclear rights · 3 original content",
+      "level": "amber",
+      "note": "4 scheduled post(s) wait for your rights tap (card in Needs you). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
     {
       "k": "Data checks",
@@ -2520,7 +2713,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-30 02:54",
+      "v": "last ok 2026-12-30 02:55",
       "level": "ok",
       "note": ""
     },
@@ -3488,21 +3681,26 @@
     },
     "rights": {
       "by_risk": {
-        "high": 14,
+        "high": 21,
         "low": 11
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 11,
+        "NO_PERMISSION": 18,
         "LICENSED": 8
       },
       "missing_provenance": [],
       "expired": [],
-      "waiting_ack": [],
+      "waiting_ack": [
+        "20261209-161259",
+        "20261209-161301",
+        "20261209-165357",
+        "20261209-182208"
+      ],
       "acked": 6,
       "policy": "ack",
-      "unlicensed_pending": 0
+      "unlicensed_pending": 7
     },
     "followers": {
       "current": 51,
