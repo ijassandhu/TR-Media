@@ -599,7 +599,7 @@
     "needed": 55,
     "rate": 0.2,
     "projected": 21,
-    "hoursOfData": 356.9
+    "hoursOfData": 357.2
   },
   "best": {
     "top": [
@@ -636,9 +636,15 @@
       }
     }
   },
-  "health": [],
+  "health": [
+    {
+      "level": "red",
+      "id": "sys-job-git_sync",
+      "msg": "Job git_sync: last run error: RuntimeError: git diff --cached failed (3221225786): "
+    }
+  ],
   "summary": {
-    "updatedTs": 1798572341213,
+    "updatedTs": 1798573235965,
     "followers": 3,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -649,7 +655,7 @@
       }
     ],
     "daysLeft": 91,
-    "updated": "2026-12-30 00:55",
+    "updated": "2026-12-30 01:10",
     "stats": [
       {
         "k": "posted",
@@ -991,8 +997,8 @@
     {
       "k": "Job git_sync",
       "v": "last ok 2026-12-30 00:05",
-      "level": "ok",
-      "note": ""
+      "level": "red",
+      "note": "last run error: RuntimeError: git diff --cached failed (3221225786): "
     },
     {
       "k": "Job insights",
@@ -1008,7 +1014,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-30 00:40",
+      "v": "last ok 2026-12-30 00:55",
       "level": "ok",
       "note": ""
     },
