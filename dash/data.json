@@ -1007,7 +1007,7 @@
     "needed": 2474,
     "rate": 0.9,
     "projected": 53,
-    "hoursOfData": 505.2
+    "hoursOfData": 505.4
   },
   "best": {
     "top": [
@@ -1049,15 +1049,9 @@
       }
     }
   },
-  "health": [
-    {
-      "level": "amber",
-      "id": "newsdraft-20261229-181529",
-      "msg": "News reel waiting for your OK: form bharne ke sirf 2 din bache. Open Posts > Drafts and tap approve before 21:15. It uses the official clip (clip: MyGov India, Digital India, Digital India): your approve tap is also your rights OK."
-    }
-  ],
+  "health": [],
   "summary": {
-    "updatedTs": 1798558842675,
+    "updatedTs": 1798559744115,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -1076,7 +1070,7 @@
       }
     ],
     "daysLeft": 2,
-    "updated": "2026-12-29 21:10",
+    "updated": "2026-12-29 21:25",
     "stats": [
       {
         "k": "posted",
@@ -2541,7 +2535,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-29 20:55",
+      "v": "last ok 2026-12-29 21:10",
       "level": "ok",
       "note": ""
     },
@@ -2627,20 +2621,20 @@
       "k": "Repetition / fatigue",
       "v": "5 warning(s)",
       "level": "amber",
-      "note": "10 of the last/next 10 posts are category = news (cap 50%); 7 of the last/next 10 posts are hook_type = news_number (cap 60%)"
+      "note": "10 of the last/next 10 posts are category = news (cap 50%); 8 of the last/next 10 posts are hook_type = news_number (cap 60%)"
     },
     {
       "k": "AI review calibration",
       "level": "info",
-      "v": "2 of your scores · 84 judge scores",
+      "v": "2 of your scores · 87 judge scores",
       "note": "needs 5 posts with both a judge score and your score (has 0)"
     }
   ],
   "intel": {
-    "at": "2026-12-29 15:11",
+    "at": "2026-12-29 21:25",
     "metric": "views",
     "baseline": 118.0,
-    "posted": 24,
+    "posted": 25,
     "comparable": 3,
     "strategy": [
       "Not enough comparable posts for strategy claims (3 of 10 needed). Keep the format mix steady and make sure every post gets numbers (insights permission or logs)."
@@ -3084,17 +3078,17 @@
           "kind": "REPETITION",
           "dimension": "hook_type",
           "value": "news_number",
-          "share": 0.7,
+          "share": 0.8,
           "n": 10,
-          "msg": "7 of the last/next 10 posts are hook_type = news_number (cap 60%)"
+          "msg": "8 of the last/next 10 posts are hook_type = news_number (cap 60%)"
         },
         {
           "kind": "REPETITION",
           "dimension": "humour_type",
           "value": "none",
-          "share": 0.78,
+          "share": 0.89,
           "n": 9,
-          "msg": "7 of the last/next 9 posts are humour_type = none (cap 60%)"
+          "msg": "8 of the last/next 9 posts are humour_type = none (cap 60%)"
         },
         {
           "kind": "REPETITION",
@@ -3109,8 +3103,8 @@
           "dimension": "audio",
           "value": "original",
           "share": 1.0,
-          "n": 6,
-          "msg": "6 of the last/next 6 posts are audio = original (cap 80%)"
+          "n": 5,
+          "msg": "5 of the last/next 5 posts are audio = original (cap 80%)"
         }
       ],
       "performance": [],
@@ -3261,7 +3255,7 @@
       }
     },
     "calibration": {
-      "reviewed": 84,
+      "reviewed": 87,
       "human_scored": 2,
       "reviewers": {
         "judge": {
@@ -3304,7 +3298,7 @@
       "judge_verdicts": {
         "SHIP": 10,
         "REVISE": 2,
-        "n": 84
+        "n": 87
       },
       "shipped_underperform": "needs 5 measured SHIP posts (has 0)",
       "rejected_note": "Posts you rejected are never published, so whether they would have done well cannot be measured.",
@@ -3327,7 +3321,7 @@
         "note": "rates from 5 decisions (has 0)"
       },
       "judge_rates": {
-        "ship": 0.12,
+        "ship": 0.11,
         "revise": 0.02
       },
       "ai_vs_you": {
