@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29 15:40",
-  "updatedTs": 1798539050307,
+  "updated": "2026-12-29 15:55",
+  "updatedTs": 1798539945676,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -64,7 +64,7 @@
         },
         {
           "k": "scheduled",
-          "v": 13
+          "v": 14
         },
         {
           "k": "deleted",
@@ -82,12 +82,12 @@
       ],
       "paused": false,
       "red": 0,
-      "amber": 13,
+      "amber": 14,
       "needs": 9,
       "login": false,
       "last": {
-        "t": "2026-12-29 15:32",
-        "m": "Today's lyric reel is ready: Aadat (Use audio from 0:47); 2 line(s) need your check"
+        "t": "2026-12-29 15:47",
+        "m": "Song list low (2 left): Claude runs song-scout to refill it"
       }
     },
     {
