@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29 20:10",
-  "updatedTs": 1798555236162,
+  "updated": "2026-12-29 20:16",
+  "updatedTs": 1798555572519,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -20,7 +20,7 @@
         },
         {
           "k": "scheduled",
-          "v": 0
+          "v": 1
         },
         {
           "k": "deleted",
@@ -28,7 +28,7 @@
         },
         {
           "k": "next post",
-          "v": "-",
+          "v": "2026-12-29 20:36",
           "time": true
         },
         {
@@ -42,8 +42,8 @@
       "needs": 8,
       "login": true,
       "last": {
-        "t": "2026-12-29 18:31",
-        "m": "News reel ready for your OK (6.5/10): scholarship form bharne ki date badh gayi (expires 21:15)"
+        "t": "2026-12-29 20:16",
+        "m": "News reel: Mumbai local 31 ki raat kab tak chalegi (posts 20:36)"
       }
     },
     {
