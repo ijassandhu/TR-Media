@@ -572,6 +572,10 @@
       {
         "t": "2026-12-29 17:00",
         "f": 3
+      },
+      {
+        "t": "2026-12-29 19:00",
+        "f": 3
       }
     ],
     "today": 0,
@@ -579,7 +583,7 @@
     "needed": 54,
     "rate": 0.2,
     "projected": 22,
-    "hoursOfData": 351.7
+    "hoursOfData": 351.9
   },
   "best": {
     "top": [
@@ -616,20 +620,9 @@
       }
     }
   },
-  "health": [
-    {
-      "level": "amber",
-      "id": "ezcodesnippets-insights",
-      "msg": "Couldn't read Instagram numbers on the last try (token or network)."
-    },
-    {
-      "level": "red",
-      "id": "sys-job-insights",
-      "msg": "Job insights: last run error: URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
-    }
-  ],
+  "health": [],
   "summary": {
-    "updatedTs": 1798553462418,
+    "updatedTs": 1798554346798,
     "followers": 3,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -640,7 +633,7 @@
       }
     ],
     "daysLeft": 92,
-    "updated": "2026-12-29 19:41",
+    "updated": "2026-12-29 19:55",
     "stats": [
       {
         "k": "posted",
@@ -959,7 +952,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "9 queue items, 5430 metric rows checked"
+      "note": "9 queue items, 5470 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -987,9 +980,9 @@
     },
     {
       "k": "Job insights",
-      "v": "last ok 2026-12-29 17:41",
-      "level": "red",
-      "note": "last run error: URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+      "v": "last ok 2026-12-29 19:55",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Job post_due",
@@ -999,7 +992,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-29 19:25",
+      "v": "last ok 2026-12-29 19:41",
       "level": "ok",
       "note": ""
     },
@@ -1386,85 +1379,85 @@
       "followers_count": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-29 17:41",
-        "last_ok": "2026-12-29 17:41",
+        "checked": "2026-12-29 19:55",
+        "last_ok": "2026-12-29 19:55",
         "needs": "instagram_basic"
       },
       "reach_by_follow_type": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-29 17:41",
-        "last_ok": "2026-12-29 17:41",
+        "checked": "2026-12-29 19:55",
+        "last_ok": "2026-12-29 19:55",
         "needs": "instagram_manage_insights"
       },
       "views": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-29 17:41",
-        "last_ok": "2026-12-29 17:41",
+        "checked": "2026-12-29 19:55",
+        "last_ok": "2026-12-29 19:55",
         "needs": "instagram_manage_insights"
       },
       "reach": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-29 17:41",
-        "last_ok": "2026-12-29 17:41",
+        "checked": "2026-12-29 19:55",
+        "last_ok": "2026-12-29 19:55",
         "needs": "instagram_manage_insights"
       },
       "likes": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-29 17:41",
-        "last_ok": "2026-12-29 17:41",
+        "checked": "2026-12-29 19:55",
+        "last_ok": "2026-12-29 19:55",
         "needs": "instagram_manage_insights"
       },
       "comments": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-29 17:41",
-        "last_ok": "2026-12-29 17:41",
+        "checked": "2026-12-29 19:55",
+        "last_ok": "2026-12-29 19:55",
         "needs": "instagram_manage_insights"
       },
       "shares": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-29 17:41",
-        "last_ok": "2026-12-29 17:41",
+        "checked": "2026-12-29 19:55",
+        "last_ok": "2026-12-29 19:55",
         "needs": "instagram_manage_insights"
       },
       "saved": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-29 17:41",
-        "last_ok": "2026-12-29 17:41",
+        "checked": "2026-12-29 19:55",
+        "last_ok": "2026-12-29 19:55",
         "needs": "instagram_manage_insights"
       },
       "total_interactions": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-29 17:41",
-        "last_ok": "2026-12-29 17:41",
+        "checked": "2026-12-29 19:55",
+        "last_ok": "2026-12-29 19:55",
         "needs": "instagram_manage_insights"
       },
       "ig_reels_avg_watch_time": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-29 17:41",
-        "last_ok": "2026-12-29 17:41",
+        "checked": "2026-12-29 19:55",
+        "last_ok": "2026-12-29 19:55",
         "needs": "instagram_manage_insights"
       },
       "ig_reels_video_view_total_time": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-29 17:41",
-        "last_ok": "2026-12-29 17:41",
+        "checked": "2026-12-29 19:55",
+        "last_ok": "2026-12-29 19:55",
         "needs": "instagram_manage_insights"
       },
       "reels_skip_rate": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2026-12-29 17:41",
-        "last_ok": "2026-12-29 17:41",
+        "checked": "2026-12-29 19:55",
+        "last_ok": "2026-12-29 19:55",
         "needs": "instagram_manage_insights"
       }
     },
@@ -1536,7 +1529,7 @@
       }
     },
     "next10": {
-      "at": "2026-12-29 18:55",
+      "at": "2026-12-29 19:55",
       "objective": "goal follows; per post not set; measuring views as a stand-in (the others are not available yet)",
       "objective_configured": false,
       "metric": "views",
@@ -1720,10 +1713,10 @@
     },
     "followers": {
       "current": 3,
-      "at": "2026-12-29 17:41",
+      "at": "2026-12-29 19:55",
       "goal": 5000,
       "goal_by": "2027-03-31",
-      "history_days": 14.5,
+      "history_days": 14.6,
       "net_1d": 0,
       "net_7d": 0,
       "net_30d": null,
