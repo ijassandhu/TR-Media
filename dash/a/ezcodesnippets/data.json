@@ -591,7 +591,7 @@
     "needed": 54,
     "rate": 0.2,
     "projected": 22,
-    "hoursOfData": 354.2
+    "hoursOfData": 354.4
   },
   "best": {
     "top": [
@@ -630,7 +630,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1798562436437,
+    "updatedTs": 1798563340974,
     "followers": 3,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -641,7 +641,7 @@
       }
     ],
     "daysLeft": 92,
-    "updated": "2026-12-29 22:10",
+    "updated": "2026-12-29 22:25",
     "stats": [
       {
         "k": "posted",
@@ -1000,7 +1000,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-29 21:56",
+      "v": "last ok 2026-12-29 22:10",
       "level": "ok",
       "note": ""
     },
@@ -1537,7 +1537,7 @@
       }
     },
     "next10": {
-      "at": "2026-12-29 21:10",
+      "at": "2026-12-29 22:25",
       "objective": "goal follows; per post not set; measuring views as a stand-in (the others are not available yet)",
       "objective_configured": false,
       "metric": "views",
@@ -1553,7 +1553,7 @@
       "slots": [
         {
           "n": 1,
-          "slot": "2026-12-29 22:30",
+          "slot": "2026-12-30 13:00",
           "kind": "explore",
           "category": "bollywood",
           "topic": null,
@@ -1568,7 +1568,7 @@
         },
         {
           "n": 2,
-          "slot": "2026-12-30 13:00",
+          "slot": "2026-12-30 19:30",
           "kind": "explore",
           "category": "college",
           "topic": null,
@@ -1583,7 +1583,7 @@
         },
         {
           "n": 3,
-          "slot": "2026-12-30 19:30",
+          "slot": "2026-12-30 22:30",
           "kind": "explore",
           "category": "cricket",
           "topic": null,
@@ -1598,7 +1598,7 @@
         },
         {
           "n": 4,
-          "slot": "2026-12-30 22:30",
+          "slot": "2026-12-31 13:00",
           "kind": "explore",
           "category": "everyday",
           "topic": null,
@@ -1613,7 +1613,7 @@
         },
         {
           "n": 5,
-          "slot": "2026-12-31 13:00",
+          "slot": "2026-12-31 19:30",
           "kind": "explore",
           "category": "family",
           "topic": null,
@@ -1628,7 +1628,7 @@
         },
         {
           "n": 6,
-          "slot": "2026-12-31 19:30",
+          "slot": "2026-12-31 22:30",
           "kind": "explore",
           "category": "festival",
           "topic": null,
@@ -1643,7 +1643,7 @@
         },
         {
           "n": 7,
-          "slot": "2026-12-31 22:30",
+          "slot": "2027-01-01 13:00",
           "kind": "explore",
           "category": "food",
           "topic": null,
@@ -1658,7 +1658,7 @@
         },
         {
           "n": 8,
-          "slot": "2027-01-01 13:00",
+          "slot": "2027-01-01 19:30",
           "kind": "explore",
           "category": "friends",
           "topic": null,
@@ -1673,7 +1673,7 @@
         },
         {
           "n": 9,
-          "slot": "2027-01-01 19:30",
+          "slot": "2027-01-01 22:30",
           "kind": "explore",
           "category": "money",
           "topic": null,
@@ -1688,7 +1688,7 @@
         },
         {
           "n": 10,
-          "slot": "2027-01-01 22:30",
+          "slot": "2027-01-02 13:00",
           "kind": "explore",
           "category": "motivation",
           "topic": null,
