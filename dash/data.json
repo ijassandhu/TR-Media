@@ -1031,7 +1031,7 @@
     "needed": 4949,
     "rate": 0.8,
     "projected": 52,
-    "hoursOfData": 511.7
+    "hoursOfData": 511.8
   },
   "best": {
     "top": [
@@ -1086,7 +1086,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1798582394160,
+    "updatedTs": 1798582789743,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -1105,7 +1105,7 @@
       }
     ],
     "daysLeft": 1,
-    "updated": "2026-12-30 03:43",
+    "updated": "2026-12-30 03:49",
     "stats": [
       {
         "k": "posted",
@@ -1113,7 +1113,7 @@
       },
       {
         "k": "scheduled",
-        "v": 8
+        "v": 7
       },
       {
         "k": "deleted",
@@ -1483,7 +1483,10 @@
       "thumb": "thumbs/20261209-150324.jpg",
       "perf": {},
       "perf_note": "",
-      "review": null,
+      "review": {
+        "why": "week-test rescore 4 (2026-12-30): forwardable 31st-night greeting on this week's mood; most-used New Year line, weak why-ours; end glitch + early payoff subtitle fixed after the score",
+        "predicted": "<200"
+      },
       "trial": false,
       "bank": "",
       "film": true,
@@ -1514,32 +1517,6 @@
       "trial": false,
       "bank": "",
       "film": false,
-      "hold_reason": "",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
-    },
-    {
-      "id": "20261209-161259",
-      "kind": "reel",
-      "status": "approved",
-      "n": 0,
-      "not_before": "2027-01-01 11:00",
-      "posted": "",
-      "permalink": "",
-      "caption": "7 baje ka 'happy new year' call, mafi nahi milegi 😤\nghar mein sabse pehle kaun uthata hai?\n\n#singham #newyear2027 #ajaydevgn #bollywoodmemes #thodarelatable",
-      "title": "Singham",
-      "media": {
-        "video": "media/20261209-161259.mp4"
-      },
-      "thumb": "thumbs/20261209-161259.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": null,
-      "trial": false,
-      "bank": "",
-      "film": true,
       "hold_reason": "",
       "deleted": "",
       "note": "",
@@ -2694,21 +2671,21 @@
     },
     {
       "k": "Publishing",
-      "v": "8 scheduled · 25 posted",
+      "v": "7 scheduled · 25 posted",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Review scores stored",
-      "v": "24 of 32",
+      "v": "25 of 31",
       "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
     {
       "k": "Rights",
-      "v": "18 no permission · 8 licensed · 4 original content · 3 unclear rights",
+      "v": "17 no permission · 8 licensed · 4 original content · 3 unclear rights",
       "level": "amber",
-      "note": "4 scheduled post(s) wait for your rights tap (card in Needs you). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
+      "note": "3 scheduled post(s) wait for your rights tap (card in Needs you). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
     {
       "k": "Data checks",
@@ -2778,7 +2755,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-30 03:40",
+      "v": "last ok 2026-12-30 03:43",
       "level": "ok",
       "note": ""
     },
@@ -3722,26 +3699,25 @@
     },
     "rights": {
       "by_risk": {
-        "high": 21,
+        "high": 20,
         "low": 12
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 4,
-        "NO_PERMISSION": 18,
+        "NO_PERMISSION": 17,
         "LICENSED": 8
       },
       "missing_provenance": [],
       "expired": [],
       "waiting_ack": [
-        "20261209-161259",
         "20261209-161301",
         "20261209-165357",
         "20261209-182208"
       ],
       "acked": 6,
       "policy": "ack",
-      "unlicensed_pending": 7
+      "unlicensed_pending": 6
     },
     "followers": {
       "current": 51,
