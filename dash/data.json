@@ -1031,7 +1031,7 @@
     "needed": 4949,
     "rate": 0.8,
     "projected": 52,
-    "hoursOfData": 511.9
+    "hoursOfData": 512.0
   },
   "best": {
     "top": [
@@ -1075,18 +1075,13 @@
   },
   "health": [
     {
-      "level": "amber",
-      "id": "norev-20261230-030526",
-      "msg": "No stored review score: 20261230-030526 (postmeta.py review)"
-    },
-    {
       "level": "red",
       "id": "sys-job-git_sync",
       "msg": "Job git_sync: last run error: RuntimeError: git commit -q failed (3221225786): "
     }
   ],
   "summary": {
-    "updatedTs": 1798583137028,
+    "updatedTs": 1798583323661,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -1105,7 +1100,7 @@
       }
     ],
     "daysLeft": 1,
-    "updated": "2026-12-30 03:55",
+    "updated": "2026-12-30 03:58",
     "stats": [
       {
         "k": "posted",
@@ -1113,7 +1108,7 @@
       },
       {
         "k": "scheduled",
-        "v": 7
+        "v": 6
       },
       {
         "k": "deleted",
@@ -2433,32 +2428,6 @@
       "note": "",
       "verdict": "",
       "error": ""
-    },
-    {
-      "id": "20261230-030526",
-      "kind": "reel",
-      "status": "approved",
-      "n": 0,
-      "not_before": "2026-12-30 16:30",
-      "posted": "",
-      "permalink": "",
-      "caption": "goa ka traffic kisi ko nahi chhodta 🛵\nnew year pe goa jaa rahe ho?\n\n#arijitsingh #goatraffic #newyear2027 #goa #thodarelatable",
-      "title": "",
-      "media": {
-        "video": "media/20261230-030526.mp4"
-      },
-      "thumb": "thumbs/20261230-030526.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": null,
-      "trial": false,
-      "bank": "",
-      "film": false,
-      "hold_reason": "",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
     }
   ],
   "asks": [
@@ -2671,19 +2640,19 @@
     },
     {
       "k": "Publishing",
-      "v": "7 scheduled · 25 posted",
+      "v": "6 scheduled · 25 posted",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Review scores stored",
-      "v": "25 of 31",
+      "v": "25 of 30",
       "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
     {
       "k": "Rights",
-      "v": "17 no permission · 8 licensed · 4 original content · 3 unclear rights",
+      "v": "17 no permission · 8 licensed · 3 unclear rights · 3 original content",
       "level": "amber",
       "note": "3 scheduled post(s) wait for your rights tap (card in Needs you). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -2755,7 +2724,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-30 03:49",
+      "v": "last ok 2026-12-30 03:55",
       "level": "ok",
       "note": ""
     },
@@ -3700,11 +3669,11 @@
     "rights": {
       "by_risk": {
         "high": 20,
-        "low": 12
+        "low": 11
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
-        "ORIGINAL_CONTENT": 4,
+        "ORIGINAL_CONTENT": 3,
         "NO_PERMISSION": 17,
         "LICENSED": 8
       },
