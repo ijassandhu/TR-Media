@@ -1027,7 +1027,7 @@
     "needed": 4949,
     "rate": 0.8,
     "projected": 52,
-    "hoursOfData": 511.4
+    "hoursOfData": 511.5
   },
   "best": {
     "top": [
@@ -1082,7 +1082,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1798581356835,
+    "updatedTs": 1798581558137,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -1101,7 +1101,7 @@
       }
     ],
     "daysLeft": 1,
-    "updated": "2026-12-30 03:25",
+    "updated": "2026-12-30 03:29",
     "stats": [
       {
         "k": "posted",
@@ -1471,7 +1471,7 @@
       "not_before": "2026-12-31 22:30",
       "posted": "",
       "permalink": "",
-      "caption": "avengers doomsday aa rahi hai, picture abhi baaki hai 🍿\ntag that marvel friend who cried in endgame\n\n#avengersdoomsday #marvelindia #bollywoodmemes #desimemes #thodarelatable",
+      "caption": "happy new year, 2027 se thodi umeed hai 🎬\n2026 mein kya theek nahi hua?\n\n#omshantiom #happynewyear #newyear2027 #shahrukhkhan #thodarelatable",
       "title": "Om Shanti Om",
       "media": {
         "video": "media/20261209-150324.mp4"
@@ -1524,7 +1524,7 @@
       "not_before": "2027-01-01 11:00",
       "posted": "",
       "permalink": "",
-      "caption": "sardi ki subah razai kheenchi toh andar ka singham jaag gaya 🥶\nus dost ko bhejo jo 7 baje uthne pe bhi yahi look deta hai\n\n#singham #bollywoodmemes #wintermemes #hindimemes #thodarelatable",
+      "caption": "aaj sirf soyenge, resolution kal se 😴\n1 jan ko kitne baje uthe?\n\n#singham #newyear2027 #ajaydevgn #bollywoodmemes #thodarelatable",
       "title": "Singham",
       "media": {
         "video": "media/20261209-161259.mp4"
@@ -1550,7 +1550,7 @@
       "not_before": "2026-12-31 13:00",
       "posted": "",
       "permalink": "",
-      "caption": "ipl auction ke baad har fan ka baazigar mode 😌\ngroup mein yeh line sabse pehle kaun bolega?\n\n#iplauction #baazigar #cricketmemes #desimemes #thodarelatable",
+      "caption": "2026 ne servicing kar di, par hum abhi bhi yahin hain 😌\n2026 ka sabse bada haar kya tha?\n\n#baazigar #newyear2027 #shahrukhkhan #bollywoodmemes #thodarelatable",
       "title": "Baazigar",
       "media": {},
       "thumb": "thumbs/20261209-161301.jpg",
@@ -1601,13 +1601,16 @@
       "not_before": "2027-01-01 22:30",
       "posted": "",
       "permalink": "",
-      "caption": "na date, na plan, phir bhi main apni favourite hoon ✨\nus dost ko bhejo jo khud ki favourite hai\n\n#jabwemet #newyearmemes #singlememes #bollywoodmemes #thodarelatable",
+      "caption": "no glow up, no gym, same me ✨\ntumhari 2027 list mein kya hai?\n\n#jabwemet #newyearnewme #kareenakapoor #bollywoodmemes #thodarelatable",
       "title": "Jab We Met",
       "media": {},
       "thumb": "thumbs/20261209-165357.jpg",
       "perf": {},
       "perf_note": "",
-      "review": null,
+      "review": {
+        "why": "week-test rescore 2026-12-30: shortest boldest top line, main apni favourite hoon = the no-new-me mood; well-known line, little surprise",
+        "predicted": "<200"
+      },
       "trial": false,
       "bank": "",
       "film": true,
@@ -1625,7 +1628,7 @@
       "not_before": "2026-12-30 13:00",
       "posted": "",
       "permalink": "",
-      "caption": "boss ke saamne confidence ka yahi haal hota hai 😭\nking ke liye leave mili ya abhi bhi \"personal reason\" likh rahe ho?\n\n#chennaiexpress #srk #officememes #desimemes #thodarelatable",
+      "caption": "confidence andar tak full tha, papa ke saamne aate hi khatam 😭\n31st ki permission mili ya nahi?\n\n#chennaiexpress #newyear2027 #desimemes #bollywoodmemes #thodarelatable",
       "title": "Chennai Express",
       "media": {},
       "thumb": "thumbs/20261209-180454.jpg",
@@ -1649,13 +1652,16 @@
       "not_before": "2026-12-30 22:30",
       "posted": "",
       "permalink": "",
-      "caption": "dil chahta hai wala goa pact, aur hamara goa abhi bhi group chat mein hai 🥲\ntumhare group ka goa plan kis saal se pending hai?\n\n#dilchahtahai #goaplan #collegefriends #desimemes #thodarelatable",
+      "caption": "is saal bhi goa sirf group chat tak gaya 🥲\ntumhara goa plan kitne saal purana hai?\n\n#dilchahtahai #goaplan #newyear2027 #bollywoodmemes #thodarelatable",
       "title": "Dil Chahta Hai",
       "media": {},
       "thumb": "thumbs/20261209-182208.jpg",
       "perf": {},
       "perf_note": "",
-      "review": null,
+      "review": {
+        "why": "week-test rescore 2026-12-30: clearest send target (the group chat itself), Goa plan live; payoff is wistful and lands at 9 s",
+        "predicted": "<200"
+      },
       "trial": false,
       "bank": "",
       "film": true,
@@ -1673,7 +1679,7 @@
       "not_before": "2026-12-31 19:30",
       "posted": "",
       "permalink": "",
-      "caption": "6 baje ke baad boss ki awaaz bhi stree jaisi lagti hai, palat ke mat dekhna 🏃\nye us dost ko bhejo jo 5:59 pe laptop band kar deta hai\n\n#stree #officememes #corporatememes #desimemes #thodarelatable",
+      "caption": "2027 mein bhi ye galti nahi karni 🏃\nex ka msg aaya toh reply karoge?\n\n#stree #newyear2027 #exmemes #bollywoodmemes #thodarelatable",
       "title": "Stree",
       "media": {
         "video": "media/20261209-182209.mp4"
@@ -2672,7 +2678,7 @@
     },
     {
       "k": "Review scores stored",
-      "v": "20 of 32",
+      "v": "22 of 32",
       "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
@@ -2750,7 +2756,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-30 03:10",
+      "v": "last ok 2026-12-30 03:26",
       "level": "ok",
       "note": ""
     },
@@ -2834,19 +2840,19 @@
     },
     {
       "k": "Repetition / fatigue",
-      "v": "5 warning(s)",
+      "v": "2 warning(s)",
       "level": "amber",
-      "note": "10 of the last/next 10 posts are category = news (cap 50%); 8 of the last/next 10 posts are hook_type = news_number (cap 60%)"
+      "note": "10 of the last/next 15 posts are category = news (cap 50%); 9 of the last/next 9 posts are audio = original (cap 80%)"
     },
     {
       "k": "AI review calibration",
       "level": "info",
-      "v": "2 of your scores · 87 judge scores",
+      "v": "2 of your scores · 89 judge scores",
       "note": "needs 5 posts with both a judge score and your score (has 0)"
     }
   ],
   "intel": {
-    "at": "2026-12-29 21:25",
+    "at": "2026-12-30 03:29",
     "metric": "views",
     "baseline": 118.0,
     "posted": 25,
@@ -3285,41 +3291,17 @@
           "kind": "REPETITION",
           "dimension": "category",
           "value": "news",
-          "share": 1.0,
-          "n": 10,
-          "msg": "10 of the last/next 10 posts are category = news (cap 50%)"
-        },
-        {
-          "kind": "REPETITION",
-          "dimension": "hook_type",
-          "value": "news_number",
-          "share": 0.8,
-          "n": 10,
-          "msg": "8 of the last/next 10 posts are hook_type = news_number (cap 60%)"
-        },
-        {
-          "kind": "REPETITION",
-          "dimension": "humour_type",
-          "value": "none",
-          "share": 0.89,
-          "n": 9,
-          "msg": "8 of the last/next 9 posts are humour_type = none (cap 60%)"
-        },
-        {
-          "kind": "REPETITION",
-          "dimension": "format",
-          "value": "newscard",
-          "share": 1.0,
-          "n": 10,
-          "msg": "10 of the last/next 10 posts are format = newscard (cap 80%)"
+          "share": 0.67,
+          "n": 15,
+          "msg": "10 of the last/next 15 posts are category = news (cap 50%)"
         },
         {
           "kind": "REPETITION",
           "dimension": "audio",
           "value": "original",
           "share": 1.0,
-          "n": 5,
-          "msg": "5 of the last/next 5 posts are audio = original (cap 80%)"
+          "n": 9,
+          "msg": "9 of the last/next 9 posts are audio = original (cap 80%)"
         }
       ],
       "performance": [],
@@ -3470,7 +3452,7 @@
       }
     },
     "calibration": {
-      "reviewed": 87,
+      "reviewed": 89,
       "human_scored": 2,
       "reviewers": {
         "judge": {
@@ -3513,7 +3495,7 @@
       "judge_verdicts": {
         "SHIP": 10,
         "REVISE": 2,
-        "n": 87
+        "n": 89
       },
       "shipped_underperform": "needs 5 measured SHIP posts (has 0)",
       "rejected_note": "Posts you rejected are never published, so whether they would have done well cannot be measured.",
