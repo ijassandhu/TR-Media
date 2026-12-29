@@ -980,6 +980,10 @@
       {
         "t": "2026-12-29 03:00",
         "f": 51
+      },
+      {
+        "t": "2026-12-29 15:00",
+        "f": 51
       }
     ],
     "today": 0,
@@ -987,7 +991,7 @@
     "needed": 2474,
     "rate": 0.9,
     "projected": 53,
-    "hoursOfData": 488.4
+    "hoursOfData": 499.2
   },
   "best": {
     "top": [
@@ -1029,15 +1033,9 @@
       }
     }
   },
-  "health": [
-    {
-      "level": "red",
-      "id": "sys-job-git_sync",
-      "msg": "Job git_sync: last run failed: 1"
-    }
-  ],
+  "health": [],
   "summary": {
-    "updatedTs": 1798498536729,
+    "updatedTs": 1798537314310,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -1056,7 +1054,7 @@
       }
     ],
     "daysLeft": 2,
-    "updated": "2026-12-29 04:25",
+    "updated": "2026-12-29 15:11",
     "stats": [
       {
         "k": "posted",
@@ -2151,53 +2149,6 @@
       "note": "",
       "verdict": "",
       "error": ""
-    },
-    {
-      "id": "20261228-221451",
-      "kind": "reel",
-      "status": "draft",
-      "n": 0,
-      "not_before": "",
-      "posted": "",
-      "permalink": "",
-      "caption": "reliance foundation ka 2026-27 scholarship result aa gaya, 2.3 lakh applications mein se 5,100 students chune gaye 🎓\naapne apna status check kiya ya portal abhi tak khola hi nahi?\n\n#scholarship #students #collegelife #reliancefoundation #thodarelatable",
-      "title": "Reliance Foundation scholarship ka result aa gaya",
-      "media": {
-        "video": "media/20261228-221451.mp4"
-      },
-      "thumb": "thumbs/20261228-221451.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": {
-        "parts": {
-          "hook": 1.2,
-          "joke": 1.3,
-          "footage": 1.0,
-          "card": 0.9,
-          "send": 1.8
-        },
-        "why": "Clean 5-beat result card with a real applicant use, but the first second is a static stock classroom with the headline only in the lower third (no big number until 2.6 s); the footage never shows the story (generic PIB recruitment-film students, lessons belief #4) and carries another video's burnt-in Hindi line 'सरकार का क्रांतिकारी / अलग-अलग एजेंसियों' readable under our card at 0.2, 6.4 and 17.7 s; the last beat 'PG walon ko 6 lakh tak' is a restatement of beat 4's shape and applies to only 100 of the 5,100, so the reel ends on its narrowest fact instead of the action; and the on-screen 'how to check' never names the portal, so the one thing lesson #4 says must be on screen is only half there.",
-        "fix": "Make the last beat the action, not the smallest number: replace 'PG walon ko 6 lakh tak' at 14.6 s with the portal line 'scholarships.reliancefoundation.org pe 17-digit number daalo' (keep 2 lakh / 6 lakh merged into one beat at 11.6 s) so the reel ends on the thing an applicant forwards, and crop or cover the PIB subtitle strip at the bottom.",
-        "eyes": {
-          "watch_score": 7.5,
-          "sound_ok": true,
-          "sound_problem": null,
-          "ending": "clean",
-          "one_line": "A clean, highly actionable news update reel with well-timed text callouts, though using generic student stock footage.",
-          "_model": "gemini-3.6-flash"
-        },
-        "send_on_screen": "8.6 s: 'Result email ya application number se' (with 11.6 s 'UG walon ko 2 lakh tak') - the check-it-tonight line one applicant forwards to the roommate who filled the same form; incomplete, the portal is never on screen",
-        "predicted": "<200",
-        "sha1": "5c3db7282a39d7702c6044e962242ada7828dd1b"
-      },
-      "trial": false,
-      "bank": "",
-      "film": false,
-      "hold_reason": "scored 6.2/10 (auto-post needs above 7)",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
     }
   ],
   "asks": [
@@ -2404,7 +2355,7 @@
     },
     {
       "k": "Rights",
-      "v": "12 no permission · 7 licensed · 3 unclear rights · 3 original content",
+      "v": "11 no permission · 7 licensed · 3 unclear rights · 3 original content",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -2412,7 +2363,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "154 queue items, 38601 metric rows checked"
+      "note": "154 queue items, 38840 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -2446,43 +2397,43 @@
     },
     {
       "k": "Job git_sync",
-      "v": "last ok 2026-12-29 03:05",
-      "level": "red",
-      "note": "last run failed: 1"
+      "v": "last ok 2026-12-29 15:11",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Job insights",
-      "v": "last ok 2026-12-29 03:40",
+      "v": "last ok 2026-12-29 15:11",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job news",
       "v": "last ok 2026-12-28 03:20",
-      "level": "ok",
-      "note": ""
+      "level": "amber",
+      "note": "no success for 36 h (expected every 26 h)"
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-29 04:02",
+      "v": "last ok 2026-12-29 15:10",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job react",
-      "v": "last ok 2026-12-28 22:59",
+      "v": "last ok 2026-12-29 15:11",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-29 04:10",
-      "level": "ok",
-      "note": ""
+      "v": "last ok 2026-12-29 04:25",
+      "level": "amber",
+      "note": "no success for 11 h (expected every 1 h)"
     },
     {
       "k": "Job trend_watch",
-      "v": "last ok 2026-12-29 03:02",
+      "v": "last ok 2026-12-29 15:10",
       "level": "ok",
       "note": ""
     },
@@ -2506,7 +2457,7 @@
     },
     {
       "k": "Task TR-daily-content",
-      "v": "last result 0",
+      "v": "last result 267009",
       "level": "ok",
       "note": ""
     },
@@ -2530,7 +2481,7 @@
     },
     {
       "k": "Task TR-lyric-catchup",
-      "v": "last result 0",
+      "v": "last result 267009",
       "level": "ok",
       "note": ""
     },
@@ -2572,7 +2523,7 @@
     }
   ],
   "intel": {
-    "at": "2026-12-29 03:25",
+    "at": "2026-12-29 15:11",
     "metric": "views",
     "baseline": 118.0,
     "posted": 24,
@@ -3099,98 +3050,98 @@
       "followers_count": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-29 03:40",
-        "last_ok": "2026-12-29 03:40",
+        "checked": "2026-12-29 15:11",
+        "last_ok": "2026-12-29 15:11",
         "needs": "instagram_basic"
       },
       "views": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-29 03:40",
+        "checked": "2026-12-29 15:11",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reach": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-29 03:40",
+        "checked": "2026-12-29 15:11",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "shares": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-29 03:40",
+        "checked": "2026-12-29 15:11",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "saved": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-29 03:40",
+        "checked": "2026-12-29 15:11",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "total_interactions": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-29 03:40",
+        "checked": "2026-12-29 15:11",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "follows": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-29 03:40",
+        "checked": "2026-12-29 15:11",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "profile_visits": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-29 03:40",
+        "checked": "2026-12-29 15:11",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "likes": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-29 03:40",
-        "last_ok": "2026-12-29 03:40",
+        "checked": "2026-12-29 15:11",
+        "last_ok": "2026-12-29 15:11",
         "needs": "instagram_manage_insights"
       },
       "comments": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2026-12-29 03:40",
-        "last_ok": "2026-12-29 03:40",
+        "checked": "2026-12-29 15:11",
+        "last_ok": "2026-12-29 15:11",
         "needs": "instagram_manage_insights"
       },
       "ig_reels_avg_watch_time": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-29 03:40",
+        "checked": "2026-12-29 15:11",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "ig_reels_video_view_total_time": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-29 03:40",
+        "checked": "2026-12-29 15:11",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reels_skip_rate": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-29 03:40",
+        "checked": "2026-12-29 15:11",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       },
       "reach_by_follow_type": {
         "status": "BLOCKED_BY_PERMISSION",
         "source": "graph_insights",
-        "checked": "2026-12-29 03:40",
+        "checked": "2026-12-29 15:11",
         "last_ok": null,
         "needs": "instagram_manage_insights"
       }
@@ -3276,30 +3227,30 @@
       }
     },
     "next10": {
-      "at": "2026-12-29 03:55",
+      "at": "2026-12-29 15:11",
       "objective": "goal follows; per post shares > reach > saved; measuring views as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "views",
       "measured": 3,
       "mix": {
         "scheduled": 0,
-        "trend": 1,
+        "trend": 3,
         "exploit": 0,
-        "explore": 8,
+        "explore": 6,
         "experiment": 1
       },
       "note": "Mostly exploring: too few measured posts for evidence-led choices.",
       "slots": [
         {
           "n": 1,
-          "slot": "2026-12-29 13:00",
+          "slot": "2026-12-29 19:30",
           "kind": "trend",
           "category": "bollywood",
-          "topic": "varanasi movie",
+          "topic": "jee mains",
           "title": null,
           "hook_type": "relatable_situation",
           "joke_structure": "situation_to_line",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: trend: varanasi movie; novelty: 0 of the last/next 10 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: trend: jee mains; novelty: 0 of the last/next 10 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -3307,29 +3258,29 @@
         },
         {
           "n": 2,
-          "slot": "2026-12-29 19:30",
-          "kind": "experiment",
-          "category": "college",
-          "topic": null,
+          "slot": "2026-12-29 22:30",
+          "kind": "trend",
+          "category": "cricket",
+          "topic": "इरफ़ान पठान",
           "title": null,
           "hook_type": "expectation_vs_reality",
           "joke_structure": "expectation_vs_reality",
-          "reason": "experiment length_v1: make this post with length = >12s (Reels longer than 12 s get fewer views than 7-12 s reels); performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: trend: इरफ़ान पठान; novelty: 0 of the last/next 10 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
-          "experiment": "length_v1"
+          "experiment": null
         },
         {
           "n": 3,
-          "slot": "2026-12-29 22:30",
-          "kind": "explore",
-          "category": "cricket",
-          "topic": null,
+          "slot": "2026-12-30 13:00",
+          "kind": "trend",
+          "category": "money",
+          "topic": "india gold rate forecast 2027",
           "title": null,
           "hook_type": "question",
           "joke_structure": "role_swap",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: trend: india gold rate forecast 2027; novelty: 0 of the last/next 10 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
@@ -3337,24 +3288,24 @@
         },
         {
           "n": 4,
-          "slot": "2026-12-30 13:00",
-          "kind": "explore",
-          "category": "everyday",
+          "slot": "2026-12-30 19:30",
+          "kind": "experiment",
+          "category": "college",
           "topic": null,
           "title": null,
           "hook_type": "pov",
           "joke_structure": "callback",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
+          "reason": "experiment length_v1: make this post with length = >12s (Reels longer than 12 s get fewer views than 7-12 s reels); performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 10 posts",
           "confidence": "low",
           "warn": null,
           "ready_draft": null,
-          "experiment": null
+          "experiment": "length_v1"
         },
         {
           "n": 5,
-          "slot": "2026-12-30 19:30",
+          "slot": "2026-12-30 22:30",
           "kind": "explore",
-          "category": "family",
+          "category": "everyday",
           "topic": null,
           "title": null,
           "hook_type": "callout",
@@ -3367,9 +3318,9 @@
         },
         {
           "n": 6,
-          "slot": "2026-12-30 22:30",
+          "slot": "2026-12-31 13:00",
           "kind": "explore",
-          "category": "festival",
+          "category": "family",
           "topic": null,
           "title": null,
           "hook_type": "comparison",
@@ -3382,9 +3333,9 @@
         },
         {
           "n": 7,
-          "slot": "2026-12-31 13:00",
+          "slot": "2026-12-31 19:30",
           "kind": "explore",
-          "category": "food",
+          "category": "festival",
           "topic": null,
           "title": null,
           "hook_type": "dialogue",
@@ -3397,9 +3348,9 @@
         },
         {
           "n": 8,
-          "slot": "2026-12-31 19:30",
+          "slot": "2026-12-31 22:30",
           "kind": "explore",
-          "category": "friends",
+          "category": "food",
           "topic": null,
           "title": null,
           "hook_type": "news_twist",
@@ -3412,9 +3363,9 @@
         },
         {
           "n": 9,
-          "slot": "2026-12-31 22:30",
+          "slot": "2027-01-01 13:00",
           "kind": "explore",
-          "category": "money",
+          "category": "friends",
           "topic": null,
           "title": null,
           "hook_type": "news_number",
@@ -3427,7 +3378,7 @@
         },
         {
           "n": 10,
-          "slot": "2027-01-01 13:00",
+          "slot": "2027-01-01 19:30",
           "kind": "explore",
           "category": "motivation",
           "topic": null,
@@ -3444,13 +3395,13 @@
     },
     "rights": {
       "by_risk": {
-        "high": 15,
+        "high": 14,
         "low": 10
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 12,
+        "NO_PERMISSION": 11,
         "LICENSED": 7
       },
       "missing_provenance": [],
@@ -3458,19 +3409,19 @@
       "waiting_ack": [],
       "acked": 6,
       "policy": "ack",
-      "unlicensed_pending": 1
+      "unlicensed_pending": 0
     },
     "followers": {
       "current": 51,
-      "at": "2026-12-29 03:40",
+      "at": "2026-12-29 15:11",
       "goal": 5000,
       "goal_by": "2026-12-31",
-      "history_days": 20.3,
+      "history_days": 20.8,
       "net_1d": 0,
       "net_7d": 0,
       "net_30d": null,
       "avg_per_day": 0.9,
-      "growth_pct_per_day": 2.69,
+      "growth_pct_per_day": 2.62,
       "remaining": 4949,
       "progress_pct": 1.0,
       "days_left": 3,

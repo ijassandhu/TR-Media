@@ -98,15 +98,10 @@
       "level": "amber",
       "id": "lostinlines-norev-20261225-083725",
       "msg": "No stored review score: Haseen - Talwiinder, NDS & Rippy Grewal (postmeta.py review)"
-    },
-    {
-      "level": "red",
-      "id": "sys-job-git_sync",
-      "msg": "Job git_sync: last run failed: 1"
     }
   ],
   "summary": {
-    "updatedTs": 1798498536825,
+    "updatedTs": 1798537314539,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -117,7 +112,7 @@
       }
     ],
     "daysLeft": 92,
-    "updated": "2026-12-29 04:25",
+    "updated": "2026-12-29 15:11",
     "stats": [
       {
         "k": "posted",
@@ -867,15 +862,15 @@
     },
     {
       "k": "Job git_sync",
-      "v": "last ok 2026-12-29 03:05",
-      "level": "red",
-      "note": "last run failed: 1"
+      "v": "last ok 2026-12-29 15:11",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-29 04:10",
-      "level": "ok",
-      "note": ""
+      "v": "last ok 2026-12-29 04:25",
+      "level": "amber",
+      "note": "no success for 11 h (expected every 1 h)"
     },
     {
       "k": "Backup",
@@ -903,7 +898,7 @@
     }
   ],
   "intel": {
-    "at": "2026-12-29 03:25",
+    "at": "2026-12-29 15:11",
     "metric": "likes",
     "baseline": null,
     "posted": 3,
@@ -1022,7 +1017,7 @@
       }
     },
     "next10": {
-      "at": "2026-12-29 03:55",
+      "at": "2026-12-29 15:11",
       "objective": "goal follows; per post views > shares > saved; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "likes",
@@ -1038,7 +1033,7 @@
       "slots": [
         {
           "n": 1,
-          "slot": "2026-12-29 13:00",
+          "slot": "2026-12-29 19:30",
           "kind": "explore",
           "category": "bollywood",
           "topic": null,
@@ -1053,7 +1048,7 @@
         },
         {
           "n": 2,
-          "slot": "2026-12-29 19:30",
+          "slot": "2026-12-29 22:30",
           "kind": "explore",
           "category": "college",
           "topic": null,
@@ -1068,7 +1063,7 @@
         },
         {
           "n": 3,
-          "slot": "2026-12-29 22:30",
+          "slot": "2026-12-30 13:00",
           "kind": "explore",
           "category": "cricket",
           "topic": null,
@@ -1083,7 +1078,7 @@
         },
         {
           "n": 4,
-          "slot": "2026-12-30 13:00",
+          "slot": "2026-12-30 19:30",
           "kind": "explore",
           "category": "everyday",
           "topic": null,
@@ -1098,7 +1093,7 @@
         },
         {
           "n": 5,
-          "slot": "2026-12-30 19:30",
+          "slot": "2026-12-30 22:30",
           "kind": "explore",
           "category": "family",
           "topic": null,
@@ -1113,7 +1108,7 @@
         },
         {
           "n": 6,
-          "slot": "2026-12-30 22:30",
+          "slot": "2026-12-31 13:00",
           "kind": "explore",
           "category": "festival",
           "topic": null,
@@ -1128,7 +1123,7 @@
         },
         {
           "n": 7,
-          "slot": "2026-12-31 13:00",
+          "slot": "2026-12-31 19:30",
           "kind": "explore",
           "category": "food",
           "topic": null,
@@ -1143,7 +1138,7 @@
         },
         {
           "n": 8,
-          "slot": "2026-12-31 19:30",
+          "slot": "2026-12-31 22:30",
           "kind": "explore",
           "category": "friends",
           "topic": null,
@@ -1158,7 +1153,7 @@
         },
         {
           "n": 9,
-          "slot": "2026-12-31 22:30",
+          "slot": "2027-01-01 13:00",
           "kind": "explore",
           "category": "money",
           "topic": null,
@@ -1173,7 +1168,7 @@
         },
         {
           "n": 10,
-          "slot": "2027-01-01 13:00",
+          "slot": "2027-01-01 19:30",
           "kind": "explore",
           "category": "motivation",
           "topic": null,
