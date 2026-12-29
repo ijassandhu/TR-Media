@@ -1003,7 +1003,7 @@
     "needed": 2474,
     "rate": 0.9,
     "projected": 53,
-    "hoursOfData": 503.9
+    "hoursOfData": 504.2
   },
   "best": {
     "top": [
@@ -1053,7 +1053,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1798554346547,
+    "updatedTs": 1798555235910,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -1072,7 +1072,7 @@
       }
     ],
     "daysLeft": 2,
-    "updated": "2026-12-29 19:55",
+    "updated": "2026-12-29 20:10",
     "stats": [
       {
         "k": "posted",
@@ -2169,53 +2169,6 @@
       "error": ""
     },
     {
-      "id": "20261229-153305",
-      "kind": "reel",
-      "status": "draft",
-      "n": 0,
-      "not_before": "",
-      "posted": "",
-      "permalink": "",
-      "caption": "jee main 2027 session 1 ka city intimation slip kal, 30 december ko aa raha hai 📝\naapka exam centre kis sheher mein aayega?\n\n#jeemain #jeemain2027 #jeeaspirants #nta #thodarelatable",
-      "title": "JEE Main ka exam centre kab pata chalega",
-      "media": {
-        "video": "media/20261229-153305.mp4"
-      },
-      "thumb": "thumbs/20261229-153305.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": {
-        "parts": {
-          "hook": 1.4,
-          "joke": 1.3,
-          "footage": 1.3,
-          "card": 0.9,
-          "send": 2.0
-        },
-        "why": "Genuinely useful and send-shaped (a date that is tomorrow plus what to do), card and caption are clean and the sound sits right, but the first second is a dull wide stock classroom with the headline parked at the bottom, the Commons b-roll gets soft and murky from 13 s on and never shows the story itself (belief 4 in lessons.md, Commons that does not show the story), and the reel ends on its weakest beat: '15.84 lakh ne form bhara hai' is trivia after four actionable facts, breaking the owner's 2026-12-22 beats rule that the last beat must be the strongest.",
-        "fix": "Swap the last beat: end on the action instead of trivia - 'jeemain.nta.nic.in kholo, city dekhte hi train/room book karo' (and move 15.84 lakh to beat 2 if it is kept), so the reel finishes on the thing the viewer forwards someone to do.",
-        "eyes": {
-          "watch_score": 8,
-          "sound_ok": true,
-          "sound_problem": "",
-          "ending": "clean: cuts neatly at 0:18 on the beat",
-          "one_line": "A punchy, utility-focused update reel with crisp pacing and instantly readable date callouts for JEE aspirants.",
-          "_model": "gemini-3.7-flash"
-        },
-        "send_on_screen": "3.7 s: '30 december ko, yaani kal' over the headline 'JEE Main ka exam centre kab pata chalega' - the date-is-tomorrow line a batchmate screenshots into the coaching group; 12.5 s 'admit card alag, 13 january ko' backs it up.",
-        "predicted": "<200",
-        "sha1": "75b3c157ca61be260549c7026f258fa8ff3ad7c3"
-      },
-      "trial": false,
-      "bank": "",
-      "film": false,
-      "hold_reason": "scored 6.9/10 (auto-post needs above 7)",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
-    },
-    {
       "id": "20261229-181529",
       "kind": "reel",
       "status": "draft",
@@ -2467,7 +2420,7 @@
     },
     {
       "k": "Rights",
-      "v": "13 no permission · 7 licensed · 3 unclear rights · 3 original content",
+      "v": "12 no permission · 7 licensed · 3 unclear rights · 3 original content",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -2509,7 +2462,7 @@
     },
     {
       "k": "Job git_sync",
-      "v": "last ok 2026-12-29 19:05",
+      "v": "last ok 2026-12-29 20:05",
       "level": "ok",
       "note": ""
     },
@@ -2527,7 +2480,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-29 19:30",
+      "v": "last ok 2026-12-29 20:00",
       "level": "ok",
       "note": ""
     },
@@ -2539,13 +2492,13 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-29 19:41",
+      "v": "last ok 2026-12-29 19:55",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job trend_watch",
-      "v": "last ok 2026-12-29 18:00",
+      "v": "last ok 2026-12-29 20:00",
       "level": "ok",
       "note": ""
     },
@@ -3507,13 +3460,13 @@
     },
     "rights": {
       "by_risk": {
-        "high": 16,
+        "high": 15,
         "low": 10
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 13,
+        "NO_PERMISSION": 12,
         "LICENSED": 7
       },
       "missing_provenance": [],
@@ -3521,7 +3474,7 @@
       "waiting_ack": [],
       "acked": 6,
       "policy": "ack",
-      "unlicensed_pending": 2
+      "unlicensed_pending": 1
     },
     "followers": {
       "current": 51,
