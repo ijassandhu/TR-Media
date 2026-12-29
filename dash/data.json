@@ -1011,7 +1011,7 @@
     "needed": 2474,
     "rate": 0.9,
     "projected": 53,
-    "hoursOfData": 505.9
+    "hoursOfData": 506.2
   },
   "best": {
     "top": [
@@ -1055,7 +1055,7 @@
   },
   "health": [],
   "summary": {
-    "updatedTs": 1798561581460,
+    "updatedTs": 1798562436106,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -1074,7 +1074,7 @@
       }
     ],
     "daysLeft": 2,
-    "updated": "2026-12-29 21:56",
+    "updated": "2026-12-29 22:10",
     "stats": [
       {
         "k": "posted",
@@ -1099,6 +1099,22 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-29 22:00",
+        "m": "Serious news trending: sa-w vs indw (20,000+ searches; ANI News, Cricbuzz, IOL). Want a respectful card? Tell Claude. Never a joke."
+      },
+      {
+        "t": "2026-12-29 22:00",
+        "m": "Trend idea: कल का मौसम (general, 1,000,000+ searches) | कड़ाके की ठंड के लिए रहें तैयार! दिल्ली-NCR से UP-बिहार तक बदलेगा मौसम, IMD का अलर्ट | no bank reel fits yet"
+      },
+      {
+        "t": "2026-12-29 22:00",
+        "m": "Trend idea: weather tomorrow (weather, 200,000+ searches) | AP, Telangana brace for rain as cold, fog continue | Tap to know more | Inshorts | no bank reel fits yet"
+      },
+      {
+        "t": "2026-12-29 22:00",
+        "m": "Trend: south africa women's national cricket team vs india women's national cricket team match scorecard (200,000+ searches) fits bank reel 'chakde-sattar': reaction job started"
+      },
       {
         "t": "2026-12-29 20:16",
         "m": "News reel: Mumbai local 31 ki raat kab tak chalegi (posts 20:36)"
@@ -1242,22 +1258,6 @@
       {
         "t": "2026-12-22 20:56",
         "m": "News reel: ₹2 lakh salary, Bengaluru mein ghar kab? (posts 21:16)"
-      },
-      {
-        "t": "2026-12-22 17:36",
-        "m": "thoda.relatable: new reel format from today - story beats (3-5 facts one at a time, 12-18 s) and countdowns (#4 to #1); sample made, not posted"
-      },
-      {
-        "t": "2026-12-22 16:32",
-        "m": "Posted: Swiggy ka 2026 ka sabse mehenga order biryani nahi tha (Rs 45,756 ki mithai), stock reel 6.7/10, owner asked 'post one reel now'"
-      },
-      {
-        "t": "2026-12-22 03:31",
-        "m": "Posted: Dhoni BGMI showmatch reel (your pick + approve; official NODWIN Gaming clip, one-off exception to the clip pause)"
-      },
-      {
-        "t": "2026-12-21 21:32",
-        "m": "Trend idea: कल का मौसम (general, 200,000+ searches) | दिल्ली-NCR में बढ़ेगी ठंड! कोहरे और बारिश का अलर्ट, जानें अगले 5 दिन का मौसम | no bank reel fits yet"
       }
     ],
     "paused": false
@@ -2171,53 +2171,6 @@
       "error": ""
     },
     {
-      "id": "20261229-181529",
-      "kind": "reel",
-      "status": "draft",
-      "n": 0,
-      "not_before": "",
-      "posted": "",
-      "permalink": "",
-      "caption": "nsp ke central scholarship ka form bharne ki last date 31 december hai 🎓\naapka form bhar gaya ya abhi tak pending hai?\n\n#scholarship #nsp #students #collegelife #thodarelatable",
-      "title": "form bharne ke sirf 2 din bache",
-      "media": {
-        "video": "media/20261229-181529.mp4"
-      },
-      "thumb": "thumbs/20261229-181529.jpg",
-      "perf": {},
-      "perf_note": "",
-      "review": {
-        "parts": {
-          "hook": 1.0,
-          "joke": 1.4,
-          "footage": 1.1,
-          "card": 0.8,
-          "send": 2.2
-        },
-        "why": "Best 'useful to someone' story this page has built (lessons belief 7): a live 31-Dec deadline, Rs 12,000 a year and the 15-Jan verification nobody posts, all three on screen with clean beats and a clean ending - but the first 3 s are a near-static, washed-out, blurry browser shot (frames 0.2 s and 1.0 s are the same empty white page) with the headline only in the small bottom card and the big '31 December' line not arriving until 2.6 s, which is the weak-hook / dead-opening the owner rejected on skydive-privacy-v1 and whatsapp-muse-v1; the last beat ('college verify kare 15 January tak') also drops the stake that makes it the strongest fact, so it lands weaker than the Rs 12,000 beat before it.",
-        "fix": "Open on a person, not the portal: start with the student-to-camera shot and pop '31 December tak hi form bharna hai' big at ~0.4 s (push the website screens to the middle), and rewrite the last beat to carry the stake - 'college verify nahi kiya toh paisa nahi milega - 15 January tak' - so the reel ends on its strongest fact.",
-        "eyes": {
-          "watch_score": 8.0,
-          "sound_ok": true,
-          "sound_problem": null,
-          "ending": "clean at 0:12",
-          "one_line": "A crisp, highly shareable scholarship deadline reminder tailored for Indian college students.",
-          "_model": "gemini-3.6-flash"
-        },
-        "send_on_screen": "7.0 s: 'central scheme mein Rs 12,000 har saal' over the study desk, read together with the '31 December tak hi form bharna hai' beat at 3.4 s - the money + date a student forwards to the friend who keeps postponing the form",
-        "predicted": "<200",
-        "sha1": "123b3dbe801277872d52c95e12c4cb70b6b310fe"
-      },
-      "trial": false,
-      "bank": "",
-      "film": false,
-      "hold_reason": "scored 6.5/10 (auto-post needs above 7)",
-      "deleted": "",
-      "note": "",
-      "verdict": "",
-      "error": ""
-    },
-    {
       "id": "20261229-201346",
       "kind": "reel",
       "status": "posted",
@@ -2470,7 +2423,7 @@
     },
     {
       "k": "Rights",
-      "v": "12 no permission · 8 licensed · 3 unclear rights · 3 original content",
+      "v": "11 no permission · 8 licensed · 3 unclear rights · 3 original content",
       "level": "info",
       "note": "No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -2512,7 +2465,7 @@
     },
     {
       "k": "Job git_sync",
-      "v": "last ok 2026-12-29 21:05",
+      "v": "last ok 2026-12-29 22:05",
       "level": "ok",
       "note": ""
     },
@@ -2530,25 +2483,25 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-29 21:30",
+      "v": "last ok 2026-12-29 22:00",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job react",
-      "v": "last ok 2026-12-29 20:16",
+      "v": "last ok 2026-12-29 22:06",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-29 21:40",
+      "v": "last ok 2026-12-29 21:56",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job trend_watch",
-      "v": "last ok 2026-12-29 20:00",
+      "v": "last ok 2026-12-29 22:00",
       "level": "ok",
       "note": ""
     },
@@ -3510,13 +3463,13 @@
     },
     "rights": {
       "by_risk": {
-        "high": 15,
+        "high": 14,
         "low": 11
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 12,
+        "NO_PERMISSION": 11,
         "LICENSED": 8
       },
       "missing_provenance": [],
@@ -3524,7 +3477,7 @@
       "waiting_ack": [],
       "acked": 6,
       "policy": "ack",
-      "unlicensed_pending": 1
+      "unlicensed_pending": 0
     },
     "followers": {
       "current": 51,
