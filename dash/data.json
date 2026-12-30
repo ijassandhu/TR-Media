@@ -1035,7 +1035,7 @@
     "needed": 4949,
     "rate": 0.8,
     "projected": 52,
-    "hoursOfData": 522.7
+    "hoursOfData": 522.9
   },
   "best": {
     "top": [
@@ -1071,15 +1071,15 @@
         "views": null
       },
       "reels": {
-        "n": 24,
-        "likes": 2.6,
+        "n": 25,
+        "likes": 2.5,
         "views": null
       }
     }
   },
   "health": [],
   "summary": {
-    "updatedTs": 1798621965698,
+    "updatedTs": 1798622738225,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -1098,11 +1098,11 @@
       }
     ],
     "daysLeft": 1,
-    "updated": "2026-12-30 14:42",
+    "updated": "2026-12-30 14:55",
     "stats": [
       {
         "k": "posted",
-        "v": 25
+        "v": 26
       },
       {
         "k": "scheduled",
@@ -1606,11 +1606,11 @@
     {
       "id": "20261209-180454",
       "kind": "reel",
-      "status": "publishing",
+      "status": "posted",
       "n": 0,
       "not_before": "2026-12-30 13:00",
-      "posted": "",
-      "permalink": "",
+      "posted": "2026-12-30 14:42",
+      "permalink": "https://www.instagram.com/reel/DhkTHv_hc3M/",
       "caption": "papa ka ek 'hmm' aur poora plan cancel 😭\n31st ki permission mili ya nahi?\n\n#chennaiexpress #newyear2027 #desimemes #bollywoodmemes #thodarelatable",
       "title": "Chennai Express",
       "media": {},
@@ -2638,19 +2638,19 @@
     },
     {
       "k": "Publishing",
-      "v": "5 scheduled · 25 posted",
+      "v": "5 scheduled · 26 posted",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Review scores stored",
-      "v": "24 of 29",
+      "v": "25 of 30",
       "level": "amber",
       "note": "needed to check the judge against real numbers"
     },
     {
       "k": "Rights",
-      "v": "16 no permission · 8 licensed · 3 unclear rights · 3 original content",
+      "v": "17 no permission · 8 licensed · 3 unclear rights · 3 original content",
       "level": "amber",
       "note": "3 scheduled post(s) wait for your rights tap (card in Needs you). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -2662,9 +2662,9 @@
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "0 calls today · 2 model(s) refused",
+      "v": "5 calls today · 1 model(s) refused",
       "level": "amber",
-      "note": "gemini-3.8-flash, gemini-3.7-flash"
+      "note": "gemini-3.7-flash"
     },
     {
       "k": "Experiment length_v1",
@@ -2706,13 +2706,13 @@
       "k": "Job news",
       "v": "last ok 2026-12-28 03:20",
       "level": "amber",
-      "note": "no success for 59 h (expected every 26 h)"
+      "note": "no success for 60 h (expected every 26 h)"
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-30 00:00",
-      "level": "amber",
-      "note": "no success for 15 h (expected every 1.5 h)"
+      "v": "last ok 2026-12-30 14:42",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Job react",
@@ -2722,9 +2722,9 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-30 03:58",
-      "level": "amber",
-      "note": "no success for 11 h (expected every 1 h)"
+      "v": "last ok 2026-12-30 14:42",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Job trend_watch",
@@ -3666,13 +3666,13 @@
     },
     "rights": {
       "by_risk": {
-        "high": 19,
+        "high": 20,
         "low": 11
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 16,
+        "NO_PERMISSION": 17,
         "LICENSED": 8
       },
       "missing_provenance": [],
