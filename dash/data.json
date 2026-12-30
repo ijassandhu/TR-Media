@@ -1039,7 +1039,7 @@
     "needed": 4949,
     "rate": 0.8,
     "projected": 52,
-    "hoursOfData": 524.4
+    "hoursOfData": 524.7
   },
   "best": {
     "top": [
@@ -1094,7 +1094,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1798628137985,
+    "updatedTs": 1798628985501,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -1113,7 +1113,7 @@
       }
     ],
     "daysLeft": 1,
-    "updated": "2026-12-30 16:25",
+    "updated": "2026-12-30 16:39",
     "stats": [
       {
         "k": "posted",
@@ -1138,6 +1138,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-30 16:39",
+        "m": "News reel ready for your OK (6.7/10): Sasta phone hi sabse zyada mehenga hua (expires 19:23)"
+      },
       {
         "t": "2026-12-30 15:15",
         "m": "News reel ready for your OK (6.8/10): Purani gaadi becho, challan ab kiske naam (expires 18:03)"
@@ -1293,10 +1297,6 @@
       {
         "t": "2026-12-22 22:14",
         "m": "News reel ready for your OK (6.3/10): Mandhana aur Shafali, dono ne century maari (expires 01:12)"
-      },
-      {
-        "t": "2026-12-22 21:31",
-        "m": "Posted: ₹2 lakh salary, Bengaluru mein ghar kab? (first 5-beat reel, 18 s)"
       }
     ],
     "paused": false
@@ -2508,11 +2508,32 @@
       "thumb": "thumbs/20261230-162334.jpg",
       "perf": {},
       "perf_note": "",
-      "review": null,
+      "review": {
+        "parts": {
+          "hook": 1.3,
+          "joke": 1.5,
+          "footage": 1.3,
+          "card": 0.9,
+          "send": 1.7
+        },
+        "why": "Headline names the subject in its first words and the counter-intuitive turn lands (sasta phone sabse mehenga), and all four beats add a new fact (21.9% -> chips to AI data centres -> 1 lakh 5.7% saste -> 2025 level wapas nahi) with clean instrumental sound and a clean cut-off, but the last beat is flatter than the #3 surprise it follows, the footage is generic Commons phone B-roll that shows the subject and never the story (lessons belief 4, blr-ghar footage 0.5/2) with two near-identical hands-on-phone shots, and the thing that makes it worth sending - stop waiting for a sale - is never written on screen, only inferred (lesson 4 RULE: send must be on the file).",
+        "fix": "Make the last beat the action instead of a restatement: replace 'Daam 2025 level pe wapas nahi' at 10.9 s with 'Sale ka wait mat kar, ab aur mehenga hoga' - that is the line the friend forwards, and it is currently nowhere in the file.",
+        "eyes": {
+          "watch_score": 7.5,
+          "sound_ok": true,
+          "sound_problem": "",
+          "ending": "clean: cuts neatly on the final beat at 13.5s",
+          "one_line": "A clean, punchy stat-driven reel with an immediately relatable tech-economic hook that Indian 18-25s will actively share.",
+          "_model": "gemini-3.8-flash"
+        },
+        "send_on_screen": "2.5 s: '₹12,000 wale phone 21.9% mehenge' (the number a budget buyer screenshots for the friend who is waiting for a sale; the 'don't wait' instruction itself is never shown)",
+        "predicted": "<200",
+        "sha1": "b66f0db4ce1bacc5c240ebb10c263b780f0933de"
+      },
       "trial": false,
       "bank": "",
       "film": false,
-      "hold_reason": "",
+      "hold_reason": "scored above the bar, not auto-posted",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -2753,7 +2774,7 @@
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "7 calls today · 1 model(s) refused",
+      "v": "9 calls today · 1 model(s) refused",
       "level": "amber",
       "note": "gemini-3.7-flash"
     },
@@ -2813,7 +2834,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-30 16:10",
+      "v": "last ok 2026-12-30 16:25",
       "level": "ok",
       "note": ""
     },
