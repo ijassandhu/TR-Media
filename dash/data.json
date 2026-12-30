@@ -1055,7 +1055,7 @@
     "needed": 4949,
     "rate": 0.8,
     "projected": 52,
-    "hoursOfData": 528.7
+    "hoursOfData": 528.9
   },
   "best": {
     "top": [
@@ -1105,7 +1105,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1798643532945,
+    "updatedTs": 1798644345521,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -1124,7 +1124,7 @@
       }
     ],
     "daysLeft": 1,
-    "updated": "2026-12-30 20:42",
+    "updated": "2026-12-30 20:55",
     "stats": [
       {
         "k": "posted",
@@ -2775,7 +2775,7 @@
       "k": "Job news",
       "v": "last ok 2026-12-28 03:20",
       "level": "amber",
-      "note": "no success for 65 h (expected every 26 h)"
+      "note": "no success for 66 h (expected every 26 h)"
     },
     {
       "k": "Job post_due",
@@ -2785,7 +2785,7 @@
     },
     {
       "k": "Job react",
-      "v": "last ok 2026-12-30 18:17",
+      "v": "last ok 2026-12-30 20:42",
       "level": "ok",
       "note": ""
     },
@@ -2877,20 +2877,20 @@
       "k": "Repetition / fatigue",
       "v": "2 warning(s)",
       "level": "amber",
-      "note": "10 of the last/next 15 posts are category = news (cap 50%); 10 of the last/next 10 posts are audio = original (cap 80%)"
+      "note": "9 of the last/next 15 posts are category = news (cap 50%); 10 of the last/next 10 posts are audio = original (cap 80%)"
     },
     {
       "k": "AI review calibration",
       "level": "info",
-      "v": "2 of your scores · 92 judge scores",
+      "v": "2 of your scores · 95 judge scores",
       "note": "needs 5 posts with both a judge score and your score (has 0)"
     }
   ],
   "intel": {
-    "at": "2026-12-30 14:42",
+    "at": "2026-12-30 20:55",
     "metric": "views",
     "baseline": 118.0,
-    "posted": 25,
+    "posted": 26,
     "comparable": 3,
     "strategy": [
       "Not enough comparable posts for strategy claims (3 of 10 needed). Keep the format mix steady and make sure every post gets numbers (insights permission or logs)."
@@ -3326,9 +3326,9 @@
           "kind": "REPETITION",
           "dimension": "category",
           "value": "news",
-          "share": 0.67,
+          "share": 0.6,
           "n": 15,
-          "msg": "10 of the last/next 15 posts are category = news (cap 50%)"
+          "msg": "9 of the last/next 15 posts are category = news (cap 50%)"
         },
         {
           "kind": "REPETITION",
@@ -3487,7 +3487,7 @@
       }
     },
     "calibration": {
-      "reviewed": 92,
+      "reviewed": 95,
       "human_scored": 2,
       "reviewers": {
         "judge": {
@@ -3530,7 +3530,7 @@
       "judge_verdicts": {
         "SHIP": 10,
         "REVISE": 2,
-        "n": 92
+        "n": 95
       },
       "shipped_underperform": "needs 5 measured SHIP posts (has 0)",
       "rejected_note": "Posts you rejected are never published, so whether they would have done well cannot be measured.",
