@@ -1035,7 +1035,7 @@
     "needed": 4949,
     "rate": 0.8,
     "projected": 52,
-    "hoursOfData": 522.9
+    "hoursOfData": 523.2
   },
   "best": {
     "top": [
@@ -1077,9 +1077,15 @@
       }
     }
   },
-  "health": [],
+  "health": [
+    {
+      "level": "amber",
+      "id": "newsdraft-20261230-150328",
+      "msg": "News reel waiting for your OK: Purani gaadi becho, challan ab kiske naam. Open Posts > Drafts and tap approve before 18:03. It uses the official clip (clip: PIB India): your approve tap is also your rights OK."
+    }
+  ],
   "summary": {
-    "updatedTs": 1798622738225,
+    "updatedTs": 1798623639213,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -1098,7 +1104,7 @@
       }
     ],
     "daysLeft": 1,
-    "updated": "2026-12-30 14:55",
+    "updated": "2026-12-30 15:10",
     "stats": [
       {
         "k": "posted",
@@ -2426,6 +2432,32 @@
       "note": "",
       "verdict": "",
       "error": ""
+    },
+    {
+      "id": "20261230-150328",
+      "kind": "reel",
+      "status": "draft",
+      "n": 0,
+      "not_before": "",
+      "posted": "",
+      "permalink": "",
+      "caption": "1 january se purani gaadi dealer ko dete hi form 29-c online bharna hoga, uske baad gaadi dealer ki zimmedari 🚗\nghar mein koi purani gaadi ya scooter bechne ja raha hai?\n\n#usedcar #puranigaadi #rtorules #newrules2027 #thodarelatable",
+      "title": "Purani gaadi becho, challan ab kiske naam",
+      "media": {
+        "video": "media/20261230-150328.mp4"
+      },
+      "thumb": "thumbs/20261230-150328.jpg",
+      "perf": {},
+      "perf_note": "",
+      "review": null,
+      "trial": false,
+      "bank": "",
+      "film": false,
+      "hold_reason": "",
+      "deleted": "",
+      "note": "",
+      "verdict": "",
+      "error": ""
     }
   ],
   "asks": [
@@ -2650,7 +2682,7 @@
     },
     {
       "k": "Rights",
-      "v": "17 no permission · 8 licensed · 3 unclear rights · 3 original content",
+      "v": "18 no permission · 8 licensed · 3 unclear rights · 3 original content",
       "level": "amber",
       "note": "3 scheduled post(s) wait for your rights tap (card in Needs you). No-permission clips publish only after your recorded OK (your rule, 11 Dec)"
     },
@@ -2658,11 +2690,11 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "158 queue items, 41788 metric rows checked"
+      "note": "159 queue items, 41788 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "5 calls today · 1 model(s) refused",
+      "v": "6 calls today · 1 model(s) refused",
       "level": "amber",
       "note": "gemini-3.7-flash"
     },
@@ -2686,13 +2718,13 @@
     },
     {
       "k": "Job daily",
-      "v": "last ok 2026-12-29 16:03",
+      "v": "last ok 2026-12-30 15:06",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job git_sync",
-      "v": "last ok 2026-12-30 14:42",
+      "v": "last ok 2026-12-30 15:05",
       "level": "ok",
       "note": ""
     },
@@ -2722,7 +2754,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-30 14:42",
+      "v": "last ok 2026-12-30 14:55",
       "level": "ok",
       "note": ""
     },
@@ -3666,13 +3698,13 @@
     },
     "rights": {
       "by_risk": {
-        "high": 20,
+        "high": 21,
         "low": 11
       },
       "by_permission": {
         "UNCLEAR_RIGHTS": 3,
         "ORIGINAL_CONTENT": 3,
-        "NO_PERMISSION": 17,
+        "NO_PERMISSION": 18,
         "LICENSED": 8
       },
       "missing_provenance": [],
@@ -3684,7 +3716,7 @@
       ],
       "acked": 6,
       "policy": "ack",
-      "unlicensed_pending": 5
+      "unlicensed_pending": 6
     },
     "followers": {
       "current": 51,
