@@ -1047,7 +1047,7 @@
     "needed": 4949,
     "rate": 0.8,
     "projected": 52,
-    "hoursOfData": 526.7
+    "hoursOfData": 526.9
   },
   "best": {
     "top": [
@@ -1094,10 +1094,15 @@
       "level": "amber",
       "id": "newsdraft-20261230-162334",
       "msg": "News reel waiting for your OK: Sasta phone hi sabse zyada mehenga hua. Open Posts > Drafts and tap approve before 19:23. It uses the official clip (clip: Department of Telecommunications): your approve tap is also your rights OK."
+    },
+    {
+      "level": "red",
+      "id": "sys-job-sync",
+      "msg": "Job sync: last run error: RuntimeError: git push failed (128): fatal: unable to access 'https://github.com/ijassandh"
     }
   ],
   "summary": {
-    "updatedTs": 1798636237135,
+    "updatedTs": 1798637136818,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -1116,7 +1121,7 @@
       }
     ],
     "daysLeft": 1,
-    "updated": "2026-12-30 18:40",
+    "updated": "2026-12-30 18:55",
     "stats": [
       {
         "k": "posted",
@@ -2821,11 +2826,11 @@
       "k": "Job news",
       "v": "last ok 2026-12-28 03:20",
       "level": "amber",
-      "note": "no success for 63 h (expected every 26 h)"
+      "note": "no success for 64 h (expected every 26 h)"
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-30 18:11",
+      "v": "last ok 2026-12-30 18:41",
       "level": "ok",
       "note": ""
     },
@@ -2838,12 +2843,12 @@
     {
       "k": "Job sync",
       "v": "last ok 2026-12-30 18:25",
-      "level": "ok",
-      "note": ""
+      "level": "red",
+      "note": "last run error: RuntimeError: git push failed (128): fatal: unable to access 'https://github.com/ijassandh"
     },
     {
       "k": "Job trend_watch",
-      "v": "last ok 2026-12-30 16:41",
+      "v": "last ok 2026-12-30 18:41",
       "level": "ok",
       "note": ""
     },
