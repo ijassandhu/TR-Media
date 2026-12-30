@@ -1035,7 +1035,7 @@
     "needed": 4949,
     "rate": 0.8,
     "projected": 52,
-    "hoursOfData": 523.2
+    "hoursOfData": 523.3
   },
   "best": {
     "top": [
@@ -1085,7 +1085,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1798623639213,
+    "updatedTs": 1798623929959,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -1104,7 +1104,7 @@
       }
     ],
     "daysLeft": 1,
-    "updated": "2026-12-30 15:10",
+    "updated": "2026-12-30 15:15",
     "stats": [
       {
         "k": "posted",
@@ -1129,6 +1129,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-30 15:15",
+        "m": "News reel ready for your OK (6.8/10): Purani gaadi becho, challan ab kiske naam (expires 18:03)"
+      },
       {
         "t": "2026-12-29 22:00",
         "m": "Serious news trending: sa-w vs indw (20,000+ searches; ANI News, Cricbuzz, IOL). Want a respectful card? Tell Claude. Never a joke."
@@ -1284,10 +1288,6 @@
       {
         "t": "2026-12-22 21:31",
         "m": "Posted: ₹2 lakh salary, Bengaluru mein ghar kab? (first 5-beat reel, 18 s)"
-      },
-      {
-        "t": "2026-12-22 20:56",
-        "m": "News reel: ₹2 lakh salary, Bengaluru mein ghar kab? (posts 21:16)"
       }
     ],
     "paused": false
@@ -2449,11 +2449,32 @@
       "thumb": "thumbs/20261230-150328.jpg",
       "perf": {},
       "perf_note": "",
-      "review": null,
+      "review": {
+        "parts": {
+          "hook": 1.4,
+          "joke": 1.5,
+          "footage": 1.0,
+          "card": 0.85,
+          "send": 2.0
+        },
+        "why": "Four beats that each add a real fact and build to the strongest one (pending challan blocks the handover), clean sound and a correct caption, but the picture is a generic road-safety PSA that never shows a dealer, a showroom or a handover, and the same out-of-focus helmet close-up carries both beat 1 (3.6 s) and beat 4 (12.3 s) - exactly belief 4 / the blr-ghar finding that footage which does not show the story is the weakest part of this format; the 0.2 s frame is also a nondescript car passing, so only the headline does the stopping.",
+        "fix": "Cut the two blurry helmet close-ups and put the story's own moments under the beats - a used-car dealer lot / keys and papers handed over at a showroom under 'Form 29-C, dealer malik', and the VAHAN or challan screen under the last beat - so the picture shows the sale the card is about instead of a traffic stop.",
+        "eyes": {
+          "watch_score": 8,
+          "sound_ok": true,
+          "sound_problem": "",
+          "ending": "clean",
+          "one_line": "A super relevant RTO rule change delivered swiftly through engaging Bollywood traffic meme visuals.",
+          "_model": "gemini-3.8-flash"
+        },
+        "send_on_screen": "11.5-15.0 s: 'Pending challan? Gaadi de hi nahi sakte' - the one thing to clear before taking the gaadi to the dealer (with '1 january se' already on screen at 2.8 s, so the date the plan worried about does land in this file)",
+        "predicted": "<200",
+        "sha1": "829334b5529b01afa1ac94ae6d78d38b33de3a3f"
+      },
       "trial": false,
       "bank": "",
       "film": false,
-      "hold_reason": "",
+      "hold_reason": "scored above the bar, not auto-posted",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -2694,7 +2715,7 @@
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "6 calls today · 1 model(s) refused",
+      "v": "7 calls today · 1 model(s) refused",
       "level": "amber",
       "note": "gemini-3.7-flash"
     },
@@ -2742,7 +2763,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-30 14:42",
+      "v": "last ok 2026-12-30 15:11",
       "level": "ok",
       "note": ""
     },
@@ -2754,7 +2775,7 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-30 14:55",
+      "v": "last ok 2026-12-30 15:10",
       "level": "ok",
       "note": ""
     },
