@@ -1105,7 +1105,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1798643497550,
+    "updatedTs": 1798643532945,
     "followers": 51,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -1124,7 +1124,7 @@
       }
     ],
     "daysLeft": 1,
-    "updated": "2026-12-30 20:41",
+    "updated": "2026-12-30 20:42",
     "stats": [
       {
         "k": "posted",
@@ -1149,6 +1149,10 @@
       }
     ],
     "activity": [
+      {
+        "t": "2026-12-30 20:42",
+        "m": "News reel ready for your OK (6.9/10): HDFC, ICICI, Axis: UPI ka SMS band (expires 23:15)"
+      },
       {
         "t": "2026-12-30 16:39",
         "m": "News reel ready for your OK (6.7/10): Sasta phone hi sabse zyada mehenga hua (expires 19:23)"
@@ -1304,10 +1308,6 @@
       {
         "t": "2026-12-23 02:32",
         "m": "News reel: Abhishek ne ek over mein 32 run thoke (posts 02:52)"
-      },
-      {
-        "t": "2026-12-22 22:14",
-        "m": "News reel ready for your OK (6.3/10): Mandhana aur Shafali, dono ne century maari (expires 01:12)"
       }
     ],
     "paused": false
@@ -2472,11 +2472,25 @@
       "thumb": "thumbs/20261230-201515.jpg",
       "perf": {},
       "perf_note": "",
-      "review": null,
+      "review": {
+        "parts": {
+          "hook": 1.5,
+          "joke": 1.2,
+          "footage": 1.3,
+          "card": 0.9,
+          "send": 2.0
+        },
+        "why": "Real useful-to-someone rule that hits every UPI user's phone in 2 days, headline names the banks and the change, caption follows the rule exactly; but the differentiator the plan promised (ICICI 7 Jan, Axis 15 Jan, SMS above 500 still compulsory) is nowhere on screen, so beat 3 'Phir ICICI, Axis aur Canara bhi' only repeats the headline (lesson 1: the card must add what the posts out there lack; lesson 4: a send reason the file does not show does not count), and the market shot carries beats 1 and 3 with the same near-identical frame (0.2 s, 3.4 s and again 9.3 s) for 3 shots across 4 beats.",
+        "fix": "Put the dates on beat 3 ('ICICI *7 Jan*, Axis *15 Jan*') instead of repeating the bank names, and give it its own shot - that is the one thing this reel has that the other posts don't.",
+        "eyes": null,
+        "send_on_screen": "12.2 s: 'Email alert har amount par aayega' (with 3.4 s '500 tak ke payment par nahi' and 6.4 s 'HDFC mein 1 January se shuru' setting it up) - the line that tells papa a missing SMS after 1 January is the rule, not fraud",
+        "predicted": "<200",
+        "sha1": "b2ced025e38d7ae767cc252c56a174999421e6cc"
+      },
       "trial": false,
       "bank": "",
       "film": false,
-      "hold_reason": "",
+      "hold_reason": "scored above the bar, not auto-posted",
       "deleted": "",
       "note": "",
       "verdict": "",
@@ -2717,7 +2731,7 @@
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "9 calls today · 1 model(s) refused",
+      "v": "10 calls today · 1 model(s) refused",
       "level": "amber",
       "note": "gemini-3.7-flash"
     },
@@ -2765,7 +2779,7 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-30 20:11",
+      "v": "last ok 2026-12-30 20:41",
       "level": "ok",
       "note": ""
     },
@@ -2777,13 +2791,13 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-30 20:25",
+      "v": "last ok 2026-12-30 20:41",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job trend_watch",
-      "v": "last ok 2026-12-30 18:41",
+      "v": "last ok 2026-12-30 20:41",
       "level": "ok",
       "note": ""
     },
