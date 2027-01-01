@@ -3,7 +3,7 @@
     "series": [],
     "today": 0,
     "yesterday": null,
-    "needed": 56,
+    "needed": 57,
     "rate": null,
     "projected": null,
     "hoursOfData": 0
@@ -126,7 +126,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1798827936977,
+    "updatedTs": 1798828876742,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -136,8 +136,8 @@
         "by": "2027-03-31"
       }
     ],
-    "daysLeft": 89,
-    "updated": "2027-01-01 23:55",
+    "daysLeft": 88,
+    "updated": "2027-01-02 00:11",
     "stats": [
       {
         "k": "posted",
@@ -158,7 +158,7 @@
       },
       {
         "k": "needed / day",
-        "v": 56
+        "v": 57
       }
     ],
     "activity": [
@@ -1052,7 +1052,7 @@
     },
     {
       "k": "AI quota (Gemini)",
-      "v": "1 calls today · 1 model(s) refused",
+      "v": "0 calls today · 1 model(s) refused",
       "level": "amber",
       "note": "gemini-3.7-flash"
     },
@@ -1060,17 +1060,17 @@
       "k": "Job backup",
       "v": "last ok 2026-12-31 02:36",
       "level": "amber",
-      "note": "no success for 45 h (expected every 26 h)"
+      "note": "no success for 46 h (expected every 26 h)"
     },
     {
       "k": "Job git_sync",
-      "v": "last ok 2027-01-01 23:06",
+      "v": "last ok 2027-01-02 00:05",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job sync",
-      "v": "last ok 2027-01-01 23:40",
+      "v": "last ok 2027-01-01 23:55",
       "level": "ok",
       "note": ""
     },
@@ -1219,7 +1219,7 @@
       }
     },
     "next10": {
-      "at": "2027-01-01 23:07",
+      "at": "2027-01-02 00:11",
       "objective": "goal follows; per post views > shares > saved; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "likes",
