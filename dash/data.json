@@ -1087,7 +1087,7 @@
     "needed": 4950,
     "rate": 0.7,
     "projected": 51,
-    "hoursOfData": 579.1
+    "hoursOfData": 579.2
   },
   "best": {
     "top": [
@@ -1123,33 +1123,13 @@
         "views": null
       },
       "reels": {
-        "n": 25,
-        "likes": 2.6,
+        "n": 26,
+        "likes": 2.5,
         "views": null
       }
     }
   },
   "health": [
-    {
-      "level": "amber",
-      "id": "late-20261209-150324",
-      "msg": "Overdue 1477 min: 20261209-150324 (waiting for the 3 h gap, or the posting job is not running)"
-    },
-    {
-      "level": "amber",
-      "id": "late-20261209-161301",
-      "msg": "Overdue 2047 min: 20261209-161301 (waiting for the 3 h gap, or the posting job is not running)"
-    },
-    {
-      "level": "amber",
-      "id": "late-20261209-182208",
-      "msg": "Overdue 607 min: 20261209-182208 (waiting for the 3 h gap, or the posting job is not running)"
-    },
-    {
-      "level": "amber",
-      "id": "late-20261209-182209",
-      "msg": "Overdue 1657 min: 20261209-182209 (waiting for the 3 h gap, or the posting job is not running)"
-    },
     {
       "level": "red",
       "id": "sys-backup",
@@ -1157,7 +1137,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1798825058769,
+    "updatedTs": 1798825238386,
     "followers": 50,
     "goal": 5000,
     "goalBy": "2026-12-31",
@@ -1176,15 +1156,15 @@
       }
     ],
     "daysLeft": 1,
-    "updated": "2027-01-01 23:07",
+    "updated": "2027-01-01 23:10",
     "stats": [
       {
         "k": "posted",
-        "v": 26
+        "v": 27
       },
       {
         "k": "scheduled",
-        "v": 5
+        "v": 4
       },
       {
         "k": "deleted",
@@ -1192,7 +1172,7 @@
       },
       {
         "k": "next post",
-        "v": "2026-12-31 13:00",
+        "v": "2027-01-02 13:00",
         "time": true
       },
       {
@@ -1541,16 +1521,14 @@
     {
       "id": "20261209-150324",
       "kind": "reel",
-      "status": "approved",
+      "status": "posted",
       "n": 0,
       "not_before": "2026-12-31 22:30",
-      "posted": "",
-      "permalink": "",
+      "posted": "2027-01-01 23:09",
+      "permalink": "https://www.instagram.com/reel/DhqWrrtMN1H/",
       "caption": "happy new year, 2027 se thodi umeed hai 🎬\n2026 mein kya theek nahi hua?\n\n#omshantiom #happynewyear #newyear2027 #shahrukhkhan #thodarelatable",
       "title": "Om Shanti Om",
-      "media": {
-        "video": "media/20261209-150324.mp4"
-      },
+      "media": {},
       "thumb": "thumbs/20261209-150324.jpg",
       "perf": {},
       "perf_note": "",
@@ -1599,7 +1577,7 @@
       "kind": "reel",
       "status": "approved",
       "n": 0,
-      "not_before": "2026-12-31 13:00",
+      "not_before": "2027-01-03 13:00",
       "posted": "",
       "permalink": "",
       "caption": "kehne ko haar gaye, record mein baazigar 😌\n2026 ki sabse badi haar kya thi?\n\n#baazigar #newyear2027 #shahrukhkhan #bollywoodmemes #thodarelatable",
@@ -1659,7 +1637,7 @@
       "kind": "reel",
       "status": "approved",
       "n": 0,
-      "not_before": "2027-01-01 22:30",
+      "not_before": "2027-01-02 22:30",
       "posted": "",
       "permalink": "",
       "caption": "no glow up, no gym, same me ✨\ntumhari 2027 list mein kya hai?\n\n#jabwemet #newyearnewme #kareenakapoor #bollywoodmemes #thodarelatable",
@@ -1722,7 +1700,7 @@
       "kind": "reel",
       "status": "approved",
       "n": 0,
-      "not_before": "2027-01-01 13:00",
+      "not_before": "2027-01-02 19:30",
       "posted": "",
       "permalink": "",
       "caption": "is saal bhi goa sirf group chat tak gaya 🥲\ntumhara goa plan kitne saal purana hai?\n\n#dilchahtahai #goaplan #newyear2027 #bollywoodmemes #thodarelatable",
@@ -1749,10 +1727,10 @@
       "kind": "reel",
       "status": "approved",
       "n": 0,
-      "not_before": "2026-12-31 19:30",
+      "not_before": "2027-01-02 13:00",
       "posted": "",
       "permalink": "",
-      "caption": "2027 mein bhi ye galti nahi karni 🏃\nex ka msg aaya toh reply karoge?\n\n#stree #newyear2027 #exmemes #bollywoodmemes #thodarelatable",
+      "caption": "2027 mein bhi ye galti nahi karni 🏃\nex ka msg aaya toh reply kiya?\n\n#stree #newyear2027 #exmemes #bollywoodmemes #thodarelatable",
       "title": "Stree",
       "media": {
         "video": "media/20261209-182209.mp4"
@@ -2719,7 +2697,7 @@
     },
     {
       "k": "Publishing",
-      "v": "5 scheduled · 26 posted",
+      "v": "4 scheduled · 27 posted",
       "level": "ok",
       "note": ""
     },
@@ -2791,9 +2769,9 @@
     },
     {
       "k": "Job post_due",
-      "v": "last ok 2026-12-31 02:41",
-      "level": "amber",
-      "note": "no success for 44 h (expected every 1.5 h)"
+      "v": "last ok 2027-01-01 23:09",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Job react",
@@ -2803,9 +2781,9 @@
     },
     {
       "k": "Job sync",
-      "v": "last ok 2027-01-01 19:25",
-      "level": "amber",
-      "note": "no success for 4 h (expected every 1 h)"
+      "v": "last ok 2027-01-01 23:07",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Job trend_watch",
@@ -3765,7 +3743,7 @@
       ],
       "acked": 6,
       "policy": "ack",
-      "unlicensed_pending": 5
+      "unlicensed_pending": 4
     },
     "followers": {
       "current": 50,
