@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01 19:25",
-  "updatedTs": 1798811739391,
+  "updated": "2027-01-01 23:07",
+  "updatedTs": 1798825059247,
   "accounts": [
     {
       "handle": "thoda.relatable",
@@ -86,8 +86,8 @@
       "needs": 9,
       "login": false,
       "last": {
-        "t": "2026-12-30 14:54",
-        "m": "Song list low (0 left): Claude runs song-scout to refill it"
+        "t": "2027-01-01 23:06",
+        "m": "No lyric reel today: song list empty or every try failed; run song-scout"
       }
     },
     {

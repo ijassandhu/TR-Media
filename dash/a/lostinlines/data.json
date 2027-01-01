@@ -126,7 +126,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1798811739054,
+    "updatedTs": 1798825058951,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -137,7 +137,7 @@
       }
     ],
     "daysLeft": 89,
-    "updated": "2027-01-01 19:25",
+    "updated": "2027-01-01 23:07",
     "stats": [
       {
         "k": "posted",
@@ -162,6 +162,14 @@
       }
     ],
     "activity": [
+      {
+        "t": "2027-01-01 23:06",
+        "m": "No lyric reel today: song list empty or every try failed; run song-scout"
+      },
+      {
+        "t": "2027-01-01 23:06",
+        "m": "Song list low (0 left): Claude runs song-scout to refill it"
+      },
       {
         "t": "2026-12-30 14:54",
         "m": "Song list low (0 left): Claude runs song-scout to refill it"
@@ -1052,19 +1060,19 @@
       "k": "Job backup",
       "v": "last ok 2026-12-31 02:36",
       "level": "amber",
-      "note": "no success for 41 h (expected every 26 h)"
+      "note": "no success for 45 h (expected every 26 h)"
     },
     {
       "k": "Job git_sync",
-      "v": "last ok 2027-01-01 19:05",
+      "v": "last ok 2027-01-01 23:06",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job sync",
-      "v": "last ok 2027-01-01 19:12",
-      "level": "ok",
-      "note": ""
+      "v": "last ok 2027-01-01 19:25",
+      "level": "amber",
+      "note": "no success for 4 h (expected every 1 h)"
     },
     {
       "k": "Backup",
@@ -1211,38 +1219,23 @@
       }
     },
     "next10": {
-      "at": "2027-01-01 19:11",
+      "at": "2027-01-01 23:07",
       "objective": "goal follows; per post views > shares > saved; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "likes",
       "measured": 0,
       "mix": {
-        "scheduled": 1,
+        "scheduled": 0,
         "trend": 0,
         "exploit": 0,
-        "explore": 9,
+        "explore": 10,
         "experiment": 0
       },
       "note": "Mostly exploring: too few measured posts for evidence-led choices.",
       "slots": [
         {
           "n": 1,
-          "slot": "2027-01-01 19:30",
-          "kind": "scheduled",
-          "category": "music",
-          "topic": null,
-          "title": "Tappe - Nirvair Pannu",
-          "hook_type": null,
-          "joke_structure": null,
-          "reason": "already approved for this slot",
-          "confidence": "-",
-          "warn": "waits for your rights tap",
-          "ready_draft": null,
-          "experiment": null
-        },
-        {
-          "n": 2,
-          "slot": "2027-01-01 22:30",
+          "slot": "2027-01-02 13:00",
           "kind": "explore",
           "category": "bollywood",
           "topic": null,
@@ -1256,8 +1249,8 @@
           "experiment": null
         },
         {
-          "n": 3,
-          "slot": "2027-01-02 13:00",
+          "n": 2,
+          "slot": "2027-01-02 19:30",
           "kind": "explore",
           "category": "college",
           "topic": null,
@@ -1271,8 +1264,8 @@
           "experiment": null
         },
         {
-          "n": 4,
-          "slot": "2027-01-02 19:30",
+          "n": 3,
+          "slot": "2027-01-02 22:30",
           "kind": "explore",
           "category": "cricket",
           "topic": null,
@@ -1286,8 +1279,8 @@
           "experiment": null
         },
         {
-          "n": 5,
-          "slot": "2027-01-02 22:30",
+          "n": 4,
+          "slot": "2027-01-03 13:00",
           "kind": "explore",
           "category": "everyday",
           "topic": null,
@@ -1301,8 +1294,8 @@
           "experiment": null
         },
         {
-          "n": 6,
-          "slot": "2027-01-03 13:00",
+          "n": 5,
+          "slot": "2027-01-03 19:30",
           "kind": "explore",
           "category": "family",
           "topic": null,
@@ -1316,8 +1309,8 @@
           "experiment": null
         },
         {
-          "n": 7,
-          "slot": "2027-01-03 19:30",
+          "n": 6,
+          "slot": "2027-01-03 22:30",
           "kind": "explore",
           "category": "festival",
           "topic": null,
@@ -1331,8 +1324,8 @@
           "experiment": null
         },
         {
-          "n": 8,
-          "slot": "2027-01-03 22:30",
+          "n": 7,
+          "slot": "2027-01-04 13:00",
           "kind": "explore",
           "category": "food",
           "topic": null,
@@ -1346,8 +1339,8 @@
           "experiment": null
         },
         {
-          "n": 9,
-          "slot": "2027-01-04 13:00",
+          "n": 8,
+          "slot": "2027-01-04 19:30",
           "kind": "explore",
           "category": "friends",
           "topic": null,
@@ -1361,14 +1354,29 @@
           "experiment": null
         },
         {
-          "n": 10,
-          "slot": "2027-01-04 19:30",
+          "n": 9,
+          "slot": "2027-01-04 22:30",
           "kind": "explore",
           "category": "money",
           "topic": null,
           "title": null,
           "hook_type": "news_number",
           "joke_structure": "reaction",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 8 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 10,
+          "slot": "2027-01-05 13:00",
+          "kind": "explore",
+          "category": "motivation",
+          "topic": null,
+          "title": null,
+          "hook_type": "relatable_situation",
+          "joke_structure": "motivation_line",
           "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 8 posts",
           "confidence": "low",
           "warn": null,

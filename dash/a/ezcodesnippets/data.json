@@ -656,6 +656,10 @@
       {
         "t": "2027-01-01 19:00",
         "f": 3
+      },
+      {
+        "t": "2027-01-01 23:00",
+        "f": 3
       }
     ],
     "today": 0,
@@ -663,7 +667,7 @@
     "needed": 56,
     "rate": 0.2,
     "projected": 18,
-    "hoursOfData": 423.4
+    "hoursOfData": 427.1
   },
   "best": {
     "top": [
@@ -708,7 +712,7 @@
     }
   ],
   "summary": {
-    "updatedTs": 1798811739361,
+    "updatedTs": 1798825059221,
     "followers": 3,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -719,7 +723,7 @@
       }
     ],
     "daysLeft": 89,
-    "updated": "2027-01-01 19:25",
+    "updated": "2027-01-01 23:07",
     "stats": [
       {
         "k": "posted",
@@ -1038,7 +1042,7 @@
       "k": "Data checks",
       "v": "all valid",
       "level": "ok",
-      "note": "9 queue items, 6310 metric rows checked"
+      "note": "9 queue items, 6350 metric rows checked"
     },
     {
       "k": "AI quota (Gemini)",
@@ -1056,17 +1060,17 @@
       "k": "Job backup",
       "v": "last ok 2026-12-31 02:36",
       "level": "amber",
-      "note": "no success for 41 h (expected every 26 h)"
+      "note": "no success for 45 h (expected every 26 h)"
     },
     {
       "k": "Job git_sync",
-      "v": "last ok 2027-01-01 19:05",
+      "v": "last ok 2027-01-01 23:06",
       "level": "ok",
       "note": ""
     },
     {
       "k": "Job insights",
-      "v": "last ok 2027-01-01 19:11",
+      "v": "last ok 2027-01-01 23:07",
       "level": "ok",
       "note": ""
     },
@@ -1074,13 +1078,13 @@
       "k": "Job post_due",
       "v": "last ok 2026-12-31 02:41",
       "level": "amber",
-      "note": "no success for 41 h (expected every 1.5 h)"
+      "note": "no success for 44 h (expected every 1.5 h)"
     },
     {
       "k": "Job sync",
-      "v": "last ok 2027-01-01 19:12",
-      "level": "ok",
-      "note": ""
+      "v": "last ok 2027-01-01 19:25",
+      "level": "amber",
+      "note": "no success for 4 h (expected every 1 h)"
     },
     {
       "k": "Backup",
@@ -1465,85 +1469,85 @@
       "followers_count": {
         "status": "LIVE",
         "source": "graph_fields",
-        "checked": "2027-01-01 19:11",
-        "last_ok": "2027-01-01 19:11",
+        "checked": "2027-01-01 23:07",
+        "last_ok": "2027-01-01 23:07",
         "needs": "instagram_basic"
       },
       "reach_by_follow_type": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2027-01-01 19:11",
-        "last_ok": "2027-01-01 19:11",
+        "checked": "2027-01-01 23:07",
+        "last_ok": "2027-01-01 23:07",
         "needs": "instagram_manage_insights"
       },
       "views": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2027-01-01 19:11",
-        "last_ok": "2027-01-01 19:11",
+        "checked": "2027-01-01 23:07",
+        "last_ok": "2027-01-01 23:07",
         "needs": "instagram_manage_insights"
       },
       "reach": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2027-01-01 19:11",
-        "last_ok": "2027-01-01 19:11",
+        "checked": "2027-01-01 23:07",
+        "last_ok": "2027-01-01 23:07",
         "needs": "instagram_manage_insights"
       },
       "likes": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2027-01-01 19:11",
-        "last_ok": "2027-01-01 19:11",
+        "checked": "2027-01-01 23:07",
+        "last_ok": "2027-01-01 23:07",
         "needs": "instagram_manage_insights"
       },
       "comments": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2027-01-01 19:11",
-        "last_ok": "2027-01-01 19:11",
+        "checked": "2027-01-01 23:07",
+        "last_ok": "2027-01-01 23:07",
         "needs": "instagram_manage_insights"
       },
       "shares": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2027-01-01 19:11",
-        "last_ok": "2027-01-01 19:11",
+        "checked": "2027-01-01 23:07",
+        "last_ok": "2027-01-01 23:07",
         "needs": "instagram_manage_insights"
       },
       "saved": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2027-01-01 19:11",
-        "last_ok": "2027-01-01 19:11",
+        "checked": "2027-01-01 23:07",
+        "last_ok": "2027-01-01 23:07",
         "needs": "instagram_manage_insights"
       },
       "total_interactions": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2027-01-01 19:11",
-        "last_ok": "2027-01-01 19:11",
+        "checked": "2027-01-01 23:07",
+        "last_ok": "2027-01-01 23:07",
         "needs": "instagram_manage_insights"
       },
       "ig_reels_avg_watch_time": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2027-01-01 19:11",
-        "last_ok": "2027-01-01 19:11",
+        "checked": "2027-01-01 23:07",
+        "last_ok": "2027-01-01 23:07",
         "needs": "instagram_manage_insights"
       },
       "ig_reels_video_view_total_time": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2027-01-01 19:11",
-        "last_ok": "2027-01-01 19:11",
+        "checked": "2027-01-01 23:07",
+        "last_ok": "2027-01-01 23:07",
         "needs": "instagram_manage_insights"
       },
       "reels_skip_rate": {
         "status": "LIVE",
         "source": "graph_insights",
-        "checked": "2027-01-01 19:11",
-        "last_ok": "2027-01-01 19:11",
+        "checked": "2027-01-01 23:07",
+        "last_ok": "2027-01-01 23:07",
         "needs": "instagram_manage_insights"
       }
     },
@@ -1615,7 +1619,7 @@
       }
     },
     "next10": {
-      "at": "2027-01-01 19:11",
+      "at": "2027-01-01 23:07",
       "objective": "goal follows; per post not set; measuring views as a stand-in (the others are not available yet)",
       "objective_configured": false,
       "metric": "views",
@@ -1631,7 +1635,7 @@
       "slots": [
         {
           "n": 1,
-          "slot": "2027-01-01 22:30",
+          "slot": "2027-01-02 13:00",
           "kind": "explore",
           "category": "bollywood",
           "topic": null,
@@ -1646,7 +1650,7 @@
         },
         {
           "n": 2,
-          "slot": "2027-01-02 13:00",
+          "slot": "2027-01-02 19:30",
           "kind": "explore",
           "category": "college",
           "topic": null,
@@ -1661,7 +1665,7 @@
         },
         {
           "n": 3,
-          "slot": "2027-01-02 19:30",
+          "slot": "2027-01-02 22:30",
           "kind": "explore",
           "category": "cricket",
           "topic": null,
@@ -1676,7 +1680,7 @@
         },
         {
           "n": 4,
-          "slot": "2027-01-02 22:30",
+          "slot": "2027-01-03 13:00",
           "kind": "explore",
           "category": "everyday",
           "topic": null,
@@ -1691,7 +1695,7 @@
         },
         {
           "n": 5,
-          "slot": "2027-01-03 13:00",
+          "slot": "2027-01-03 19:30",
           "kind": "explore",
           "category": "family",
           "topic": null,
@@ -1706,7 +1710,7 @@
         },
         {
           "n": 6,
-          "slot": "2027-01-03 19:30",
+          "slot": "2027-01-03 22:30",
           "kind": "explore",
           "category": "festival",
           "topic": null,
@@ -1721,7 +1725,7 @@
         },
         {
           "n": 7,
-          "slot": "2027-01-03 22:30",
+          "slot": "2027-01-04 13:00",
           "kind": "explore",
           "category": "food",
           "topic": null,
@@ -1736,7 +1740,7 @@
         },
         {
           "n": 8,
-          "slot": "2027-01-04 13:00",
+          "slot": "2027-01-04 19:30",
           "kind": "explore",
           "category": "friends",
           "topic": null,
@@ -1751,7 +1755,7 @@
         },
         {
           "n": 9,
-          "slot": "2027-01-04 19:30",
+          "slot": "2027-01-04 22:30",
           "kind": "explore",
           "category": "money",
           "topic": null,
@@ -1766,7 +1770,7 @@
         },
         {
           "n": 10,
-          "slot": "2027-01-04 22:30",
+          "slot": "2027-01-05 13:00",
           "kind": "explore",
           "category": "motivation",
           "topic": null,
@@ -1799,10 +1803,10 @@
     },
     "followers": {
       "current": 3,
-      "at": "2027-01-01 19:11",
+      "at": "2027-01-01 23:07",
       "goal": 5000,
       "goal_by": "2027-03-31",
-      "history_days": 17.6,
+      "history_days": 17.8,
       "net_1d": 0,
       "net_7d": 0,
       "net_30d": null,
