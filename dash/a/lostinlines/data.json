@@ -121,12 +121,12 @@
     },
     {
       "level": "red",
-      "id": "sys-job-git_sync",
-      "msg": "Job git_sync: last run error: RuntimeError: git commit -q failed (3221225786): "
+      "id": "sys-backup",
+      "msg": "Backup: no backup in the last 30 h · only one copy, on this PC's disk (set [backup] mirror_dir)"
     }
   ],
   "summary": {
-    "updatedTs": 1798665936601,
+    "updatedTs": 1798810916319,
     "followers": 0,
     "goal": 5000,
     "goalBy": "2027-03-31",
@@ -136,8 +136,8 @@
         "by": "2027-03-31"
       }
     ],
-    "daysLeft": 90,
-    "updated": "2026-12-31 02:55",
+    "daysLeft": 89,
+    "updated": "2027-01-01 19:11",
     "stats": [
       {
         "k": "posted",
@@ -1051,26 +1051,26 @@
     {
       "k": "Job backup",
       "v": "last ok 2026-12-31 02:36",
-      "level": "ok",
-      "note": ""
+      "level": "amber",
+      "note": "no success for 41 h (expected every 26 h)"
     },
     {
       "k": "Job git_sync",
-      "v": "last ok 2026-12-31 00:05",
-      "level": "red",
-      "note": "last run error: RuntimeError: git commit -q failed (3221225786): "
+      "v": "last ok 2027-01-01 19:05",
+      "level": "ok",
+      "note": ""
     },
     {
       "k": "Job sync",
-      "v": "last ok 2026-12-31 02:41",
-      "level": "ok",
-      "note": ""
+      "v": "last ok 2026-12-31 02:55",
+      "level": "amber",
+      "note": "no success for 40 h (expected every 1 h)"
     },
     {
       "k": "Backup",
       "v": "last 2026-12-31 02:36 · restore test 2026-12-27 02:35",
-      "level": "amber",
-      "note": "only one copy, on this PC's disk (set [backup] mirror_dir)"
+      "level": "red",
+      "note": "no backup in the last 30 h · only one copy, on this PC's disk (set [backup] mirror_dir)"
     },
     {
       "k": "Strategy",
@@ -1092,7 +1092,7 @@
     }
   ],
   "intel": {
-    "at": "2026-12-30 20:55",
+    "at": "2027-01-01 19:11",
     "metric": "likes",
     "baseline": null,
     "posted": 3,
@@ -1211,82 +1211,22 @@
       }
     },
     "next10": {
-      "at": "2026-12-31 02:41",
+      "at": "2027-01-01 19:11",
       "objective": "goal follows; per post views > shares > saved; measuring likes as a stand-in (the others are not available yet)",
       "objective_configured": true,
       "metric": "likes",
       "measured": 0,
       "mix": {
-        "scheduled": 2,
+        "scheduled": 1,
         "trend": 0,
         "exploit": 0,
-        "explore": 8,
+        "explore": 9,
         "experiment": 0
       },
       "note": "Mostly exploring: too few measured posts for evidence-led choices.",
       "slots": [
         {
           "n": 1,
-          "slot": "2026-12-31 13:00",
-          "kind": "explore",
-          "category": "bollywood",
-          "topic": null,
-          "title": null,
-          "hook_type": "relatable_situation",
-          "joke_structure": "situation_to_line",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 8 posts",
-          "confidence": "low",
-          "warn": null,
-          "ready_draft": null,
-          "experiment": null
-        },
-        {
-          "n": 2,
-          "slot": "2026-12-31 19:30",
-          "kind": "scheduled",
-          "category": "music",
-          "topic": null,
-          "title": "Sohne Lagde - Shivjot, Hammy Mangat & Khare Ala Gopi",
-          "hook_type": null,
-          "joke_structure": null,
-          "reason": "already approved for this slot",
-          "confidence": "-",
-          "warn": "waits for your rights tap",
-          "ready_draft": null,
-          "experiment": null
-        },
-        {
-          "n": 3,
-          "slot": "2026-12-31 22:30",
-          "kind": "explore",
-          "category": "college",
-          "topic": null,
-          "title": null,
-          "hook_type": "expectation_vs_reality",
-          "joke_structure": "expectation_vs_reality",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 8 posts",
-          "confidence": "low",
-          "warn": null,
-          "ready_draft": null,
-          "experiment": null
-        },
-        {
-          "n": 4,
-          "slot": "2027-01-01 13:00",
-          "kind": "explore",
-          "category": "cricket",
-          "topic": null,
-          "title": null,
-          "hook_type": "question",
-          "joke_structure": "role_swap",
-          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 8 posts",
-          "confidence": "low",
-          "warn": null,
-          "ready_draft": null,
-          "experiment": null
-        },
-        {
-          "n": 5,
           "slot": "2027-01-01 19:30",
           "kind": "scheduled",
           "category": "music",
@@ -1301,8 +1241,53 @@
           "experiment": null
         },
         {
-          "n": 6,
+          "n": 2,
           "slot": "2027-01-01 22:30",
+          "kind": "explore",
+          "category": "bollywood",
+          "topic": null,
+          "title": null,
+          "hook_type": "relatable_situation",
+          "joke_structure": "situation_to_line",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 8 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 3,
+          "slot": "2027-01-02 13:00",
+          "kind": "explore",
+          "category": "college",
+          "topic": null,
+          "title": null,
+          "hook_type": "expectation_vs_reality",
+          "joke_structure": "expectation_vs_reality",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 8 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 4,
+          "slot": "2027-01-02 19:30",
+          "kind": "explore",
+          "category": "cricket",
+          "topic": null,
+          "title": null,
+          "hook_type": "question",
+          "joke_structure": "role_swap",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 8 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 5,
+          "slot": "2027-01-02 22:30",
           "kind": "explore",
           "category": "everyday",
           "topic": null,
@@ -1316,8 +1301,8 @@
           "experiment": null
         },
         {
-          "n": 7,
-          "slot": "2027-01-02 13:00",
+          "n": 6,
+          "slot": "2027-01-03 13:00",
           "kind": "explore",
           "category": "family",
           "topic": null,
@@ -1331,8 +1316,8 @@
           "experiment": null
         },
         {
-          "n": 8,
-          "slot": "2027-01-02 19:30",
+          "n": 7,
+          "slot": "2027-01-03 19:30",
           "kind": "explore",
           "category": "festival",
           "topic": null,
@@ -1346,8 +1331,8 @@
           "experiment": null
         },
         {
-          "n": 9,
-          "slot": "2027-01-02 22:30",
+          "n": 8,
+          "slot": "2027-01-03 22:30",
           "kind": "explore",
           "category": "food",
           "topic": null,
@@ -1361,14 +1346,29 @@
           "experiment": null
         },
         {
-          "n": 10,
-          "slot": "2027-01-03 13:00",
+          "n": 9,
+          "slot": "2027-01-04 13:00",
           "kind": "explore",
           "category": "friends",
           "topic": null,
           "title": null,
           "hook_type": "dialogue",
           "joke_structure": "comparison",
+          "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 8 posts",
+          "confidence": "low",
+          "warn": null,
+          "ready_draft": null,
+          "experiment": null
+        },
+        {
+          "n": 10,
+          "slot": "2027-01-04 19:30",
+          "kind": "explore",
+          "category": "money",
+          "topic": null,
+          "title": null,
+          "hook_type": "news_number",
+          "joke_structure": "reaction",
           "reason": "performance: no evidence yet (0 measured of 5 needed); trend: no live trend for this slot; novelty: 0 of the last/next 8 posts",
           "confidence": "low",
           "warn": null,
